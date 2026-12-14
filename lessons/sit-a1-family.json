@@ -1,0 +1,278 @@
+{
+ "he": "הַמִּשְׁפָּחָה",
+ "title": "Family: relatives and 'my'",
+ "section": "A1 · First situations",
+ "goal": "Name family members, say who you have with יֵשׁ לִי, and use שֶׁלִּי 'my'.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "'I have' in Hebrew is **יֵשׁ לִי**, literally 'there is to me': **יֵשׁ לִי אָח** 'I have a brother'. 'I don't have' is **אֵין לִי**.\n\n'My' is **שֶׁלִּי** after a noun with ה־: **הָאָח שֶׁלִּי** 'my brother'. The other forms: **שֶׁלְּךָ** your (m.), **שֶׁלָּךְ** your (f.), **שֶׁלּוֹ** his, **שֶׁלָּהּ** her."
+  },
+  {
+   "type": "table",
+   "title": "The family",
+   "head": [
+    "Man",
+    "Woman"
+   ],
+   "rows": [
+    [
+     "**אַבָּא** father",
+     "**אִמָּא** mother"
+    ],
+    [
+     "**אָח** brother",
+     "**אָחוֹת** sister"
+    ],
+    [
+     "**בֵּן** son",
+     "**בַּת** daughter"
+    ],
+    [
+     "**סָבָא** grandfather",
+     "**סַבְתָּא** grandmother"
+    ],
+    [
+     "**דּוֹד** uncle",
+     "**דּוֹדָה** aunt"
+    ],
+    [
+     "**בַּעַל** husband",
+     "**אִשָּׁה** wife"
+    ],
+    [
+     "**בֶּן דּוֹד** cousin",
+     "**בַּת דּוֹדָה** cousin"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "'My', 'your', 'his', 'her'",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**הַבַּיִת שֶׁלִּי**",
+     "my house"
+    ],
+    [
+     "**הַבַּיִת שֶׁלְּךָ**",
+     "your house (to a man)"
+    ],
+    [
+     "**הַבַּיִת שֶׁלָּךְ**",
+     "your house (to a woman)"
+    ],
+    [
+     "**הַבַּיִת שֶׁלּוֹ**",
+     "his house"
+    ],
+    [
+     "**הַבַּיִת שֶׁלָּהּ**",
+     "her house"
+    ],
+    [
+     "**הַבַּיִת שֶׁלָּנוּ**",
+     "our house"
+    ]
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "הַמִּשְׁפָּחָה שֶׁלִּי",
+   "text": "שְׁמִי תָּמָר. אֲנִי גָּרָה בְּחֵיפָה עִם הַמִּשְׁפָּחָה שֶׁלִּי. יֵשׁ לִי אָח אֶחָד וְאָחוֹת אַחַת. הָאָח שֶׁלִּי, אֹרֶן, לוֹמֵד בָּאוּנִיבֶרְסִיטָה. הָאָחוֹת שֶׁלִּי, שִׁירָה, עוֹד יַלְדָּה. אַבָּא שֶׁלִּי מוֹרֶה וְאִמָּא שֶׁלִּי עוֹבֶדֶת בְּבֵית חוֹלִים. סָבָא וְסַבְתָּא גָּרִים בִּירוּשָׁלַיִם, וְאָנוּ נוֹסְעִים אֲלֵיהֶם בְּשַׁבָּת.",
+   "en": "My name is Tamar. I live in Haifa with my family. I have one brother and one sister. My brother, Oren, studies at the university. My sister, Shira, is still a child. My father is a teacher and my mother works in a hospital. Grandpa and Grandma live in Jerusalem, and we go to them on Shabbat.",
+   "questions": [
+    {
+     "prompt": "How many siblings does Tamar have?",
+     "answer": "two",
+     "options": [
+      "two",
+      "one",
+      "three"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does her mother do?",
+     "answer": "works in a hospital",
+     "options": [
+      "works in a hospital",
+      "teaches",
+      "studies"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where do her grandparents live?",
+     "answer": "Jerusalem",
+     "options": [
+      "Jerusalem",
+      "Haifa",
+      "Tel Aviv"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "שְׁמִי": "my name (is)",
+    "אֶחָד": "one (m.)",
+    "בָּאוּנִיבֶרְסִיטָה": "at the university",
+    "בֵּית חוֹלִים": "hospital",
+    "בְּבֵית": "in a house (of)",
+    "חוֹלִים": "(of) the sick",
+    "אָנוּ": "we (formal)",
+    "נוֹסְעִים": "travel, go (pl.)",
+    "אֲלֵיהֶם": "to them"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "Shabbat dinner",
+   "text": "For many Israeli families, secular ones included, Friday-night dinner, **אֲרוּחַת שִׁשִּׁי** or **אֲרוּחַת שַׁבָּת**, is the week's fixed point: grandparents, children and partners around one table. Questions such as **מָה נִשְׁמָע בַּמִּשְׁפָּחָה?** 'how's the family?' are small talk, not prying."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'I have a sister.'",
+     "answer": "יֵשׁ לִי אָחוֹת",
+     "options": [
+      "יֵשׁ לִי אָחוֹת",
+      "אֲנִי אָחוֹת",
+      "הָאָחוֹת שֶׁלִּי"
+     ],
+     "why": "יֵשׁ לִי = I have."
+    },
+    {
+     "prompt": "'I don't have a brother.'",
+     "answer": "אֵין לִי אָח",
+     "options": [
+      "אֵין לִי אָח",
+      "לֹא לִי אָח",
+      "יֵשׁ לִי לֹא אָח"
+     ],
+     "why": "אֵין לִי = I don't have."
+    },
+    {
+     "prompt": "'her house'",
+     "answer": "הַבַּיִת שֶׁלָּהּ",
+     "options": [
+      "הַבַּיִת שֶׁלָּהּ",
+      "הַבַּיִת שֶׁלּוֹ",
+      "הַבַּיִת שֶׁלָּךְ"
+     ],
+     "why": "שֶׁלָּהּ = her; שֶׁלּוֹ = his."
+    },
+    {
+     "prompt": "'your dog' (to a woman)",
+     "answer": "הַכֶּלֶב שֶׁלָּךְ",
+     "options": [
+      "הַכֶּלֶב שֶׁלָּךְ",
+      "הַכֶּלֶב שֶׁלְּךָ",
+      "הַכֶּלֶב שֶׁלִּי"
+     ],
+     "why": "שֶׁלָּךְ (shelákh) to a woman, שֶׁלְּךָ (shelkhá) to a man."
+    },
+    {
+     "prompt": "What is **סַבְתָּא**?",
+     "answer": "grandmother",
+     "options": [
+      "grandmother",
+      "aunt",
+      "sister",
+      "daughter"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is **בֵּן**?",
+     "answer": "son",
+     "options": [
+      "son",
+      "brother",
+      "father",
+      "grandson"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is **הוֹרִים**?",
+     "answer": "parents",
+     "options": [
+      "parents",
+      "grandparents",
+      "children",
+      "cousins"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **brother**",
+     "answer": "אח",
+     "accept": [
+      "אח",
+      "אָח"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **daughter**",
+     "answer": "בת",
+     "accept": [
+      "בת",
+      "בַּת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **my** (after a noun)",
+     "answer": "שלי",
+     "accept": [
+      "שלי",
+      "שֶׁלִּי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **I have**",
+     "answer": "יש לי",
+     "accept": [
+      "יש לי",
+      "יֵשׁ לִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **grandfather**",
+     "answer": "סבא",
+     "accept": [
+      "סבא",
+      "סָבָא"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "אָח",
+  "אָחוֹת",
+  "בֵּן",
+  "בַּת",
+  "סָבָא",
+  "סַבְתָּא",
+  "הוֹרִים",
+  "שֶׁלִּי"
+ ]
+}

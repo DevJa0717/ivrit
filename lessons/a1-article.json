@@ -1,0 +1,184 @@
+{
+ "he": "הַ־ הַיְּדִיעָה וְאוֹתִיּוֹת הַשִּׁמּוּשׁ",
+ "title": "The article ה־ and the prefixes ו־ ב־ ל־ מ־",
+ "section": "A1 · Unit 2",
+ "goal": "Use the definite article, and join the one-letter words ו and, ב in, ל to, מ from, כ like to the next word.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew has **no word for 'a'**: **סֵפֶר** is 'a book'. 'The' is the prefix **הַ־** joined to the word: **הַסֵּפֶר** 'the book', **הַבַּיִת** 'the house'.\n\nFive more words are single letters written onto the next word:\n\n**וְ־** and · **בְּ־** in, at · **לְ־** to, for · **מִ־** from · **כְּ־** like, as\n\n**בְּתֵל אָבִיב** in Tel Aviv · **לְחֵיפָה** to Haifa · **מִיְּרוּשָׁלַיִם** from Jerusalem · **אַבָּא וְאִמָּא** dad and mum."
+  },
+  {
+   "type": "callout",
+   "text": "**ב, ל, כ swallow the article.** **בְּ + הַבַּיִת → בַּבַּיִת** 'in the house'. **לְ + הַיָּם → לַיָּם** 'to the sea'. The ה disappears and its [a] moves to the prefix, so in unpointed text **בבית** can be 'in a house' or 'in the house'. **מ** does not swallow it: **מֵהַבַּיִת** 'from the house'."
+  },
+  {
+   "type": "table",
+   "title": "Prefix + article",
+   "head": [
+    "Without the",
+    "With the"
+   ],
+   "rows": [
+    [
+     "**בְּבַיִת** in a house",
+     "**בַּבַּיִת** in the house"
+    ],
+    [
+     "**לְעִיר** to a city",
+     "**לָעִיר** to the city"
+    ],
+    [
+     "**כְּיֶלֶד** like a child",
+     "**כַּיֶּלֶד** like the child"
+    ],
+    [
+     "**מִבַּיִת** from a house",
+     "**מֵהַבַּיִת** from the house"
+    ],
+    [
+     "**וּבַיִת** and a house",
+     "**וְהַבַּיִת** and the house"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Before ב, מ, פ, and before a shva,** 'and' is pronounced **u**: **וּבַיִת** u-váyit, **וּמַיִם** u-máyim. Everywhere else it is **ve**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'the book'",
+     "answer": "הַסֵּפֶר",
+     "options": [
+      "הַסֵּפֶר",
+      "סֵפֶר",
+      "לַסֵּפֶר"
+     ],
+     "why": "ה־ is 'the'."
+    },
+    {
+     "prompt": "'in the city'",
+     "answer": "בָּעִיר",
+     "options": [
+      "בָּעִיר",
+      "בְּהָעִיר",
+      "בְּעִיר"
+     ],
+     "why": "ב + ה → בָּ."
+    },
+    {
+     "prompt": "'to the sea'",
+     "answer": "לַיָּם",
+     "options": [
+      "לַיָּם",
+      "לְהַיָּם",
+      "לְיָם"
+     ],
+     "why": "ל + ה → לַ."
+    },
+    {
+     "prompt": "'from the house'",
+     "answer": "מֵהַבַּיִת",
+     "options": [
+      "מֵהַבַּיִת",
+      "מַבַּיִת",
+      "מִבַּיִת"
+     ],
+     "why": "מ keeps the ה: מֵהַ־."
+    },
+    {
+     "prompt": "'a book'",
+     "answer": "סֵפֶר",
+     "options": [
+      "סֵפֶר",
+      "הַסֵּפֶר",
+      "אֶחָד סֵפֶר"
+     ],
+     "why": "No indefinite article."
+    },
+    {
+     "prompt": "'coffee and cake'",
+     "answer": "קָפֶה וְעוּגָה",
+     "options": [
+      "קָפֶה וְעוּגָה",
+      "קָפֶה וּ עוּגָה",
+      "קָפֶה וְ עוּגָה"
+     ],
+     "why": "ו is written onto the next word."
+    },
+    {
+     "prompt": "How is **וּבַיִת** pronounced?",
+     "answer": "u-váyit",
+     "options": [
+      "u-váyit",
+      "ve-báyit",
+      "va-báyit"
+     ],
+     "why": "Before ב 'and' is u-, and the ב loses its dagesh."
+    },
+    {
+     "prompt": "'like a child'",
+     "answer": "כְּיֶלֶד",
+     "options": [
+      "כְּיֶלֶד",
+      "לְיֶלֶד",
+      "בְּיֶלֶד"
+     ],
+     "why": "כ־ = like."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **the house**",
+     "answer": "הבית",
+     "accept": [
+      "הבית",
+      "הַבַּיִת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **in Haifa**",
+     "answer": "בחיפה",
+     "accept": [
+      "בחיפה",
+      "בְּחֵיפָה"
+     ],
+     "why": "ב is joined to the word."
+    },
+    {
+     "prompt": "Write in Hebrew: **to Jerusalem**",
+     "answer": "לירושלים",
+     "accept": [
+      "לירושלים",
+      "לִירוּשָׁלַיִם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **the city**",
+     "answer": "העיר",
+     "accept": [
+      "העיר",
+      "הָעִיר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "סֵפֶר",
+  "בַּיִת",
+  "עִיר",
+  "יָם"
+ ]
+}

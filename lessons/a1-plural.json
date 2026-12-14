@@ -1,0 +1,227 @@
+{
+ "he": "רַבִּים",
+ "title": "Plurals in ־ים and ־ות",
+ "section": "A1 · Unit 2",
+ "goal": "Make plurals of masculine and feminine nouns, and recognise the common irregular ones.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Masculine nouns take **־ִים** (-im); feminine nouns take **־וֹת** (-ot), replacing ־ָה or ־ת:\n\n**תַּלְמִיד → תַּלְמִידִים** · **תַּלְמִידָה → תַּלְמִידוֹת** · **מְכוֹנִית → מְכוֹנִיּוֹת**\n\nThe vowels inside the word often change, because the stress moves to the ending: **יֶלֶד → יְלָדִים**, **סֵפֶר → סְפָרִים**, **חֶדֶר → חֲדָרִים**. Learn the plural with the word."
+  },
+  {
+   "type": "table",
+   "title": "Irregular plurals to know",
+   "head": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "**אִישׁ** man",
+     "**אֲנָשִׁים** people"
+    ],
+    [
+     "**אִשָּׁה** woman",
+     "**נָשִׁים** women"
+    ],
+    [
+     "**עִיר** city",
+     "**עָרִים** cities (f. with ־ים)"
+    ],
+    [
+     "**שָׁנָה** year",
+     "**שָׁנִים** years (f. with ־ים)"
+    ],
+    [
+     "**מָקוֹם** place",
+     "**מְקוֹמוֹת** places (m. with ־ות)"
+    ],
+    [
+     "**שֻׁלְחָן** table",
+     "**שֻׁלְחָנוֹת** tables (m. with ־ות)"
+    ],
+    [
+     "**לַיְלָה** night",
+     "**לֵילוֹת** nights"
+    ],
+    [
+     "**בַּיִת** house",
+     "**בָּתִּים** houses"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The ending doesn't change the gender.** **שָׁנִים** is still feminine and **מְקוֹמוֹת** still masculine, so the adjective follows the noun, not the ending: **שָׁנִים טוֹבוֹת** good years, **מְקוֹמוֹת יָפִים** beautiful places."
+  },
+  {
+   "type": "callout",
+   "text": "**Dual.** Pairs and two of some time words end in **־ַיִם**: **יָדַיִם** hands, **עֵינַיִם** eyes, **יוֹמַיִם** two days, **שְׁבוּעַיִם** two weeks, **פַּעֲמַיִם** twice."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Plural of **תַּלְמִיד**",
+     "answer": "תַּלְמִידִים",
+     "options": [
+      "תַּלְמִידִים",
+      "תַּלְמִידוֹת",
+      "תַּלְמִידָם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Plural of **תַּלְמִידָה**",
+     "answer": "תַּלְמִידוֹת",
+     "options": [
+      "תַּלְמִידוֹת",
+      "תַּלְמִידִים",
+      "תַּלְמִידָהוֹת"
+     ],
+     "why": "־ָה is replaced by ־וֹת."
+    },
+    {
+     "prompt": "Plural of **יֶלֶד**",
+     "answer": "יְלָדִים",
+     "options": [
+      "יְלָדִים",
+      "יֶלֶדִים",
+      "יְלָדוֹת"
+     ],
+     "why": "The stress moves and the vowels change."
+    },
+    {
+     "prompt": "Plural of **אִישׁ**",
+     "answer": "אֲנָשִׁים",
+     "options": [
+      "אֲנָשִׁים",
+      "אִישִׁים",
+      "אִישׁוֹת"
+     ],
+     "why": "Irregular."
+    },
+    {
+     "prompt": "Plural of **אִשָּׁה**",
+     "answer": "נָשִׁים",
+     "options": [
+      "נָשִׁים",
+      "אִשּׁוֹת",
+      "אִשִּׁים"
+     ],
+     "why": "Irregular, and still feminine."
+    },
+    {
+     "prompt": "Plural of **שָׁנָה**",
+     "answer": "שָׁנִים",
+     "options": [
+      "שָׁנִים",
+      "שָׁנוֹת",
+      "שְׁנָאוֹת"
+     ],
+     "why": "Feminine with ־ים."
+    },
+    {
+     "prompt": "Plural of **מָקוֹם**",
+     "answer": "מְקוֹמוֹת",
+     "options": [
+      "מְקוֹמוֹת",
+      "מְקוֹמִים",
+      "מָקוֹמוֹת"
+     ],
+     "why": "Masculine with ־ות."
+    },
+    {
+     "prompt": "Plural of **בַּיִת**",
+     "answer": "בָּתִּים",
+     "options": [
+      "בָּתִּים",
+      "בַּיִתִים",
+      "בֵּיתוֹת"
+     ],
+     "why": "Irregular."
+    },
+    {
+     "prompt": "What does **יוֹמַיִם** mean?",
+     "answer": "two days",
+     "options": [
+      "two days",
+      "days",
+      "every day"
+     ],
+     "why": "־ַיִם = two of a time unit."
+    },
+    {
+     "prompt": "'good years'",
+     "answer": "שָׁנִים טוֹבוֹת",
+     "options": [
+      "שָׁנִים טוֹבוֹת",
+      "שָׁנִים טוֹבִים",
+      "שָׁנוֹת טוֹבוֹת"
+     ],
+     "why": "שָׁנָה is feminine, so the adjective is feminine plural."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Plural of **ספר** (book)",
+     "answer": "ספרים",
+     "accept": [
+      "ספרים",
+      "סְפָרִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Plural of **מכונית** (car)",
+     "answer": "מכוניות",
+     "accept": [
+      "מכוניות",
+      "מְכוֹנִיּוֹת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Plural of **חבר** (friend, m.)",
+     "answer": "חברים",
+     "accept": [
+      "חברים",
+      "חֲבֵרִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Plural of **עיר** (city)",
+     "answer": "ערים",
+     "accept": [
+      "ערים",
+      "עָרִים"
+     ],
+     "why": "Feminine, but ־ים."
+    },
+    {
+     "prompt": "Plural of **שולחן** (table)",
+     "answer": "שולחנות",
+     "accept": [
+      "שולחנות",
+      "שֻׁלְחָנוֹת"
+     ],
+     "why": "Masculine, but ־ות."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "סְפָרִים",
+  "יְלָדִים",
+  "אֲנָשִׁים",
+  "נָשִׁים",
+  "מָקוֹם",
+  "חֶדֶר"
+ ]
+}

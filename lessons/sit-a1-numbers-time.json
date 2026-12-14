@@ -1,0 +1,418 @@
+{
+ "he": "מִסְפָּרִים, שָׁעוֹת וְיָמִים",
+ "title": "Numbers, time and days",
+ "section": "A1 · First situations",
+ "goal": "Count to ten, tell the time, and name the days of the week.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew numbers have a **masculine** and a **feminine** form. For counting, prices, phone numbers and the time, Israelis use the **feminine** forms, so learn those first:\n\n**אַחַת, שְׁתַּיִם, שָׁלוֹשׁ, אַרְבַּע, חָמֵשׁ, שֵׁשׁ, שֶׁבַע, שְׁמוֹנֶה, תֵּשַׁע, עֶשֶׂר** (1 to 10), and **אֶפֶס** for zero.\n\nTo ask the time: **מָה הַשָּׁעָה?** The answer: **הַשָּׁעָה שָׁלוֹשׁ** 'it's three o'clock'. 'At three' is **בְּשָׁלוֹשׁ** or **בְּשָׁעָה שָׁלוֹשׁ**."
+  },
+  {
+   "type": "table",
+   "title": "Numbers 0–10 (counting form)",
+   "head": [
+    "Number",
+    "Hebrew",
+    "Reading"
+   ],
+   "rows": [
+    [
+     "0",
+     "**אֶפֶס**",
+     "éfes"
+    ],
+    [
+     "1",
+     "**אַחַת**",
+     "akhát"
+    ],
+    [
+     "2",
+     "**שְׁתַּיִם**",
+     "shtáyim"
+    ],
+    [
+     "3",
+     "**שָׁלוֹשׁ**",
+     "shalósh"
+    ],
+    [
+     "4",
+     "**אַרְבַּע**",
+     "árba"
+    ],
+    [
+     "5",
+     "**חָמֵשׁ**",
+     "khamésh"
+    ],
+    [
+     "6",
+     "**שֵׁשׁ**",
+     "shesh"
+    ],
+    [
+     "7",
+     "**שֶׁבַע**",
+     "shéva"
+    ],
+    [
+     "8",
+     "**שְׁמוֹנֶה**",
+     "shmóne"
+    ],
+    [
+     "9",
+     "**תֵּשַׁע**",
+     "tésha"
+    ],
+    [
+     "10",
+     "**עֶשֶׂר**",
+     "éser"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Telling the time",
+   "head": [
+    "Time",
+    "Hebrew"
+   ],
+   "rows": [
+    [
+     "3:00",
+     "**שָׁלוֹשׁ** shalósh"
+    ],
+    [
+     "3:15",
+     "**שָׁלוֹשׁ וָרֶבַע** shalósh va-réva"
+    ],
+    [
+     "3:30",
+     "**שָׁלוֹשׁ וָחֵצִי** shalósh va-khétsi"
+    ],
+    [
+     "3:45",
+     "**רֶבַע לְאַרְבַּע** réva le-árba"
+    ],
+    [
+     "3:10",
+     "**שָׁלוֹשׁ וְעֶשֶׂר (דַּקּוֹת)** shalósh ve-éser"
+    ],
+    [
+     "2:50",
+     "**עֶשֶׂר לְשָׁלוֹשׁ** éser le-shalósh"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "The days of the week",
+   "head": [
+    "Day",
+    "Hebrew",
+    "Literally"
+   ],
+   "rows": [
+    [
+     "Sunday",
+     "**יוֹם רִאשׁוֹן**",
+     "first day"
+    ],
+    [
+     "Monday",
+     "**יוֹם שֵׁנִי**",
+     "second day"
+    ],
+    [
+     "Tuesday",
+     "**יוֹם שְׁלִישִׁי**",
+     "third day"
+    ],
+    [
+     "Wednesday",
+     "**יוֹם רְבִיעִי**",
+     "fourth day"
+    ],
+    [
+     "Thursday",
+     "**יוֹם חֲמִישִׁי**",
+     "fifth day"
+    ],
+    [
+     "Friday",
+     "**יוֹם שִׁשִּׁי**",
+     "sixth day"
+    ],
+    [
+     "Saturday",
+     "**שַׁבָּת**",
+     "Sabbath"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "Sunday is a Monday",
+   "text": "The Israeli week starts on **Sunday**: schools, offices and banks open on **יוֹם רִאשׁוֹן**. The weekend, **סוֹף שָׁבוּעַ** (or just **סוֹפָ״שׁ**), is Friday and Saturday. Many shops close early on Friday afternoon and buses stop before **שַׁבָּת** begins at sunset. Written dates go day/month/year: 14.12.2026."
+  },
+  {
+   "type": "dialogue",
+   "title": "מָה הַשָּׁעָה?",
+   "setting": "Two friends planning to meet.",
+   "lines": [
+    {
+     "who": "רוֹנִי",
+     "voice": "m",
+     "he": "סְלִיחָה, מָה הַשָּׁעָה?",
+     "en": "Excuse me, what time is it?"
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "הַשָּׁעָה אַרְבַּע וָחֵצִי.",
+     "en": "It's half past four."
+    },
+    {
+     "who": "רוֹנִי",
+     "voice": "m",
+     "he": "נִפָּגֵשׁ מָחָר בְּשֵׁשׁ?",
+     "en": "Shall we meet tomorrow at six?"
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "מָחָר יוֹם שִׁשִּׁי. אוּלַי בְּיוֹם רִאשׁוֹן?",
+     "en": "Tomorrow is Friday. Maybe on Sunday?"
+    },
+    {
+     "who": "רוֹנִי",
+     "voice": "m",
+     "he": "בְּסֵדֶר, יוֹם רִאשׁוֹן בְּשֶׁבַע.",
+     "en": "OK, Sunday at seven."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "When do they agree to meet?",
+     "answer": "Sunday at seven",
+     "options": [
+      "Sunday at seven",
+      "Friday at six",
+      "Saturday at four"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "נִפָּגֵשׁ": "we'll meet",
+    "אוּלַי": "maybe",
+    "בְּסֵדֶר": "OK",
+    "בְּיוֹם": "on (a day)",
+    "בְּשֵׁשׁ": "at six",
+    "בְּשֶׁבַע": "at seven"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "How do you say **5** when counting?",
+     "answer": "חָמֵשׁ",
+     "options": [
+      "חָמֵשׁ",
+      "שֵׁשׁ",
+      "שֶׁבַע",
+      "אַרְבַּע"
+     ],
+     "why": "חָמֵשׁ khamésh"
+    },
+    {
+     "prompt": "How do you say **8**?",
+     "answer": "שְׁמוֹנֶה",
+     "options": [
+      "שְׁמוֹנֶה",
+      "תֵּשַׁע",
+      "שֶׁבַע",
+      "שֵׁשׁ"
+     ],
+     "why": "שְׁמוֹנֶה shmóne"
+    },
+    {
+     "prompt": "How do you say **2** when counting?",
+     "answer": "שְׁתַּיִם",
+     "options": [
+      "שְׁתַּיִם",
+      "שָׁלוֹשׁ",
+      "אַחַת",
+      "עֶשֶׂר"
+     ],
+     "why": "שְׁתַּיִם shtáyim"
+    },
+    {
+     "prompt": "**הַשָּׁעָה שֶׁבַע וָחֵצִי**",
+     "answer": "7:30",
+     "options": [
+      "7:30",
+      "7:15",
+      "6:30",
+      "8:30"
+     ],
+     "why": "וָחֵצִי = and a half."
+    },
+    {
+     "prompt": "**רֶבַע לְתֵשַׁע**",
+     "answer": "8:45",
+     "options": [
+      "8:45",
+      "9:15",
+      "9:45",
+      "8:15"
+     ],
+     "why": "רֶבַע לְ־ = a quarter to."
+    },
+    {
+     "prompt": "**הַשָּׁעָה עֶשֶׂר וָרֶבַע**",
+     "answer": "10:15",
+     "options": [
+      "10:15",
+      "9:45",
+      "10:30",
+      "10:45"
+     ],
+     "why": "וָרֶבַע = and a quarter."
+    },
+    {
+     "prompt": "Which day is **יוֹם שְׁלִישִׁי**?",
+     "answer": "Tuesday",
+     "options": [
+      "Tuesday",
+      "Wednesday",
+      "Monday",
+      "Thursday"
+     ],
+     "why": "שְׁלִישִׁי = third; the week starts on Sunday."
+    },
+    {
+     "prompt": "Which day is **יוֹם רִאשׁוֹן**?",
+     "answer": "Sunday",
+     "options": [
+      "Sunday",
+      "Monday",
+      "Saturday",
+      "Friday"
+     ],
+     "why": "רִאשׁוֹן = first."
+    },
+    {
+     "prompt": "Which day is **יוֹם חֲמִישִׁי**?",
+     "answer": "Thursday",
+     "options": [
+      "Thursday",
+      "Friday",
+      "Tuesday",
+      "Wednesday"
+     ],
+     "why": "חֲמִישִׁי = fifth."
+    },
+    {
+     "prompt": "How do you ask 'What time is it?'",
+     "answer": "מָה הַשָּׁעָה?",
+     "options": [
+      "מָה הַשָּׁעָה?",
+      "מָה הַיּוֹם?",
+      "כַּמָּה זֶה?"
+     ],
+     "why": "שָׁעָה = hour; מָה הַשָּׁעָה = what's the hour?"
+    },
+    {
+     "prompt": "Which days are the Israeli weekend?",
+     "answer": "Friday and Saturday",
+     "options": [
+      "Friday and Saturday",
+      "Saturday and Sunday",
+      "Thursday and Friday"
+     ],
+     "why": "The working week runs Sunday to Thursday."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **three** (counting)",
+     "answer": "שלוש",
+     "accept": [
+      "שלוש",
+      "שָׁלוֹשׁ"
+     ],
+     "why": "שלוש shalósh"
+    },
+    {
+     "prompt": "Write in Hebrew: **ten** (counting)",
+     "answer": "עשר",
+     "accept": [
+      "עשר",
+      "עֶשֶׂר"
+     ],
+     "why": "עשר éser"
+    },
+    {
+     "prompt": "Write in Hebrew: **Saturday**",
+     "answer": "שבת",
+     "accept": [
+      "שבת",
+      "שַׁבָּת",
+      "יום שבת"
+     ],
+     "why": "שבת shabát"
+    },
+    {
+     "prompt": "Write in Hebrew: **half**",
+     "answer": "חצי",
+     "accept": [
+      "חצי",
+      "חֲצִי"
+     ],
+     "why": "חצי khatsí"
+    },
+    {
+     "prompt": "Write in Hebrew: **zero**",
+     "answer": "אפס",
+     "accept": [
+      "אפס",
+      "אֶפֶס"
+     ],
+     "why": "אפס éfes"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "n": 6,
+   "new": 6,
+   "words": [
+    "אַחַת",
+    "שְׁתַּיִם",
+    "שָׁלוֹשׁ",
+    "אַרְבַּע",
+    "חָמֵשׁ",
+    "שָׁעָה"
+   ]
+  }
+ ],
+ "vocab": [
+  "שָׁלוֹשׁ",
+  "חָמֵשׁ",
+  "שָׁעָה",
+  "חֲצִי",
+  "יוֹם רִאשׁוֹן",
+  "שַׁבָּת"
+ ]
+}

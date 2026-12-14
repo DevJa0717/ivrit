@@ -1,0 +1,209 @@
+{
+ "he": "יֵשׁ / אֵין",
+ "title": "There is / there isn't, and 'to have'",
+ "section": "A1 · Unit 3",
+ "goal": "Say what there is and isn't, and what someone has, with יֵשׁ, אֵין and ל־.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**יֵשׁ** means 'there is / there are'; **אֵין** means 'there isn't / there aren't'. Neither changes for gender or number:\n\n**יֵשׁ קָפֶה?** 'Is there coffee?' · **אֵין זְמַן** 'there's no time' · **יֵשׁ פֹּה הַרְבֵּה אֲנָשִׁים** 'there are a lot of people here'.\n\nTo say who **has** something, add **ל־** 'to' with a personal ending: **יֵשׁ לִי** 'I have', **אֵין לָהּ** 'she doesn't have'."
+  },
+  {
+   "type": "table",
+   "title": "ל־ with endings",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לִי**",
+     "to me"
+    ],
+    [
+     "**לְךָ**",
+     "to you (m.)"
+    ],
+    [
+     "**לָךְ**",
+     "to you (f.)"
+    ],
+    [
+     "**לוֹ**",
+     "to him"
+    ],
+    [
+     "**לָהּ**",
+     "to her"
+    ],
+    [
+     "**לָנוּ**",
+     "to us"
+    ],
+    [
+     "**לָכֶם / לָכֶן**",
+     "to you (pl. m. / f.)"
+    ],
+    [
+     "**לָהֶם / לָהֶן**",
+     "to them (m. / f.)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**With a name**, use **לְ־** joined to the name: **לְדָנָה יֵשׁ כֶּלֶב** 'Dana has a dog'. **יֵשׁ לְךָ זְמַן?** 'Do you have time?' **אֵין בְּעָיָה** 'no problem'."
+  },
+  {
+   "type": "examples",
+   "title": "Everyday phrases",
+   "items": [
+    {
+     "he": "אֵין בְּעָיָה",
+     "en": "no problem"
+    },
+    {
+     "he": "אֵין לִי מֻשָּׂג",
+     "en": "I have no idea"
+    },
+    {
+     "he": "יֵשׁ לָךְ רֶגַע?",
+     "en": "do you have a moment? (to a woman)"
+    },
+    {
+     "he": "אֵין מָה לַעֲשׂוֹת",
+     "en": "there's nothing to be done"
+    },
+    {
+     "he": "יֵשׁ!",
+     "en": "yes! (cheer: we did it!)"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'I have a car.'",
+     "answer": "יֵשׁ לִי מְכוֹנִית",
+     "options": [
+      "יֵשׁ לִי מְכוֹנִית",
+      "אֲנִי יֵשׁ מְכוֹנִית",
+      "יֵשׁ אֲנִי מְכוֹנִית"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'She doesn't have time.'",
+     "answer": "אֵין לָהּ זְמַן",
+     "options": [
+      "אֵין לָהּ זְמַן",
+      "אֵין לוֹ זְמַן",
+      "לֹא יֵשׁ לָהּ זְמַן"
+     ],
+     "why": "אֵין replaces 'not + there is'."
+    },
+    {
+     "prompt": "'We have a problem.'",
+     "answer": "יֵשׁ לָנוּ בְּעָיָה",
+     "options": [
+      "יֵשׁ לָנוּ בְּעָיָה",
+      "יֵשׁ לָהֶם בְּעָיָה",
+      "יֵשׁ לִי בְּעָיָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Do you have a dog?' (to a man)",
+     "answer": "יֵשׁ לְךָ כֶּלֶב?",
+     "options": [
+      "יֵשׁ לְךָ כֶּלֶב?",
+      "יֵשׁ לָךְ כֶּלֶב?",
+      "יֵשׁ לוֹ כֶּלֶב?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Dana has a brother.'",
+     "answer": "לְדָנָה יֵשׁ אָח",
+     "options": [
+      "לְדָנָה יֵשׁ אָח",
+      "דָּנָה יֵשׁ אָח",
+      "יֵשׁ דָּנָה אָח"
+     ],
+     "why": "ל־ + the name."
+    },
+    {
+     "prompt": "What does **אֵין בְּעָיָה** mean?",
+     "answer": "no problem",
+     "options": [
+      "no problem",
+      "there is a problem",
+      "what's the problem?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לָהֶם**",
+     "answer": "to them (m.)",
+     "options": [
+      "to them (m.)",
+      "to her",
+      "to us"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **I have**",
+     "answer": "יש לי",
+     "accept": [
+      "יש לי",
+      "יֵשׁ לִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **there isn't**",
+     "answer": "אין",
+     "accept": [
+      "אין",
+      "אֵין"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **he has**",
+     "answer": "יש לו",
+     "accept": [
+      "יש לו",
+      "יֵשׁ לוֹ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **no problem**",
+     "answer": "אין בעיה",
+     "accept": [
+      "אין בעיה",
+      "אֵין בְּעָיָה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "יֵשׁ",
+  "אֵין",
+  "לִי",
+  "זְמַן",
+  "בְּעָיָה"
+ ]
+}

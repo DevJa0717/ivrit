@@ -1,0 +1,211 @@
+{
+ "he": "זָכָר וּנְקֵבָה",
+ "title": "Masculine and feminine nouns",
+ "section": "A1 · Unit 2",
+ "goal": "Tell a noun's gender from its ending, and learn the common exceptions.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Every Hebrew noun is **masculine** (*זָכָר*) or **feminine** (*נְקֵבָה*). There is no neuter.\n\nMost nouns ending in stressed **־ָה** (-a) or in **־ת** (-et, -it, -ut, -at) are **feminine**: **יַלְדָּה** girl, **מְכוֹנִית** car, **עֲבוֹדָה** work, **דֶּלֶת** door.\n\nAlmost everything else is **masculine**: **סֵפֶר** book, **שֻׁלְחָן** table, **יוֹם** day.\n\nGender matters because adjectives, verbs and numbers agree with it: **בַּיִת גָּדוֹל** a big house, **עִיר גְּדוֹלָה** a big city."
+  },
+  {
+   "type": "table",
+   "title": "Pairs of people",
+   "head": [
+    "Masculine",
+    "Feminine"
+   ],
+   "rows": [
+    [
+     "**תַּלְמִיד** pupil",
+     "**תַּלְמִידָה**"
+    ],
+    [
+     "**מוֹרֶה** teacher",
+     "**מוֹרָה**"
+    ],
+    [
+     "**חָבֵר** friend",
+     "**חֲבֵרָה**"
+    ],
+    [
+     "**סְטוּדֶנְט** student",
+     "**סְטוּדֶנְטִית**"
+    ],
+    [
+     "**מֶלְצַר** waiter",
+     "**מֶלְצָרִית**"
+    ],
+    [
+     "**יִשְׂרְאֵלִי** Israeli",
+     "**יִשְׂרְאֵלִית**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Exceptions to learn now.** Feminine without a feminine ending: **עִיר** city, **אֶרֶץ** land, **שֶׁמֶשׁ** sun (often), and parts of the body that come in pairs: **יָד** hand, **רֶגֶל** leg, **עַיִן** eye, **אֹזֶן** ear. Masculine despite ־ָה: **לַיְלָה** night (the ־ה is not stressed: láyla)."
+  },
+  {
+   "type": "culture",
+   "title": "Gender and people",
+   "text": "Because verbs agree with the subject, Hebrew speakers mark their own gender constantly: **אֲנִי עָיֵף** (a man) or **אֲנִי עֲיֵפָה** (a woman) 'I'm tired'. Mixed groups traditionally take the masculine plural. Some forms and websites now write both, with a slash or dot: **סְטוּדֶנְטִים/וֹת**, and some non-binary speakers switch or mix forms."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Gender of **מְכוֹנִית** 'car'?",
+     "answer": "feminine",
+     "options": [
+      "feminine",
+      "masculine"
+     ],
+     "why": "־ית is a feminine ending."
+    },
+    {
+     "prompt": "Gender of **שֻׁלְחָן** 'table'?",
+     "answer": "masculine",
+     "options": [
+      "masculine",
+      "feminine"
+     ],
+     "why": "No feminine ending."
+    },
+    {
+     "prompt": "Gender of **עֲבוֹדָה** 'work'?",
+     "answer": "feminine",
+     "options": [
+      "feminine",
+      "masculine"
+     ],
+     "why": "Stressed ־ָה (avodá)."
+    },
+    {
+     "prompt": "Gender of **עִיר** 'city'?",
+     "answer": "feminine",
+     "options": [
+      "feminine",
+      "masculine"
+     ],
+     "why": "An exception: feminine without an ending."
+    },
+    {
+     "prompt": "Gender of **לַיְלָה** 'night'?",
+     "answer": "masculine",
+     "options": [
+      "masculine",
+      "feminine"
+     ],
+     "why": "Unstressed ־ה (láyla): masculine."
+    },
+    {
+     "prompt": "Gender of **יָד** 'hand'?",
+     "answer": "feminine",
+     "options": [
+      "feminine",
+      "masculine"
+     ],
+     "why": "Paired body parts are feminine."
+    },
+    {
+     "prompt": "Gender of **דֶּלֶת** 'door'?",
+     "answer": "feminine",
+     "options": [
+      "feminine",
+      "masculine"
+     ],
+     "why": "־ֶת ending."
+    },
+    {
+     "prompt": "Gender of **סֵפֶר** 'book'?",
+     "answer": "masculine",
+     "options": [
+      "masculine",
+      "feminine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Gender of **מִשְׁפָּחָה** 'family'?",
+     "answer": "feminine",
+     "options": [
+      "feminine",
+      "masculine"
+     ],
+     "why": "Stressed ־ָה."
+    },
+    {
+     "prompt": "Gender of **בַּיִת** 'house'?",
+     "answer": "masculine",
+     "options": [
+      "masculine",
+      "feminine"
+     ],
+     "why": "־ת here is part of the root, and the word is masculine."
+    },
+    {
+     "prompt": "The feminine of **תַּלְמִיד** is:",
+     "answer": "תַּלְמִידָה",
+     "options": [
+      "תַּלְמִידָה",
+      "תַּלְמִידִית",
+      "תַּלְמִידוֹת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The feminine of **סְטוּדֶנְט** is:",
+     "answer": "סְטוּדֶנְטִית",
+     "options": [
+      "סְטוּדֶנְטִית",
+      "סְטוּדֶנְטָה",
+      "סְטוּדֶנְטוֹת"
+     ],
+     "why": "Nouns borrowed from other languages often take ־ית."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Feminine of **חבר** (friend)",
+     "answer": "חברה",
+     "accept": [
+      "חברה",
+      "חֲבֵרָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Feminine of **מורה** (teacher)",
+     "answer": "מורה",
+     "accept": [
+      "מורה",
+      "מוֹרָה"
+     ],
+     "why": "Same letters, different vowel: moré / morá."
+    },
+    {
+     "prompt": "Feminine of **ישראלי** (Israeli)",
+     "answer": "ישראלית",
+     "accept": [
+      "ישראלית",
+      "יִשְׂרְאֵלִית"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "יָד",
+  "רֶגֶל",
+  "עַיִן",
+  "תַּלְמִיד",
+  "תַּלְמִידָה"
+ ]
+}

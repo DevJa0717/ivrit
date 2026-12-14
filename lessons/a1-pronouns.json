@@ -1,0 +1,193 @@
+{
+ "he": "כִּנּוּיֵי גּוּף",
+ "title": "Personal pronouns, and 'to be' in the present",
+ "section": "A1 · Unit 3",
+ "goal": "Use all ten personal pronouns, make sentences without 'to be', and use זֶה / זֹאת / אֵלֶּה.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew has separate 'you' and 'they' for men and women, in the singular and plural. In the present tense there is **no verb 'to be'**: **אֲנִי סְטוּדֶנְט** 'I [am] a student', **הִיא בַּבַּיִת** 'she [is] at home'."
+  },
+  {
+   "type": "table",
+   "title": "Pronouns",
+   "head": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "1st",
+     "**אֲנִי** aní",
+     "**אֲנַחְנוּ** anákhnu"
+    ],
+    [
+     "2nd m.",
+     "**אַתָּה** atá",
+     "**אַתֶּם** atém"
+    ],
+    [
+     "2nd f.",
+     "**אַתְּ** at",
+     "**אַתֶּן** atén"
+    ],
+    [
+     "3rd m.",
+     "**הוּא** hu",
+     "**הֵם** hem"
+    ],
+    [
+     "3rd f.",
+     "**הִיא** hi",
+     "**הֵן** hen"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**This is, these are.** **זֶה** (m.), **זֹאת** (f.), **אֵלֶּה** (plural): **זֶה הַבַּיִת שֶׁלִּי** 'this is my house', **זֹאת אִמָּא שֶׁלִּי** 'this is my mum', **אֵלֶּה הַחֲבֵרִים שֶׁלִּי** 'these are my friends'. **מָה זֶה?** 'what is this?' is used for anything, whatever its gender."
+  },
+  {
+   "type": "culture",
+   "title": "Talking to a group",
+   "text": "In everyday speech **אַתֶּם** and **הֵם** are often used for groups of women too; **אַתֶּן** and **הֵן** sound careful or formal to many speakers. You will still see them in writing, and some speakers make a point of using them."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'we'",
+     "answer": "אֲנַחְנוּ",
+     "options": [
+      "אֲנַחְנוּ",
+      "אַתֶּם",
+      "הֵם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'you' to a woman",
+     "answer": "אַתְּ",
+     "options": [
+      "אַתְּ",
+      "אַתָּה",
+      "אַתֶּן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'you' to a group of men",
+     "answer": "אַתֶּם",
+     "options": [
+      "אַתֶּם",
+      "אַתֶּן",
+      "הֵם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'they' (women)",
+     "answer": "הֵן",
+     "options": [
+      "הֵן",
+      "הֵם",
+      "אַתֶּן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'She is a teacher.'",
+     "answer": "הִיא מוֹרָה",
+     "options": [
+      "הִיא מוֹרָה",
+      "הִיא הִיא מוֹרָה",
+      "הוּא מוֹרָה"
+     ],
+     "why": "No verb 'to be'."
+    },
+    {
+     "prompt": "'This is my sister.'",
+     "answer": "זֹאת הָאָחוֹת שֶׁלִּי",
+     "options": [
+      "זֹאת הָאָחוֹת שֶׁלִּי",
+      "זֶה הָאָחוֹת שֶׁלִּי",
+      "אֵלֶּה הָאָחוֹת שֶׁלִּי"
+     ],
+     "why": "Feminine noun: זֹאת."
+    },
+    {
+     "prompt": "'These are my books.'",
+     "answer": "אֵלֶּה הַסְּפָרִים שֶׁלִּי",
+     "options": [
+      "אֵלֶּה הַסְּפָרִים שֶׁלִּי",
+      "זֶה הַסְּפָרִים שֶׁלִּי",
+      "זֹאת הַסְּפָרִים שֶׁלִּי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'What is this?'",
+     "answer": "מָה זֶה?",
+     "options": [
+      "מָה זֶה?",
+      "מִי זֶה?",
+      "אֵיפֹה זֶה?"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **they** (men)",
+     "answer": "הם",
+     "accept": [
+      "הם",
+      "הֵם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **we**",
+     "answer": "אנחנו",
+     "accept": [
+      "אנחנו",
+      "אֲנַחְנוּ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **this** (feminine)",
+     "answer": "זאת",
+     "accept": [
+      "זאת",
+      "זֹאת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **you** (to a man)",
+     "answer": "אתה",
+     "accept": [
+      "אתה",
+      "אַתָּה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "אֲנַחְנוּ",
+  "אַתֶּם",
+  "הֵם",
+  "זֶה",
+  "זֹאת",
+  "אֵלֶּה"
+ ]
+}

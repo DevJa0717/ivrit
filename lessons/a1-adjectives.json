@@ -1,0 +1,223 @@
+{
+ "he": "שֵׁם תֹּאַר",
+ "title": "Adjectives and agreement",
+ "section": "A1 · Unit 2",
+ "goal": "Put adjectives after the noun, make them agree in gender, number and 'the', and tell 'a big house' from 'the house is big'.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Adjectives come **after** the noun and agree with it in **gender** and **number**:\n\n**בַּיִת גָּדוֹל** a big house · **עִיר גְּדוֹלָה** a big city · **בָּתִּים גְּדוֹלִים** big houses · **עָרִים גְּדוֹלוֹת** big cities\n\nThey also agree in **definiteness**: if the noun has ה־, so does the adjective: **הַבַּיִת הַגָּדוֹל** 'the big house'."
+  },
+  {
+   "type": "table",
+   "title": "Four forms of an adjective",
+   "head": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "Masculine",
+     "**גָּדוֹל**",
+     "**גְּדוֹלִים**"
+    ],
+    [
+     "Feminine",
+     "**גְּדוֹלָה**",
+     "**גְּדוֹלוֹת**"
+    ],
+    [
+     "Masculine",
+     "**טוֹב**",
+     "**טוֹבִים**"
+    ],
+    [
+     "Feminine",
+     "**טוֹבָה**",
+     "**טוֹבוֹת**"
+    ],
+    [
+     "Masculine",
+     "**יָפֶה**",
+     "**יָפִים**"
+    ],
+    [
+     "Feminine",
+     "**יָפָה**",
+     "**יָפוֹת**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**'The house is big.'** Without a verb 'to be', the difference between a phrase and a sentence is the ה: **הַבַּיִת הַגָּדוֹל** 'the big house' (phrase) but **הַבַּיִת גָּדוֹל** 'the house is big' (sentence). The adjective without ה makes a statement."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "קָפֶה חַם",
+     "en": "a hot coffee"
+    },
+    {
+     "he": "הַקָּפֶה חַם",
+     "en": "the coffee is hot"
+    },
+    {
+     "he": "הַיַּלְדָּה הַקְּטַנָּה",
+     "en": "the little girl"
+    },
+    {
+     "he": "הַיְּלָדִים חֲמוּדִים",
+     "en": "the children are cute"
+    },
+    {
+     "he": "מְכוֹנִית חֲדָשָׁה",
+     "en": "a new car"
+    },
+    {
+     "he": "סְפָרִים יְשָׁנִים",
+     "en": "old books"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'a big city'",
+     "answer": "עִיר גְּדוֹלָה",
+     "options": [
+      "עִיר גְּדוֹלָה",
+      "עִיר גָּדוֹל",
+      "גְּדוֹלָה עִיר"
+     ],
+     "why": "עִיר is feminine; the adjective follows the noun."
+    },
+    {
+     "prompt": "'the new car'",
+     "answer": "הַמְּכוֹנִית הַחֲדָשָׁה",
+     "options": [
+      "הַמְּכוֹנִית הַחֲדָשָׁה",
+      "הַמְּכוֹנִית חֲדָשָׁה",
+      "מְכוֹנִית הַחֲדָשָׁה"
+     ],
+     "why": "Both words take ה־."
+    },
+    {
+     "prompt": "'The car is new.'",
+     "answer": "הַמְּכוֹנִית חֲדָשָׁה",
+     "options": [
+      "הַמְּכוֹנִית חֲדָשָׁה",
+      "הַמְּכוֹנִית הַחֲדָשָׁה",
+      "מְכוֹנִית חֲדָשָׁה"
+     ],
+     "why": "No ה on the adjective: a sentence."
+    },
+    {
+     "prompt": "'good friends' (m.)",
+     "answer": "חֲבֵרִים טוֹבִים",
+     "options": [
+      "חֲבֵרִים טוֹבִים",
+      "חֲבֵרִים טוֹבוֹת",
+      "חֲבֵרִים טוֹב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'beautiful places'",
+     "answer": "מְקוֹמוֹת יָפִים",
+     "options": [
+      "מְקוֹמוֹת יָפִים",
+      "מְקוֹמוֹת יָפוֹת",
+      "מְקוֹמוֹת יָפֶה"
+     ],
+     "why": "מָקוֹם is masculine even with ־ות."
+    },
+    {
+     "prompt": "'a small room'",
+     "answer": "חֶדֶר קָטָן",
+     "options": [
+      "חֶדֶר קָטָן",
+      "חֶדֶר קְטַנָּה",
+      "קָטָן חֶדֶר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does **הַיֶּלֶד טוֹב** mean?",
+     "answer": "The boy is good.",
+     "options": [
+      "The boy is good.",
+      "the good boy",
+      "a good boy"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does **יֶלֶד טוֹב** mean?",
+     "answer": "a good boy",
+     "options": [
+      "a good boy",
+      "The boy is good.",
+      "the good boy"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Feminine of **גדול**",
+     "answer": "גדולה",
+     "accept": [
+      "גדולה",
+      "גְּדוֹלָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Masculine plural of **קטן**",
+     "answer": "קטנים",
+     "accept": [
+      "קטנים",
+      "קְטַנִּים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Feminine plural of **טוב**",
+     "answer": "טובות",
+     "accept": [
+      "טובות",
+      "טוֹבוֹת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write: **the big house**",
+     "answer": "הבית הגדול",
+     "accept": [
+      "הבית הגדול",
+      "הַבַּיִת הַגָּדוֹל"
+     ],
+     "why": "Both words take ה־."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "גָּדוֹל",
+  "קָטָן",
+  "חָדָשׁ",
+  "יָשָׁן",
+  "יָפֶה",
+  "טוֹב"
+ ]
+}

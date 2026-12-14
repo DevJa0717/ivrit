@@ -1199,6 +1199,7 @@
 "pos": "numeral",
 "rank": 104,
 "tags": [
+"num",
 "read"
 ]
 },
@@ -1210,6 +1211,7 @@
 "pos": "numeral",
 "rank": 105,
 "tags": [
+"num",
 "read"
 ]
 },
@@ -1221,6 +1223,7 @@
 "pos": "numeral",
 "rank": 106,
 "tags": [
+"num",
 "read"
 ]
 },
@@ -1232,6 +1235,7 @@
 "pos": "numeral",
 "rank": 107,
 "tags": [
+"num",
 "read"
 ]
 },
@@ -1243,6 +1247,7 @@
 "pos": "numeral",
 "rank": 108,
 "tags": [
+"num",
 "read"
 ]
 },
@@ -1367,6 +1372,7 @@
 "pos": "verb",
 "rank": 119,
 "tags": [
+"present",
 "read"
 ]
 },
@@ -1379,6 +1385,972 @@
 "rank": 120,
 "tags": [
 "read"
+]
+},
+{
+"lemma": "אֶפֶס",
+"plain": "אפס",
+"translit": "éfes",
+"gloss": "zero",
+"pos": "numeral",
+"rank": 121,
+"tags": [
+"num"
+]
+},
+{
+"lemma": "שֵׁשׁ",
+"plain": "שש",
+"translit": "shesh",
+"gloss": "six (f.)",
+"pos": "numeral",
+"rank": 122,
+"tags": [
+"num"
+]
+},
+{
+"lemma": "שֶׁבַע",
+"plain": "שבע",
+"translit": "shéva",
+"gloss": "seven (f.)",
+"pos": "numeral",
+"rank": 123,
+"tags": [
+"num"
+]
+},
+{
+"lemma": "שְׁמוֹנֶה",
+"plain": "שמונה",
+"translit": "shmóne",
+"gloss": "eight",
+"pos": "numeral",
+"rank": 124,
+"tags": [
+"num"
+]
+},
+{
+"lemma": "תֵּשַׁע",
+"plain": "תשע",
+"translit": "tésha",
+"gloss": "nine (f.)",
+"pos": "numeral",
+"rank": 125,
+"tags": [
+"num"
+]
+},
+{
+"lemma": "עֶשֶׂר",
+"plain": "עשר",
+"translit": "éser",
+"gloss": "ten (f.)",
+"pos": "numeral",
+"rank": 126,
+"tags": [
+"num"
+]
+},
+{
+"lemma": "שָׁעָה",
+"plain": "שעה",
+"translit": "sha'á",
+"gloss": "hour; o'clock",
+"pos": "noun",
+"rank": 127,
+"gender": "f",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "חֲצִי",
+"plain": "חצי",
+"translit": "khatsí",
+"gloss": "half",
+"pos": "noun",
+"rank": 128,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "רֶבַע",
+"plain": "רבע",
+"translit": "réva",
+"gloss": "quarter",
+"pos": "noun",
+"rank": 129,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "דַּקָּה",
+"plain": "דקה",
+"translit": "daká",
+"gloss": "minute",
+"pos": "noun",
+"rank": 130,
+"gender": "f",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "יוֹם רִאשׁוֹן",
+"plain": "יום ראשון",
+"translit": "yom rishón",
+"gloss": "Sunday",
+"pos": "noun",
+"rank": 131,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "יוֹם שֵׁנִי",
+"plain": "יום שני",
+"translit": "yom shení",
+"gloss": "Monday",
+"pos": "noun",
+"rank": 132,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "יוֹם שְׁלִישִׁי",
+"plain": "יום שלישי",
+"translit": "yom shlishí",
+"gloss": "Tuesday",
+"pos": "noun",
+"rank": 133,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "יוֹם רְבִיעִי",
+"plain": "יום רביעי",
+"translit": "yom revi'í",
+"gloss": "Wednesday",
+"pos": "noun",
+"rank": 134,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "יוֹם חֲמִישִׁי",
+"plain": "יום חמישי",
+"translit": "yom khamishí",
+"gloss": "Thursday",
+"pos": "noun",
+"rank": 135,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "יוֹם שִׁשִּׁי",
+"plain": "יום שישי",
+"translit": "yom shishí",
+"gloss": "Friday",
+"pos": "noun",
+"rank": 136,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "סוֹף שָׁבוּעַ",
+"plain": "סוף שבוע",
+"translit": "sof shavúa",
+"gloss": "weekend",
+"pos": "noun",
+"rank": 137,
+"gender": "m",
+"tags": [
+"num"
+]
+},
+{
+"lemma": "בֵּית קָפֶה",
+"plain": "בית קפה",
+"translit": "beyt kafé",
+"gloss": "café",
+"pos": "noun",
+"rank": 138,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "מֶלְצַר",
+"plain": "מלצר",
+"translit": "meltsár",
+"gloss": "waiter",
+"pos": "noun",
+"rank": 139,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "מֶלְצָרִית",
+"plain": "מלצרית",
+"translit": "meltsarít",
+"gloss": "waitress",
+"pos": "noun",
+"rank": 140,
+"gender": "f",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "תַּפְרִיט",
+"plain": "תפריט",
+"translit": "tafrít",
+"gloss": "menu",
+"pos": "noun",
+"rank": 141,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "חֶשְׁבּוֹן",
+"plain": "חשבון",
+"translit": "kheshbón",
+"gloss": "bill; account",
+"pos": "noun",
+"rank": 142,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "כּוֹס",
+"plain": "כוס",
+"translit": "kos",
+"gloss": "glass; cup",
+"pos": "noun",
+"rank": 143,
+"gender": "f",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "עוּגָה",
+"plain": "עוגה",
+"translit": "ugá",
+"gloss": "cake",
+"pos": "noun",
+"rank": 144,
+"gender": "f",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "סָלָט",
+"plain": "סלט",
+"translit": "salát",
+"gloss": "salad",
+"pos": "noun",
+"rank": 145,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "שֶׁקֶל",
+"plain": "שקל",
+"translit": "shékel",
+"gloss": "shekel",
+"pos": "noun",
+"rank": 146,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "סֻכָּר",
+"plain": "סוכר",
+"translit": "sukár",
+"gloss": "sugar",
+"pos": "noun",
+"rank": 147,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "אֶפְשָׁר",
+"plain": "אפשר",
+"translit": "efshár",
+"gloss": "it's possible; may I…",
+"pos": "adverb",
+"rank": 148,
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "עוֹלֶה",
+"plain": "עולה",
+"translit": "olé",
+"gloss": "costs (m. sg.); goes up",
+"pos": "verb",
+"rank": 149,
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "הָפוּךְ",
+"plain": "הפוך",
+"translit": "hafúkh",
+"gloss": "latte (lit. 'upside down')",
+"pos": "noun",
+"rank": 150,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "מִיץ",
+"plain": "מיץ",
+"translit": "mits",
+"gloss": "juice",
+"pos": "noun",
+"rank": 151,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "כַּרְטִיס אַשְׁרַאי",
+"plain": "כרטיס אשראי",
+"translit": "kartís ashráy",
+"gloss": "credit card",
+"pos": "noun",
+"rank": 152,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "מְזֻמָּן",
+"plain": "מזומן",
+"translit": "mezumán",
+"gloss": "cash",
+"pos": "noun",
+"rank": 153,
+"gender": "m",
+"tags": [
+"cafe"
+]
+},
+{
+"lemma": "אָח",
+"plain": "אח",
+"translit": "akh",
+"gloss": "brother",
+"pos": "noun",
+"rank": 154,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "אָחוֹת",
+"plain": "אחות",
+"translit": "akhót",
+"gloss": "sister; nurse",
+"pos": "noun",
+"rank": 155,
+"gender": "f",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "בֵּן",
+"plain": "בן",
+"translit": "ben",
+"gloss": "son",
+"pos": "noun",
+"rank": 156,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "בַּת",
+"plain": "בת",
+"translit": "bat",
+"gloss": "daughter",
+"pos": "noun",
+"rank": 157,
+"gender": "f",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "סָבָא",
+"plain": "סבא",
+"translit": "sába",
+"gloss": "grandfather",
+"pos": "noun",
+"rank": 158,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "סַבְתָּא",
+"plain": "סבתא",
+"translit": "sávta",
+"gloss": "grandmother",
+"pos": "noun",
+"rank": 159,
+"gender": "f",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "בַּעַל",
+"plain": "בעל",
+"translit": "bá'al",
+"gloss": "husband",
+"pos": "noun",
+"rank": 160,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "הוֹרִים",
+"plain": "הורים",
+"translit": "horím",
+"gloss": "parents",
+"pos": "noun",
+"rank": 161,
+"gender": "pl",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "דּוֹד",
+"plain": "דוד",
+"translit": "dod",
+"gloss": "uncle",
+"pos": "noun",
+"rank": 162,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "דּוֹדָה",
+"plain": "דודה",
+"translit": "dóda",
+"gloss": "aunt",
+"pos": "noun",
+"rank": 163,
+"gender": "f",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "בֶּן דּוֹד",
+"plain": "בן דוד",
+"translit": "ben dod",
+"gloss": "cousin (m.)",
+"pos": "noun",
+"rank": 164,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "נֶכֶד",
+"plain": "נכד",
+"translit": "nékhed",
+"gloss": "grandson",
+"pos": "noun",
+"rank": 165,
+"gender": "m",
+"tags": [
+"family"
+]
+},
+{
+"lemma": "שֶׁלִּי",
+"plain": "שלי",
+"translit": "shelí",
+"gloss": "my; mine",
+"pos": "pronoun",
+"rank": 166,
+"tags": [
+"family"
+]
+},
+{
+"lemma": "יֵשׁ",
+"plain": "יש",
+"translit": "yesh",
+"gloss": "there is; there are",
+"pos": "adverb",
+"rank": 167,
+"tags": [
+"family",
+"yesh"
+]
+},
+{
+"lemma": "אֵין",
+"plain": "אין",
+"translit": "eyn",
+"gloss": "there isn't; there aren't",
+"pos": "adverb",
+"rank": 168,
+"tags": [
+"family",
+"yesh"
+]
+},
+{
+"lemma": "יָד",
+"plain": "יד",
+"translit": "yad",
+"gloss": "hand",
+"pos": "noun",
+"rank": 169,
+"gender": "f",
+"tags": [
+"gender"
+]
+},
+{
+"lemma": "רֶגֶל",
+"plain": "רגל",
+"translit": "régel",
+"gloss": "leg; foot",
+"pos": "noun",
+"rank": 170,
+"gender": "f",
+"tags": [
+"gender"
+]
+},
+{
+"lemma": "עַיִן",
+"plain": "עין",
+"translit": "áyin",
+"gloss": "eye",
+"pos": "noun",
+"rank": 171,
+"gender": "f",
+"tags": [
+"gender"
+]
+},
+{
+"lemma": "אֹזֶן",
+"plain": "אוזן",
+"translit": "ózen",
+"gloss": "ear",
+"pos": "noun",
+"rank": 172,
+"gender": "f",
+"tags": [
+"gender"
+]
+},
+{
+"lemma": "סְפָרִים",
+"plain": "ספרים",
+"translit": "sfarím",
+"gloss": "books",
+"pos": "noun",
+"rank": 173,
+"gender": "pl",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "יְלָדִים",
+"plain": "ילדים",
+"translit": "yeladím",
+"gloss": "children",
+"pos": "noun",
+"rank": 174,
+"gender": "pl",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "אֲנָשִׁים",
+"plain": "אנשים",
+"translit": "anashím",
+"gloss": "people",
+"pos": "noun",
+"rank": 175,
+"gender": "pl",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "נָשִׁים",
+"plain": "נשים",
+"translit": "nashím",
+"gloss": "women",
+"pos": "noun",
+"rank": 176,
+"gender": "pl",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "מָקוֹם",
+"plain": "מקום",
+"translit": "makóm",
+"gloss": "place",
+"pos": "noun",
+"rank": 177,
+"gender": "m",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "חֶדֶר",
+"plain": "חדר",
+"translit": "khéder",
+"gloss": "room",
+"pos": "noun",
+"rank": 178,
+"gender": "m",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "תַּלְמִיד",
+"plain": "תלמיד",
+"translit": "talmíd",
+"gloss": "pupil (m.)",
+"pos": "noun",
+"rank": 179,
+"gender": "m",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "תַּלְמִידָה",
+"plain": "תלמידה",
+"translit": "talmidá",
+"gloss": "pupil (f.)",
+"pos": "noun",
+"rank": 180,
+"gender": "f",
+"tags": [
+"plural"
+]
+},
+{
+"lemma": "זֶה",
+"plain": "זה",
+"translit": "ze",
+"gloss": "this; it (m.)",
+"pos": "pronoun",
+"rank": 181,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "זֹאת",
+"plain": "זאת",
+"translit": "zot",
+"gloss": "this; it (f.)",
+"pos": "pronoun",
+"rank": 182,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "אֵלֶּה",
+"plain": "אלה",
+"translit": "éle",
+"gloss": "these",
+"pos": "pronoun",
+"rank": 183,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "אַתֶּם",
+"plain": "אתם",
+"translit": "atém",
+"gloss": "you (m. pl.)",
+"pos": "pronoun",
+"rank": 184,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "אַתֶּן",
+"plain": "אתן",
+"translit": "atén",
+"gloss": "you (f. pl.)",
+"pos": "pronoun",
+"rank": 185,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "הֵם",
+"plain": "הם",
+"translit": "hem",
+"gloss": "they (m.)",
+"pos": "pronoun",
+"rank": 186,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "הֵן",
+"plain": "הן",
+"translit": "hen",
+"gloss": "they (f.)",
+"pos": "pronoun",
+"rank": 187,
+"tags": [
+"pron"
+]
+},
+{
+"lemma": "גּוֹמֵר",
+"plain": "גומר",
+"translit": "gomér",
+"gloss": "finish (m. sg.)",
+"pos": "verb",
+"rank": 188,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "שׁוֹמֵעַ",
+"plain": "שומע",
+"translit": "shomé'a",
+"gloss": "hear (m. sg.)",
+"pos": "verb",
+"rank": 189,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "רָץ",
+"plain": "רץ",
+"translit": "rats",
+"gloss": "run (m. sg.)",
+"pos": "verb",
+"rank": 190,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "קָם",
+"plain": "קם",
+"translit": "kam",
+"gloss": "get up (m. sg.)",
+"pos": "verb",
+"rank": 191,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "בּוֹנֶה",
+"plain": "בונה",
+"translit": "boné",
+"gloss": "build (m. sg.)",
+"pos": "verb",
+"rank": 192,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "רוֹאֶה",
+"plain": "רואה",
+"translit": "ro'é",
+"gloss": "see (m. sg.)",
+"pos": "verb",
+"rank": 193,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "עוֹשֶׂה",
+"plain": "עושה",
+"translit": "osé",
+"gloss": "do; make (m. sg.)",
+"pos": "verb",
+"rank": 194,
+"tags": [
+"present"
+]
+},
+{
+"lemma": "לִי",
+"plain": "לי",
+"translit": "li",
+"gloss": "to me; I have (with יש)",
+"pos": "pronoun",
+"rank": 195,
+"tags": [
+"yesh"
+]
+},
+{
+"lemma": "זְמַן",
+"plain": "זמן",
+"translit": "zman",
+"gloss": "time",
+"pos": "noun",
+"rank": 196,
+"gender": "m",
+"tags": [
+"yesh"
+]
+},
+{
+"lemma": "בְּעָיָה",
+"plain": "בעיה",
+"translit": "be'ayá",
+"gloss": "problem",
+"pos": "noun",
+"rank": 197,
+"gender": "f",
+"tags": [
+"yesh"
+]
+},
+{
+"lemma": "מָה פִּתְאוֹם",
+"plain": "מה פתאום",
+"translit": "ma pit'óm",
+"gloss": "no way!; what do you mean?",
+"pos": "phrase",
+"rank": 198,
+"tags": [
+"questions"
+]
+},
+{
+"lemma": "לְאָן",
+"plain": "לאן",
+"translit": "le'án",
+"gloss": "where to",
+"pos": "question",
+"rank": 199,
+"tags": [
+"questions"
+]
+},
+{
+"lemma": "מֵאֵיפֹה",
+"plain": "מאיפה",
+"translit": "me'éyfo",
+"gloss": "where from",
+"pos": "question",
+"rank": 200,
+"tags": [
+"questions"
+]
+},
+{
+"lemma": "אֵיזֶה",
+"plain": "איזה",
+"translit": "éyze",
+"gloss": "which (m.)",
+"pos": "question",
+"rank": 201,
+"tags": [
+"questions"
+]
+},
+{
+"lemma": "אֵיזוֹ",
+"plain": "איזו",
+"translit": "éyzo",
+"gloss": "which (f.)",
+"pos": "question",
+"rank": 202,
+"tags": [
+"questions"
+]
+},
+{
+"lemma": "הַאִם",
+"plain": "האם",
+"translit": "ha'ím",
+"gloss": "(formal yes/no question word)",
+"pos": "question",
+"rank": 203,
+"tags": [
+"questions"
 ]
 }
 ]

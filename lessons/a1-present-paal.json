@@ -1,0 +1,282 @@
+{
+ "he": "הוֹוֶה: בִּנְיַן פָּעַל",
+ "title": "Present tense: pa'al verbs",
+ "section": "A1 · Unit 3",
+ "goal": "Form the present tense of the commonest verb group in four forms: m. sg., f. sg., m. pl., f. pl.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew verbs are built from a **root** of (usually) three consonants placed in a pattern. The root **כ־ת־ב** carries the idea 'write'. The commonest pattern, **פָּעַל** (pa'al), makes the present tense like this:\n\n**כּוֹתֵב** (he writes / I write, m.) · **כּוֹתֶבֶת** (f.) · **כּוֹתְבִים** (m. pl.) · **כּוֹתְבוֹת** (f. pl.)\n\nThe present tense has **no persons**, only gender and number: **אֲנִי כּוֹתֵב, אַתָּה כּוֹתֵב, הוּא כּוֹתֵב** all use the same form. The pronoun tells you who."
+  },
+  {
+   "type": "table",
+   "title": "Regular pa'al (כ־ת־ב, 'write')",
+   "head": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "Masculine",
+     "**כּוֹתֵב** kotév",
+     "**כּוֹתְבִים** kotvím"
+    ],
+    [
+     "Feminine",
+     "**כּוֹתֶבֶת** kotévet",
+     "**כּוֹתְבוֹת** kotvót"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Roots ending in ה (ר־צ־ה, 'want')",
+   "head": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "Masculine",
+     "**רוֹצֶה** rotsé",
+     "**רוֹצִים** rotsím"
+    ],
+    [
+     "Feminine",
+     "**רוֹצָה** rotsá",
+     "**רוֹצוֹת** rotsót"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Hollow roots with ו in the middle (ג־ו־ר, 'live')",
+   "head": [
+    "",
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    [
+     "Masculine",
+     "**גָּר** gar",
+     "**גָּרִים** garím"
+    ],
+    [
+     "Feminine",
+     "**גָּרָה** gará",
+     "**גָּרוֹת** garót"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Guttural roots.** When the last root letter is **ח** or **ע**, the feminine singular takes [a] instead of [e]: **שׁוֹמֵעַ → שׁוֹמַעַת** (hears), **יוֹדֵעַ → יוֹדַעַת** (knows)."
+  },
+  {
+   "type": "examples",
+   "title": "Common pa'al verbs",
+   "items": [
+    {
+     "he": "לוֹמֵד / לוֹמֶדֶת",
+     "en": "learn, study"
+    },
+    {
+     "he": "עוֹבֵד / עוֹבֶדֶת",
+     "en": "work"
+    },
+    {
+     "he": "אוֹכֵל / אוֹכֶלֶת",
+     "en": "eat"
+    },
+    {
+     "he": "הוֹלֵךְ / הוֹלֶכֶת",
+     "en": "go, walk"
+    },
+    {
+     "he": "אוֹהֵב / אוֹהֶבֶת",
+     "en": "love, like"
+    },
+    {
+     "he": "שׁוֹתֶה / שׁוֹתָה",
+     "en": "drink"
+    },
+    {
+     "he": "רוֹאֶה / רוֹאָה",
+     "en": "see"
+    },
+    {
+     "he": "עוֹשֶׂה / עוֹשָׂה",
+     "en": "do, make"
+    },
+    {
+     "he": "רָץ / רָצָה",
+     "en": "run"
+    },
+    {
+     "he": "קָם / קָמָה",
+     "en": "get up"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הִיא ___** (write)",
+     "answer": "כּוֹתֶבֶת",
+     "options": [
+      "כּוֹתֶבֶת",
+      "כּוֹתֵב",
+      "כּוֹתְבִים"
+     ],
+     "why": "Feminine singular: ־ֶת."
+    },
+    {
+     "prompt": "**אֲנַחְנוּ ___** (learn; a mixed group)",
+     "answer": "לוֹמְדִים",
+     "options": [
+      "לוֹמְדִים",
+      "לוֹמְדוֹת",
+      "לוֹמֵד"
+     ],
+     "why": "Mixed groups take the masculine plural."
+    },
+    {
+     "prompt": "**הֵן ___** (work)",
+     "answer": "עוֹבְדוֹת",
+     "options": [
+      "עוֹבְדוֹת",
+      "עוֹבְדִים",
+      "עוֹבֶדֶת"
+     ],
+     "why": "Feminine plural: ־וֹת."
+    },
+    {
+     "prompt": "**אַתְּ ___** (want)",
+     "answer": "רוֹצָה",
+     "options": [
+      "רוֹצָה",
+      "רוֹצֶה",
+      "רוֹצוֹת"
+     ],
+     "why": "ל״ה verbs: ־ֶה / ־ָה."
+    },
+    {
+     "prompt": "**הֵם ___** (live)",
+     "answer": "גָּרִים",
+     "options": [
+      "גָּרִים",
+      "גָּרוֹת",
+      "גָּר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲנִי ___** (Dana, eat)",
+     "answer": "אוֹכֶלֶת",
+     "options": [
+      "אוֹכֶלֶת",
+      "אוֹכֵל",
+      "אוֹכְלִים"
+     ],
+     "why": "Dana is a woman."
+    },
+    {
+     "prompt": "**הִיא ___** (know)",
+     "answer": "יוֹדַעַת",
+     "options": [
+      "יוֹדַעַת",
+      "יוֹדֶעֶת",
+      "יוֹדֵעַ"
+     ],
+     "why": "Final ע: [a], not [e]."
+    },
+    {
+     "prompt": "**אַתֶּם ___** (see)",
+     "answer": "רוֹאִים",
+     "options": [
+      "רוֹאִים",
+      "רוֹאוֹת",
+      "רוֹאֶה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲנִי ___** (David, run)",
+     "answer": "רָץ",
+     "options": [
+      "רָץ",
+      "רָצָה",
+      "רָצִים"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "**היא ___ עברית** (she learns)",
+     "answer": "לומדת",
+     "accept": [
+      "לומדת",
+      "לוֹמֶדֶת"
+     ],
+     "why": "lomédet, feminine singular"
+    },
+    {
+     "prompt": "**הם ___ קפה** (they drink)",
+     "answer": "שותים",
+     "accept": [
+      "שותים",
+      "שׁוֹתִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אתה ___ בתל אביב?** (do you live)",
+     "answer": "גר",
+     "accept": [
+      "גר",
+      "גָּר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אנחנו ___ פה** (we, women, work)",
+     "answer": "עובדות",
+     "accept": [
+      "עובדות",
+      "עוֹבְדוֹת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הוא ___ ספר** (he writes)",
+     "answer": "כותב",
+     "accept": [
+      "כותב",
+      "כּוֹתֵב"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "כּוֹתֵב",
+  "לוֹמֵד",
+  "עוֹבֵד",
+  "רוֹצֶה",
+  "גָּר",
+  "אוֹכֵל",
+  "שׁוֹתֶה",
+  "רוֹאֶה"
+ ]
+}

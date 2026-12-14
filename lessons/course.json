@@ -60,17 +60,21 @@
     {
      "id": "sit-a1-numbers-time",
      "he": "מִסְפָּרִים, שָׁעוֹת וְיָמִים",
-     "title": "Numbers, time and days"
+     "title": "Numbers, time and days",
+     "file": "sit-a1-numbers-time.json"
     },
     {
      "id": "sit-a1-cafe",
      "he": "בְּבֵית הַקָּפֶה",
-     "title": "At the café: ordering and paying"
+     "title": "At the café: ordering and paying",
+     "file": "sit-a1-cafe.json"
     },
     {
      "id": "sit-a1-family",
      "he": "הַמִּשְׁפָּחָה",
-     "title": "Family"
+     "title": "Family",
+     "file": "sit-a1-family.json",
+     "reading": true
     }
    ]
   },
@@ -81,22 +85,26 @@
     {
      "id": "a1-gender",
      "he": "זָכָר וּנְקֵבָה",
-     "title": "Masculine and feminine nouns"
+     "title": "Masculine and feminine nouns",
+     "file": "a1-gender.json"
     },
     {
      "id": "a1-article",
      "he": "הַ־ הַיְּדִיעָה",
-     "title": "The article ה־ and the prefixes ו־ ב־ ל־ מ־"
+     "title": "The article ה־ and the prefixes ו־ ב־ ל־ מ־",
+     "file": "a1-article.json"
     },
     {
      "id": "a1-plural",
      "he": "רַבִּים",
-     "title": "Plurals in ־ים and ־ות"
+     "title": "Plurals in ־ים and ־ות",
+     "file": "a1-plural.json"
     },
     {
      "id": "a1-adjectives",
      "he": "שֵׁם תֹּאַר",
-     "title": "Adjectives and agreement"
+     "title": "Adjectives and agreement",
+     "file": "a1-adjectives.json"
     }
    ]
   },
@@ -107,22 +115,26 @@
     {
      "id": "a1-pronouns",
      "he": "כִּנּוּיֵי גּוּף",
-     "title": "Personal pronouns, and 'to be' in the present"
+     "title": "Personal pronouns, and 'to be' in the present",
+     "file": "a1-pronouns.json"
     },
     {
      "id": "a1-present-paal",
      "he": "הוֹוֶה: פָּעַל",
-     "title": "Present tense: pa'al verbs"
+     "title": "Present tense: pa'al verbs",
+     "file": "a1-present-paal.json"
     },
     {
      "id": "a1-yesh-ein",
      "he": "יֵשׁ / אֵין",
-     "title": "There is / there isn't, and 'to have'"
+     "title": "There is / there isn't, and 'to have'",
+     "file": "a1-yesh-ein.json"
     },
     {
      "id": "a1-questions",
      "he": "שְׁאֵלוֹת וּשְׁלִילָה",
-     "title": "Questions and negation"
+     "title": "Questions and negation",
+     "file": "a1-questions.json"
     }
    ]
   },

@@ -1,0 +1,234 @@
+{
+ "he": "בְּבֵית הַקָּפֶה",
+ "title": "At the café: ordering and paying",
+ "section": "A1 · First situations",
+ "goal": "Order food and drink politely, ask the price, and pay.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Three phrases cover most of a café visit:\n\n**אֲנִי רוֹצֶה / רוֹצָה...** 'I want...' (man / woman), which is not rude in Hebrew.\n\n**אֶפְשָׁר...?** 'May I have...?', literally 'is it possible': **אֶפְשָׁר הָפוּךְ?** 'Can I have a latte?'\n\n**כַּמָּה זֶה עוֹלֶה?** 'How much does it cost?' and **אֶפְשָׁר אֶת הַחֶשְׁבּוֹן?** 'Can I have the bill?'"
+  },
+  {
+   "type": "dialogue",
+   "title": "הָפוּךְ גָּדוֹל",
+   "setting": "A café in Tel Aviv. Yael (יָעֵל) orders; Amir (אָמִיר) is the waiter.",
+   "lines": [
+    {
+     "who": "אָמִיר",
+     "voice": "m",
+     "he": "שָׁלוֹם, מָה תִּרְצִי?",
+     "en": "Hello, what would you like?"
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "אֶפְשָׁר הָפוּךְ גָּדוֹל וְעוּגַת שׁוֹקוֹלָד?",
+     "en": "Can I have a large latte and chocolate cake?"
+    },
+    {
+     "who": "אָמִיר",
+     "voice": "m",
+     "he": "בְּטַח. עוֹד מַשֶּׁהוּ?",
+     "en": "Sure. Anything else?"
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "לֹא, תּוֹדָה. כַּמָּה זֶה עוֹלֶה?",
+     "en": "No, thanks. How much is it?"
+    },
+    {
+     "who": "אָמִיר",
+     "voice": "m",
+     "he": "שְׁלוֹשִׁים וְחָמֵשׁ שְׁקָלִים.",
+     "en": "Thirty-five shekels."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס אַשְׁרַאי?",
+     "en": "Can I pay by credit card?"
+    },
+    {
+     "who": "אָמִיר",
+     "voice": "m",
+     "he": "כֵּן, בָּרוּר.",
+     "en": "Yes, of course."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What does Yael order?",
+     "answer": "a large latte and chocolate cake",
+     "options": [
+      "a large latte and chocolate cake",
+      "a tea and a salad",
+      "a juice and cake"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How does she pay?",
+     "answer": "by credit card",
+     "options": [
+      "by credit card",
+      "in cash",
+      "she doesn't pay"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "תִּרְצִי": "would you like (to a woman)",
+    "בְּטַח": "sure",
+    "מַשֶּׁהוּ": "something",
+    "שְׁלוֹשִׁים": "thirty",
+    "שְׁקָלִים": "shekels",
+    "לְשַׁלֵּם": "to pay",
+    "בָּרוּר": "of course",
+    "עוּגַת": "cake (of)",
+    "שׁוֹקוֹלָד": "chocolate"
+   }
+  },
+  {
+   "type": "vocab",
+   "title": "Café words",
+   "tag": "cafe"
+  },
+  {
+   "type": "culture",
+   "title": "Hafukh and tipping",
+   "text": "Israel's café drink is the **הָפוּךְ** (*hafúkh*, 'upside down'), a milky coffee like a latte. Ask for **קָפֶה שָׁחוֹר** for black coffee, or **נֶס** (from Nescafé) for instant coffee with milk. In restaurants and cafés with table service, a tip, **טִיפּ**, of 10 to 15 percent is expected; it is often left in cash even when you pay by card."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "A woman says: 'I want a coffee.' **אֲנִי ___ קָפֶה**",
+     "answer": "רוֹצָה",
+     "options": [
+      "רוֹצָה",
+      "רוֹצֶה",
+      "רוֹצִים"
+     ],
+     "why": "A woman says רוֹצָה (rotsá); a man says רוֹצֶה (rotsé)."
+    },
+    {
+     "prompt": "How do you ask the price?",
+     "answer": "כַּמָּה זֶה עוֹלֶה?",
+     "options": [
+      "כַּמָּה זֶה עוֹלֶה?",
+      "מָה הַשָּׁעָה?",
+      "אֵיפֹה זֶה?"
+     ],
+     "why": "כַּמָּה = how much; עוֹלֶה = costs."
+    },
+    {
+     "prompt": "How do you ask for the bill?",
+     "answer": "אֶפְשָׁר אֶת הַחֶשְׁבּוֹן?",
+     "options": [
+      "אֶפְשָׁר אֶת הַחֶשְׁבּוֹן?",
+      "אֶפְשָׁר אֶת הַתַּפְרִיט?",
+      "אֶפְשָׁר כּוֹס מַיִם?"
+     ],
+     "why": "חֶשְׁבּוֹן = bill."
+    },
+    {
+     "prompt": "What is a **הָפוּךְ**?",
+     "answer": "a milky coffee (latte)",
+     "options": [
+      "a milky coffee (latte)",
+      "a black coffee",
+      "a cold drink"
+     ],
+     "why": "Literally 'upside down'."
+    },
+    {
+     "prompt": "What does **תַּפְרִיט** mean?",
+     "answer": "menu",
+     "options": [
+      "menu",
+      "bill",
+      "waiter",
+      "cake"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does **מְזֻמָּן** mean?",
+     "answer": "cash",
+     "options": [
+      "cash",
+      "credit card",
+      "change",
+      "receipt"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Can I have a glass of water?'",
+     "answer": "אֶפְשָׁר כּוֹס מַיִם?",
+     "options": [
+      "אֶפְשָׁר כּוֹס מַיִם?",
+      "יֵשׁ מַיִם?",
+      "כַּמָּה מַיִם?"
+     ],
+     "why": "אֶפְשָׁר + the thing you want."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **menu**",
+     "answer": "תפריט",
+     "accept": [
+      "תפריט",
+      "תַּפְרִיט"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **cake**",
+     "answer": "עוגה",
+     "accept": [
+      "עוגה",
+      "עוּגָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **the bill**",
+     "answer": "החשבון",
+     "accept": [
+      "החשבון",
+      "הַחֶשְׁבּוֹן",
+      "חשבון"
+     ],
+     "why": "ה־ + חשבון"
+    },
+    {
+     "prompt": "Write in Hebrew: **juice**",
+     "answer": "מיץ",
+     "accept": [
+      "מיץ",
+      "מִיץ"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "בֵּית קָפֶה",
+  "תַּפְרִיט",
+  "חֶשְׁבּוֹן",
+  "אֶפְשָׁר",
+  "עוֹלֶה",
+  "כּוֹס",
+  "עוּגָה"
+ ]
+}

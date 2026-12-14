@@ -1,0 +1,228 @@
+{
+ "he": "שְׁאֵלוֹת וּשְׁלִילָה",
+ "title": "Questions and negation",
+ "section": "A1 · Unit 3",
+ "goal": "Negate with לֹא, ask yes/no questions, and use the question words.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**לֹא** goes straight before the word it negates: **אֲנִי לֹא מְדַבֵּר צָרְפָתִית** 'I don't speak French', **זֶה לֹא שֶׁלִּי** 'it's not mine'. It is also the word for 'no'.\n\nA yes/no question is usually just a statement with a rising voice: **אַתָּה מְדַבֵּר עִבְרִית?** 'Do you speak Hebrew?' In writing and formal speech it can start with **הַאִם**."
+  },
+  {
+   "type": "table",
+   "title": "Question words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מָה**",
+     "what"
+    ],
+    [
+     "**מִי**",
+     "who"
+    ],
+    [
+     "**אֵיפֹה**",
+     "where"
+    ],
+    [
+     "**לְאָן**",
+     "where to"
+    ],
+    [
+     "**מֵאֵיפֹה**",
+     "where from"
+    ],
+    [
+     "**מָתַי**",
+     "when"
+    ],
+    [
+     "**לָמָּה**",
+     "why"
+    ],
+    [
+     "**אֵיךְ**",
+     "how"
+    ],
+    [
+     "**כַּמָּה**",
+     "how much / how many"
+    ],
+    [
+     "**אֵיזֶה / אֵיזוֹ**",
+     "which (m. / f.)"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "מֵאֵיפֹה אַתָּה?",
+     "en": "Where are you from? (to a man)"
+    },
+    {
+     "he": "לְאָן אַתְּ הוֹלֶכֶת?",
+     "en": "Where are you going? (to a woman)"
+    },
+    {
+     "he": "אֵיזֶה סֵפֶר אַתָּה קוֹרֵא?",
+     "en": "Which book are you reading?"
+    },
+    {
+     "he": "לָמָּה לֹא?",
+     "en": "Why not?"
+    },
+    {
+     "he": "כַּמָּה זֶה עוֹלֶה?",
+     "en": "How much does it cost?"
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "מָה פִּתְאוֹם",
+   "text": "Israelis answer a lot of questions with another question. **מָה פִּתְאוֹם?!** (literally 'what suddenly?') means 'no way!' or 'what are you talking about?'. **לָמָּה לֹא?** 'why not?' is a common yes. Directness is normal: **לֹא** on its own is not rude."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'I don't know.' (a man)",
+     "answer": "אֲנִי לֹא יוֹדֵעַ",
+     "options": [
+      "אֲנִי לֹא יוֹדֵעַ",
+      "לֹא אֲנִי יוֹדֵעַ",
+      "אֲנִי יוֹדֵעַ לֹא"
+     ],
+     "why": "לֹא before the verb."
+    },
+    {
+     "prompt": "'Where are you from?'",
+     "answer": "מֵאֵיפֹה אַתָּה?",
+     "options": [
+      "מֵאֵיפֹה אַתָּה?",
+      "לְאָן אַתָּה?",
+      "אֵיפֹה אַתָּה?"
+     ],
+     "why": "מֵ־ = from."
+    },
+    {
+     "prompt": "'Where are you going?'",
+     "answer": "לְאָן אַתָּה הוֹלֵךְ?",
+     "options": [
+      "לְאָן אַתָּה הוֹלֵךְ?",
+      "אֵיפֹה אַתָּה הוֹלֵךְ?",
+      "מֵאֵיפֹה אַתָּה הוֹלֵךְ?"
+     ],
+     "why": "Movement towards: לְאָן."
+    },
+    {
+     "prompt": "'Which city?' (עִיר is feminine)",
+     "answer": "אֵיזוֹ עִיר?",
+     "options": [
+      "אֵיזוֹ עִיר?",
+      "אֵיזֶה עִיר?",
+      "מָה עִיר?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'When?'",
+     "answer": "מָתַי?",
+     "options": [
+      "מָתַי?",
+      "לָמָּה?",
+      "כַּמָּה?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Why?'",
+     "answer": "לָמָּה?",
+     "options": [
+      "לָמָּה?",
+      "מָתַי?",
+      "אֵיךְ?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does **מָה פִּתְאוֹם!** mean?",
+     "answer": "No way!",
+     "options": [
+      "No way!",
+      "What time is it?",
+      "Suddenly!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Formal yes/no question word:",
+     "answer": "הַאִם",
+     "options": [
+      "הַאִם",
+      "אִם",
+      "הַמָּה"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **who**",
+     "answer": "מי",
+     "accept": [
+      "מי",
+      "מִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **how**",
+     "answer": "איך",
+     "accept": [
+      "איך",
+      "אֵיךְ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **where**",
+     "answer": "איפה",
+     "accept": [
+      "איפה",
+      "אֵיפֹה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **why not?**",
+     "answer": "למה לא",
+     "accept": [
+      "למה לא",
+      "לָמָּה לֹא"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "לְאָן",
+  "מֵאֵיפֹה",
+  "אֵיזֶה",
+  "אֵיזוֹ",
+  "מָה פִּתְאוֹם"
+ ]
+}
