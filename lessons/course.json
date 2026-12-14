@@ -809,7 +809,8 @@
      "title": "WhatsApp Hebrew",
      "file": "slang-texting.json"
     }
-   ]
+   ],
+   "colloquial": true
   },
   {
    "label": "Colloquial · Unit 2",
@@ -827,7 +828,8 @@
      "title": "Nights out",
      "file": "slang-nightlife.json"
     }
-   ]
+   ],
+   "colloquial": true
   },
   {
    "label": "Colloquial · Unit 3",
@@ -840,7 +842,8 @@
      "file": "slang-dialogues.json",
      "reading": true
     }
-   ]
+   ],
+   "colloquial": true
   }
  ],
  "b2_syllabus": {
