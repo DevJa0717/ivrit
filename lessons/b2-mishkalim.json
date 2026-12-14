@@ -1,0 +1,145 @@
+{
+ "he": "מִשְׁקָלִים",
+ "title": "Noun and adjective patterns",
+ "section": "B2",
+ "goal": "Guess the meaning of unknown words from their pattern: places, tools, professions, illnesses and abstractions.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A **מִשְׁקָל** is a vowel-and-affix template that the root letters are poured into. Many templates carry a meaning. Put a known root into a known template and you can often guess a word you've never seen."
+  },
+  {
+   "type": "table",
+   "title": "Meaningful patterns",
+   "head": [
+    "Pattern",
+    "Meaning",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "**קַטָּל**",
+     "profession",
+     "**טַבָּח** cook, **נַגָּר** carpenter, **צַלָּם** photographer, **סַפָּר** barber"
+    ],
+    [
+     "**מִקְטָל / מִקְטָלָה**",
+     "place",
+     "**מִשְׂרָד** office, **מִטְבָּח** kitchen, **מִסְעָדָה** restaurant, **מִסְפָּרָה** barbershop"
+    ],
+    [
+     "**מַקְטֵל / מַקְטֵלָה**",
+     "tool, device",
+     "**מַפְתֵּחַ** key, **מַזְלֵג** fork, **מַחְשֵׁב** computer, **מַצְלֵמָה** camera"
+    ],
+    [
+     "**קַטֶּלֶת**",
+     "illness",
+     "**שַׁפַּעַת** flu, **נַזֶּלֶת** runny nose, **דַּלֶּקֶת** inflammation, **אַדֶּמֶת** measles"
+    ],
+    [
+     "**־ִיָּה**",
+     "place, collection",
+     "**סִפְרִיָּה** library, **מַאֲפִיָּה** bakery, **נַגָּרִיָּה** carpentry shop"
+    ],
+    [
+     "**־וּת**",
+     "abstract quality",
+     "**יַלְדוּת** childhood, **אַחְרָיוּת** responsibility, **אֶזְרָחוּת** citizenship"
+    ],
+    [
+     "**־ִי / ־ִית**",
+     "adjective 'of, -al'",
+     "**אִישִׁי** personal, **מַדָּעִי** scientific, **בֵּיתִי** homemade"
+    ],
+    [
+     "**־וֹן / ־ִית**",
+     "small",
+     "**סִפְרוֹן** booklet, **כַּפִּית** teaspoon, **עֲגָלִית** trolley"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Try it:** the root **צ־ל־ם** 'image' gives **צַלָּם** photographer (profession), **מַצְלֵמָה** camera (tool), **צִלּוּם** photography (pi'el action noun), **הִצְטַלֵּם** have one's photo taken (hitpa'el). One root, a whole field."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**נַגָּר** is probably…",
+     "answer": "a carpenter",
+     "options": [
+      "a carpenter",
+      "a workshop",
+      "a tool"
+     ],
+     "why": "קַטָּל = profession."
+    },
+    {
+     "prompt": "**מַזְלֵג** is probably…",
+     "answer": "a tool",
+     "options": [
+      "a tool",
+      "a place",
+      "an illness"
+     ],
+     "why": "מַקְטֵל = tool. It's a fork."
+    },
+    {
+     "prompt": "**שַׁפַּעַת** is…",
+     "answer": "flu",
+     "options": [
+      "flu",
+      "plenty",
+      "a shop"
+     ],
+     "why": "קַטֶּלֶת = illness."
+    },
+    {
+     "prompt": "**מַאֲפִיָּה** (root א־פ־ה 'bake') is…",
+     "answer": "a bakery",
+     "options": [
+      "a bakery",
+      "a baker",
+      "an oven"
+     ],
+     "why": "־ִיָּה = place."
+    },
+    {
+     "prompt": "**יַלְדוּת** means…",
+     "answer": "childhood",
+     "options": [
+      "childhood",
+      "children",
+      "a little girl"
+     ],
+     "why": "־וּת = abstract."
+    },
+    {
+     "prompt": "**כַּפִּית** (from כַּף 'spoon') is…",
+     "answer": "a teaspoon",
+     "options": [
+      "a teaspoon",
+      "a glove",
+      "a handful"
+     ],
+     "why": "־ִית = small."
+    },
+    {
+     "prompt": "From **ח־ש־ב** 'think, count', a **מַחְשֵׁב** is…",
+     "answer": "a computer",
+     "options": [
+      "a computer",
+      "an accountant",
+      "a thought"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

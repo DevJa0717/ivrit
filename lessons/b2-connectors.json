@@ -1,0 +1,156 @@
+{
+ "he": "מִלּוֹת קִשּׁוּר",
+ "title": "Connectors for argument",
+ "section": "B2",
+ "goal": "Structure an argument in writing and formal speech: firstly, moreover, on the other hand, in conclusion.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The toolkit",
+   "head": [
+    "Hebrew",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**רֵאשִׁית … שֵׁנִית**",
+     "firstly … secondly"
+    ],
+    [
+     "**יָתֵר עַל כֵּן**",
+     "moreover"
+    ],
+    [
+     "**נוֹסָף עַל כָּךְ**",
+     "in addition"
+    ],
+    [
+     "**לְעֻמַּת זֹאת**",
+     "by contrast"
+    ],
+    [
+     "**מִצַּד אֶחָד … מִצַּד שֵׁנִי**",
+     "on the one hand … on the other"
+    ],
+    [
+     "**אוּלָם / אַךְ**",
+     "however, but (formal)"
+    ],
+    [
+     "**לֹא … אֶלָּא …**",
+     "not … but rather …"
+    ],
+    [
+     "**כְּלוֹמַר / דְּהַיְנוּ**",
+     "that is"
+    ],
+    [
+     "**לְמָשָׁל**",
+     "for example"
+    ],
+    [
+     "**לְפִיכָךְ / עַל כֵּן**",
+     "therefore"
+    ],
+    [
+     "**לְסִכּוּם**",
+     "in conclusion"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**אֲבָל vs אֶלָּא.** After a negative that you are correcting, English 'but' is **אֶלָּא**, not אֲבָל: **הוּא לֹא רוֹפֵא אֶלָּא אָחוֹת** 'he isn't a doctor but a nurse'. **אֲבָל** adds a contrast without cancelling: **הוּא לֹא רוֹפֵא, אֲבָל הוּא יוֹדֵעַ הַרְבֵּה** 'he isn't a doctor, but he knows a lot'."
+  },
+  {
+   "type": "examples",
+   "title": "A short argument",
+   "items": [
+    {
+     "he": "מִצַּד אֶחָד, הָעֲבוֹדָה מֵהַבַּיִת חוֹסֶכֶת זְמַן.",
+     "en": "On the one hand, working from home saves time."
+    },
+    {
+     "he": "מִצַּד שֵׁנִי, הָעוֹבְדִים מַרְגִּישִׁים בְּדִידוּת.",
+     "en": "On the other hand, workers feel lonely."
+    },
+    {
+     "he": "יָתֵר עַל כֵּן, קָשֶׁה לְהַפְרִיד בֵּין עֲבוֹדָה לְבַיִת.",
+     "en": "Moreover, it's hard to separate work and home."
+    },
+    {
+     "he": "לְסִכּוּם, הַפִּתָּרוֹן הַטּוֹב הוּא מוֹדֶל הַיְבְּרִידִי.",
+     "en": "In conclusion, the best solution is a hybrid model."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'He's not lazy but tired.'",
+     "answer": "הוּא לֹא עַצְלָן אֶלָּא עָיֵף",
+     "options": [
+      "הוּא לֹא עַצְלָן אֶלָּא עָיֵף",
+      "הוּא לֹא עַצְלָן אֲבָל עָיֵף",
+      "הוּא לֹא עַצְלָן לָכֵן עָיֵף"
+     ],
+     "why": "Correcting a negative: אֶלָּא."
+    },
+    {
+     "prompt": "**יָתֵר עַל כֵּן**",
+     "answer": "moreover",
+     "options": [
+      "moreover",
+      "however",
+      "therefore"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְעֻמַּת זֹאת**",
+     "answer": "by contrast",
+     "options": [
+      "by contrast",
+      "for example",
+      "in conclusion"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כְּלוֹמַר**",
+     "answer": "that is",
+     "options": [
+      "that is",
+      "for example",
+      "in short"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְפִיכָךְ**",
+     "answer": "therefore",
+     "options": [
+      "therefore",
+      "however",
+      "firstly"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אוּלָם**",
+     "answer": "however",
+     "options": [
+      "however",
+      "hall",
+      "maybe"
+     ],
+     "why": "Also 'hall' when pointed אוּלָם, same spelling!"
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,233 @@
+{
+ "he": "כִּנּוּיֵי קִנְיָן",
+ "title": "Possessive endings on nouns",
+ "section": "B2",
+ "goal": "Read and use possessive endings (סִפְרִי 'my book'), and know where they appear in modern Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Spoken Hebrew says 'my book' with **שֶׁל**: **הַסֵּפֶר שֶׁלִּי**. But Hebrew can also put the possessor straight onto the noun as an ending: **סִפְרִי**. In speech these forms survive in **family words** and **fixed phrases**; in writing, news and formal speech they are everywhere."
+  },
+  {
+   "type": "table",
+   "title": "Endings on a singular noun: סֵפֶר",
+   "head": [
+    "",
+    "Form",
+    "",
+    "Form"
+   ],
+   "rows": [
+    [
+     "my",
+     "**סִפְרִי**",
+     "our",
+     "**סִפְרֵנוּ**"
+    ],
+    [
+     "your m.",
+     "**סִפְרְךָ**",
+     "your m. pl.",
+     "**סִפְרְכֶם**"
+    ],
+    [
+     "your f.",
+     "**סִפְרֵךְ**",
+     "your f. pl.",
+     "**סִפְרְכֶן**"
+    ],
+    [
+     "his",
+     "**סִפְרוֹ**",
+     "their m.",
+     "**סִפְרָם**"
+    ],
+    [
+     "her",
+     "**סִפְרָהּ**",
+     "their f.",
+     "**סִפְרָן**"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Endings on a plural noun: סְפָרִים",
+   "head": [
+    "",
+    "Form",
+    "",
+    "Form"
+   ],
+   "rows": [
+    [
+     "my",
+     "**סְפָרַי**",
+     "our",
+     "**סְפָרֵינוּ**"
+    ],
+    [
+     "your m.",
+     "**סְפָרֶיךָ**",
+     "your pl.",
+     "**סִפְרֵיכֶם**"
+    ],
+    [
+     "your f.",
+     "**סְפָרַיִךְ**",
+     "",
+     ""
+    ],
+    [
+     "his",
+     "**סְפָרָיו**",
+     "their",
+     "**סִפְרֵיהֶם**"
+    ],
+    [
+     "her",
+     "**סְפָרֶיהָ**",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Feminine nouns** use their smikhut form with ־ת: **עֲבוֹדָה → עֲבוֹדָתִי** my work, **מִשְׁפָּחָה → מִשְׁפַּחְתּוֹ** his family. **Plural endings** contain a **י** (**סְפָרַי, סְפָרָיו**): that י is your clue that the noun is plural."
+  },
+  {
+   "type": "table",
+   "title": "Forms you will hear in speech",
+   "head": [
+    "Hebrew",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**אִשְׁתִּי / אִשְׁתּוֹ**",
+     "my / his wife"
+    ],
+    [
+     "**בַּעֲלִי / בַּעֲלָהּ**",
+     "my / her husband"
+    ],
+    [
+     "**בְּנִי, בִּתִּי**",
+     "my son, my daughter"
+    ],
+    [
+     "**לְדַעְתִּי**",
+     "in my opinion"
+    ],
+    [
+     "**בְּעַצְמִי**",
+     "by myself"
+    ],
+    [
+     "**חַיַּי**",
+     "my life (address: darling)"
+    ],
+    [
+     "**בְּרִיאוּתְךָ**",
+     "your health"
+    ],
+    [
+     "**כְּבוֹדוֹ**",
+     "his honour; respect"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**סִפְרָהּ** means…",
+     "answer": "her book",
+     "options": [
+      "her book",
+      "his book",
+      "their books"
+     ],
+     "why": "־ָהּ = her."
+    },
+    {
+     "prompt": "**סְפָרָיו** means…",
+     "answer": "his books",
+     "options": [
+      "his books",
+      "his book",
+      "her books"
+     ],
+     "why": "The י shows a plural noun."
+    },
+    {
+     "prompt": "'my work'",
+     "answer": "עֲבוֹדָתִי",
+     "options": [
+      "עֲבוֹדָתִי",
+      "עֲבוֹדָהִי",
+      "עֲבוֹדִי"
+     ],
+     "why": "Feminine: ־ָה → ־ָת + ending."
+    },
+    {
+     "prompt": "'in my opinion'",
+     "answer": "לְדַעְתִּי",
+     "options": [
+      "לְדַעְתִּי",
+      "בְּדַעַת שֶׁלִּי",
+      "לַדַּעַת שֶׁלִּי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בֵּיתֵנוּ** means…",
+     "answer": "our house",
+     "options": [
+      "our house",
+      "their house",
+      "your house"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בַּעֲלָהּ** means…",
+     "answer": "her husband",
+     "options": [
+      "her husband",
+      "his wife",
+      "their owner"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write with an ending: **my wife**",
+     "answer": "אשתי",
+     "accept": [
+      "אשתי",
+      "אִשְׁתִּי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write with an ending: **his name** (שֵׁם)",
+     "answer": "שמו",
+     "accept": [
+      "שמו",
+      "שְׁמוֹ"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

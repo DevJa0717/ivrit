@@ -525,6 +525,66 @@
    ]
   },
   {
+   "label": "B2 · Unit 8",
+   "title": "Formal grammar",
+   "lessons": [
+    {
+     "id": "b2-possessive-suffixes",
+     "he": "כִּנּוּיֵי קִנְיָן",
+     "title": "Possessive endings on nouns",
+     "file": "b2-possessive-suffixes.json"
+    },
+    {
+     "id": "b2-action-nouns",
+     "he": "שֵׁם הַפְּעֻלָּה",
+     "title": "Action nouns",
+     "file": "b2-action-nouns.json"
+    },
+    {
+     "id": "b2-register",
+     "he": "מְשַׁלֵּב",
+     "title": "Spoken and written registers",
+     "file": "b2-register.json"
+    }
+   ]
+  },
+  {
+   "label": "B2 · Unit 9",
+   "title": "Words from roots",
+   "lessons": [
+    {
+     "id": "b2-mishkalim",
+     "he": "מִשְׁקָלִים",
+     "title": "Noun and adjective patterns",
+     "file": "b2-mishkalim.json"
+    },
+    {
+     "id": "b2-blends-acronyms",
+     "he": "הַלְחָמִים וְרָאשֵׁי תֵּבוֹת",
+     "title": "Blends and acronyms",
+     "file": "b2-blends-acronyms.json"
+    }
+   ]
+  },
+  {
+   "label": "B2 · Unit 10",
+   "title": "Complex sentences",
+   "lessons": [
+    {
+     "id": "b2-concession",
+     "he": "וִתּוּר וְתוֹצָאָה",
+     "title": "Concession and result",
+     "file": "b2-concession.json"
+    },
+    {
+     "id": "b2-connectors",
+     "he": "מִלּוֹת קִשּׁוּר",
+     "title": "Connectors for argument",
+     "file": "b2-connectors.json"
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "lessons": [

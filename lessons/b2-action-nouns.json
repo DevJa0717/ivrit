@@ -1,0 +1,181 @@
+{
+ "he": "שֵׁם הַפְּעֻלָּה",
+ "title": "Action nouns",
+ "section": "B2",
+ "goal": "Turn any verb into a noun ('writing', 'arrival') by its binyan, the key to formal Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Every binyan has a matching pattern for the **action noun**, the '-ing' or '-tion' word. Know the binyan, and you can make or recognise the noun. Formal Hebrew uses these nouns constantly where speech would use a verb."
+  },
+  {
+   "type": "table",
+   "title": "One pattern per binyan",
+   "head": [
+    "Binyan",
+    "Verb",
+    "Action noun"
+   ],
+   "rows": [
+    [
+     "Pa'al",
+     "**כָּתַב** write",
+     "**כְּתִיבָה** writing"
+    ],
+    [
+     "Pa'al",
+     "**קָרָא** read",
+     "**קְרִיאָה** reading"
+    ],
+    [
+     "Pi'el",
+     "**דִּבֵּר** speak",
+     "**דִּבּוּר** speech"
+    ],
+    [
+     "Pi'el",
+     "**תִּקֵּן** repair",
+     "**תִּקּוּן** repair"
+    ],
+    [
+     "Hif'il",
+     "**הִזְמִין** order",
+     "**הַזְמָנָה** order, invitation"
+    ],
+    [
+     "Hif'il",
+     "**הִגִּיעַ** arrive",
+     "**הַגָּעָה** arrival"
+    ],
+    [
+     "Hitpa'el",
+     "**הִתְפַּתֵּחַ** develop",
+     "**הִתְפַּתְּחוּת** development"
+    ],
+    [
+     "Hitpa'el",
+     "**הִשְׁתַּתֵּף** take part",
+     "**הִשְׁתַּתְּפוּת** participation"
+    ],
+    [
+     "Nif'al",
+     "**נִכְנַס** enter",
+     "**הִכָּנְסוּת** entry"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Patterns to memorise:** pa'al **קְטִילָה**, pi'el **קִטּוּל**, hif'il **הַקְטָלָה**, hitpa'el **הִתְקַטְּלוּת**, nif'al **הִקָּטְלוּת**. Pa'al also has older one-offs: **עֲבוֹדָה** work, **שֵׁנָה** sleep, **הֲלִיכָה** walking. Signs use them: **הַכְּנִיסָה אֲסוּרָה** 'no entry', **הָעִשּׁוּן אָסוּר** 'smoking is forbidden'."
+  },
+  {
+   "type": "examples",
+   "title": "Spoken verb vs formal noun",
+   "items": [
+    {
+     "he": "כְּשֶׁהוּא הִגִּיעַ ← עִם הַגָּעָתוֹ",
+     "en": "when he arrived → upon his arrival"
+    },
+    {
+     "he": "כְּדֵי לְשַׁפֵּר אֶת הַשֵּׁרוּת ← לְשֵׁם שִׁפּוּר הַשֵּׁרוּת",
+     "en": "to improve the service → for the improvement of the service"
+    },
+    {
+     "he": "הֵם הִשְׁתַּתְּפוּ הַרְבֵּה ← הַהִשְׁתַּתְּפוּת הָיְתָה גְּבוֹהָה",
+     "en": "many took part → participation was high"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Action noun of **שָׁמַר** 'guard'",
+     "answer": "שְׁמִירָה",
+     "options": [
+      "שְׁמִירָה",
+      "שִׁמּוּר",
+      "הַשְׁמָרָה"
+     ],
+     "why": "Pa'al: קְטִילָה."
+    },
+    {
+     "prompt": "Action noun of **בִּקֵּר** 'visit'",
+     "answer": "בִּקּוּר",
+     "options": [
+      "בִּקּוּר",
+      "בְּקִירָה",
+      "הַבְקָרָה"
+     ],
+     "why": "Pi'el: קִטּוּל."
+    },
+    {
+     "prompt": "Action noun of **הִסְבִּיר** 'explain'",
+     "answer": "הַסְבָּרָה",
+     "options": [
+      "הַסְבָּרָה",
+      "סִבּוּר",
+      "הִסְתַּבְּרוּת"
+     ],
+     "why": "Hif'il: הַקְטָלָה."
+    },
+    {
+     "prompt": "Action noun of **הִתְלַבֵּשׁ** 'get dressed'",
+     "answer": "הִתְלַבְּשׁוּת",
+     "options": [
+      "הִתְלַבְּשׁוּת",
+      "לְבִישָׁה",
+      "הַלְבָּשָׁה"
+     ],
+     "why": "Hitpa'el: הִתְקַטְּלוּת."
+    },
+    {
+     "prompt": "**עִם הַגָּעָתוֹ** means…",
+     "answer": "upon his arrival",
+     "options": [
+      "upon his arrival",
+      "with his arrival time",
+      "before he arrived"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַכְּנִיסָה אֲסוּרָה**",
+     "answer": "No entry",
+     "options": [
+      "No entry",
+      "Entrance free",
+      "Enter here"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write the action noun of **הִתְחִיל** 'start'",
+     "answer": "התחלה",
+     "accept": [
+      "התחלה",
+      "הַתְחָלָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write the action noun of **סִפֵּר** 'tell'",
+     "answer": "סיפור",
+     "accept": [
+      "סיפור",
+      "סִפּוּר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,150 @@
+{
+ "he": "מְשַׁלֵּב",
+ "title": "Spoken and written registers",
+ "section": "B2",
+ "goal": "Switch between spoken Hebrew and the formal written register of news, official letters and essays.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew has a wide gap between how people speak and how they write formally. The grammar is the same, but formal writing picks older or more 'correct' words and forms. You need to **read** the high register from B2 on, and to **write** it for official letters and exams."
+  },
+  {
+   "type": "table",
+   "title": "Spoken → written",
+   "head": [
+    "Spoken",
+    "Formal",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**אֲבָל**",
+     "**אוּלָם, אַךְ**",
+     "but"
+    ],
+    [
+     "**גַּם**",
+     "**אַף**",
+     "also, even"
+    ],
+    [
+     "**שֶׁ־**",
+     "**אֲשֶׁר**",
+     "that, which"
+    ],
+    [
+     "**צָרִיךְ לְ־**",
+     "**יֵשׁ לְ־, עַל … לְ־**",
+     "one must"
+    ],
+    [
+     "**הוּא לֹא יוֹדֵעַ**",
+     "**הוּא אֵינוֹ יוֹדֵעַ**",
+     "he doesn't know"
+    ],
+    [
+     "**אַתָּה בָּא?**",
+     "**הַאִם אַתָּה בָּא?**",
+     "are you coming?"
+    ],
+    [
+     "**הַסֵּפֶר שֶׁלּוֹ**",
+     "**סִפְרוֹ**",
+     "his book"
+    ],
+    [
+     "**כְּשֶׁהוּא הִגִּיעַ**",
+     "**עִם הַגָּעָתוֹ**",
+     "when he arrived"
+    ],
+    [
+     "**בִּגְלַל שֶׁ־**",
+     "**מִשּׁוּם שֶׁ־, הוֹאִיל וְ־**",
+     "because"
+    ],
+    [
+     "**רָאִיתִי אוֹתוֹ**",
+     "**רְאִיתִיו**",
+     "I saw him (literary)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**אֵין with endings** negates the present formally: **אֵינֶנִּי** I am not, **אֵינְךָ / אֵינֵךְ** you are not, **אֵינוֹ** he is not, **אֵינָהּ** she is not, **אֵינֶנּוּ** we are not, **אֵינָם** they are not. **הַמּוֹעֲדוֹן אֵינוֹ אַחְרַאי לַחֲפָצִים** 'the club is not responsible for belongings', on every sign."
+  },
+  {
+   "type": "culture",
+   "title": "מִכְתָּב רִשְׁמִי",
+   "text": "**Official letters** open with **לִכְבוֹד** 'to (the honourable)' and the name, then **שָׁלוֹם רַב**, and close **בִּבְרָכָה** 'with blessing', the equivalent of 'yours sincerely'. **הַנִּדּוֹן:** introduces the subject line."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Formal for **הוּא לֹא נִמְצָא**",
+     "answer": "הוּא אֵינוֹ נִמְצָא",
+     "options": [
+      "הוּא אֵינוֹ נִמְצָא",
+      "הוּא אֵין נִמְצָא",
+      "הוּא לֹא נִמְצָא אֵין"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Formal for **אֲבָל**",
+     "answer": "אוּלָם",
+     "options": [
+      "אוּלָם",
+      "אֶלָּא",
+      "אָז"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַאִם** introduces…",
+     "answer": "a yes/no question",
+     "options": [
+      "a yes/no question",
+      "a condition",
+      "a quotation"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**רְאִיתִיהָ** means…",
+     "answer": "I saw her",
+     "options": [
+      "I saw her",
+      "I saw it (m.)",
+      "she saw me"
+     ],
+     "why": "Literary object ending."
+    },
+    {
+     "prompt": "How does a formal letter end?",
+     "answer": "בִּבְרָכָה",
+     "options": [
+      "בִּבְרָכָה",
+      "לְהִתְרָאוֹת",
+      "בַּיי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֵינֶנִּי** means…",
+     "answer": "I am not",
+     "options": [
+      "I am not",
+      "we are not",
+      "there isn't"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

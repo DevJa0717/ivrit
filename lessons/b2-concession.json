@@ -1,0 +1,163 @@
+{
+ "he": "וִתּוּר וְתוֹצָאָה",
+ "title": "Concession and result",
+ "section": "B2",
+ "goal": "Express 'although', 'despite', 'even if' and 'so … that'.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Concession",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Takes"
+   ],
+   "rows": [
+    [
+     "**אַף עַל פִּי שֶׁ־**",
+     "although",
+     "a clause"
+    ],
+    [
+     "**לַמְרוֹת שֶׁ־**",
+     "although",
+     "a clause"
+    ],
+    [
+     "**לַמְרוֹת**",
+     "despite",
+     "a noun: **לַמְרוֹת הַגֶּשֶׁם**"
+    ],
+    [
+     "**גַּם אִם / אֲפִלּוּ אִם**",
+     "even if",
+     "a clause"
+    ],
+    [
+     "**בְּכָל זֹאת**",
+     "all the same, still",
+     "a sentence"
+    ],
+    [
+     "**אַף כִּי**",
+     "although (formal)",
+     "a clause"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Result and degree",
+   "head": [
+    "Hebrew",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**כָּךְ שֶׁ־**",
+     "so that (result)"
+    ],
+    [
+     "**עַד כְּדֵי כָּךְ שֶׁ־**",
+     "to the point that"
+    ],
+    [
+     "**כָּל כָּךְ … שֶׁ־**",
+     "so … that"
+    ],
+    [
+     "**כְּתוֹצָאָה מִ־**",
+     "as a result of"
+    ],
+    [
+     "**עַל מְנָת לְ־ / שֶׁ־**",
+     "in order to (formal)"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "לַמְרוֹת שֶׁהָיָה מְאֻחָר, הֵם הִמְשִׁיכוּ לְדַבֵּר",
+     "en": "Although it was late, they carried on talking"
+    },
+    {
+     "he": "לַמְרוֹת הַמְּחִירִים, הַמִּסְעָדָה מְלֵאָה",
+     "en": "Despite the prices, the restaurant is full"
+    },
+    {
+     "he": "גַּם אִם תְּבַקֵּשׁ, לֹא אֶתֵּן לְךָ",
+     "en": "Even if you ask, I won't give it to you"
+    },
+    {
+     "he": "הָיִיתִי כָּל כָּךְ עָיֵף שֶׁנִּרְדַּמְתִּי בָּאוֹטוֹבּוּס",
+     "en": "I was so tired that I fell asleep on the bus"
+    },
+    {
+     "he": "הוּא הִפְסִיד, וּבְכָל זֹאת הוּא מְרֻצֶּה",
+     "en": "He lost, and still he's satisfied"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'despite the traffic'",
+     "answer": "לַמְרוֹת הַפְּקָקִים",
+     "options": [
+      "לַמְרוֹת הַפְּקָקִים",
+      "לַמְרוֹת שֶׁהַפְּקָקִים",
+      "אַף עַל פִּי הַפְּקָקִים"
+     ],
+     "why": "לַמְרוֹת + noun."
+    },
+    {
+     "prompt": "'Although he's rich, he lives modestly.'",
+     "answer": "אַף עַל פִּי שֶׁהוּא עָשִׁיר, הוּא חַי בִּצְנִיעוּת",
+     "options": [
+      "אַף עַל פִּי שֶׁהוּא עָשִׁיר, הוּא חַי בִּצְנִיעוּת",
+      "בִּגְלַל שֶׁהוּא עָשִׁיר, הוּא חַי בִּצְנִיעוּת",
+      "לָכֵן הוּא עָשִׁיר, הוּא חַי בִּצְנִיעוּת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'even if it rains'",
+     "answer": "גַּם אִם יֵרֵד גֶּשֶׁם",
+     "options": [
+      "גַּם אִם יֵרֵד גֶּשֶׁם",
+      "גַּם כְּשֶׁיָּרַד גֶּשֶׁם",
+      "אִם גַּם גֶּשֶׁם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּכָל זֹאת** means…",
+     "answer": "all the same",
+     "options": [
+      "all the same",
+      "in all of this",
+      "therefore"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'so hot that…'",
+     "answer": "כָּל כָּךְ חַם שֶׁ…",
+     "options": [
+      "כָּל כָּךְ חַם שֶׁ…",
+      "כְּדֵי חַם שֶׁ…",
+      "לַמְרוֹת חַם שֶׁ…"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

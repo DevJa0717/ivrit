@@ -1,0 +1,156 @@
+{
+ "he": "הַלְחָמִים וְרָאשֵׁי תֵּבוֹת",
+ "title": "Blends and acronyms",
+ "section": "B2",
+ "goal": "Recognise new words made by blending two words or from initials.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Since roots alone couldn't keep up with modern life, the Academy of the Hebrew Language and ordinary speakers also **blend** two words into one and turn **initials** into words. Many everyday words were made this way."
+  },
+  {
+   "type": "table",
+   "title": "Blends",
+   "head": [
+    "Word",
+    "From",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**רַמְזוֹר**",
+     "רֶמֶז hint + אוֹר light",
+     "traffic light"
+    ],
+    [
+     "**מִדְרְחוֹב**",
+     "מִדְרָכָה pavement + רְחוֹב street",
+     "pedestrian street"
+    ],
+    [
+     "**שְׁמַרְטַף**",
+     "שׁוֹמֵר guard + טַף little ones",
+     "babysitter"
+    ],
+    [
+     "**קַלְנוֹעַ**",
+     "קוֹל voice + נוֹעַ moving",
+     "cinema (old)"
+    ],
+    [
+     "**מַחֲזֶמֶר**",
+     "מַחֲזֶה play + זֶמֶר song",
+     "musical"
+    ],
+    [
+     "**דַּחְפּוֹר**",
+     "דָּחַף push + חָפַר dig",
+     "bulldozer"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Acronyms",
+   "head": [
+    "Acronym",
+    "Full form",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**צַהַ״ל**",
+     "צְבָא הַהֲגָנָה לְיִשְׂרָאֵל",
+     "the IDF"
+    ],
+    [
+     "**דּוּ״חַ**",
+     "דִּין וְחֶשְׁבּוֹן",
+     "report; a fine"
+    ],
+    [
+     "**מַנְכָּ״ל**",
+     "מְנַהֵל כְּלָלִי",
+     "CEO, director general"
+    ],
+    [
+     "**רַמַטְכָּ״ל**",
+     "רֹאשׁ הַמַּטֶּה הַכְּלָלִי",
+     "IDF chief of staff"
+    ],
+    [
+     "**חוּ״ל**",
+     "חוּץ לָאָרֶץ",
+     "abroad"
+    ],
+    [
+     "**ת״ז**",
+     "תְּעוּדַת זֶהוּת",
+     "ID card"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Read the ״.** **חוּ״ל** is read as a word, *khul*, and Israelis say **טָסִים לְחוּ״ל** 'flying abroad'. **דּוּ״חַ** became so normal that it has a plural, **דּוּחוֹת**, and a verb, **לְדַוֵּחַ** 'to report'. Some acronyms are spelled out letter by letter: **ת״ז** *te-zayin*."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**רַמְזוֹר** comes from…",
+     "answer": "hint + light",
+     "options": [
+      "hint + light",
+      "street + light",
+      "red + light"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חוּ״ל** means…",
+     "answer": "abroad",
+     "options": [
+      "abroad",
+      "holiday",
+      "outside"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שְׁמַרְטַף** is…",
+     "answer": "a babysitter",
+     "options": [
+      "a babysitter",
+      "a bodyguard",
+      "a nursery"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַנְכָּ״ל** is…",
+     "answer": "a CEO",
+     "options": [
+      "a CEO",
+      "a manager's office",
+      "a minister"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דּוּ״חַ** can mean…",
+     "answer": "a report or a fine",
+     "options": [
+      "a report or a fine",
+      "a doctor",
+      "a debate"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
