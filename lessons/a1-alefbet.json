@@ -1,0 +1,87 @@
+{
+ "he": "הָאָלֶף־בֵּית",
+ "title": "The alef-bet",
+ "section": "A1 · Script and sound",
+ "goal": "Recognise all 22 letters and the 5 final forms, name them, and know the sound each one stands for.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew is written **right to left** with an alphabet of **22 letters**, all of them consonants. There are no capital letters. Five letters take a different shape at the end of a word: **כ מ נ פ צ** become **ך ם ן ף ץ**.\n\nVowels are shown by small dots and dashes under, inside or over the letters, the **niqqud** (*נִקּוּד*). Children's books, poetry, prayer books and dictionaries use it; newspapers, signs, messages and almost everything adults read leave it out. This course shows the points while you learn a word, then takes them away."
+  },
+  {
+   "type": "alphabet",
+   "title": "The 22 letters"
+  },
+  {
+   "type": "callout",
+   "text": "**Three letters change sound with a dot inside (dagesh):** **בּ** [b] / **ב** [v], **כּ** [k] / **כ** [kh], **פּ** [p] / **פ** [f]. In unpointed text you cannot see the dot, so you learn each word's sound with the word. **שׁ** and **שׂ** are one letter with two sounds: the dot on the right gives [sh], on the left [s]."
+  },
+  {
+   "type": "table",
+   "title": "Same sound, different letters",
+   "head": ["Sound", "Letters", "Example"],
+   "rows": [
+    ["[t]", "ת, ט", "**תּוֹדָה** todá · **טוֹב** tov"],
+    ["[k]", "כּ, ק", "**כֵּן** ken · **קָפֶה** kafé"],
+    ["[kh]", "ח, כ, ך", "**חָלָב** khaláv · **אֵיךְ** eykh"],
+    ["[v]", "ב, ו", "**עֶרֶב** érev · **וָו** vav"],
+    ["[s]", "ס, שׂ", "**סֵפֶר** séfer · **יִשְׂרָאֵל** yisra'él"],
+    ["silent", "א, ע (and final ה)", "**אֲנִי** aní · **עִיר** ir · **תּוֹדָה** todá"]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "Print, script and the alef-bet song",
+   "text": "What you see here is **block print** (*כְּתָב מְרֻבָּע*, the 'square script'). By hand, Israelis write a joined-up **cursive** (*כְּתָב יָד*) whose letters look quite different: a cursive **א** looks like a small *K* turned around, and **ל** like a curl. Keyboards and phones use print, so learn print first and cursive when you start writing by hand. The letters are also numbers (**א** = 1, **ב** = 2, **י** = 10, **ק** = 100), which is why school years are called **כִּתָּה א׳** (first grade), **כִּתָּה ב׳** and so on."
+  },
+  {
+   "type": "table",
+   "title": "Letters that are easy to confuse",
+   "head": ["Pair", "The difference"],
+   "rows": [
+    ["ב / כ", "**ב** has a small foot sticking out at the bottom right; **כ** is round."],
+    ["ד / ר", "**ד** has a sharp corner that sticks out to the right; **ר** is rounded."],
+    ["ה / ח / ת", "**ה** has a gap at the top left; **ח** is closed; **ת** has a foot at the bottom left."],
+    ["ו / ז / ן", "**ו** has a small head bending left; **ז** has a flat head across; final **ן** goes below the line."],
+    ["ס / ם", "**ס** is round; final **ם** is square."],
+    ["ט / מ", "**ט** opens at the top; **מ** opens at the bottom left."],
+    ["ע / צ", "**ע** is a Y-shape; **צ** has a flat base and a hooked arm."]
+   ]
+  }
+ ],
+ "practice": [
+  { "gen": "letter-sound", "n": 8 },
+  { "gen": "letter-name", "n": 6 },
+  { "gen": "name-letter", "n": 6 },
+  { "gen": "look-alike", "n": 6 },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    { "prompt": "Which way is Hebrew read?", "answer": "right to left", "options": ["right to left", "left to right", "top to bottom"], "why": "Letters and words run right to left. Numbers inside a Hebrew sentence are still written left to right: 2026." },
+    { "prompt": "How many letters does the alef-bet have (not counting final forms)?", "answer": "22", "options": ["22", "24", "27", "26"], "why": "22 letters; with the five final forms there are 27 shapes." },
+    { "prompt": "Read aloud: **שָׁלוֹם** 'hello'", "answer": "shalóm", "options": ["shalóm", "salóm", "khalóm"], "why": "The dot on the right of ש makes it shin [sh]; וֹ is [o]; final ם is [m]." },
+    { "prompt": "Read aloud: **בַּיִת** 'house'", "answer": "báyit", "options": ["báyit", "váyit", "báyik"], "why": "בּ with a dagesh is [b]; ת is [t]." },
+    { "prompt": "Read aloud: **עֶרֶב** 'evening'", "answer": "érev", "options": ["érev", "éreb", "kérev"], "why": "ע is silent, and ב without a dagesh is [v]." },
+    { "prompt": "Read aloud: **חָלָב** 'milk'", "answer": "khaláv", "options": ["khaláv", "kaláv", "haláv"], "why": "ח is the throaty [kh] of *loch*, not [h] and not [k]." },
+    { "prompt": "Which letter is silent?", "answer": "א", "options": ["א", "ה", "ח", "ק"], "why": "א (alef) only carries a vowel. ה is silent only at the end of a word." },
+    { "prompt": "Which letter can be [s] or [sh]?", "answer": "ש", "options": ["ש", "ס", "צ", "ז"], "why": "שׁ shin [sh], שׂ sin [s]; ס is always [s]." }
+   ]
+  },
+  {
+   "gen": "type",
+   "n": 6,
+   "items": [
+    { "prompt": "Type the Hebrew letter for the sound [m] at the **start** of a word.", "answer": "מ", "accept": ["מ"], "why": "מ (mem); at the end of a word it becomes ם." },
+    { "prompt": "Type the Hebrew letter for the sound [m] at the **end** of a word.", "answer": "ם", "accept": ["ם"], "why": "Final mem, ם." },
+    { "prompt": "Type the Hebrew letter for the sound [n] at the end of a word.", "answer": "ן", "accept": ["ן"], "why": "Final nun drops below the line: ן." },
+    { "prompt": "Type the letter called **lamed**.", "answer": "ל", "accept": ["ל"], "why": "ל, the only letter that rises above the line." },
+    { "prompt": "Type the letter called **resh**.", "answer": "ר", "accept": ["ר"], "why": "ר: rounded corner, unlike ד." },
+    { "prompt": "Type the letter called **dalet**.", "answer": "ד", "accept": ["ד"], "why": "ד: a sharp corner that sticks out, unlike ר." },
+    { "prompt": "Write in Hebrew letters: **ken** 'yes'", "answer": "כן", "accept": ["כן", "כֵּן"], "why": "כ [k] at the start, final ן at the end." },
+    { "prompt": "Write in Hebrew letters: **lo** 'no'", "answer": "לא", "accept": ["לא", "לֹא"], "why": "ל + silent א, which carries the [o]." }
+   ]
+  }
+ ],
+ "vocab": ["שָׁלוֹם", "תּוֹדָה", "כֵּן", "לֹא"]
+}

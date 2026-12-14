@@ -1,0 +1,52 @@
+{
+ "he": "קְרִיאָה בְּלִי נִקּוּד",
+ "title": "Reading without points",
+ "section": "A1 · Script and sound",
+ "goal": "Read everyday unpointed spelling (ktiv male) using vowel letters, word shape and the words you know.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Without niqqud, Hebrew uses **ו** and **י** as extra vowel letters. This everyday spelling is called **ktiv male** (*כְּתִיב מָלֵא*), 'full spelling':\n\n**ו** inside a word usually means [o] or [u]: **שולחן** shulkhán, **בוקר** bóker.\n\n**י** inside a word usually means [i] or [e]: **כיסא** kisé, **אנגלית** anglít.\n\nA consonant [v] or [y] in the middle of a word is often doubled so you don't read it as a vowel: **תקווה** tikvá 'hope', **עכשיו** akhsháv. Short [a] and [e] are not written at all, so **ספר** could be séfer 'book', sapár 'barber' or sipér 'told'. Context decides."
+  },
+  {
+   "type": "table",
+   "title": "Pointed and everyday spelling",
+   "head": ["With points", "Everyday", "Reading"],
+   "rows": [
+    ["שֻׁלְחָן", "שולחן", "shulkhán · table"],
+    ["בֹּקֶר", "בוקר", "bóker · morning"],
+    ["כִּסֵּא", "כיסא", "kisé · chair"],
+    ["אִשָּׁה", "אישה", "ishá · woman"],
+    ["אֹכֶל", "אוכל", "ókhel · food"],
+    ["מְאֹד", "מאוד", "me'ód · very"],
+    ["עַכְשָׁו", "עכשיו", "akhsháv · now"]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Stress.** Most words are stressed on the last syllable (*milra*): todá, shalóm, aní. Many common nouns are stressed one syllable earlier (*mil'el*): **בוקר** bóker, **ערב** érev, **ילד** yéled, **ספר** séfer. Learn the stress with the word; the transliterations in this course mark it."
+  },
+  {
+   "type": "culture",
+   "title": "Signs and abbreviations",
+   "text": "Israeli signs and headlines are full of abbreviations marked with **gershayim** (*״*): **ת״א** = תל אביב, **צה״ל** = the Israel Defence Forces, **בי״ס** = בית ספר 'school'. A single **geresh** shortens one word: **רח׳** = רחוב 'street' on an address."
+  }
+ ],
+ "practice": [
+  { "gen": "read-word", "n": 10, "tag": "read", "plain": true },
+  { "gen": "write-word", "n": 6, "tag": "read", "maxRank": 70 },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    { "prompt": "Read: **שולחן**", "answer": "shulkhán", "options": ["shulkhán", "shalkhán", "sholkhán"], "why": "ו after ש shows [u]." },
+    { "prompt": "Read: **כיסא**", "answer": "kisé", "options": ["kisé", "kasé", "kosé"], "why": "י after כ shows [i]." },
+    { "prompt": "Read: **מאוד**", "answer": "me'ód", "options": ["me'ód", "ma'úd", "mid"], "why": "ו shows [o]; the short [e] under מ is not written." },
+    { "prompt": "Which letters work as vowel letters in unpointed text?", "answer": "ו and י", "options": ["ו and י", "א and ע", "ה and ח"], "why": "ו for [o]/[u], י for [i]/[e]. (א and final ה also carry vowels, but don't tell you which.)" },
+    { "prompt": "What does **ת״א** stand for?", "answer": "Tel Aviv", "options": ["Tel Aviv", "Torah", "thank you"], "why": "Gershayim ״ before the last letter mark an abbreviation: ת״א = תל אביב." },
+    { "prompt": "Where is **érev** 'evening' stressed?", "answer": "on the first syllable", "options": ["on the first syllable", "on the last syllable"], "why": "érev is *mil'el*, like bóker and yéled." }
+   ]
+  }
+ ],
+ "vocab": ["שֻׁלְחָן", "כִּסֵּא", "בֹּקֶר", "עַכְשָׁו"]
+}

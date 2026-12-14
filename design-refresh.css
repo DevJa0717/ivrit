@@ -1,0 +1,134 @@
+/* עברית (from Ελληνικά) visual refresh v1.  Load AFTER app.css.  No framework or build step. */
+:root,
+:root[data-ell-theme="light"] {
+  --paper: #f7f3eb;
+  --card: #fffefa;
+  --ink: #17324a;
+  --muted: #526276;
+  --line: #cbd3d7;
+  --aegean: #17324a;
+  --aegean-soft: #dfeaf0;
+  --link: #07567c;
+  --terra: #ad624c;
+  --good: #195c40;
+  --good-soft: #e4f1e8;
+  --bad: #963738;
+  --bad-soft: #fce8e5;
+  --warn: #765207;
+  --warn-soft: #fff1ce;
+  color-scheme: light;
+}
+:root[data-ell-theme="dark"] {
+  --paper: #10283e;
+  --card: #193750;
+  --ink: #f4f6f7;
+  --muted: #c4d0d8;
+  --line: #456075;
+  --aegean: #f4f6f7;
+  --aegean-soft: #2c4e66;
+  --link: #a6dcff;
+  --terra: #f0bd83;
+  --good: #9be2b6;
+  --good-soft: #1d4b3f;
+  --bad: #ffb7a9;
+  --bad-soft: #56313a;
+  --warn: #f3d28c;
+  --warn-soft: #4f432b;
+  color-scheme: dark;
+}
+
+/* Reading-first appearance, while preserving the existing design tokens and layouts. */
+body { line-height: 1.68; }
+:root[data-ell-theme="light"] body { background: var(--paper); }
+.bar { background: rgba(247, 243, 235, .95); border-bottom-color: var(--line); }
+:root[data-ell-theme="dark"] .bar,
+:root[data-ell-theme="dark"].calm .bar { background: rgba(16, 40, 62, .96); }
+:root[data-ell-theme="light"].calm .bar,
+:root:not([data-ell-theme]).calm .bar { background: #f7f3eb; }
+.bar .brand { letter-spacing: -.025em; }
+.wrap { padding-top: clamp(14px, 2.5vw, 28px); }
+h1, h2 { letter-spacing: -.015em; }
+.card, .learn .page { border-radius: 14px; box-shadow: 0 3px 14px rgba(14, 40, 62, .045); }
+.learn .page { box-shadow: 0 3px 14px rgba(14, 40, 62, .045); }
+.shelf, .lesson-row, .opt, .btn { transition: border-color .12s ease, background .12s ease; }
+a.shelf:hover, a.shelf:focus-visible { transform: none; border-color: var(--link); }
+.lesson-row:hover, .lesson-row:focus-visible { background: var(--aegean-soft); border-radius: 8px; }
+.btn { border-radius: 9px; }
+.btn.ghost { border-color: var(--line); }
+.eyebrow, .q-kind { letter-spacing: .075em; }
+.rd-text, .story { font-size: 1.075rem; line-height: 1.85; }
+.rd-text p, .story p { max-width: 65ch; }
+.ws-draft { background: var(--card); }
+:root[data-ell-theme="light"] .hero,
+:root:not([data-ell-theme]) .hero,
+:root[data-ell-theme="dark"] .hero {
+  --ink: #fff;
+  --muted: #e2e8ed;
+  --aegean: #fff;
+  --paper: #17324a;
+  --terra: #f4ca95;
+}
+.hero .hero-el, .hero .hero-stats, .hero h1 { color: #fff; }
+.hero .hero-acts .btn { color: #17324a; }
+:root[data-ell-theme="light"] .op-role { color: #914933; }
+:root[data-ell-theme="dark"] .op-role { color: #f2b59b; }
+
+/* Navigation is injected once, outside the rerendered #view element. */
+.ell-nav { background: var(--card); border-top: 1px solid var(--line); color: var(--ink); font-family: var(--f-ui); }
+.ell-nav-inner { display: flex; align-items: stretch; justify-content: space-around; gap: 1px; }
+.ell-nav a { display: grid; align-content: center; justify-items: center; gap: 1px; min-width: 0; flex: 1; min-height: 56px; padding: 7px 2px; text-decoration: none; color: var(--muted); border-radius: 8px; font: 600 .72rem/1.3 var(--f-ui); }
+.ell-nav a[aria-current="page"] { color: var(--link); background: var(--aegean-soft); }
+.ell-nav a:focus-visible, .ell-theme:focus-visible { outline: 3px solid var(--link); outline-offset: -3px; }
+.ell-nav .ell-nav-el { display: none; }
+.ell-nav .ell-nav-en { display: block; }
+.ell-nav-mark { display: inline-block; font-size: 1.15rem; line-height: 1.1; margin-bottom: 2px; font-weight: 400; }
+.ell-theme { background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: 8px; font: 600 .76rem/1.3 var(--f-ui); padding: 6px 9px; cursor: pointer; white-space: nowrap; }
+.ell-nav .ell-theme-wrap { display: flex; align-items: center; justify-content: center; padding: 6px; }
+
+/* Practice catalog gives familiar tools a discoverable home. */
+.ell-practice-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.ell-practice-group { padding: 16px 18px; }
+.ell-practice-group h3 { font-size: 1rem; margin-bottom: 6px; }
+.ell-practice-group p { color: var(--muted); font: 400 .87rem/1.5 var(--f-ui); margin: 0 0 7px; }
+.ell-practice-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.ell-practice-links a { display: inline-block; border: 1px solid var(--line); border-radius: 9px; padding: 7px 10px; color: var(--ink); font: 600 .8rem/1.3 var(--f-ui); text-decoration: none; }
+.ell-practice-links a:hover { border-color: var(--link); background: var(--aegean-soft); }
+
+@media (max-width: 760px) {
+  .ell-nav { position: fixed; z-index: 25; left: 0; right: 0; bottom: 0; padding: 4px max(8px, env(safe-area-inset-right, 0px)) max(4px, env(safe-area-inset-bottom, 0px)) max(8px, env(safe-area-inset-left, 0px)); box-shadow: 0 -5px 22px rgba(14, 40, 62, .11); }
+  .ell-nav-inner { gap: 0; }
+  .ell-nav a { min-height: 58px; padding: 5px 1px; font-size: .66rem; }
+  /* Theme toggle sits in the bar as a sixth slot so it never covers lesson buttons. */
+  .ell-nav .ell-theme-wrap { flex: 0 0 auto; padding: 0 2px; }
+  .ell-theme { font-size: .66rem; padding: 6px 5px; }
+  .wrap { padding-bottom: calc(150px + env(safe-area-inset-bottom, 0px)); }
+  .pager-nav { bottom: calc(70px + env(safe-area-inset-bottom, 0px)); }
+  .hero { min-height: 13rem; }
+}
+@media (min-width: 761px) {
+  .ell-nav { border-top: 0; border-bottom: 1px solid var(--line); }
+  .ell-nav-inner { max-width: 880px; margin: 0 auto; padding: 4px 12px; justify-content: center; }
+  .ell-nav a { flex: 0 1 138px; min-height: 55px; padding: 6px 12px; font-size: .78rem; }
+  .ell-nav a .ell-nav-mark { display: none; }
+  .ell-nav .ell-nav-el { display: block; font-size: .8rem; }
+  .ell-nav .ell-nav-en { display: block; font-weight: 400; font-size: .72rem; }
+  .ell-practice-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ell-nav *, .card, .shelf, .lesson-row { transition: none !important; }
+}
+@media print { .ell-nav { display: none !important; } }
+
+/* Road to B2 card: solid surface so bar tracks and counts stay legible. */
+.tracker { background: var(--card); box-shadow: 0 3px 14px rgba(14, 40, 62, .06); }
+.tracker .progress { background: #d3dde4; box-shadow: inset 0 0 0 1px rgba(23, 50, 74, .08); }
+:root[data-ell-theme="dark"] .tracker .progress { background: #0d2336; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+.tracker .progress > i { background: var(--terra); }
+.tracker .level .sub { color: var(--muted); }
+
+/* Light theme: replace surfaces that app.css paints with fixed deep-blue tones. */
+:root[data-ell-theme="light"] .unit { background: var(--card); box-shadow: 0 3px 14px rgba(14, 40, 62, .06); }
+:root[data-ell-theme="light"] .lesson-row:hover,
+:root[data-ell-theme="light"] .lesson-row:active { background: var(--aegean-soft); }
+:root[data-ell-theme="light"] .lk-pop { background: var(--card); border-color: var(--line); box-shadow: 0 12px 32px rgba(14, 40, 62, .22); }
+:root[data-ell-theme="light"] .subs { --ink: #f4f6f7; --muted: #c4d0d8; --line: #456075; --terra: #f0bd83; color: var(--ink); }

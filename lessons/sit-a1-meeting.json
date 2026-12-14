@@ -1,0 +1,73 @@
+{
+ "he": "נָעִים מְאוֹד: שֵׁם, מָקוֹם, שָׂפוֹת",
+ "title": "Meeting people: names, where you live, languages",
+ "section": "A1 · First situations",
+ "goal": "Greet someone, say your name, where you live and which languages you speak, and ask the same back.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew has no verb 'to be' in the present: **אֲנִי דָּנָה** 'I [am] Dana'. Verbs in the present change for **gender**: a man says **אֲנִי לוֹמֵד** 'I learn', a woman **אֲנִי לוֹמֶדֶת**. 'You' is **אַתָּה** to a man and **אַתְּ** to a woman.\n\n**שָׁלוֹם** works for both hello and goodbye. In the street you will hear the borrowed **הַי** 'hi' and **בַּיי** 'bye' just as often."
+  },
+  {
+   "type": "dialogue",
+   "title": "בָּאוּלְפָּן",
+   "setting": "First day at an ulpan (Hebrew school) in Tel Aviv. Noa (נֹעָה) meets Dan (דָּן).",
+   "lines": [
+    { "who": "נֹעָה", "voice": "f", "he": "שָׁלוֹם! אֲנִי נֹעָה. מָה שִׁמְךָ?", "en": "Hello! I'm Noa. What's your name?" },
+    { "who": "דָּן", "voice": "m", "he": "שָׁלוֹם, אֲנִי דָּן. נָעִים מְאוֹד.", "en": "Hello, I'm Dan. Nice to meet you." },
+    { "who": "נֹעָה", "voice": "f", "he": "נָעִים מְאוֹד. אֵיפֹה אַתָּה גָּר?", "en": "Nice to meet you. Where do you live?" },
+    { "who": "דָּן", "voice": "m", "he": "אֲנִי גָּר בְּתֵל אָבִיב, לֹא רָחוֹק מֵהַיָּם. וְאַתְּ?", "en": "I live in Tel Aviv, not far from the sea. And you?" },
+    { "who": "נֹעָה", "voice": "f", "he": "אֲנִי גָּרָה בִּירוּשָׁלַיִם, אֲבָל אֲנִי עוֹבֶדֶת פֹּה.", "en": "I live in Jerusalem, but I work here." },
+    { "who": "דָּן", "voice": "m", "he": "אַתְּ מְדַבֶּרֶת אַנְגְּלִית?", "en": "Do you speak English?" },
+    { "who": "נֹעָה", "voice": "f", "he": "כֵּן, וְגַם קְצָת צָרְפָתִית. אַתָּה מְדַבֵּר עִבְרִית טוֹב מְאוֹד!", "en": "Yes, and a little French too. You speak Hebrew very well!" },
+    { "who": "דָּן", "voice": "m", "he": "תּוֹדָה! אֲנִי לוֹמֵד עִבְרִית רַק חֹדֶשׁ.", "en": "Thanks! I've only been learning Hebrew for a month." }
+   ],
+   "questions": [
+    { "prompt": "Where does Dan live?", "answer": "Tel Aviv", "options": ["Tel Aviv", "Jerusalem", "Haifa"], "why": "אֲנִי גָּר בְּתֵל אָבִיב." },
+    { "prompt": "Where does Noa work?", "answer": "in Tel Aviv (here)", "options": ["in Tel Aviv (here)", "in Jerusalem", "at the sea"], "why": "אֲנִי גָּרָה בִּירוּשָׁלַיִם, אֲבָל אֲנִי עוֹבֶדֶת פֹּה." },
+    { "prompt": "Which languages does Noa speak, besides Hebrew?", "answer": "English and a little French", "options": ["English and a little French", "Only English", "French and Arabic"], "why": "כֵּן, וְגַם קְצָת צָרְפָתִית." }
+   ],
+   "gloss": { "שִׁמְךָ": "your name (to a man)", "רָחוֹק": "far", "מֵהַיָּם": "from the sea", "קְצָת": "a little", "צָרְפָתִית": "French", "חֹדֶשׁ": "month", "גָּרָה": "live (f. sg.)", "עוֹבֶדֶת": "work (f. sg.)", "מְדַבֶּרֶת": "speak (f. sg.)" }
+  },
+  {
+   "type": "table",
+   "title": "He says, she says",
+   "head": ["", "To/by a man", "To/by a woman"],
+   "rows": [
+    ["you", "**אַתָּה** atá", "**אַתְּ** at"],
+    ["live", "**גָּר** gar", "**גָּרָה** gará"],
+    ["speak", "**מְדַבֵּר** medabér", "**מְדַבֶּרֶת** medabéret"],
+    ["learn", "**לוֹמֵד** loméd", "**לוֹמֶדֶת** lomédet"],
+    ["work", "**עוֹבֵד** ovéd", "**עוֹבֶדֶת** ovédet"],
+    ["What's your name?", "**מָה שִׁמְךָ?** ma shimkhá", "**מָה שְׁמֵךְ?** ma shmekh"]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "The ulpan",
+   "text": "Since the 1950s, new immigrants to Israel have learned Hebrew in an **ulpan** (*אוּלְפָּן*), an intensive course of five mornings a week. Classes mix ages and countries, so Hebrew is often the only language everyone shares. Israelis switch to English quickly when they hear an accent; saying **אֲנִי רוֹצֶה לְדַבֵּר עִבְרִית** 'I want to speak Hebrew' usually earns patience and a smile."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    { "prompt": "Dana (a woman) says: 'I live in Haifa.' **אֲנִי ___ בְּחֵיפָה**", "answer": "גָּרָה", "options": ["גָּרָה", "גָּר", "גָּרִים"], "why": "A woman says גָּרָה (gará)." },
+    { "prompt": "You ask a man: 'Do you speak Hebrew?' **___ מְדַבֵּר עִבְרִית?**", "answer": "אַתָּה", "options": ["אַתָּה", "אַתְּ", "אֲנִי"], "why": "אַתָּה is 'you' to a man." },
+    { "prompt": "You ask a woman her name:", "answer": "מָה שְׁמֵךְ?", "options": ["מָה שְׁמֵךְ?", "מָה שִׁמְךָ?", "מִי אַתְּ?"], "why": "מָה שְׁמֵךְ (ma shmekh) to a woman; מָה שִׁמְךָ to a man." },
+    { "prompt": "What does **נָעִים מְאוֹד** mean?", "answer": "nice to meet you", "options": ["nice to meet you", "very good", "see you soon"], "why": "Literally 'very pleasant'." },
+    { "prompt": "How do you say 'goodbye'?", "answer": "לְהִתְרָאוֹת", "options": ["לְהִתְרָאוֹת", "בְּבַקָּשָׁה", "סְלִיחָה"], "why": "לְהִתְרָאוֹת (lehitra'ót) 'see you'; שָׁלוֹם also works." },
+    { "prompt": "Dan (a man) says: 'I'm learning Hebrew.' **אֲנִי ___ עִבְרִית**", "answer": "לוֹמֵד", "options": ["לוֹמֵד", "לוֹמֶדֶת", "לוֹמְדִים"], "why": "A man says לוֹמֵד (loméd)." }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    { "prompt": "Write in Hebrew (no points needed): **I live in Tel Aviv.** (a man speaking)", "answer": "אני גר בתל אביב", "accept": ["אני גר בתל אביב", "אֲנִי גָּר בְּתֵל אָבִיב"], "why": "אני גר בתל אביב: ב 'in' is joined to the next word." },
+    { "prompt": "Write in Hebrew: **thank you**", "answer": "תודה", "accept": ["תודה", "תּוֹדָה", "תודה רבה"], "why": "תודה (todá); תודה רבה = thank you very much." },
+    { "prompt": "Write in Hebrew: **yes**", "answer": "כן", "accept": ["כן", "כֵּן"], "why": "כן, with final nun." }
+   ]
+  }
+ ],
+ "vocab": ["שָׁלוֹם", "נָעִים מְאוֹד", "לְהִתְרָאוֹת", "אֲנִי", "אַתָּה", "אַתְּ", "גָּר", "מְדַבֵּר", "לוֹמֵד", "עִבְרִית", "אַנְגְּלִית", "אֵיפֹה"]
+}

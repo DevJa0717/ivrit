@@ -1,0 +1,75 @@
+{
+ "he": "דָּגֵשׁ וְאוֹתִיּוֹת סוֹפִיּוֹת",
+ "title": "Dagesh, shin/sin and final letters",
+ "section": "A1 · Script and sound",
+ "goal": "Tell בּ/ב, כּ/כ, פּ/פ and שׁ/שׂ apart, and write the five final letters in the right place.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The **dagesh** (*דָּגֵשׁ*) is a dot inside a letter. In Modern Hebrew it changes the sound of only three letters:\n\n**בּ** [b] / **ב** [v] · **כּ** [k] / **כ** [kh] · **פּ** [p] / **פ** [f]\n\nAt the start of a word these letters normally have the dagesh: **בַּיִת** báyit, **כֶּסֶף** késef, **פֹּה** po. After a vowel inside a word they often lose it: **חָלָב** khaláv, **מִכְתָּב** mikhtáv, **סֵפֶר** séfer. That is why one root can sound different in related words: **כּוֹתֵב** kotév 'writes', **מִכְתָּב** mikhtáv 'letter'."
+  },
+  {
+   "type": "table",
+   "title": "Final letters",
+   "bigFirst": true,
+   "head": ["Final", "Normal", "Example"],
+   "rows": [
+    ["ך", "כ", "**אֵיךְ** eykh · how"],
+    ["ם", "מ", "**שָׁלוֹם** shalóm · hello"],
+    ["ן", "נ", "**כֵּן** ken · yes"],
+    ["ף", "פ", "**כֶּסֶף** késef · money"],
+    ["ץ", "צ", "**אֶרֶץ** érets · land"]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The final shape goes only on the last letter of a word**, even when a suffix is added later: **כֶּסֶף** késef but **כַּסְפִּי** kaspí 'my money'. Four final letters (ך ן ף ץ) reach below the line; **ם** stays on it. A mnemonic many Israeli children learn: **כַּמְנַפֵּץ** *kamnapéts*, the five letters with final forms."
+  },
+  {
+   "type": "table",
+   "title": "Shin and sin",
+   "head": ["Letter", "Sound", "Example"],
+   "rows": [
+    ["שׁ", "[sh], dot on the right", "**שָׁלוֹם** shalóm"],
+    ["שׂ", "[s], dot on the left", "**יִשְׂרָאֵל** yisra'él"]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "Three new sounds with a geresh",
+   "text": "Hebrew borrows the sounds [dʒ], [ʒ] and [tʃ] from other languages by adding an apostrophe-like mark, the **geresh** (*גֶּרֶשׁ*): **ג׳** as in **ג׳ינס** 'jeans', **ז׳** as in **ז׳ורנל** 'magazine', **צ׳** as in **צ׳יפס** 'chips'. You will see it on menus and shop signs everywhere."
+  }
+ ],
+ "practice": [
+  { "gen": "final-form", "n": 8 },
+  { "gen": "letter-sound", "n": 6, "only": ["ב", "כ", "פ", "ש"] },
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    { "prompt": "Read aloud: **כֶּלֶב** 'dog'", "answer": "kélev", "options": ["kélev", "khélev", "kéleb"], "why": "כּ with dagesh at the start is [k]; ב without dagesh at the end is [v]." },
+    { "prompt": "Read aloud: **סֵפֶר** 'book'", "answer": "séfer", "options": ["séfer", "séper", "shéfer"], "why": "ס is [s]; פ without dagesh is [f]." },
+    { "prompt": "Read aloud: **פֹּה** 'here'", "answer": "po", "options": ["po", "fo", "poh"], "why": "פּ with dagesh is [p]; final ה is silent." },
+    { "prompt": "Read aloud: **יִשְׂרָאֵל** 'Israel'", "answer": "yisra'él", "options": ["yisra'él", "yishra'él", "yizra'él"], "why": "The dot on the left makes it sin [s]." },
+    { "prompt": "Read aloud: **שֶׁמֶשׁ** 'sun'", "answer": "shémesh", "options": ["shémesh", "sémes", "shémes"], "why": "Both dots are on the right: shin, [sh]." },
+    { "prompt": "Read aloud: **מִכְתָּב** 'letter (mail)'", "answer": "mikhtáv", "options": ["mikhtáv", "miktáv", "mikhtáb"], "why": "כ after a vowel has no dagesh, [kh]; final ב without dagesh is [v]." },
+    { "prompt": "Which spelling is right for **kélev** 'dog'?", "answer": "כלב", "options": ["כלב", "קלב", "כלו", "חלב"], "why": "[k] here is כ (with dagesh in pointed text); [v] at the end is ב. חלב is khaláv 'milk'." },
+    { "prompt": "Which word is spelled correctly?", "answer": "שלום", "options": ["שלום", "שלומ", "סלום"], "why": "Mem at the end of a word takes its final shape ם." },
+    { "prompt": "How is **צ׳** pronounced?", "answer": "[tʃ] as in *chips*", "options": ["[tʃ] as in *chips*", "[ts] as in *cats*", "[dʒ] as in *jeans*"], "why": "The geresh turns tsadi into [tʃ]; ג׳ is [dʒ]." }
+   ]
+  },
+  {
+   "gen": "type",
+   "n": 6,
+   "items": [
+    { "prompt": "Write in Hebrew letters: **eykh** 'how'", "answer": "איך", "accept": ["איך", "אֵיךְ"], "why": "Final kaf ך at the end." },
+    { "prompt": "Write in Hebrew letters: **késef** 'money'", "answer": "כסף", "accept": ["כסף", "כֶּסֶף"], "why": "Final pe ף at the end." },
+    { "prompt": "Write in Hebrew letters: **érets** 'land'", "answer": "ארץ", "accept": ["ארץ", "אֶרֶץ"], "why": "Silent א carries the first [e]; final tsadi ץ." },
+    { "prompt": "Write in Hebrew letters: **mem** (the letter's name)", "answer": "מם", "accept": ["מם", "מֵם"], "why": "The first mem is ordinary, the last one final: מם." },
+    { "prompt": "Write in Hebrew letters: **nun** (the letter's name)", "answer": "נון", "accept": ["נון", "נוּן"], "why": "נ, the vowel letter ו for [u], final ן." },
+    { "prompt": "Write in Hebrew letters: **ken** 'yes'", "answer": "כן", "accept": ["כן", "כֵּן"], "why": "Final nun ן." }
+   ]
+  }
+ ],
+ "vocab": ["כֶּסֶף", "כֶּלֶב", "פֹּה", "שֶׁמֶשׁ"]
+}

@@ -1,0 +1,281 @@
+{
+ "letters": [
+  {
+   "letter": "א",
+   "name": "אָלֶף",
+   "name_tr": "alef",
+   "sound": "silent",
+   "note": "A silent carrier for a vowel (in careful speech a glottal stop [ʔ])."
+  },
+  {
+   "letter": "ב",
+   "name": "בֵּית",
+   "name_tr": "bet",
+   "sound": "b / v",
+   "note": "**בּ** with a dot (dagesh) is [b]; **ב** without it is [v] (vet)."
+  },
+  {
+   "letter": "ג",
+   "name": "גִּימֶל",
+   "name_tr": "gimel",
+   "sound": "g",
+   "note": "Always hard [g]. With a geresh, **ג׳** is [dʒ] as in *jeans*."
+  },
+  {
+   "letter": "ד",
+   "name": "דָּלֶת",
+   "name_tr": "dalet",
+   "sound": "d",
+   "note": "[d]. Its top stroke sticks out to the right; compare ר."
+  },
+  {
+   "letter": "ה",
+   "name": "הֵא",
+   "name_tr": "he",
+   "sound": "h",
+   "note": "[h], but silent at the end of a word (שָׂרָה Sara)."
+  },
+  {
+   "letter": "ו",
+   "name": "וָו",
+   "name_tr": "vav",
+   "sound": "v",
+   "note": "[v], or a vowel letter: **וֹ** [o], **וּ** [u]."
+  },
+  {
+   "letter": "ז",
+   "name": "זַיִן",
+   "name_tr": "zayin",
+   "sound": "z",
+   "note": "[z]. With a geresh, **ז׳** is [ʒ] as in *measure*."
+  },
+  {
+   "letter": "ח",
+   "name": "חֵית",
+   "name_tr": "khet",
+   "sound": "kh",
+   "note": "[χ], like *ch* in Scottish *loch*. Same sound as כ without dagesh in most Israeli speech."
+  },
+  {
+   "letter": "ט",
+   "name": "טֵית",
+   "name_tr": "tet",
+   "sound": "t",
+   "note": "[t], the same sound as ת today."
+  },
+  {
+   "letter": "י",
+   "name": "יוֹד",
+   "name_tr": "yod",
+   "sound": "y",
+   "note": "[j] as in *yes*, or a vowel letter for [i]."
+  },
+  {
+   "letter": "כ",
+   "name": "כַּף",
+   "name_tr": "kaf",
+   "sound": "k / kh",
+   "note": "**כּ** with dagesh is [k]; **כ** without it is [χ] (khaf). Final **ך** is almost always [χ].",
+   "final": "ך"
+  },
+  {
+   "letter": "ל",
+   "name": "לָמֶד",
+   "name_tr": "lamed",
+   "sound": "l",
+   "note": "[l]. The only letter that rises above the line."
+  },
+  {
+   "letter": "מ",
+   "name": "מֵם",
+   "name_tr": "mem",
+   "sound": "m",
+   "note": "[m]. Final **ם** is closed and square.",
+   "final": "ם"
+  },
+  {
+   "letter": "נ",
+   "name": "נוּן",
+   "name_tr": "nun",
+   "sound": "n",
+   "note": "[n]. Final **ן** drops below the line.",
+   "final": "ן"
+  },
+  {
+   "letter": "ס",
+   "name": "סָמֶךְ",
+   "name_tr": "samekh",
+   "sound": "s",
+   "note": "[s], the same sound as שׂ."
+  },
+  {
+   "letter": "ע",
+   "name": "עַיִן",
+   "name_tr": "ayin",
+   "sound": "silent",
+   "note": "Silent carrier for a vowel in most Israeli speech (a pharyngeal [ʕ] for some speakers)."
+  },
+  {
+   "letter": "פ",
+   "name": "פֵּא",
+   "name_tr": "pe",
+   "sound": "p / f",
+   "note": "**פּ** with dagesh is [p]; **פ** without it is [f] (fe). Final **ף** is [f].",
+   "final": "ף"
+  },
+  {
+   "letter": "צ",
+   "name": "צָדִי",
+   "name_tr": "tsadi",
+   "sound": "ts",
+   "note": "[ts] as in *cats*. With a geresh, **צ׳** is [tʃ] as in *chips*.",
+   "final": "ץ"
+  },
+  {
+   "letter": "ק",
+   "name": "קוֹף",
+   "name_tr": "kuf",
+   "sound": "k",
+   "note": "[k], the same sound as כּ today."
+  },
+  {
+   "letter": "ר",
+   "name": "רֵישׁ",
+   "name_tr": "resh",
+   "sound": "r",
+   "note": "[ʁ], a soft uvular r made at the back of the throat, as in French."
+  },
+  {
+   "letter": "ש",
+   "name": "שִׁין",
+   "name_tr": "shin",
+   "sound": "sh / s",
+   "note": "**שׁ** (dot on the right) is [ʃ] shin; **שׂ** (dot on the left) is [s] sin."
+  },
+  {
+   "letter": "ת",
+   "name": "תָּו",
+   "name_tr": "tav",
+   "sound": "t",
+   "note": "[t]. In Israeli Hebrew תּ and ת sound the same."
+  }
+ ],
+ "vowels": [
+  {
+   "id": "patah",
+   "name": "פַּתָּח",
+   "name_tr": "patah",
+   "sound": "[a] as in *father*",
+   "read": "Ca",
+   "mark": "ַ"
+  },
+  {
+   "id": "kamats",
+   "name": "קָמַץ",
+   "name_tr": "kamats",
+   "sound": "[a] as in *father*",
+   "read": "Ca",
+   "mark": "ָ",
+   "note": "Sounds like patah. In a few closed, unstressed syllables it is [o] (kamats katan): כָּל [kol]."
+  },
+  {
+   "id": "segol",
+   "name": "סֶגּוֹל",
+   "name_tr": "segol",
+   "sound": "[e] as in *bed*",
+   "read": "Ce",
+   "mark": "ֶ"
+  },
+  {
+   "id": "tsere",
+   "name": "צֵירֵה",
+   "name_tr": "tsere",
+   "sound": "[e] as in *bed*",
+   "read": "Ce",
+   "mark": "ֵ",
+   "note": "Sounds like segol. Often written with a following yod: ◌ֵי."
+  },
+  {
+   "id": "hirik",
+   "name": "חִירִיק",
+   "name_tr": "hirik",
+   "sound": "[i] as in *ski*",
+   "read": "Ci",
+   "mark": "ִ",
+   "note": "Often written with a following yod: ◌ִי."
+  },
+  {
+   "id": "holam",
+   "name": "חוֹלָם",
+   "name_tr": "holam",
+   "sound": "[o] as in *more*",
+   "read": "Co",
+   "mark": "ֹ",
+   "full": "◌ֹ",
+   "note": "Usually written on a vav: וֹ (holam male)."
+  },
+  {
+   "id": "holam-male",
+   "name": "חוֹלָם מָלֵא",
+   "name_tr": "holam male",
+   "sound": "[o] as in *more*",
+   "read": "Co",
+   "full": "◌וֹ",
+   "note": "The vav carries the dot, so in unpointed text the vav is a clue: שלום [shalóm]."
+  },
+  {
+   "id": "kubuts",
+   "name": "קֻבּוּץ",
+   "name_tr": "kubuts",
+   "sound": "[u] as in *rule*",
+   "read": "Cu",
+   "mark": "ֻ",
+   "note": "Three slanted dots."
+  },
+  {
+   "id": "shuruk",
+   "name": "שׁוּרוּק",
+   "name_tr": "shuruk",
+   "sound": "[u] as in *rule*",
+   "read": "Cu",
+   "full": "◌וּ",
+   "note": "A vav with a dot in its belly. Without points it is just ו: שולחן."
+  },
+  {
+   "id": "shva",
+   "name": "שְׁוָא",
+   "name_tr": "shva",
+   "sound": "[e] or silent",
+   "read": "C(e)",
+   "mark": "ְ",
+   "note": "At the start of a word it is often a short [e] (בְּבַקָּשָׁה [bevakashá]); inside a word it is usually silent."
+  },
+  {
+   "id": "hataf-patah",
+   "name": "חֲטַף פַּתָּח",
+   "name_tr": "hataf patah",
+   "sound": "short [a]",
+   "read": "Ca",
+   "mark": "ֲ",
+   "note": "Shva + patah, used mostly under guttural letters: אֲנִי [aní]."
+  },
+  {
+   "id": "hataf-segol",
+   "name": "חֲטַף סֶגּוֹל",
+   "name_tr": "hataf segol",
+   "sound": "short [e]",
+   "read": "Ce",
+   "mark": "ֱ",
+   "note": "Shva + segol: אֱמֶת [emét]."
+  },
+  {
+   "id": "hataf-kamats",
+   "name": "חֲטַף קָמָץ",
+   "name_tr": "hataf kamats",
+   "sound": "short [o]",
+   "read": "Co",
+   "mark": "ֳ",
+   "note": "Shva + kamats, rare: צָהֳרַיִם [tsohoráyim]."
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "title": "Modern Hebrew, from the alef-bet to C1",
+ "intro": "A course for a serious learner, built like the Ελληνικά course. Each lesson has a **Learn** page and a **Practice** set. Points (niqqud) are shown while you learn a word, then taken away, as in real Israeli writing.",
+ "units": [
+  {
+   "label": "Daily",
+   "title": "Every day",
+   "daily": true,
+   "note": "Ten minutes a day. Missed words come back on a spaced schedule.",
+   "lessons": [
+    {
+     "id": "daily-words",
+     "he": "מִלִּים שֶׁל הַיּוֹם",
+     "title": "Word recall",
+     "file": "gym-words.json"
+    }
+   ]
+  },
+  {
+   "label": "A1 · Unit 1",
+   "title": "Script and sound",
+   "lessons": [
+    {
+     "id": "a1-alefbet",
+     "he": "הָאָלֶף־בֵּית",
+     "title": "The alef-bet",
+     "file": "a1-alefbet.json"
+    },
+    {
+     "id": "a1-niqqud",
+     "he": "הַנִּקּוּד",
+     "title": "Vowel points (niqqud)",
+     "file": "a1-niqqud.json"
+    },
+    {
+     "id": "a1-dagesh",
+     "he": "דָּגֵשׁ וְאוֹתִיּוֹת סוֹפִיּוֹת",
+     "title": "Dagesh, shin/sin and final letters",
+     "file": "a1-dagesh.json"
+    },
+    {
+     "id": "a1-ktiv-male",
+     "he": "קְרִיאָה בְּלִי נִקּוּד",
+     "title": "Reading without points",
+     "file": "a1-ktiv-male.json"
+    }
+   ]
+  },
+  {
+   "label": "A1 · First situations",
+   "title": "Everyday Hebrew from day one",
+   "lessons": [
+    {
+     "id": "sit-a1-meeting",
+     "he": "נָעִים מְאוֹד: שֵׁם, מָקוֹם, שָׂפוֹת",
+     "title": "Meeting people: names, where you live, languages",
+     "file": "sit-a1-meeting.json",
+     "reading": true
+    },
+    {
+     "id": "sit-a1-numbers-time",
+     "he": "מִסְפָּרִים, שָׁעוֹת וְיָמִים",
+     "title": "Numbers, time and days"
+    },
+    {
+     "id": "sit-a1-cafe",
+     "he": "בְּבֵית הַקָּפֶה",
+     "title": "At the café: ordering and paying"
+    },
+    {
+     "id": "sit-a1-family",
+     "he": "הַמִּשְׁפָּחָה",
+     "title": "Family"
+    }
+   ]
+  },
+  {
+   "label": "A1 · Unit 2",
+   "title": "Nouns, gender and the article",
+   "lessons": [
+    {
+     "id": "a1-gender",
+     "he": "זָכָר וּנְקֵבָה",
+     "title": "Masculine and feminine nouns"
+    },
+    {
+     "id": "a1-article",
+     "he": "הַ־ הַיְּדִיעָה",
+     "title": "The article ה־ and the prefixes ו־ ב־ ל־ מ־"
+    },
+    {
+     "id": "a1-plural",
+     "he": "רַבִּים",
+     "title": "Plurals in ־ים and ־ות"
+    },
+    {
+     "id": "a1-adjectives",
+     "he": "שֵׁם תֹּאַר",
+     "title": "Adjectives and agreement"
+    }
+   ]
+  },
+  {
+   "label": "A1 · Unit 3",
+   "title": "First verbs",
+   "lessons": [
+    {
+     "id": "a1-pronouns",
+     "he": "כִּנּוּיֵי גּוּף",
+     "title": "Personal pronouns, and 'to be' in the present"
+    },
+    {
+     "id": "a1-present-paal",
+     "he": "הוֹוֶה: פָּעַל",
+     "title": "Present tense: pa'al verbs"
+    },
+    {
+     "id": "a1-yesh-ein",
+     "he": "יֵשׁ / אֵין",
+     "title": "There is / there isn't, and 'to have'"
+    },
+    {
+     "id": "a1-questions",
+     "he": "שְׁאֵלוֹת וּשְׁלִילָה",
+     "title": "Questions and negation"
+    }
+   ]
+  },
+  {
+   "label": "A2 · Unit 4",
+   "title": "Roots and patterns",
+   "lessons": [
+    {
+     "id": "a2-roots",
+     "he": "שֹׁרֶשׁ וּמִשְׁקָל",
+     "title": "Roots and noun patterns"
+    },
+    {
+     "id": "a2-binyanim",
+     "he": "הַבִּנְיָנִים",
+     "title": "The seven binyanim: an overview"
+    },
+    {
+     "id": "a2-past",
+     "he": "עָבָר",
+     "title": "Past tense"
+    },
+    {
+     "id": "a2-future",
+     "he": "עָתִיד",
+     "title": "Future tense"
+    },
+    {
+     "id": "a2-smikhut",
+     "he": "סְמִיכוּת",
+     "title": "Construct state (smikhut)"
+    },
+    {
+     "id": "a2-et-shel",
+     "he": "אֶת, שֶׁל וְנִטְיוֹת",
+     "title": "את, של and prepositions with suffixes"
+    }
+   ]
+  },
+  {
+   "label": "Colloquial · Unit 1",
+   "title": "How Israelis really talk",
+   "colloquial": true,
+   "lessons": [
+    {
+     "id": "slang-basics",
+     "he": "סְלֶנְג בְּסִיסִי",
+     "title": "Everyday slang: סבבה, יאללה, אחלה"
+    },
+    {
+     "id": "slang-arabic",
+     "he": "מִלִּים מֵעֲרָבִית",
+     "title": "Words from Arabic in Israeli speech"
+    }
+   ]
+  }
+ ],
+ "b2_syllabus": {
+  "areas": {},
+  "themes": []
+ }
+}

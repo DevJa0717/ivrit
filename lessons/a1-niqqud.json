@@ -1,0 +1,58 @@
+{
+ "he": "הַנִּקּוּד",
+ "title": "Vowel points (niqqud)",
+ "section": "A1 · Script and sound",
+ "goal": "Read the vowel points: five vowel sounds, the shva, and the short hataf vowels.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Modern Hebrew has only **five vowel sounds**: [a], [e], [i], [o], [u]. The niqqud has more signs than that, because it was designed for an older pronunciation. Today several signs sound the same: **patah** and **kamats** are both [a]; **segol** and **tsere** are both [e]; **kubuts** and **shuruk** are both [u].\n\nA vowel is read **after** the letter it sits under: **מַ** is [ma], not [am]. Stress usually falls on the **last** syllable (shalóm, todá), sometimes on the one before it (bóker, érev). The points do not show stress, so this course marks it in the transliteration."
+  },
+  {
+   "type": "niqqud",
+   "title": "The signs, on the letter מ (mem)",
+   "carrier": "מ"
+  },
+  {
+   "type": "callout",
+   "text": "**Vowel letters.** **ו** and **י** often help the points: **וֹ** = [o], **וּ** = [u], **◌ִי** = [i], **◌ֵי** = [e] or [ey]. Without points these letters are your main clue to the vowels: **שלום**, **שולחן**, **עיר**."
+  },
+  {
+   "type": "examples",
+   "title": "Read these words",
+   "items": [
+    { "he": "אֲנִי", "en": "aní · I" },
+    { "he": "תּוֹדָה", "en": "todá · thank you" },
+    { "he": "סֵפֶר", "en": "séfer · book" },
+    { "he": "יֶלֶד", "en": "yéled · boy, child" },
+    { "he": "עִיר", "en": "ir · city" },
+    { "he": "שֻׁלְחָן", "en": "shulkhán · table" },
+    { "he": "בְּבַקָּשָׁה", "en": "bevakashá · please" },
+    { "he": "חָתוּל", "en": "khatúl · cat" }
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "Why the points exist",
+   "text": "For most of its history Hebrew was written with consonants only. Between about 700 and 1000 CE, scholars in Tiberias, the **Masoretes**, added the vowel points to the Bible so that its exact reading would not be lost. The same system is used today in **children's books** and **poetry**, and for **new immigrants** learning in an *ulpan* (*אוּלְפָּן*), the intensive Hebrew school for adults."
+  }
+ ],
+ "practice": [
+  { "gen": "niqqud-sound", "n": 10 },
+  { "gen": "read-word", "n": 8, "tag": "read", "maxRank": 80 },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    { "prompt": "Which two signs sound the same?", "answer": "patah ַ and kamats ָ", "options": ["patah ַ and kamats ָ", "segol ֶ and hirik ִ", "holam ֹ and kubuts ֻ"], "why": "Both are [a] in Modern Hebrew." },
+    { "prompt": "Read aloud: **לֶחֶם** 'bread'", "answer": "lékhem", "options": ["lékhem", "lákham", "líkhim"], "why": "Segol ֶ is [e] under both ל and ח." },
+    { "prompt": "Read aloud: **חָבֵר** 'friend'", "answer": "khavér", "options": ["khavér", "khabér", "khavár"], "why": "ב without dagesh is [v]; tsere ֵ is [e]." },
+    { "prompt": "Read aloud: **שֻׁלְחָן** 'table'", "answer": "shulkhán", "options": ["shulkhán", "sholkhán", "shalkhán"], "why": "Kubuts ֻ is [u]; the shva under ל is silent inside the word." },
+    { "prompt": "Read aloud: **בְּבַקָּשָׁה** 'please'", "answer": "bevakashá", "options": ["bevakashá", "bvakashá", "bavakashá"], "why": "A shva on the first letter of a word is usually a short [e]; the second ב has no dagesh, so it is [v]." },
+    { "prompt": "Read aloud: **מִי** 'who'", "answer": "mi", "options": ["mi", "ma", "me"], "why": "Hirik ִ followed by י is [i]." },
+    { "prompt": "Where is the vowel read?", "answer": "after the letter it is under", "options": ["after the letter it is under", "before the letter it is under", "at the end of the word"], "why": "מַ = m + a = [ma]." }
+   ]
+  }
+ ],
+ "vocab": ["אֲנִי", "סֵפֶר", "יֶלֶד", "חָתוּל"]
+}
