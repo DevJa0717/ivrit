@@ -1,0 +1,129 @@
+{
+ "he": "פִּרְקֵי אָבוֹת",
+ "title": "Sayings of the Fathers",
+ "section": "C1 · Reading",
+ "goal": "Read famous sayings in Mishnaic Hebrew.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מִתּוֹךְ פִּרְקֵי אָבוֹת",
+   "text": "הוּא הָיָה אוֹמֵר: אִם אֵין אֲנִי לִי, מִי לִי? וּכְשֶׁאֲנִי לְעַצְמִי, מָה אֲנִי? וְאִם לֹא עַכְשָׁיו, אֵימָתַי? (הִלֵּל, א, יד)\n\nבֶּן זוֹמָא אוֹמֵר: אֵיזֶהוּ חָכָם? הַלּוֹמֵד מִכָּל אָדָם. (ד, א)\n\nהוּא הָיָה אוֹמֵר: לֹא עָלֶיךָ הַמְּלָאכָה לִגְמֹר, וְלֹא אַתָּה בֶן חוֹרִין לִבָּטֵל מִמֶּנָּה. (רַבִּי טַרְפוֹן, ב, טז)",
+   "en": "He used to say: If I am not for myself, who will be for me? And when I am for myself alone, what am I? And if not now, when? (Hillel, 1:14)\n\nBen Zoma says: Who is wise? One who learns from every person. (4:1)\n\nHe used to say: It is not your duty to finish the work, but neither are you free to desist from it. (Rabbi Tarfon, 2:16)",
+   "questions": [
+    {
+     "prompt": "Who is wise, according to Ben Zoma?",
+     "answer": "one who learns from everyone",
+     "options": [
+      "one who learns from everyone",
+      "one who teaches",
+      "one who is old"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Rabbi Tarfon say about the work?",
+     "answer": "you needn't finish it, but can't abandon it",
+     "options": [
+      "you needn't finish it, but can't abandon it",
+      "you must finish it",
+      "it is not yours"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֵימָתַי** is the Mishnaic word for…",
+     "answer": "when",
+     "options": [
+      "when",
+      "where",
+      "why"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "הָיָה אוֹמֵר": "used to say",
+    "לְעַצְמִי": "for myself",
+    "אֵימָתַי": "when",
+    "אֵיזֶהוּ": "who is (Mishnaic)",
+    "הַמְּלָאכָה": "the work",
+    "לִגְמֹר": "to finish",
+    "בֶן חוֹרִין": "free (person)",
+    "לִבָּטֵל": "to desist, be idle"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "מִשְׁנָה",
+   "text": "**פִּרְקֵי אָבוֹת** is the most quoted tractate of the Mishnah, read on summer Shabbat afternoons. **אִם לֹא עַכְשָׁו, אֵימָתַי?** turns up in election slogans and advertising."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אֵיזֶהוּ** means…",
+     "answer": "who is (Mishnaic)",
+     "options": [
+      "who is (Mishnaic)",
+      "used to say",
+      "to desist, be idle"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֵימָתַי** means…",
+     "answer": "when",
+     "options": [
+      "when",
+      "for myself",
+      "to desist, be idle"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לִבָּטֵל** means…",
+     "answer": "to desist, be idle",
+     "options": [
+      "to desist, be idle",
+      "free (person)",
+      "the work"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְעַצְמִי** means…",
+     "answer": "for myself",
+     "options": [
+      "for myself",
+      "when",
+      "the work"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמְּלָאכָה** means…",
+     "answer": "the work",
+     "options": [
+      "the work",
+      "free (person)",
+      "used to say"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בֶן חוֹרִין** means…",
+     "answer": "free (person)",
+     "options": [
+      "free (person)",
+      "who is (Mishnaic)",
+      "to desist, be idle"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

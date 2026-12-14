@@ -688,6 +688,94 @@
    ]
   },
   {
+   "label": "C1 · Unit 11",
+   "title": "The layers of Hebrew",
+   "lessons": [
+    {
+     "id": "c1-biblical",
+     "he": "עִבְרִית מִקְרָאִית",
+     "title": "Biblical Hebrew for modern readers",
+     "file": "c1-biblical.json"
+    },
+    {
+     "id": "c1-aramaic",
+     "he": "אֲרָמִית וּלְשׁוֹן חֲכָמִים",
+     "title": "Aramaic and rabbinic Hebrew",
+     "file": "c1-aramaic.json"
+    }
+   ]
+  },
+  {
+   "label": "C1 · Unit 12",
+   "title": "Idiom",
+   "lessons": [
+    {
+     "id": "c1-idioms-bible",
+     "he": "נִיבִים מִן הַמְּקוֹרוֹת",
+     "title": "Idioms from the sources",
+     "file": "c1-idioms-bible.json"
+    },
+    {
+     "id": "c1-idioms-modern",
+     "he": "נִיבִים בְּעִבְרִית יוֹמְיוֹמִית",
+     "title": "Modern idioms",
+     "file": "c1-idioms-modern.json"
+    }
+   ]
+  },
+  {
+   "label": "C1 · Unit 13",
+   "title": "Argument and register",
+   "lessons": [
+    {
+     "id": "c1-hedging",
+     "he": "הִסְתַּיְּגוּת",
+     "title": "Hedging and attribution",
+     "file": "c1-hedging.json"
+    },
+    {
+     "id": "c1-collocations",
+     "he": "צֵרוּפִים קְבוּעִים",
+     "title": "Formal collocations",
+     "file": "c1-collocations.json"
+    }
+   ]
+  },
+  {
+   "label": "C1 · Unit 14",
+   "title": "Reading at C1",
+   "lessons": [
+    {
+     "id": "c1-read-genesis",
+     "he": "בְּרֵאשִׁית",
+     "title": "Genesis 1:1–5",
+     "file": "c1-read-genesis.json",
+     "reading": true
+    },
+    {
+     "id": "c1-read-avot",
+     "he": "פִּרְקֵי אָבוֹת",
+     "title": "Sayings of the Fathers",
+     "file": "c1-read-avot.json",
+     "reading": true
+    },
+    {
+     "id": "c1-read-declaration",
+     "he": "מְגִלַּת הָעַצְמָאוּת",
+     "title": "The Declaration of Independence",
+     "file": "c1-read-declaration.json",
+     "reading": true
+    },
+    {
+     "id": "c1-read-press",
+     "he": "מַאֲמַר מַעֲרֶכֶת",
+     "title": "An editorial",
+     "file": "c1-read-press.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "lessons": [

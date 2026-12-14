@@ -1,0 +1,129 @@
+{
+ "he": "מַאֲמַר מַעֲרֶכֶת",
+ "title": "An editorial",
+ "section": "C1 · Reading",
+ "goal": "Read an opinion piece in high journalistic style.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "עַל הַשָּׂפָה שֶׁלָּנוּ",
+   "text": "בַּשָּׁנִים הָאַחֲרוֹנוֹת נִשְׁמָעִים קוֹלוֹת הַמַּזְהִירִים מִפְּנֵי \"הִתְדַּרְדְּרוּת\" הָעִבְרִית: צְעִירִים הַמְּשַׁלְּבִים אַנְגְּלִית בְּכָל מִשְׁפָּט, עִתּוֹנָאִים הַמְּזַלְזְלִים בְּכְלָלֵי הַדִּקְדּוּק, וּפִרְסוֹמוֹת הַכְּתוּבוֹת בִּשְׂפַת סְלֶנְג. אוּלָם יֵשׁ לַזְכֹּר כִּי שָׂפָה חַיָּה הִיא שָׂפָה מִשְׁתַּנָּה. הָעִבְרִית שָׂרְדָה אַלְפַּיִם שָׁנָה כִּשְׂפָה כְּתוּבָה בִּלְבַד, וְדַוְקָא הַחֲזָרָה לְדִבּוּר הִיא שֶׁהִכְנִיסָה בָּהּ חַיִּים. יָתֵר עַל כֵּן, אֶת הַמִּלִּים \"אוֹטוֹ\" וְ\"בָּלָגָן\" הֵבִיאוּ עוֹלִים, לֹא אַקָּדֶמָאִים, וְהֵן כְּבָר חֵלֶק מִן הַשָּׂפָה. אֵין פֵּרוּשׁ הַדָּבָר כִּי אֵין לְהַקְפִּיד עַל עִבְרִית תַּקִּינָה בְּמִסְמָכִים רִשְׁמִיִּים; אֶלָּא שֶׁאֵין לְבַלְבֵּל בֵּין שְׁמִירָה עַל הַשָּׂפָה לְבֵין הַקְפָּאָתָהּ.",
+   "en": "In recent years voices have been heard warning against the 'decline' of Hebrew: young people who mix English into every sentence, journalists who disregard the rules of grammar, and advertisements written in slang. However, it should be remembered that a living language is a changing language. Hebrew survived two thousand years as a written language only, and it was precisely the return to speech that brought it to life. Moreover, the words 'car' and 'mess' were brought by immigrants, not academics, and they are already part of the language. That does not mean we should not insist on correct Hebrew in official documents; but one must not confuse preserving the language with freezing it.",
+   "questions": [
+    {
+     "prompt": "What is the editorial's main argument?",
+     "answer": "change is a sign of a living language",
+     "options": [
+      "change is a sign of a living language",
+      "Hebrew is in decline",
+      "slang should be banned"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What brought Hebrew to life, according to the text?",
+     "answer": "its return to speech",
+     "options": [
+      "its return to speech",
+      "the Academy",
+      "journalists"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where should correct Hebrew still be insisted on?",
+     "answer": "in official documents",
+     "options": [
+      "in official documents",
+      "in advertising",
+      "nowhere"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "נִשְׁמָעִים": "are heard",
+    "הִתְדַּרְדְּרוּת": "decline, deterioration",
+    "הַמְּזַלְזְלִים": "who disregard",
+    "כְּלָלֵי הַדִּקְדּוּק": "grammar rules",
+    "יֵשׁ לִזְכֹּר": "it should be remembered",
+    "שָׂרְדָה": "survived",
+    "דַּוְקָא": "precisely",
+    "אַקָּדֶמָאִים": "academics",
+    "אֵין פֵּרוּשׁ הַדָּבָר": "this does not mean",
+    "לְהַקְפִּיד": "to insist, be strict",
+    "תַּקִּינָה": "correct, standard",
+    "לְבַלְבֵּל": "to confuse",
+    "הַקְפָּאָתָהּ": "its freezing"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**יֵשׁ לִזְכֹּר** means…",
+     "answer": "it should be remembered",
+     "options": [
+      "it should be remembered",
+      "grammar rules",
+      "to confuse"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַקְפָּאָתָהּ** means…",
+     "answer": "its freezing",
+     "options": [
+      "its freezing",
+      "to confuse",
+      "who disregard"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תַּקִּינָה** means…",
+     "answer": "correct, standard",
+     "options": [
+      "correct, standard",
+      "who disregard",
+      "decline, deterioration"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמְּזַלְזְלִים** means…",
+     "answer": "who disregard",
+     "options": [
+      "who disregard",
+      "to insist, be strict",
+      "it should be remembered"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כְּלָלֵי הַדִּקְדּוּק** means…",
+     "answer": "grammar rules",
+     "options": [
+      "grammar rules",
+      "its freezing",
+      "survived"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהַקְפִּיד** means…",
+     "answer": "to insist, be strict",
+     "options": [
+      "to insist, be strict",
+      "are heard",
+      "precisely"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

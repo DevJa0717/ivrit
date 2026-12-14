@@ -1,0 +1,194 @@
+{
+ "he": "נִיבִים מִן הַמְּקוֹרוֹת",
+ "title": "Idioms from the sources",
+ "section": "C1",
+ "goal": "Understand idioms from the Bible and Talmud that appear in modern speech and press.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew writers and speakers constantly reuse phrases from the Bible and rabbinic literature, often with a new, secular or ironic meaning. A headline like **לֹא דֻּבִּים וְלֹא יַעַר** 'neither bears nor forest' tells the reader the story was made up, through a biblical allusion every Israeli recognises."
+  },
+  {
+   "type": "table",
+   "title": "Expressions",
+   "head": [
+    "Hebrew",
+    "Literally",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**בְּזֵעַת אַפֶּיךָ**",
+     "Genesis 3",
+     "by the sweat of your brow"
+    ],
+    [
+     "**אֵין חָדָשׁ תַּחַת הַשֶּׁמֶשׁ**",
+     "Ecclesiastes 1",
+     "there's nothing new under the sun"
+    ],
+    [
+     "**שָׂעִיר לַעֲזָאזֵל**",
+     "Leviticus 16",
+     "scapegoat"
+    ],
+    [
+     "**עֵגֶל הַזָּהָב**",
+     "Exodus 32",
+     "the golden calf, money worship"
+    ],
+    [
+     "**לֹא דֻּבִּים וְלֹא יַעַר**",
+     "2 Kings 2, via the Talmud: 'neither bears nor forest'",
+     "pure fabrication"
+    ],
+    [
+     "**מִגְדַּל בָּבֶל**",
+     "Genesis 11",
+     "chaos of tongues; overreach"
+    ],
+    [
+     "**כְּחוֹל אֲשֶׁר עַל שְׂפַת הַיָּם**",
+     "Genesis 22",
+     "countless"
+    ],
+    [
+     "**הַקּוֹל קוֹל יַעֲקֹב**",
+     "Genesis 27",
+     "words that don't match deeds"
+    ],
+    [
+     "**דָּוִד וְגָלְיָת**",
+     "1 Samuel 17",
+     "David and Goliath"
+    ],
+    [
+     "**עַל רֶגֶל אַחַת**",
+     "Talmud: Hillel's 'on one foot'",
+     "in a nutshell"
+    ],
+    [
+     "**בְּשֵׂיבָה טוֹבָה**",
+     "Genesis 15",
+     "at a ripe old age"
+    ],
+    [
+     "**חֶרֶב פִּיפִיּוֹת**",
+     "Psalms 149",
+     "a double-edged sword"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "הִלֵּל",
+   "text": "**עַל רֶגֶל אַחַת.** The Talmud tells of a man who asked Hillel to teach him the whole Torah while he stood on one foot. Hillel answered: what is hateful to you, do not do to your fellow; the rest is commentary, go and learn. 'On one foot' now means 'briefly, in a nutshell'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַקּוֹל קוֹל יַעֲקֹב**",
+     "answer": "words that don't match deeds",
+     "options": [
+      "words that don't match deeds",
+      "David and Goliath",
+      "pure fabrication"
+     ],
+     "why": "Genesis 27"
+    },
+    {
+     "prompt": "**לֹא דֻּבִּים וְלֹא יַעַר**",
+     "answer": "pure fabrication",
+     "options": [
+      "pure fabrication",
+      "a double-edged sword",
+      "David and Goliath"
+     ],
+     "why": "2 Kings 2, via the Talmud: 'neither bears nor forest'"
+    },
+    {
+     "prompt": "**דָּוִד וְגָלְיָת**",
+     "answer": "David and Goliath",
+     "options": [
+      "David and Goliath",
+      "at a ripe old age",
+      "the golden calf, money worship"
+     ],
+     "why": "1 Samuel 17"
+    },
+    {
+     "prompt": "**מִגְדַּל בָּבֶל**",
+     "answer": "chaos of tongues; overreach",
+     "options": [
+      "chaos of tongues; overreach",
+      "in a nutshell",
+      "by the sweat of your brow"
+     ],
+     "why": "Genesis 11"
+    },
+    {
+     "prompt": "**שָׂעִיר לַעֲזָאזֵל**",
+     "answer": "scapegoat",
+     "options": [
+      "scapegoat",
+      "a double-edged sword",
+      "at a ripe old age"
+     ],
+     "why": "Leviticus 16"
+    },
+    {
+     "prompt": "**עֵגֶל הַזָּהָב**",
+     "answer": "the golden calf, money worship",
+     "options": [
+      "the golden calf, money worship",
+      "scapegoat",
+      "David and Goliath"
+     ],
+     "why": "Exodus 32"
+    },
+    {
+     "prompt": "**בְּזֵעַת אַפֶּיךָ**",
+     "answer": "by the sweat of your brow",
+     "options": [
+      "by the sweat of your brow",
+      "countless",
+      "the golden calf, money worship"
+     ],
+     "why": "Genesis 3"
+    },
+    {
+     "prompt": "**חֶרֶב פִּיפִיּוֹת**",
+     "answer": "a double-edged sword",
+     "options": [
+      "a double-edged sword",
+      "chaos of tongues; overreach",
+      "the golden calf, money worship"
+     ],
+     "why": "Psalms 149"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "c1-idioms-bible",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "בְּזֵעַת אַפֶּיךָ",
+  "אֵין חָדָשׁ תַּחַת הַשֶּׁמֶשׁ",
+  "שָׂעִיר לַעֲזָאזֵל",
+  "עֵגֶל הַזָּהָב",
+  "לֹא דֻּבִּים וְלֹא יַעַר",
+  "מִגְדַּל בָּבֶל",
+  "כְּחוֹל אֲשֶׁר עַל שְׂפַת הַיָּם",
+  "הַקּוֹל קוֹל יַעֲקֹב",
+  "דָּוִד וְגָלְיָת",
+  "עַל רֶגֶל אַחַת",
+  "בְּשֵׂיבָה טוֹבָה",
+  "חֶרֶב פִּיפִיּוֹת"
+ ]
+}

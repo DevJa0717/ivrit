@@ -1,0 +1,193 @@
+{
+ "he": "אֲרָמִית וּלְשׁוֹן חֲכָמִים",
+ "title": "Aramaic and rabbinic Hebrew",
+ "section": "C1",
+ "goal": "Recognise the Aramaic and rabbinic expressions that educated Israelis use every day.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "After the Bible came **לְשׁוֹן חֲכָמִים**, the Hebrew of the Mishnah (c. 200 CE), and alongside it **Aramaic**, the language of the Talmud. Modern Hebrew grammar owes more to the Mishnah than to the Bible: the present tense with participles, **שֶׁ־** for 'that', and much vocabulary. Aramaic left phrases of argument and logic, used today in the news, the courts and the Knesset."
+  },
+  {
+   "type": "table",
+   "title": "Expressions",
+   "head": [
+    "Hebrew",
+    "Literally",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**אַגַּב**",
+     "Aramaic 'on the back of'",
+     "by the way"
+    ],
+    [
+     "**אַדְּרַבָּה**",
+     "Aramaic 'on the contrary'",
+     "on the contrary; by all means"
+    ],
+    [
+     "**בְּדִיעֲבַד**",
+     "'with what has been done'",
+     "in retrospect, after the fact"
+    ],
+    [
+     "**לְכַתְּחִלָּה**",
+     "'to begin with'",
+     "from the outset, ideally"
+    ],
+    [
+     "**מִמָּה נַפְשָׁךְ**",
+     "'whatever your soul wants'",
+     "either way"
+    ],
+    [
+     "**תֵּיקוּ**",
+     "Talmudic: question left unresolved",
+     "a draw, a tie"
+    ],
+    [
+     "**קַל וָחֹמֶר**",
+     "'light and heavy'",
+     "all the more so"
+    ],
+    [
+     "**דְּהַיְנוּ**",
+     "Aramaic",
+     "that is to say"
+    ],
+    [
+     "**כִּבְיָכוֹל**",
+     "'as if it were possible'",
+     "so to speak, supposedly"
+    ],
+    [
+     "**גּוּפָא**",
+     "Aramaic 'itself'",
+     "the matter itself"
+    ],
+    [
+     "**סְתָמָא**",
+     "Aramaic",
+     "just like that, by default"
+    ],
+    [
+     "**לְמַאי נָפְקָא מִנַּהּ**",
+     "'what comes out of it?'",
+     "what difference does it make?"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Even basic words are Aramaic: **אַבָּא** and **אִמָּא** are Aramaic forms, as is **סַבָּא**. **תֵּיקוּ** for a draw in football comes from the Talmud, where it marks a question left without an answer. Folk etymology reads it as an acronym: 'Elijah (תִּשְׁבִּי) will answer questions and difficulties'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**דְּהַיְנוּ**",
+     "answer": "that is to say",
+     "options": [
+      "that is to say",
+      "so to speak, supposedly",
+      "either way"
+     ],
+     "why": "Aramaic"
+    },
+    {
+     "prompt": "**מִמָּה נַפְשָׁךְ**",
+     "answer": "either way",
+     "options": [
+      "either way",
+      "what difference does it make?",
+      "so to speak, supposedly"
+     ],
+     "why": "'whatever your soul wants'"
+    },
+    {
+     "prompt": "**כִּבְיָכוֹל**",
+     "answer": "so to speak, supposedly",
+     "options": [
+      "so to speak, supposedly",
+      "just like that, by default",
+      "from the outset, ideally"
+     ],
+     "why": "'as if it were possible'"
+    },
+    {
+     "prompt": "**תֵּיקוּ**",
+     "answer": "a draw, a tie",
+     "options": [
+      "a draw, a tie",
+      "the matter itself",
+      "by the way"
+     ],
+     "why": "Talmudic: question left unresolved"
+    },
+    {
+     "prompt": "**בְּדִיעֲבַד**",
+     "answer": "in retrospect, after the fact",
+     "options": [
+      "in retrospect, after the fact",
+      "what difference does it make?",
+      "just like that, by default"
+     ],
+     "why": "'with what has been done'"
+    },
+    {
+     "prompt": "**לְכַתְּחִלָּה**",
+     "answer": "from the outset, ideally",
+     "options": [
+      "from the outset, ideally",
+      "in retrospect, after the fact",
+      "so to speak, supposedly"
+     ],
+     "why": "'to begin with'"
+    },
+    {
+     "prompt": "**אַגַּב**",
+     "answer": "by the way",
+     "options": [
+      "by the way",
+      "all the more so",
+      "from the outset, ideally"
+     ],
+     "why": "Aramaic 'on the back of'"
+    },
+    {
+     "prompt": "**לְמַאי נָפְקָא מִנַּהּ**",
+     "answer": "what difference does it make?",
+     "options": [
+      "what difference does it make?",
+      "a draw, a tie",
+      "from the outset, ideally"
+     ],
+     "why": "'what comes out of it?'"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "c1-aramaic",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "אַגַּב",
+  "אַדְּרַבָּה",
+  "בְּדִיעֲבַד",
+  "לְכַתְּחִלָּה",
+  "מִמָּה נַפְשָׁךְ",
+  "תֵּיקוּ",
+  "קַל וָחֹמֶר",
+  "דְּהַיְנוּ",
+  "כִּבְיָכוֹל",
+  "גּוּפָא",
+  "סְתָמָא",
+  "לְמַאי נָפְקָא מִנַּהּ"
+ ]
+}

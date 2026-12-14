@@ -1,0 +1,133 @@
+{
+ "he": "מְגִלַּת הָעַצְמָאוּת",
+ "title": "The Declaration of Independence",
+ "section": "C1 · Reading",
+ "goal": "Read a founding text in formal Hebrew.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מִתּוֹךְ הַכְרָזַת הָעַצְמָאוּת, 1948",
+   "text": "בְּאֶרֶץ־יִשְׂרָאֵל קָם הָעָם הַיְּהוּדִי, בָּהּ עֻצְּבָה דְּמוּתוֹ הָרוּחָנִית, הַדָּתִית וְהַמְּדִינִית. …\n\nמְדִינַת יִשְׂרָאֵל … תְּקַיֵּם שִׁוְיוֹן זְכֻיּוֹת חֶבְרָתִי וּמְדִינִי גָּמוּר לְכָל אֶזְרָחֶיהָ בְּלִי הֶבְדֵּל דָּת, גֶּזַע וּמִין; תַּבְטִיחַ חֹפֶשׁ דָּת, מַצְפּוּן, לָשׁוֹן, חִנּוּךְ וְתַרְבּוּת.",
+   "en": "In the Land of Israel the Jewish people arose; here its spiritual, religious and political identity was shaped. …\n\nThe State of Israel … will ensure complete equality of social and political rights to all its inhabitants irrespective of religion, race or sex; it will guarantee freedom of religion, conscience, language, education and culture.",
+   "questions": [
+    {
+     "prompt": "What was shaped in the Land of Israel, according to the text?",
+     "answer": "the people's spiritual, religious and political identity",
+     "options": [
+      "the people's spiritual, religious and political identity",
+      "the Bible",
+      "the army"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Equality is promised regardless of…",
+     "answer": "religion, race and sex",
+     "options": [
+      "religion, race and sex",
+      "age and wealth",
+      "place of birth"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עֻצְּבָה** is in which binyan?",
+     "answer": "pu'al (passive)",
+     "options": [
+      "pu'al (passive)",
+      "pi'el",
+      "hif'il"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "קָם": "arose",
+    "עֻצְּבָה": "was shaped",
+    "דְּמוּתוֹ": "its image, character",
+    "הָרוּחָנִית": "the spiritual",
+    "הַמְּדִינִית": "the political",
+    "תְּקַיֵּם": "will maintain",
+    "גָּמוּר": "complete",
+    "אֶזְרָחֶיהָ": "its citizens",
+    "בְּלִי הֶבְדֵּל": "without distinction",
+    "גֶּזַע": "race",
+    "מִין": "sex",
+    "תַּבְטִיחַ": "will guarantee",
+    "מַצְפּוּן": "conscience"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "The Declaration is not a constitution, but the Supreme Court has used its equality clause to interpret the law. Notice the formal features: verb-first **קָם הָעָם**, the possessive ending **דְּמוּתוֹ**, **אֶזְרָחֶיהָ**, and the formal future **תְּקַיֵּם, תַּבְטִיחַ** as a promise."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַמְּדִינִית** means…",
+     "answer": "the political",
+     "options": [
+      "the political",
+      "the spiritual",
+      "will guarantee"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַצְפּוּן** means…",
+     "answer": "conscience",
+     "options": [
+      "conscience",
+      "will guarantee",
+      "its image, character"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִין** means…",
+     "answer": "sex",
+     "options": [
+      "sex",
+      "its image, character",
+      "was shaped"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דְּמוּתוֹ** means…",
+     "answer": "its image, character",
+     "options": [
+      "its image, character",
+      "race",
+      "the political"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָרוּחָנִית** means…",
+     "answer": "the spiritual",
+     "options": [
+      "the spiritual",
+      "conscience",
+      "will maintain"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גֶּזַע** means…",
+     "answer": "race",
+     "options": [
+      "race",
+      "arose",
+      "complete"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

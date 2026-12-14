@@ -6528,6 +6528,702 @@
 "b2",
 "theme-education"
 ]
+},
+{
+"lemma": "אַגַּב",
+"plain": "אגב",
+"translit": "agáv",
+"gloss": "by the way",
+"pos": "phrase",
+"rank": 541,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "אַדְּרַבָּה",
+"plain": "אדרבה",
+"translit": "adrabá",
+"gloss": "on the contrary; by all means",
+"pos": "phrase",
+"rank": 542,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "בְּדִיעֲבַד",
+"plain": "בדיעבד",
+"translit": "bedi'avád",
+"gloss": "in retrospect, after the fact",
+"pos": "phrase",
+"rank": 543,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "לְכַתְּחִלָּה",
+"plain": "לכתחילה",
+"translit": "lekhatkhilá",
+"gloss": "from the outset, ideally",
+"pos": "phrase",
+"rank": 544,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "מִמָּה נַפְשָׁךְ",
+"plain": "ממה נפשך",
+"translit": "mima nafshákh",
+"gloss": "either way",
+"pos": "phrase",
+"rank": 545,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "תֵּיקוּ",
+"plain": "תיקו",
+"translit": "téku",
+"gloss": "a draw, a tie",
+"pos": "phrase",
+"rank": 546,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "קַל וָחֹמֶר",
+"plain": "קל וחומר",
+"translit": "kal vakhómer",
+"gloss": "all the more so",
+"pos": "phrase",
+"rank": 547,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "דְּהַיְנוּ",
+"plain": "דהיינו",
+"translit": "dehaynu",
+"gloss": "that is to say",
+"pos": "phrase",
+"rank": 548,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "כִּבְיָכוֹל",
+"plain": "כביכול",
+"translit": "kivyakhól",
+"gloss": "so to speak, supposedly",
+"pos": "phrase",
+"rank": 549,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "גּוּפָא",
+"plain": "גופא",
+"translit": "gúfa",
+"gloss": "the matter itself",
+"pos": "phrase",
+"rank": 550,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "סְתָמָא",
+"plain": "סתמא",
+"translit": "stáma",
+"gloss": "just like that, by default",
+"pos": "phrase",
+"rank": 551,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "לְמַאי נָפְקָא מִנַּהּ",
+"plain": "למאי נפקא מינה",
+"translit": "lemay nafka miná",
+"gloss": "what difference does it make?",
+"pos": "phrase",
+"rank": 552,
+"tags": [
+"c1",
+"c1-aramaic"
+]
+},
+{
+"lemma": "בְּזֵעַת אַפֶּיךָ",
+"plain": "בזעת אפיך",
+"translit": "bezé'at apékha",
+"gloss": "by the sweat of your brow",
+"pos": "phrase",
+"rank": 553,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "אֵין חָדָשׁ תַּחַת הַשֶּׁמֶשׁ",
+"plain": "אין חדש תחת השמש",
+"translit": "eyn khadásh tákhat hashémesh",
+"gloss": "there's nothing new under the sun",
+"pos": "phrase",
+"rank": 554,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "שָׂעִיר לַעֲזָאזֵל",
+"plain": "שעיר לעזאזל",
+"translit": "sa'ír la'azazél",
+"gloss": "scapegoat",
+"pos": "phrase",
+"rank": 555,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "עֵגֶל הַזָּהָב",
+"plain": "עגל הזהב",
+"translit": "égel hazaháv",
+"gloss": "the golden calf, money worship",
+"pos": "phrase",
+"rank": 556,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "לֹא דֻּבִּים וְלֹא יַעַר",
+"plain": "לא דובים ולא יער",
+"translit": "lo dubím velo yá'ar",
+"gloss": "pure fabrication",
+"pos": "phrase",
+"rank": 557,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "מִגְדַּל בָּבֶל",
+"plain": "מגדל בבל",
+"translit": "migdál bavél",
+"gloss": "chaos of tongues; overreach",
+"pos": "phrase",
+"rank": 558,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "כְּחוֹל אֲשֶׁר עַל שְׂפַת הַיָּם",
+"plain": "כחול אשר על שפת הים",
+"translit": "kekhól ashér al sfat hayám",
+"gloss": "countless",
+"pos": "phrase",
+"rank": 559,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "הַקּוֹל קוֹל יַעֲקֹב",
+"plain": "הקול קול יעקב",
+"translit": "hakól kol ya'akóv",
+"gloss": "words that don't match deeds",
+"pos": "phrase",
+"rank": 560,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "דָּוִד וְגָלְיָת",
+"plain": "דוד וגלית",
+"translit": "david vegolyát",
+"gloss": "David and Goliath",
+"pos": "phrase",
+"rank": 561,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "עַל רֶגֶל אַחַת",
+"plain": "על רגל אחת",
+"translit": "al régel akhát",
+"gloss": "in a nutshell",
+"pos": "phrase",
+"rank": 562,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "בְּשֵׂיבָה טוֹבָה",
+"plain": "בשיבה טובה",
+"translit": "beseyvá tová",
+"gloss": "at a ripe old age",
+"pos": "phrase",
+"rank": 563,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "חֶרֶב פִּיפִיּוֹת",
+"plain": "חרב פיפיות",
+"translit": "kherev pifiyót",
+"gloss": "a double-edged sword",
+"pos": "phrase",
+"rank": 564,
+"tags": [
+"c1",
+"c1-idioms-bible"
+]
+},
+{
+"lemma": "יָרַד לִי הָאֲסִימוֹן",
+"plain": "ירד לי האסימון",
+"translit": "yarad li ha'asimón",
+"gloss": "the penny dropped",
+"pos": "phrase",
+"rank": 565,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לָלֶכֶת בֵּין הַטִּפּוֹת",
+"plain": "ללכת בין הטיפות",
+"translit": "lalékhet beyn hatipót",
+"gloss": "to dodge, slip through",
+"pos": "phrase",
+"rank": 566,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לִשְׁבֹּר אֶת הָרֹאשׁ",
+"plain": "לשבור את הראש",
+"translit": "lishbór et harósh",
+"gloss": "to rack one's brains",
+"pos": "phrase",
+"rank": 567,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "פֹּה קָבוּר הַכֶּלֶב",
+"plain": "פה קבור הכלב",
+"translit": "po kavúr hakélev",
+"gloss": "that's the crux",
+"pos": "phrase",
+"rank": 568,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לְהָרִים יָדַיִם",
+"plain": "להרים ידיים",
+"translit": "leharím yadáyim",
+"gloss": "to give up",
+"pos": "phrase",
+"rank": 569,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לָצֵאת מֵהַכֵּלִים",
+"plain": "לצאת מהכלים",
+"translit": "latsét mehakelím",
+"gloss": "to lose one's temper",
+"pos": "phrase",
+"rank": 570,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לִסְגֹּר פִּנּוֹת",
+"plain": "לסגור פינות",
+"translit": "lisgór pinót",
+"gloss": "to cut corners",
+"pos": "phrase",
+"rank": 571,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "עַל הַפָּנִים",
+"plain": "על הפנים",
+"translit": "al hapaním",
+"gloss": "terrible",
+"pos": "phrase",
+"rank": 572,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "אֵין לִי כֹּחַ",
+"plain": "אין לי כוח",
+"translit": "eyn li kó'akh",
+"gloss": "I can't be bothered",
+"pos": "phrase",
+"rank": 573,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לִשְׂחוֹת בְּ־",
+"plain": "לשחות ב־",
+"translit": "liskhót be",
+"gloss": "to know inside out",
+"pos": "phrase",
+"rank": 574,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "עָשׂוּ עָלָיו סִבּוּב",
+"plain": "עשו עליו סיבוב",
+"translit": "asú aláv sivúv",
+"gloss": "they conned him",
+"pos": "phrase",
+"rank": 575,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "לָקוּם עַל צַד שְׂמֹאל",
+"plain": "לקום על צד שמאל",
+"translit": "lakúm al tsad smol",
+"gloss": "to get up on the wrong side",
+"pos": "phrase",
+"rank": 576,
+"tags": [
+"c1",
+"c1-idioms-modern"
+]
+},
+{
+"lemma": "כַּנִּרְאֶה",
+"plain": "כנראה",
+"translit": "kanir'é",
+"gloss": "apparently, probably",
+"pos": "phrase",
+"rank": 577,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "לִכְאוֹרָה",
+"plain": "לכאורה",
+"translit": "likh'orá",
+"gloss": "seemingly; allegedly",
+"pos": "phrase",
+"rank": 578,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "כְּכָל הַנִּרְאֶה",
+"plain": "ככל הנראה",
+"translit": "kekhol hanir'é",
+"gloss": "in all likelihood",
+"pos": "phrase",
+"rank": 579,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "יִתָּכֵן שֶׁ־",
+"plain": "ייתכן ש־",
+"translit": "yitakhén she",
+"gloss": "it is possible that",
+"pos": "phrase",
+"rank": 580,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "סָבִיר לְהַנִּיחַ",
+"plain": "סביר להניח",
+"translit": "savír lehaní'akh",
+"gloss": "it is reasonable to assume",
+"pos": "phrase",
+"rank": 581,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "עַל פְּנֵי הַדְּבָרִים",
+"plain": "על פני הדברים",
+"translit": "al pney hadvarím",
+"gloss": "on the face of it",
+"pos": "phrase",
+"rank": 582,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "נִטְעַן כִּי",
+"plain": "נטען כי",
+"translit": "nit'án ki",
+"gloss": "it is claimed that",
+"pos": "phrase",
+"rank": 583,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "לְפִי הַהֶעְרָכוֹת",
+"plain": "לפי ההערכות",
+"translit": "lefí ha'ha'arakhót",
+"gloss": "according to estimates",
+"pos": "phrase",
+"rank": 584,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "לְדִבְרֵי",
+"plain": "לדברי",
+"translit": "lediv'rey",
+"gloss": "according to (a person)",
+"pos": "phrase",
+"rank": 585,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "אֵין סָפֵק שֶׁ־",
+"plain": "אין ספק ש־",
+"translit": "eyn safék she",
+"gloss": "there is no doubt that",
+"pos": "phrase",
+"rank": 586,
+"tags": [
+"c1",
+"c1-hedging"
+]
+},
+{
+"lemma": "לְקַבֵּל הַחְלָטָה",
+"plain": "לקבל החלטה",
+"translit": "lekabél hakhlatá",
+"gloss": "to make a decision",
+"pos": "phrase",
+"rank": 587,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְהַגִּישׁ בַּקָּשָׁה",
+"plain": "להגיש בקשה",
+"translit": "lehagísh bakashá",
+"gloss": "to submit an application",
+"pos": "phrase",
+"rank": 588,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְהַבִּיעַ דֵּעָה",
+"plain": "להביע דעה",
+"translit": "lehabí'a de'á",
+"gloss": "to express an opinion",
+"pos": "phrase",
+"rank": 589,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לִנְקֹט צְעָדִים",
+"plain": "לנקוט צעדים",
+"translit": "linkót tse'adím",
+"gloss": "to take steps",
+"pos": "phrase",
+"rank": 590,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְהַטִּיל סָפֵק",
+"plain": "להטיל ספק",
+"translit": "lehatíl safék",
+"gloss": "to cast doubt",
+"pos": "phrase",
+"rank": 591,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְעוֹרֵר בִּקֹּרֶת",
+"plain": "לעורר ביקורת",
+"translit": "le'orér bikóret",
+"gloss": "to provoke criticism",
+"pos": "phrase",
+"rank": 592,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לָשִׂים דָּגֵשׁ עַל",
+"plain": "לשים דגש על",
+"translit": "lasím dagésh al",
+"gloss": "to put emphasis on",
+"pos": "phrase",
+"rank": 593,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְהָפִיק לְקָחִים",
+"plain": "להפיק לקחים",
+"translit": "lehafík lekakhím",
+"gloss": "to learn lessons",
+"pos": "phrase",
+"rank": 594,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְהָבִיא בְּחֶשְׁבּוֹן",
+"plain": "להביא בחשבון",
+"translit": "lehaví bekheshbón",
+"gloss": "to take into account",
+"pos": "phrase",
+"rank": 595,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְמַלֵּא תַּפְקִיד",
+"plain": "למלא תפקיד",
+"translit": "lemalé tafkíd",
+"gloss": "to play a role",
+"pos": "phrase",
+"rank": 596,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לְהַעֲלוֹת עַל הַפֶּרֶק",
+"plain": "להעלות על הפרק",
+"translit": "leha'alót al hapérek",
+"gloss": "to raise (an issue)",
+"pos": "phrase",
+"rank": 597,
+"tags": [
+"c1",
+"c1-collocations"
+]
+},
+{
+"lemma": "לָתֵת אֶת הַדַּעַת",
+"plain": "לתת את הדעת",
+"translit": "latét et hada'át",
+"gloss": "to consider, address",
+"pos": "phrase",
+"rank": 598,
+"tags": [
+"c1",
+"c1-collocations"
+]
 }
 ]
 }

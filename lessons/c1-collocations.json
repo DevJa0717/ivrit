@@ -1,0 +1,193 @@
+{
+ "he": "צֵרוּפִים קְבוּעִים",
+ "title": "Formal collocations",
+ "section": "C1",
+ "goal": "Use the fixed verb–noun pairs of formal Hebrew correctly.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "At C1 the hard part is not words but **which words go together**. English 'make a decision' is Hebrew 'receive a decision'; 'take steps' is 'grasp steps'. Using the right verb is what makes formal Hebrew sound native."
+  },
+  {
+   "type": "table",
+   "title": "Expressions",
+   "head": [
+    "Hebrew",
+    "Literally",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**לְקַבֵּל הַחְלָטָה**",
+     "to receive a decision",
+     "to make a decision"
+    ],
+    [
+     "**לְהַגִּישׁ בַּקָּשָׁה**",
+     "to serve a request",
+     "to submit an application"
+    ],
+    [
+     "**לְהַבִּיעַ דֵּעָה**",
+     "to express an opinion",
+     "to express an opinion"
+    ],
+    [
+     "**לִנְקֹט צְעָדִים**",
+     "to grasp steps",
+     "to take steps"
+    ],
+    [
+     "**לְהַטִּיל סָפֵק**",
+     "to throw doubt",
+     "to cast doubt"
+    ],
+    [
+     "**לְעוֹרֵר בִּקֹּרֶת**",
+     "to awaken criticism",
+     "to provoke criticism"
+    ],
+    [
+     "**לָשִׂים דָּגֵשׁ עַל**",
+     "to put a dagesh on",
+     "to put emphasis on"
+    ],
+    [
+     "**לְהָפִיק לְקָחִים**",
+     "to produce lessons",
+     "to learn lessons"
+    ],
+    [
+     "**לְהָבִיא בְּחֶשְׁבּוֹן**",
+     "to bring into the account",
+     "to take into account"
+    ],
+    [
+     "**לְמַלֵּא תַּפְקִיד**",
+     "to fill a role",
+     "to play a role"
+    ],
+    [
+     "**לְהַעֲלוֹת עַל הַפֶּרֶק**",
+     "to put on the chapter",
+     "to raise (an issue)"
+    ],
+    [
+     "**לָתֵת אֶת הַדַּעַת**",
+     "to give one's mind",
+     "to consider, address"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**לָשִׂים דָּגֵשׁ** 'to put a dagesh' (the dot that strengthens a letter) means 'to emphasise'. Grammar terms are common metaphors: **נְקֻדָּה** point, **סִימַן שְׁאֵלָה** question mark (**לְהַצִּיב סִימַן שְׁאֵלָה** to put a question mark over)."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**לְהָפִיק לְקָחִים**",
+     "answer": "to learn lessons",
+     "options": [
+      "to learn lessons",
+      "to take into account",
+      "to cast doubt"
+     ],
+     "why": "to produce lessons"
+    },
+    {
+     "prompt": "**לְהַטִּיל סָפֵק**",
+     "answer": "to cast doubt",
+     "options": [
+      "to cast doubt",
+      "to consider, address",
+      "to take into account"
+     ],
+     "why": "to throw doubt"
+    },
+    {
+     "prompt": "**לְהָבִיא בְּחֶשְׁבּוֹן**",
+     "answer": "to take into account",
+     "options": [
+      "to take into account",
+      "to raise (an issue)",
+      "to take steps"
+     ],
+     "why": "to bring into the account"
+    },
+    {
+     "prompt": "**לְעוֹרֵר בִּקֹּרֶת**",
+     "answer": "to provoke criticism",
+     "options": [
+      "to provoke criticism",
+      "to play a role",
+      "to make a decision"
+     ],
+     "why": "to awaken criticism"
+    },
+    {
+     "prompt": "**לְהַבִּיעַ דֵּעָה**",
+     "answer": "to express an opinion",
+     "options": [
+      "to express an opinion",
+      "to consider, address",
+      "to raise (an issue)"
+     ],
+     "why": "to express an opinion"
+    },
+    {
+     "prompt": "**לִנְקֹט צְעָדִים**",
+     "answer": "to take steps",
+     "options": [
+      "to take steps",
+      "to express an opinion",
+      "to take into account"
+     ],
+     "why": "to grasp steps"
+    },
+    {
+     "prompt": "**לְקַבֵּל הַחְלָטָה**",
+     "answer": "to make a decision",
+     "options": [
+      "to make a decision",
+      "to put emphasis on",
+      "to take steps"
+     ],
+     "why": "to receive a decision"
+    },
+    {
+     "prompt": "**לָתֵת אֶת הַדַּעַת**",
+     "answer": "to consider, address",
+     "options": [
+      "to consider, address",
+      "to provoke criticism",
+      "to take steps"
+     ],
+     "why": "to give one's mind"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "c1-collocations",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "לְקַבֵּל הַחְלָטָה",
+  "לְהַגִּישׁ בַּקָּשָׁה",
+  "לְהַבִּיעַ דֵּעָה",
+  "לִנְקֹט צְעָדִים",
+  "לְהַטִּיל סָפֵק",
+  "לְעוֹרֵר בִּקֹּרֶת",
+  "לָשִׂים דָּגֵשׁ עַל",
+  "לְהָפִיק לְקָחִים",
+  "לְהָבִיא בְּחֶשְׁבּוֹן",
+  "לְמַלֵּא תַּפְקִיד",
+  "לְהַעֲלוֹת עַל הַפֶּרֶק",
+  "לָתֵת אֶת הַדַּעַת"
+ ]
+}

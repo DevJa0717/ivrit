@@ -1,0 +1,130 @@
+{
+ "he": "בְּרֵאשִׁית",
+ "title": "Genesis 1:1–5",
+ "section": "C1 · Reading",
+ "goal": "Read the opening of the Bible in the original.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "בְּרֵאשִׁית א, א–ה",
+   "text": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ. וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ, וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם, וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם. וַיֹּאמֶר אֱלֹהִים: יְהִי אוֹר, וַיְהִי־אוֹר. וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב, וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ. וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם, וְלַחֹשֶׁךְ קָרָא לָיְלָה. וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר, יוֹם אֶחָד.",
+   "en": "In the beginning God created the heavens and the earth. And the earth was without form and void, and darkness was upon the face of the deep, and the spirit of God hovered over the face of the waters. And God said: Let there be light, and there was light. And God saw the light, that it was good, and God divided the light from the darkness. And God called the light Day, and the darkness he called Night. And there was evening and there was morning, one day.",
+   "questions": [
+    {
+     "prompt": "Which word means 'and he divided'?",
+     "answer": "וַיַּבְדֵּל",
+     "options": [
+      "וַיַּבְדֵּל",
+      "וַיִּקְרָא",
+      "וַיַּרְא"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does **תֹהוּ וָבֹהוּ** mean in modern Hebrew?",
+     "answer": "total chaos",
+     "options": [
+      "total chaos",
+      "emptiness and light",
+      "heaven and earth"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יְהִי אוֹר** uses which form?",
+     "answer": "a jussive 'let there be'",
+     "options": [
+      "a jussive 'let there be'",
+      "the past",
+      "the present"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "בְּרֵאשִׁית": "in the beginning",
+    "בָּרָא": "created",
+    "תֹהוּ וָבֹהוּ": "formless and void; chaos",
+    "תְהוֹם": "the deep, abyss",
+    "מְרַחֶפֶת": "hovers",
+    "יְהִי": "let there be",
+    "וַיְהִי": "and there was",
+    "וַיַּרְא": "and he saw",
+    "וַיַּבְדֵּל": "and he divided",
+    "וַיִּקְרָא": "and he called"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**תֹּהוּ וָבֹהוּ** is everyday Hebrew for 'total chaos': **בַּבַּיִת שֶׁלּוֹ תֹּהוּ וָבֹהוּ**. **מְרַחֶפֶת** gives the modern **רַחֶפֶת** 'hovercraft' and **רַחְפָן** 'drone'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**וַיִּקְרָא** means…",
+     "answer": "and he called",
+     "options": [
+      "and he called",
+      "the deep, abyss",
+      "and he saw"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּרֵאשִׁית** means…",
+     "answer": "in the beginning",
+     "options": [
+      "in the beginning",
+      "and he divided",
+      "let there be"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**וַיְהִי** means…",
+     "answer": "and there was",
+     "options": [
+      "and there was",
+      "formless and void; chaos",
+      "in the beginning"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תְהוֹם** means…",
+     "answer": "the deep, abyss",
+     "options": [
+      "the deep, abyss",
+      "and he called",
+      "and he divided"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְרַחֶפֶת** means…",
+     "answer": "hovers",
+     "options": [
+      "hovers",
+      "and there was",
+      "created"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**וַיַּבְדֵּל** means…",
+     "answer": "and he divided",
+     "options": [
+      "and he divided",
+      "the deep, abyss",
+      "let there be"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

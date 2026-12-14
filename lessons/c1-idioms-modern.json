@@ -1,0 +1,193 @@
+{
+ "he": "נִיבִים בְּעִבְרִית יוֹמְיוֹמִית",
+ "title": "Modern idioms",
+ "section": "C1",
+ "goal": "Understand and use common idioms of contemporary Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Modern Hebrew idioms are vivid and often physical. Some are calques from Yiddish, Russian or English; many are home-grown. Learn them as whole phrases, with their verb."
+  },
+  {
+   "type": "table",
+   "title": "Expressions",
+   "head": [
+    "Hebrew",
+    "Literally",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**יָרַד לִי הָאֲסִימוֹן**",
+     "the token dropped (old payphones)",
+     "the penny dropped"
+    ],
+    [
+     "**לָלֶכֶת בֵּין הַטִּפּוֹת**",
+     "to walk between the drops",
+     "to dodge, slip through"
+    ],
+    [
+     "**לִשְׁבֹּר אֶת הָרֹאשׁ**",
+     "to break the head",
+     "to rack one's brains"
+    ],
+    [
+     "**פֹּה קָבוּר הַכֶּלֶב**",
+     "here the dog is buried",
+     "that's the crux"
+    ],
+    [
+     "**לְהָרִים יָדַיִם**",
+     "to raise hands",
+     "to give up"
+    ],
+    [
+     "**לָצֵאת מֵהַכֵּלִים**",
+     "to come out of the vessels",
+     "to lose one's temper"
+    ],
+    [
+     "**לִסְגֹּר פִּנּוֹת**",
+     "to close corners",
+     "to cut corners"
+    ],
+    [
+     "**עַל הַפָּנִים**",
+     "on the face",
+     "terrible"
+    ],
+    [
+     "**אֵין לִי כֹּחַ**",
+     "I have no strength",
+     "I can't be bothered"
+    ],
+    [
+     "**לִשְׂחוֹת בְּ־**",
+     "to swim in",
+     "to know inside out"
+    ],
+    [
+     "**עָשׂוּ עָלָיו סִבּוּב**",
+     "they made a round on him",
+     "they conned him"
+    ],
+    [
+     "**לָקוּם עַל צַד שְׂמֹאל**",
+     "to get up on the left side",
+     "to get up on the wrong side"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**יָרַד לִי הָאֲסִימוֹן** survives although payphone tokens (**אֲסִימוֹנִים**) disappeared in the 1990s, like English 'hang up the phone'. Note the dative in **יָרַד לִי** and **אֵין לִי כֹּחַ**: Hebrew often puts the experiencer in **לְ־** rather than as subject."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**עַל הַפָּנִים**",
+     "answer": "terrible",
+     "options": [
+      "terrible",
+      "I can't be bothered",
+      "to give up"
+     ],
+     "why": "on the face"
+    },
+    {
+     "prompt": "**לְהָרִים יָדַיִם**",
+     "answer": "to give up",
+     "options": [
+      "to give up",
+      "to get up on the wrong side",
+      "I can't be bothered"
+     ],
+     "why": "to raise hands"
+    },
+    {
+     "prompt": "**אֵין לִי כֹּחַ**",
+     "answer": "I can't be bothered",
+     "options": [
+      "I can't be bothered",
+      "they conned him",
+      "that's the crux"
+     ],
+     "why": "I have no strength"
+    },
+    {
+     "prompt": "**לָצֵאת מֵהַכֵּלִים**",
+     "answer": "to lose one's temper",
+     "options": [
+      "to lose one's temper",
+      "to know inside out",
+      "the penny dropped"
+     ],
+     "why": "to come out of the vessels"
+    },
+    {
+     "prompt": "**לִשְׁבֹּר אֶת הָרֹאשׁ**",
+     "answer": "to rack one's brains",
+     "options": [
+      "to rack one's brains",
+      "to get up on the wrong side",
+      "they conned him"
+     ],
+     "why": "to break the head"
+    },
+    {
+     "prompt": "**פֹּה קָבוּר הַכֶּלֶב**",
+     "answer": "that's the crux",
+     "options": [
+      "that's the crux",
+      "to rack one's brains",
+      "I can't be bothered"
+     ],
+     "why": "here the dog is buried"
+    },
+    {
+     "prompt": "**יָרַד לִי הָאֲסִימוֹן**",
+     "answer": "the penny dropped",
+     "options": [
+      "the penny dropped",
+      "to cut corners",
+      "that's the crux"
+     ],
+     "why": "the token dropped (old payphones)"
+    },
+    {
+     "prompt": "**לָקוּם עַל צַד שְׂמֹאל**",
+     "answer": "to get up on the wrong side",
+     "options": [
+      "to get up on the wrong side",
+      "to lose one's temper",
+      "that's the crux"
+     ],
+     "why": "to get up on the left side"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "c1-idioms-modern",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "יָרַד לִי הָאֲסִימוֹן",
+  "לָלֶכֶת בֵּין הַטִּפּוֹת",
+  "לִשְׁבֹּר אֶת הָרֹאשׁ",
+  "פֹּה קָבוּר הַכֶּלֶב",
+  "לְהָרִים יָדַיִם",
+  "לָצֵאת מֵהַכֵּלִים",
+  "לִסְגֹּר פִּנּוֹת",
+  "עַל הַפָּנִים",
+  "אֵין לִי כֹּחַ",
+  "לִשְׂחוֹת בְּ־",
+  "עָשׂוּ עָלָיו סִבּוּב",
+  "לָקוּם עַל צַד שְׂמֹאל"
+ ]
+}

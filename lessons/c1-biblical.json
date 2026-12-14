@@ -1,0 +1,120 @@
+{
+ "he": "עִבְרִית מִקְרָאִית",
+ "title": "Biblical Hebrew for modern readers",
+ "section": "C1",
+ "goal": "Read biblical narrative: the 'consecutive' verb forms, older pronouns and word order.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Modern Hebrew grew out of the Bible, so a C1 reader can follow much of it already. The main obstacle is the **verb system**. Biblical narrative tells the past with the **future form plus וַ־** and a doubled prefix letter: **וַיֹּאמֶר** 'and he said', **וַיֵּלֶךְ** 'and he went'. And it uses the **past form plus וְ־** for the future or for commands: **וְאָהַבְתָּ** 'and you shall love'."
+  },
+  {
+   "type": "table",
+   "title": "Narrative forms",
+   "head": [
+    "Biblical",
+    "Modern",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**וַיְהִי**",
+     "**וְהָיָה**",
+     "and it was / it came to pass"
+    ],
+    [
+     "**וַיֹּאמֶר**",
+     "**וְאָמַר**",
+     "and he said"
+    ],
+    [
+     "**וַיַּרְא**",
+     "**וְרָאָה**",
+     "and he saw"
+    ],
+    [
+     "**וַיֵּלֶךְ**",
+     "**וְהָלַךְ**",
+     "and he went"
+    ],
+    [
+     "**וַיִּקְרָא**",
+     "**וְקָרָא**",
+     "and he called"
+    ],
+    [
+     "**וְאָהַבְתָּ**",
+     "**תֹּאהַב**",
+     "you shall love"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Other differences:** the verb usually comes **first** (**וַיֹּאמֶר מֹשֶׁה** 'and Moses said'); **אֲשֶׁר** for 'that'; **אָנֹכִי** for 'I'; **הִנֵּה** 'behold' marks a new scene; the old object marker **אֵת** is written with a hyphen to the noun (**אֶת־הָאוֹר**). Many words have shifted meaning: biblical **מְכוֹנָה** is 'base, stand', modern is 'machine'."
+  },
+  {
+   "type": "culture",
+   "title": "תַּנַ״ךְ",
+   "text": "Israeli schoolchildren study the Bible (**תַּנַ״ךְ**) as a core subject from primary school, and politicians, journalists and comedians quote it freely. Knowing the famous passages is part of cultural literacy, whatever one's beliefs."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**וַיֹּאמֶר** means…",
+     "answer": "and he said",
+     "options": [
+      "and he said",
+      "and he will say",
+      "say!"
+     ],
+     "why": "וַ + future form = past narrative."
+    },
+    {
+     "prompt": "**וְאָהַבְתָּ** means…",
+     "answer": "you shall love",
+     "options": [
+      "you shall love",
+      "you loved",
+      "and you love"
+     ],
+     "why": "וְ + past form = future/command."
+    },
+    {
+     "prompt": "**וַיַּרְא** is the biblical form of…",
+     "answer": "רָאָה",
+     "options": [
+      "רָאָה",
+      "יָרֵא",
+      "רָץ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אָנֹכִי** means…",
+     "answer": "I",
+     "options": [
+      "I",
+      "we",
+      "you"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הִנֵּה** marks…",
+     "answer": "'behold', a new scene",
+     "options": [
+      "'behold', a new scene",
+      "a question",
+      "the past"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

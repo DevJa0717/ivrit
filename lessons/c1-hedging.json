@@ -1,0 +1,199 @@
+{
+ "he": "הִסְתַּיְּגוּת",
+ "title": "Hedging and attribution",
+ "section": "C1",
+ "goal": "Soften claims and attribute them, as in journalism and academic writing.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Careful writing separates what is known from what is claimed or likely. Hebrew news and academic prose use a fixed set of hedges. **לִכְאוֹרָה** is the legal 'allegedly': **הַחָשׁוּד גָּנַב לִכְאוֹרָה…** 'the suspect allegedly stole…'."
+  },
+  {
+   "type": "table",
+   "title": "Expressions",
+   "head": [
+    "Hebrew",
+    "Literally",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**כַּנִּרְאֶה**",
+     "as is seen",
+     "apparently, probably"
+    ],
+    [
+     "**לִכְאוֹרָה**",
+     "to the appearance",
+     "seemingly; allegedly"
+    ],
+    [
+     "**כְּכָל הַנִּרְאֶה**",
+     "as far as is seen",
+     "in all likelihood"
+    ],
+    [
+     "**יִתָּכֵן שֶׁ־**",
+     "it may be",
+     "it is possible that"
+    ],
+    [
+     "**סָבִיר לְהַנִּיחַ**",
+     "reasonable to put down",
+     "it is reasonable to assume"
+    ],
+    [
+     "**עַל פְּנֵי הַדְּבָרִים**",
+     "on the face of things",
+     "on the face of it"
+    ],
+    [
+     "**נִטְעַן כִּי**",
+     "it was claimed that",
+     "it is claimed that"
+    ],
+    [
+     "**לְפִי הַהֶעְרָכוֹת**",
+     "according to the estimates",
+     "according to estimates"
+    ],
+    [
+     "**לְדִבְרֵי**",
+     "to the words of",
+     "according to (a person)"
+    ],
+    [
+     "**אֵין סָפֵק שֶׁ־**",
+     "there is no doubt",
+     "there is no doubt that"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**כִּי** for 'that'. In formal writing **כִּי** replaces **שֶׁ־** after verbs of saying and knowing: **נִמְסַר כִּי**, **הִתְבָּרֵר כִּי** 'it turned out that'. And note **נִרְאֶה** 'it seems' is nif'al of רָאָה: 'it is seen'."
+  },
+  {
+   "type": "examples",
+   "title": "In the news",
+   "items": [
+    {
+     "he": "לְדִבְרֵי הַמִּשְׁטָרָה, הַחָשׁוּד נִמְלַט לִכְאוֹרָה מֵהַמָּקוֹם",
+     "en": "According to the police, the suspect allegedly fled the scene"
+    },
+    {
+     "he": "כְּכָל הַנִּרְאֶה, הַהַצְבָּעָה תִּדָּחֶה",
+     "en": "In all likelihood, the vote will be postponed"
+    },
+    {
+     "he": "סָבִיר לְהַנִּיחַ כִּי הַמְּחִירִים יַמְשִׁיכוּ לַעֲלוֹת",
+     "en": "It is reasonable to assume that prices will continue to rise"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אֵין סָפֵק שֶׁ־**",
+     "answer": "there is no doubt that",
+     "options": [
+      "there is no doubt that",
+      "according to estimates",
+      "it is reasonable to assume"
+     ],
+     "why": "there is no doubt"
+    },
+    {
+     "prompt": "**כַּנִּרְאֶה**",
+     "answer": "apparently, probably",
+     "options": [
+      "apparently, probably",
+      "it is possible that",
+      "seemingly; allegedly"
+     ],
+     "why": "as is seen"
+    },
+    {
+     "prompt": "**נִטְעַן כִּי**",
+     "answer": "it is claimed that",
+     "options": [
+      "it is claimed that",
+      "there is no doubt that",
+      "according to (a person)"
+     ],
+     "why": "it was claimed that"
+    },
+    {
+     "prompt": "**יִתָּכֵן שֶׁ־**",
+     "answer": "it is possible that",
+     "options": [
+      "it is possible that",
+      "it is claimed that",
+      "seemingly; allegedly"
+     ],
+     "why": "it may be"
+    },
+    {
+     "prompt": "**סָבִיר לְהַנִּיחַ**",
+     "answer": "it is reasonable to assume",
+     "options": [
+      "it is reasonable to assume",
+      "it is possible that",
+      "it is claimed that"
+     ],
+     "why": "reasonable to put down"
+    },
+    {
+     "prompt": "**לְדִבְרֵי**",
+     "answer": "according to (a person)",
+     "options": [
+      "according to (a person)",
+      "apparently, probably",
+      "it is claimed that"
+     ],
+     "why": "to the words of"
+    },
+    {
+     "prompt": "**לִכְאוֹרָה**",
+     "answer": "seemingly; allegedly",
+     "options": [
+      "seemingly; allegedly",
+      "it is possible that",
+      "it is claimed that"
+     ],
+     "why": "to the appearance"
+    },
+    {
+     "prompt": "**לְפִי הַהֶעְרָכוֹת**",
+     "answer": "according to estimates",
+     "options": [
+      "according to estimates",
+      "it is claimed that",
+      "there is no doubt that"
+     ],
+     "why": "according to the estimates"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "c1-hedging",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "כַּנִּרְאֶה",
+  "לִכְאוֹרָה",
+  "כְּכָל הַנִּרְאֶה",
+  "יִתָּכֵן שֶׁ־",
+  "סָבִיר לְהַנִּיחַ",
+  "עַל פְּנֵי הַדְּבָרִים",
+  "נִטְעַן כִּי",
+  "לְפִי הַהֶעְרָכוֹת",
+  "לְדִבְרֵי",
+  "אֵין סָפֵק שֶׁ־"
+ ]
+}
