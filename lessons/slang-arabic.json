@@ -1,0 +1,211 @@
+{
+ "he": "עֲרָבִית בָּעִבְרִית",
+ "title": "Arabic in Israeli Hebrew",
+ "section": "Colloquial",
+ "goal": "Recognise the Arabic words that everyday Hebrew borrowed, and use the common ones.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Arabic is the largest source of Israeli slang. Words came through the pre-state Palmach generation, who admired local Arab culture; through Jewish immigrants from Arab countries, especially Morocco, Iraq and Yemen; and through daily contact with Arabic speakers. Many keep the Arabic sound **ח** [kh] or a pharyngeal **ע**, even in speakers who don't normally pronounce them."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**סַחְתֵּין**",
+     "sakhtéin",
+     "well done; bless you",
+     "From Arabic 'two healths'."
+    ],
+    [
+     "**מַבְּסוּט**",
+     "mabsút",
+     "pleased, happy",
+     "**אֲנִי מַבְּסוּט מֵהַדִּירָה** I'm happy with the flat."
+    ],
+    [
+     "**פַדִיחָה**",
+     "fadíkha",
+     "embarrassment",
+     "**אֵיזוֹ פַדִיחָה!** how embarrassing!"
+    ],
+    [
+     "**אַשְׁכָּרָה**",
+     "ashkára",
+     "literally, really",
+     "**הוּא אַשְׁכָּרָה בָּא** he actually came."
+    ],
+    [
+     "**חַפִיף**",
+     "khafíf",
+     "sloppily, half-heartedly",
+     "**עָשָׂה אֶת זֶה עַל הַחַפִיף** he did it sloppily."
+    ],
+    [
+     "**כַּפָּרָה**",
+     "kapára",
+     "darling, sweetie",
+     "Mizrahi warmth: **כַּפָּרָה עָלֶיךָ**."
+    ],
+    [
+     "**חַבִּיבִּי**",
+     "khabíbi",
+     "my dear, mate",
+     "Friendly, often to men."
+    ],
+    [
+     "**יָא אַלְלָה**",
+     "ya ála",
+     "oh my God, wow",
+     "Surprise or exasperation."
+    ],
+    [
+     "**זִיפְט**",
+     "zift",
+     "awful, rubbish",
+     "Lit. 'tar'. **זֶה הָיָה זִיפְט** it was terrible."
+    ],
+    [
+     "**כַּאפָה**",
+     "káfa",
+     "slap (light)",
+     "On the back of the head, or a 'well done'."
+    ],
+    [
+     "**דַּחִילַק**",
+     "dakhílak",
+     "please, come on",
+     "Pleading: **דַּחִילַק, תַּפְסִיק** please, stop."
+    ],
+    [
+     "**מָאפִישׁ**",
+     "máfish",
+     "there isn't any; nothing doing",
+     "From Arabic 'there is not'."
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Some words have softened. **סַחְתֵּין** means 'two healths' in Arabic and is said after a sneeze or a haircut, but in Hebrew it is mainly 'well done!'. **כַּפָּרָה** is from a word meaning 'atonement' ('may I be your atonement'), and Israelis use it as 'sweetie' without knowing that."
+  },
+  {
+   "type": "culture",
+   "title": "מִלִּים שֶׁעָלוּ",
+   "text": "Arabic loans move up the social scale over time: **סַבָּבָּה** and **אַחְלָה** were street words in the 1950s and are now used by ministers. Newer loans like **אַשְׁכָּרָה** are still young people's slang."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**יָא אַלְלָה**",
+     "answer": "oh my God, wow",
+     "options": [
+      "oh my God, wow",
+      "awful, rubbish",
+      "sloppily, half-heartedly"
+     ],
+     "why": "Surprise or exasperation."
+    },
+    {
+     "prompt": "**חַפִיף**",
+     "answer": "sloppily, half-heartedly",
+     "options": [
+      "sloppily, half-heartedly",
+      "there isn't any; nothing doing",
+      "awful, rubbish"
+     ],
+     "why": "**עָשָׂה אֶת זֶה עַל הַחַפִיף** he did it sloppily."
+    },
+    {
+     "prompt": "**זִיפְט**",
+     "answer": "awful, rubbish",
+     "options": [
+      "awful, rubbish",
+      "please, come on",
+      "literally, really"
+     ],
+     "why": "Lit. 'tar'. **זֶה הָיָה זִיפְט** it was terrible."
+    },
+    {
+     "prompt": "**כַּפָּרָה**",
+     "answer": "darling, sweetie",
+     "options": [
+      "darling, sweetie",
+      "slap (light)",
+      "well done; bless you"
+     ],
+     "why": "Mizrahi warmth: **כַּפָּרָה עָלֶיךָ**."
+    },
+    {
+     "prompt": "**פַדִיחָה**",
+     "answer": "embarrassment",
+     "options": [
+      "embarrassment",
+      "there isn't any; nothing doing",
+      "please, come on"
+     ],
+     "why": "**אֵיזוֹ פַדִיחָה!** how embarrassing!"
+    },
+    {
+     "prompt": "**אַשְׁכָּרָה**",
+     "answer": "literally, really",
+     "options": [
+      "literally, really",
+      "embarrassment",
+      "awful, rubbish"
+     ],
+     "why": "**הוּא אַשְׁכָּרָה בָּא** he actually came."
+    },
+    {
+     "prompt": "**סַחְתֵּין**",
+     "answer": "well done; bless you",
+     "options": [
+      "well done; bless you",
+      "my dear, mate",
+      "literally, really"
+     ],
+     "why": "From Arabic 'two healths'."
+    },
+    {
+     "prompt": "**מָאפִישׁ**",
+     "answer": "there isn't any; nothing doing",
+     "options": [
+      "there isn't any; nothing doing",
+      "darling, sweetie",
+      "literally, really"
+     ],
+     "why": "From Arabic 'there is not'."
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang2",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "סַחְתֵּין",
+  "מַבְּסוּט",
+  "פַדִיחָה",
+  "אַשְׁכָּרָה",
+  "חַפִיף",
+  "כַּפָּרָה",
+  "חַבִּיבִּי",
+  "יָא אַלְלָה",
+  "זִיפְט",
+  "כַּאפָה",
+  "דַּחִילַק",
+  "מָאפִישׁ"
+ ]
+}

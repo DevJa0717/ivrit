@@ -1,0 +1,232 @@
+{
+ "he": "עִבְרִית שֶׁל רְחוֹב",
+ "title": "Everyday slang and fillers",
+ "section": "Colloquial",
+ "goal": "Understand and use the twenty words that make Hebrew sound Israeli.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Spoken Israeli Hebrew is fast, direct and full of short words that carry tone rather than meaning. Many come from **Arabic**, some from **Yiddish**, **Russian** or **English**, and a few are Hebrew with a twist. You won't find most in a textbook, but you'll hear them in every conversation."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**סַבָּבָּה**",
+     "sabába",
+     "OK, cool, fine",
+     "The all-purpose yes. From Arabic."
+    ],
+    [
+     "**אַחְלָה**",
+     "ákhla",
+     "great",
+     "**אַחְלָה סֶרֶט** a great film. From Arabic."
+    ],
+    [
+     "**יָאלְלָה**",
+     "yálla",
+     "come on; let's go; OK, bye",
+     "Ends phone calls: **יָאלְלָה, בַּיי**."
+    ],
+    [
+     "**וַאלְלָה**",
+     "wála",
+     "really? / honestly",
+     "**וַאלְלָה?** 'really?'; **וַאלְלָה, לֹא יוֹדֵעַ** 'honestly, I don't know'."
+    ],
+    [
+     "**תַּכְלֶס**",
+     "tákhles",
+     "bottom line; actually",
+     "From תַּכְלִית 'purpose', via Yiddish."
+    ],
+    [
+     "**כְּאִילוּ**",
+     "ke'ílu",
+     "like, sort of",
+     "Filler, exactly like English 'like'."
+    ],
+    [
+     "**בְּקֵטַע**",
+     "bekéta",
+     "into (something); in a … way",
+     "**הִיא בְּקֵטַע שֶׁל יוֹגָה** she's into yoga."
+    ],
+    [
+     "**סְתָם**",
+     "stam",
+     "just kidding; for no reason",
+     "**סְתָם!** 'just kidding!'"
+    ],
+    [
+     "**אֵין מַצָּב**",
+     "eyn matsáv",
+     "no way",
+     "Disbelief or refusal."
+    ],
+    [
+     "**חֲבָל עַל הַזְּמַן**",
+     "khaval al hazmán",
+     "amazing",
+     "Lit. 'a waste of time'. Positive!"
+    ],
+    [
+     "**אֵין עָלֶיךָ**",
+     "eyn alékha",
+     "you're the best",
+     "Lit. 'there's none above you'. To a woman **אֵין עָלַיִךְ**."
+    ],
+    [
+     "**בָּאסָה**",
+     "bása",
+     "bummer",
+     "**אֵיזֶה בָּאסָה** what a bummer."
+    ],
+    [
+     "**אַחִי**",
+     "ákhi",
+     "bro",
+     "Any man, friend or stranger. Women: **אֲחוֹתִי**."
+    ],
+    [
+     "**נְשָׁמָה**",
+     "neshamá",
+     "darling (lit. soul)",
+     "Warm, to anyone."
+    ],
+    [
+     "**מָה הָעִנְיָנִים?**",
+     "ma ha'inyaním",
+     "what's up?",
+     "Also **מָה קוֹרֶה?**, **מָה נִשְׁמַע?**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Tone is everything.** **סַבָּבָּה** said flatly means 'fine, whatever'; with a rising **סַבָּבָּה?** it means 'OK with you?'. **יָאלְלָה** can be 'hurry up!', 'let's do it!', 'come off it!' or 'bye'. Listen for the melody."
+  },
+  {
+   "type": "culture",
+   "title": "דֻּגְרִי",
+   "text": "Israelis are direct, and slang helps keep directness friendly. **אַחִי** and **נְשָׁמָה** soften a request to a stranger; **אֵין עָלֶיךָ** thanks a friend generously. Using them right, and not overusing them, is the mark of someone who has lived here."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**וַאלְלָה**",
+     "answer": "really? / honestly",
+     "options": [
+      "really? / honestly",
+      "OK, cool, fine",
+      "darling (lit. soul)"
+     ],
+     "why": "**וַאלְלָה?** 'really?'; **וַאלְלָה, לֹא יוֹדֵעַ** 'honestly, I don't know'."
+    },
+    {
+     "prompt": "**סַבָּבָּה**",
+     "answer": "OK, cool, fine",
+     "options": [
+      "OK, cool, fine",
+      "bummer",
+      "really? / honestly"
+     ],
+     "why": "The all-purpose yes. From Arabic."
+    },
+    {
+     "prompt": "**אֵין מַצָּב**",
+     "answer": "no way",
+     "options": [
+      "no way",
+      "what's up?",
+      "bro"
+     ],
+     "why": "Disbelief or refusal."
+    },
+    {
+     "prompt": "**בָּאסָה**",
+     "answer": "bummer",
+     "options": [
+      "bummer",
+      "like, sort of",
+      "really? / honestly"
+     ],
+     "why": "**אֵיזֶה בָּאסָה** what a bummer."
+    },
+    {
+     "prompt": "**נְשָׁמָה**",
+     "answer": "darling (lit. soul)",
+     "options": [
+      "darling (lit. soul)",
+      "great",
+      "like, sort of"
+     ],
+     "why": "Warm, to anyone."
+    },
+    {
+     "prompt": "**יָאלְלָה**",
+     "answer": "come on; let's go; OK, bye",
+     "options": [
+      "come on; let's go; OK, bye",
+      "no way",
+      "bro"
+     ],
+     "why": "Ends phone calls: **יָאלְלָה, בַּיי**."
+    },
+    {
+     "prompt": "**מָה הָעִנְיָנִים?**",
+     "answer": "what's up?",
+     "options": [
+      "what's up?",
+      "like, sort of",
+      "bottom line; actually"
+     ],
+     "why": "Also **מָה קוֹרֶה?**, **מָה נִשְׁמַע?**"
+    },
+    {
+     "prompt": "**אֵין עָלֶיךָ**",
+     "answer": "you're the best",
+     "options": [
+      "you're the best",
+      "into (something); in a … way",
+      "bottom line; actually"
+     ],
+     "why": "Lit. 'there's none above you'. To a woman **אֵין עָלַיִךְ**."
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang1",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "סַבָּבָּה",
+  "אַחְלָה",
+  "יָאלְלָה",
+  "וַאלְלָה",
+  "תַּכְלֶס",
+  "כְּאִילוּ",
+  "בְּקֵטַע",
+  "סְתָם",
+  "אֵין מַצָּב",
+  "חֲבָל עַל הַזְּמַן",
+  "אֵין עָלֶיךָ",
+  "בָּאסָה",
+  "אַחִי",
+  "נְשָׁמָה",
+  "מָה הָעִנְיָנִים?"
+ ]
+}

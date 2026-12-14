@@ -1,0 +1,181 @@
+{
+ "he": "שִׂיחוֹת אֲמִתִּיּוֹת",
+ "title": "Real conversations",
+ "section": "Colloquial · Dialogues",
+ "goal": "Follow a fast, slang-heavy conversation between friends.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "מָה הַתָּכְנִיּוֹת?",
+   "setting": "Two friends, Tal and Omer, plan Thursday night by phone.",
+   "lines": [
+    {
+     "who": "טַל",
+     "voice": "f",
+     "he": "אַחִי, מָה הָעִנְיָנִים?",
+     "en": "Bro, what's up?"
+    },
+    {
+     "who": "עוֹמֶר",
+     "voice": "m",
+     "he": "סַבָּבָּה, מָה אִתָּךְ? וַאלְלָה, שָׁבוּעַ זִיפְט בָּעֲבוֹדָה.",
+     "en": "Fine, how about you? Honestly, an awful week at work."
+    },
+    {
+     "who": "טַל",
+     "voice": "f",
+     "he": "בָּאסָה. נוּ, אָז יוֹצְאִים בַּחֲמִישִׁי? יֵשׁ מְסִבָּה בְּפְלוֹרֶנְטִין.",
+     "en": "Bummer. So, going out Thursday? There's a party in Florentin."
+    },
+    {
+     "who": "עוֹמֶר",
+     "voice": "m",
+     "he": "כְּאִילוּ, אֲנִי בְּקֵטַע, אֲבָל אֲנִי בְּמִלּוּאִים מִיּוֹם רִאשׁוֹן.",
+     "en": "Like, I'm up for it, but I'm on reserve duty from Sunday."
+    },
+    {
+     "who": "טַל",
+     "voice": "f",
+     "he": "אָז תַּכְלֶס זֶה הַלַּיְלָה הָאַחֲרוֹן שֶׁלְּךָ! אֵין מַצָּב שֶׁאַתָּה לֹא בָּא.",
+     "en": "So bottom line, it's your last night! No way you're not coming."
+    },
+    {
+     "who": "עוֹמֶר",
+     "voice": "m",
+     "he": "חחח, אוֹקֵיי, אַשְׁכָּרָה שִׁכְנַעְתְּ אוֹתִי. אֲבָל לֹא עַד חָמֵשׁ בַּבֹּקֶר כְּמוֹ בַּפַּעַם הַקּוֹדֶמֶת.",
+     "en": "Haha, OK, you actually convinced me. But not till five in the morning like last time."
+    },
+    {
+     "who": "טַל",
+     "voice": "f",
+     "he": "סְתָם, לֹא מַבְטִיחָה כְּלוּם. אֵין עָלֶיךָ! יָאלְלָה, בַּיי.",
+     "en": "Kidding, I promise nothing. You're the best! OK, bye."
+    },
+    {
+     "who": "עוֹמֶר",
+     "voice": "m",
+     "he": "יָאלְלָה, בַּיי, נְשָׁמָה.",
+     "en": "OK, bye, darling."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why is Omer hesitating?",
+     "answer": "he starts reserve duty on Sunday",
+     "options": [
+      "he starts reserve duty on Sunday",
+      "he's ill",
+      "he has a date"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where is the party?",
+     "answer": "Florentin",
+     "options": [
+      "Florentin",
+      "Jaffa",
+      "Haifa"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Omer not want to repeat?",
+     "answer": "staying out till 5 am",
+     "options": [
+      "staying out till 5 am",
+      "drinking too much",
+      "missing work"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מָה הָעִנְיָנִים": "what's up",
+    "מָה אִתָּךְ": "how about you (f.)",
+    "וַאלְלָה": "honestly",
+    "זִיפְט": "awful",
+    "בָּאסָה": "bummer",
+    "נוּ": "so, well",
+    "כְּאִילוּ": "like",
+    "בְּקֵטַע": "up for it",
+    "מִלּוּאִים": "reserve duty",
+    "תַּכְלֶס": "bottom line",
+    "אֵין מַצָּב": "no way",
+    "אַשְׁכָּרָה": "actually",
+    "שִׁכְנַעְתְּ": "you (f.) convinced",
+    "סְתָם": "just kidding",
+    "אֵין עָלֶיךָ": "you're the best",
+    "נְשָׁמָה": "darling"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אַשְׁכָּרָה** means…",
+     "answer": "actually",
+     "options": [
+      "actually",
+      "up for it",
+      "what's up"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּקֵטַע** means…",
+     "answer": "up for it",
+     "options": [
+      "up for it",
+      "like",
+      "you're the best"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֵין עָלֶיךָ** means…",
+     "answer": "you're the best",
+     "options": [
+      "you're the best",
+      "no way",
+      "actually"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בָּאסָה** means…",
+     "answer": "bummer",
+     "options": [
+      "bummer",
+      "so, well",
+      "awful"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כְּאִילוּ** means…",
+     "answer": "like",
+     "options": [
+      "like",
+      "actually",
+      "awful"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**זִיפְט** means…",
+     "answer": "awful",
+     "options": [
+      "awful",
+      "what's up",
+      "so, well"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

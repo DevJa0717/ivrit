@@ -1,0 +1,190 @@
+{
+ "he": "קְלָלוֹת",
+ "title": "Swearing and insults",
+ "section": "Colloquial",
+ "goal": "Recognise swearing and insults, and know how strong each one is.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew had almost no swear words when it was revived; prayers and scripture don't swear. So Israelis borrowed from **Arabic** and **Russian**, and Arabic remains the source of the strongest words. Hebrew swearing is frequent and often light: a lot of it is friendly abuse between people who are close."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**לֵךְ לַעֲזָאזֵל**",
+     "lekh la'azazél",
+     "go to hell",
+     "Strong but printable. Biblical scapegoat."
+    ],
+    [
+     "**יָא חָמוֹר**",
+     "ya khamór",
+     "you idiot (lit. donkey)",
+     "Mild, between friends."
+    ],
+    [
+     "**אִידְיוֹט**",
+     "idyót",
+     "idiot",
+     "As in English."
+    ],
+    [
+     "**מְטֻמְטָם**",
+     "metumtám",
+     "stupid",
+     "Rude about a person; fine about a situation."
+    ],
+    [
+     "**דָּפוּק**",
+     "dafúk",
+     "messed up, broken",
+     "**הַמַּחְשֵׁב דָּפוּק** the computer's broken."
+    ],
+    [
+     "**חָרָא**",
+     "khára",
+     "shit",
+     "From Arabic. Very common, fairly mild in Hebrew."
+    ],
+    [
+     "**אוּף**",
+     "uf",
+     "ugh",
+     "Frustration."
+    ],
+    [
+     "**אַל תִּתְבַּלְבֵּל**",
+     "al titbalbél",
+     "don't get confused, get real",
+     "A warning: don't mess with me."
+    ],
+    [
+     "**סְתֹם**",
+     "stom",
+     "shut up",
+     "Rude; **סְתֹם תַּ'פֶּה** ruder."
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Strength guide.** **אוּף**, **דָּפוּק**, **חָרָא** are mild in Israeli ears, roughly 'damn' or 'crap', and you'll hear them on television. Insults aimed at a person (**מְטֻמְטָם**, **סְתֹם**) are rude. The **Arabic sexual curses**, which you'll hear on the street and in traffic, are the strongest: recognise them, but don't use them."
+  },
+  {
+   "type": "culture",
+   "title": "קְלָלוֹת מְנֻמָּסוֹת",
+   "text": "A common way to 'swear' politely is to bless instead: **שֶׁיִּהְיֶה לְךָ יוֹם טוֹב!** 'have a nice day!' said through gritted teeth to someone who just cut you off."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אַל תִּתְבַּלְבֵּל**",
+     "answer": "don't get confused, get real",
+     "options": [
+      "don't get confused, get real",
+      "you idiot (lit. donkey)",
+      "idiot"
+     ],
+     "why": "A warning: don't mess with me."
+    },
+    {
+     "prompt": "**חָרָא**",
+     "answer": "shit",
+     "options": [
+      "shit",
+      "go to hell",
+      "ugh"
+     ],
+     "why": "From Arabic. Very common, fairly mild in Hebrew."
+    },
+    {
+     "prompt": "**אִידְיוֹט**",
+     "answer": "idiot",
+     "options": [
+      "idiot",
+      "don't get confused, get real",
+      "you idiot (lit. donkey)"
+     ],
+     "why": "As in English."
+    },
+    {
+     "prompt": "**יָא חָמוֹר**",
+     "answer": "you idiot (lit. donkey)",
+     "options": [
+      "you idiot (lit. donkey)",
+      "shut up",
+      "ugh"
+     ],
+     "why": "Mild, between friends."
+    },
+    {
+     "prompt": "**סְתֹם**",
+     "answer": "shut up",
+     "options": [
+      "shut up",
+      "ugh",
+      "you idiot (lit. donkey)"
+     ],
+     "why": "Rude; **סְתֹם תַּ'פֶּה** ruder."
+    },
+    {
+     "prompt": "**לֵךְ לַעֲזָאזֵל**",
+     "answer": "go to hell",
+     "options": [
+      "go to hell",
+      "stupid",
+      "idiot"
+     ],
+     "why": "Strong but printable. Biblical scapegoat."
+    },
+    {
+     "prompt": "**דָּפוּק**",
+     "answer": "messed up, broken",
+     "options": [
+      "messed up, broken",
+      "go to hell",
+      "shut up"
+     ],
+     "why": "**הַמַּחְשֵׁב דָּפוּק** the computer's broken."
+    },
+    {
+     "prompt": "**אוּף**",
+     "answer": "ugh",
+     "options": [
+      "ugh",
+      "idiot",
+      "messed up, broken"
+     ],
+     "why": "Frustration."
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang6",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "לֵךְ לַעֲזָאזֵל",
+  "יָא חָמוֹר",
+  "אִידְיוֹט",
+  "מְטֻמְטָם",
+  "דָּפוּק",
+  "חָרָא",
+  "אוּף",
+  "אַל תִּתְבַּלְבֵּל",
+  "סְתֹם"
+ ]
+}

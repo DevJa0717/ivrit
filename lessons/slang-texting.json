@@ -1,0 +1,197 @@
+{
+ "he": "וָואטְסְאַפּ",
+ "title": "WhatsApp Hebrew",
+ "section": "Colloquial",
+ "goal": "Read the short forms and conventions of Hebrew text messages.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Israelis live on WhatsApp: family groups, school groups, building groups, work groups. Texts drop the points (of course), use abbreviations with **״**, mix in English and emoji, and often skip punctuation altogether. Voice notes are just as common."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**חחח**",
+     "khakhakha",
+     "haha",
+     "Typed laughter. More ח = funnier."
+    ],
+    [
+     "**אח״כ**",
+     "akhar kakh",
+     "afterwards",
+     "Short for אַחַר כָּךְ."
+    ],
+    [
+     "**כ״כ**",
+     "kol kakh",
+     "so (very)",
+     "Short for כָּל כָּךְ."
+    ],
+    [
+     "**בְּקִיצּוּר**",
+     "bekitsúr",
+     "in short; anyway",
+     "Starts or ends a story."
+    ],
+    [
+     "**תּוֹדָה רַבָּה!!!**",
+     "todá rabá",
+     "thanks a lot",
+     "Exclamation marks show warmth, not shouting."
+    ],
+    [
+     "**מָאמִי**",
+     "mámi",
+     "sweetie",
+     "Very common among friends and couples."
+    ],
+    [
+     "**כַּפָּרָה עָלֶיךָ**",
+     "kapára alékha",
+     "you're a darling",
+     "Warm thanks, often to men."
+    ],
+    [
+     "**בּוֹקֶר טוֹב**",
+     "bóker tov",
+     "good morning",
+     "Also sarcastic: 'you're only realising now?'"
+    ],
+    [
+     "**יוֹם טוֹב**",
+     "yom tov",
+     "have a good day",
+     "Ends shop and service messages."
+    ],
+    [
+     "**שָׁבוּעַ טוֹב**",
+     "shavúa tov",
+     "have a good week",
+     "Said from Saturday night."
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Spelling in texts** is phonetic and fast. **ת'** stands for **אֶת הַ־** in speech-like writing: **סתום ת'פה** = סְתֹם אֶת הַפֶּה. Long words get shortened (**אח״כ**, **כ״כ**, **בע״ה** 'God willing'), and English words appear in Hebrew letters: **אוקיי**, **סורי**, **ביי**, **לול**."
+  },
+  {
+   "type": "culture",
+   "title": "שַׁבָּת שָׁלוֹם",
+   "text": "**The Friday-afternoon message.** Before Shabbat, family and work groups fill with **שַׁבָּת שָׁלוֹם!** and flower emoji; on Saturday night with **שָׁבוּעַ טוֹב**. Even secular Israelis keep this rhythm."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**שָׁבוּעַ טוֹב**",
+     "answer": "have a good week",
+     "options": [
+      "have a good week",
+      "good morning",
+      "thanks a lot"
+     ],
+     "why": "Said from Saturday night."
+    },
+    {
+     "prompt": "**חחח**",
+     "answer": "haha",
+     "options": [
+      "haha",
+      "in short; anyway",
+      "afterwards"
+     ],
+     "why": "Typed laughter. More ח = funnier."
+    },
+    {
+     "prompt": "**כַּפָּרָה עָלֶיךָ**",
+     "answer": "you're a darling",
+     "options": [
+      "you're a darling",
+      "have a good week",
+      "have a good day"
+     ],
+     "why": "Warm thanks, often to men."
+    },
+    {
+     "prompt": "**בְּקִיצּוּר**",
+     "answer": "in short; anyway",
+     "options": [
+      "in short; anyway",
+      "you're a darling",
+      "afterwards"
+     ],
+     "why": "Starts or ends a story."
+    },
+    {
+     "prompt": "**תּוֹדָה רַבָּה!!!**",
+     "answer": "thanks a lot",
+     "options": [
+      "thanks a lot",
+      "in short; anyway",
+      "you're a darling"
+     ],
+     "why": "Exclamation marks show warmth, not shouting."
+    },
+    {
+     "prompt": "**יוֹם טוֹב**",
+     "answer": "have a good day",
+     "options": [
+      "have a good day",
+      "haha",
+      "you're a darling"
+     ],
+     "why": "Ends shop and service messages."
+    },
+    {
+     "prompt": "**אח״כ**",
+     "answer": "afterwards",
+     "options": [
+      "afterwards",
+      "in short; anyway",
+      "you're a darling"
+     ],
+     "why": "Short for אַחַר כָּךְ."
+    },
+    {
+     "prompt": "**בּוֹקֶר טוֹב**",
+     "answer": "good morning",
+     "options": [
+      "good morning",
+      "you're a darling",
+      "have a good week"
+     ],
+     "why": "Also sarcastic: 'you're only realising now?'"
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang5",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "חחח",
+  "אח״כ",
+  "כ״כ",
+  "בְּקִיצּוּר",
+  "תּוֹדָה רַבָּה!!!",
+  "מָאמִי",
+  "כַּפָּרָה עָלֶיךָ",
+  "בּוֹקֶר טוֹב",
+  "יוֹם טוֹב",
+  "שָׁבוּעַ טוֹב"
+ ]
+}

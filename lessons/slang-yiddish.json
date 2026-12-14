@@ -1,0 +1,211 @@
+{
+ "he": "יִידִישׁ, רוּסִית וְאַנְגְּלִית",
+ "title": "Yiddish, Russian and English",
+ "section": "Colloquial",
+ "goal": "Recognise the European and English layers in Israeli slang.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The founders of modern Hebrew spoke Yiddish at home, and Yiddish left words for feelings, complaints and social types. Russian immigrants, in the early 1900s and again in the 1990s, added more. English now supplies most new tech and youth slang, bent to Hebrew grammar: **לְגַגֵּל** to google, **לְסַמֵּס** to text, **לְפַרְגֵּן** to praise generously (Yiddish *fargin*)."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**נוּ**",
+     "nu",
+     "well? come on",
+     "Impatience or encouragement. Yiddish."
+    ],
+    [
+     "**פְרַייֶר**",
+     "fráyer",
+     "sucker, pushover",
+     "The national fear: **לֹא לִהְיוֹת פְרַייֶר**. From German via Yiddish."
+    ],
+    [
+     "**נוּדְנִיק**",
+     "núdnik",
+     "pest, nag",
+     "Someone who keeps bothering you."
+    ],
+    [
+     "**פְּלוֹנְטֶר**",
+     "plónter",
+     "tangle, mess",
+     "Tangled cables, or a messy situation."
+    ],
+    [
+     "**שְׁוִויץ**",
+     "shvits",
+     "showing off",
+     "**לַעֲשׂוֹת שְׁוִויץ** to show off."
+    ],
+    [
+     "**קְוֶוטְשׁ**",
+     "kvetch",
+     "whiner; to whine",
+     "**אַל תִּהְיֶה קְוֶוטְשֶׁר**."
+    ],
+    [
+     "**שְׁפִּיץ**",
+     "shpits",
+     "tip, point",
+     "Also 'the very best': **שְׁפִּיץ שֶׁל הַשְּׁפִּיץ**."
+    ],
+    [
+     "**בָּלָגָן**",
+     "balagán",
+     "mess, chaos",
+     "From Russian via Persian."
+    ],
+    [
+     "**צִ'יזְבָּט**",
+     "chízbat",
+     "tall tale",
+     "Palmach-era campfire story, from Arabic."
+    ],
+    [
+     "**סוֹרִי**",
+     "sóri",
+     "sorry",
+     "Casual English loan; **סְלִיחָה** is still standard."
+    ],
+    [
+     "**פַאק**",
+     "fak",
+     "screw-up, slip",
+     "From English; **הָיָה פַאק** something went wrong."
+    ],
+    [
+     "**פַשְׁלָה**",
+     "fáshla",
+     "blunder",
+     "From Arabic; **עָשִׂיתִי פַשְׁלָה** I messed up."
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "פְרַייֶר",
+   "text": "**לֹא לִהְיוֹת פְרַייֶר.** The fear of being a sucker, paying full price, waiting your turn while others push in, explains a lot about Israeli behaviour in queues, traffic and negotiation. The opposite virtue is **לְפַרְגֵּן**: being generously happy for others."
+  },
+  {
+   "type": "callout",
+   "text": "Borrowed verbs join the binyanim. Most land in **pi'el**: **פִּרְגֵּן, סִמֵּס, גִּגֵּל, דִּסְקֵס** 'discussed'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בָּלָגָן**",
+     "answer": "mess, chaos",
+     "options": [
+      "mess, chaos",
+      "tall tale",
+      "showing off"
+     ],
+     "why": "From Russian via Persian."
+    },
+    {
+     "prompt": "**שְׁוִויץ**",
+     "answer": "showing off",
+     "options": [
+      "showing off",
+      "blunder",
+      "tall tale"
+     ],
+     "why": "**לַעֲשׂוֹת שְׁוִויץ** to show off."
+    },
+    {
+     "prompt": "**צִ'יזְבָּט**",
+     "answer": "tall tale",
+     "options": [
+      "tall tale",
+      "screw-up, slip",
+      "tangle, mess"
+     ],
+     "why": "Palmach-era campfire story, from Arabic."
+    },
+    {
+     "prompt": "**קְוֶוטְשׁ**",
+     "answer": "whiner; to whine",
+     "options": [
+      "whiner; to whine",
+      "sorry",
+      "well? come on"
+     ],
+     "why": "**אַל תִּהְיֶה קְוֶוטְשֶׁר**."
+    },
+    {
+     "prompt": "**נוּדְנִיק**",
+     "answer": "pest, nag",
+     "options": [
+      "pest, nag",
+      "blunder",
+      "screw-up, slip"
+     ],
+     "why": "Someone who keeps bothering you."
+    },
+    {
+     "prompt": "**פְּלוֹנְטֶר**",
+     "answer": "tangle, mess",
+     "options": [
+      "tangle, mess",
+      "pest, nag",
+      "tall tale"
+     ],
+     "why": "Tangled cables, or a messy situation."
+    },
+    {
+     "prompt": "**נוּ**",
+     "answer": "well? come on",
+     "options": [
+      "well? come on",
+      "tip, point",
+      "tangle, mess"
+     ],
+     "why": "Impatience or encouragement. Yiddish."
+    },
+    {
+     "prompt": "**פַשְׁלָה**",
+     "answer": "blunder",
+     "options": [
+      "blunder",
+      "whiner; to whine",
+      "tangle, mess"
+     ],
+     "why": "From Arabic; **עָשִׂיתִי פַשְׁלָה** I messed up."
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang3",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "נוּ",
+  "פְרַייֶר",
+  "נוּדְנִיק",
+  "פְּלוֹנְטֶר",
+  "שְׁוִויץ",
+  "קְוֶוטְשׁ",
+  "שְׁפִּיץ",
+  "בָּלָגָן",
+  "צִ'יזְבָּט",
+  "סוֹרִי",
+  "פַאק",
+  "פַשְׁלָה"
+ ]
+}

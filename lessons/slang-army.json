@@ -1,0 +1,197 @@
+{
+ "he": "עִבְרִית שֶׁל צָבָא",
+ "title": "Army Hebrew",
+ "section": "Colloquial",
+ "goal": "Understand the army words that every Israeli uses in civilian life.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Most Jewish Israelis serve in the army at 18, men for about three years and women for about two, and many do **reserve duty** for years after. The army has its own huge vocabulary of acronyms and slang, and much of it has leaked into everyday speech. You will hear it in offices, families and the news."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**טִירוֹנוּת**",
+     "tironút",
+     "basic training",
+     "**בַּטִּירוֹנוּת** in basic."
+    ],
+    [
+     "**מִלּוּאִים**",
+     "milu'ím",
+     "reserve duty",
+     "**הוּא בְּמִלּוּאִים** he's on reserve duty."
+    ],
+    [
+     "**שִׁחְרוּר**",
+     "shikhrúr",
+     "discharge from the army",
+     "**אַחֲרֵי הַשִּׁחְרוּר** after the army."
+    ],
+    [
+     "**גִּימֶ״ל**",
+     "gímel",
+     "sick leave",
+     "From the letter ג of a form; **לָקַחְתִּי גִּימֶ״ל**."
+    ],
+    [
+     "**שַׁ״ג**",
+     "shag",
+     "gate guard post",
+     "**עוֹמֵד בְּשַׁ״ג** standing guard."
+    ],
+    [
+     "**פַּקָּ״ל**",
+     "pakál",
+     "kit; routine",
+     "**פַּקָּ״ל קָפֶה** a coffee kit for the road."
+    ],
+    [
+     "**צ'וּפָּר**",
+     "chúpar",
+     "treat, bonus",
+     "Any small reward."
+    ],
+    [
+     "**לִסְגֹּר שַׁבָּת**",
+     "lisgor shabát",
+     "stay on base over Shabbat",
+     "**אֲנִי סוֹגֵר שַׁבָּת** I'm stuck on base this weekend."
+    ],
+    [
+     "**רַס״ר**",
+     "rasár",
+     "sergeant major",
+     "Also any strict person."
+    ],
+    [
+     "**קַצִּין**",
+     "katsín",
+     "officer",
+     "**קַצִּינָה** for a woman."
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Acronyms** (רָאשֵׁי תֵּבוֹת) are written with **״** before the last letter and read as words: **צַהַ״ל** = צְבָא הַהֲגָנָה לְיִשְׂרָאֵל, the IDF. In civilian life Hebrew loves them too: **ת״א** Tel Aviv, **בּ״ש** Be'er Sheva, **אַחַ״כ** afterwards."
+  },
+  {
+   "type": "culture",
+   "title": "צָבָא",
+   "text": "Army service is a shared reference point: people ask **מָה עָשִׂיתָ בַּצָּבָא?** the way others ask about university. Not everyone serves: most Arab citizens and many Haredi men do not, and this is a live political issue."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**קַצִּין**",
+     "answer": "officer",
+     "options": [
+      "officer",
+      "stay on base over Shabbat",
+      "gate guard post"
+     ],
+     "why": "**קַצִּינָה** for a woman."
+    },
+    {
+     "prompt": "**טִירוֹנוּת**",
+     "answer": "basic training",
+     "options": [
+      "basic training",
+      "sick leave",
+      "reserve duty"
+     ],
+     "why": "**בַּטִּירוֹנוּת** in basic."
+    },
+    {
+     "prompt": "**צ'וּפָּר**",
+     "answer": "treat, bonus",
+     "options": [
+      "treat, bonus",
+      "officer",
+      "sergeant major"
+     ],
+     "why": "Any small reward."
+    },
+    {
+     "prompt": "**גִּימֶ״ל**",
+     "answer": "sick leave",
+     "options": [
+      "sick leave",
+      "treat, bonus",
+      "reserve duty"
+     ],
+     "why": "From the letter ג of a form; **לָקַחְתִּי גִּימֶ״ל**."
+    },
+    {
+     "prompt": "**שַׁ״ג**",
+     "answer": "gate guard post",
+     "options": [
+      "gate guard post",
+      "sick leave",
+      "treat, bonus"
+     ],
+     "why": "**עוֹמֵד בְּשַׁ״ג** standing guard."
+    },
+    {
+     "prompt": "**רַס״ר**",
+     "answer": "sergeant major",
+     "options": [
+      "sergeant major",
+      "basic training",
+      "treat, bonus"
+     ],
+     "why": "Also any strict person."
+    },
+    {
+     "prompt": "**מִלּוּאִים**",
+     "answer": "reserve duty",
+     "options": [
+      "reserve duty",
+      "sick leave",
+      "treat, bonus"
+     ],
+     "why": "**הוּא בְּמִלּוּאִים** he's on reserve duty."
+    },
+    {
+     "prompt": "**לִסְגֹּר שַׁבָּת**",
+     "answer": "stay on base over Shabbat",
+     "options": [
+      "stay on base over Shabbat",
+      "treat, bonus",
+      "officer"
+     ],
+     "why": "**אֲנִי סוֹגֵר שַׁבָּת** I'm stuck on base this weekend."
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang4",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "טִירוֹנוּת",
+  "מִלּוּאִים",
+  "שִׁחְרוּר",
+  "גִּימֶ״ל",
+  "שַׁ״ג",
+  "פַּקָּ״ל",
+  "צ'וּפָּר",
+  "לִסְגֹּר שַׁבָּת",
+  "רַס״ר",
+  "קַצִּין"
+ ]
+}

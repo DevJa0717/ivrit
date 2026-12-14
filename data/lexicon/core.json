@@ -4640,6 +4640,954 @@
 "b1",
 "vt-people"
 ]
+},
+{
+"lemma": "סַבָּבָּה",
+"plain": "סבבה",
+"translit": "sabába",
+"gloss": "OK, cool, fine",
+"pos": "phrase",
+"rank": 390,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "אַחְלָה",
+"plain": "אחלה",
+"translit": "ákhla",
+"gloss": "great",
+"pos": "phrase",
+"rank": 391,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "יָאלְלָה",
+"plain": "יאללה",
+"translit": "yálla",
+"gloss": "come on; let's go; OK, bye",
+"pos": "phrase",
+"rank": 392,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "וַאלְלָה",
+"plain": "וואלה",
+"translit": "wála",
+"gloss": "really? / honestly",
+"pos": "phrase",
+"rank": 393,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "תַּכְלֶס",
+"plain": "תכלס",
+"translit": "tákhles",
+"gloss": "bottom line; actually",
+"pos": "phrase",
+"rank": 394,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "כְּאִילוּ",
+"plain": "כאילו",
+"translit": "ke'ílu",
+"gloss": "like, sort of",
+"pos": "phrase",
+"rank": 395,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "בְּקֵטַע",
+"plain": "בקטע",
+"translit": "bekéta",
+"gloss": "into (something); in a … way",
+"pos": "phrase",
+"rank": 396,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "סְתָם",
+"plain": "סתם",
+"translit": "stam",
+"gloss": "just kidding; for no reason",
+"pos": "phrase",
+"rank": 397,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "אֵין מַצָּב",
+"plain": "אין מצב",
+"translit": "eyn matsáv",
+"gloss": "no way",
+"pos": "phrase",
+"rank": 398,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "חֲבָל עַל הַזְּמַן",
+"plain": "חבל על הזמן",
+"translit": "khaval al hazmán",
+"gloss": "amazing",
+"pos": "phrase",
+"rank": 399,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "אֵין עָלֶיךָ",
+"plain": "אין עליך",
+"translit": "eyn alékha",
+"gloss": "you're the best",
+"pos": "phrase",
+"rank": 400,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "בָּאסָה",
+"plain": "באסה",
+"translit": "bása",
+"gloss": "bummer",
+"pos": "phrase",
+"rank": 401,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "אַחִי",
+"plain": "אחי",
+"translit": "ákhi",
+"gloss": "bro",
+"pos": "phrase",
+"rank": 402,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "נְשָׁמָה",
+"plain": "נשמה",
+"translit": "neshamá",
+"gloss": "darling (lit. soul)",
+"pos": "phrase",
+"rank": 403,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "מָה הָעִנְיָנִים?",
+"plain": "מה העניינים?",
+"translit": "ma ha'inyaním",
+"gloss": "what's up?",
+"pos": "phrase",
+"rank": 404,
+"tags": [
+"colloquial",
+"slang1"
+]
+},
+{
+"lemma": "סַחְתֵּין",
+"plain": "סחתיין",
+"translit": "sakhtéin",
+"gloss": "well done; bless you",
+"pos": "phrase",
+"rank": 405,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "מַבְּסוּט",
+"plain": "מבסוט",
+"translit": "mabsút",
+"gloss": "pleased, happy",
+"pos": "phrase",
+"rank": 406,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "פַדִיחָה",
+"plain": "פדיחה",
+"translit": "fadíkha",
+"gloss": "embarrassment",
+"pos": "phrase",
+"rank": 407,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "אַשְׁכָּרָה",
+"plain": "אשכרה",
+"translit": "ashkára",
+"gloss": "literally, really",
+"pos": "phrase",
+"rank": 408,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "חַפִיף",
+"plain": "חפיף",
+"translit": "khafíf",
+"gloss": "sloppily, half-heartedly",
+"pos": "phrase",
+"rank": 409,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "כַּפָּרָה",
+"plain": "כפרה",
+"translit": "kapára",
+"gloss": "darling, sweetie",
+"pos": "phrase",
+"rank": 410,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "חַבִּיבִּי",
+"plain": "חביבי",
+"translit": "khabíbi",
+"gloss": "my dear, mate",
+"pos": "phrase",
+"rank": 411,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "יָא אַלְלָה",
+"plain": "יא אללה",
+"translit": "ya ála",
+"gloss": "oh my God, wow",
+"pos": "phrase",
+"rank": 412,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "זִיפְט",
+"plain": "זיפט",
+"translit": "zift",
+"gloss": "awful, rubbish",
+"pos": "phrase",
+"rank": 413,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "כַּאפָה",
+"plain": "כאפה",
+"translit": "káfa",
+"gloss": "slap (light)",
+"pos": "phrase",
+"rank": 414,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "דַּחִילַק",
+"plain": "דחילק",
+"translit": "dakhílak",
+"gloss": "please, come on",
+"pos": "phrase",
+"rank": 415,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "מָאפִישׁ",
+"plain": "מאפיש",
+"translit": "máfish",
+"gloss": "there isn't any; nothing doing",
+"pos": "phrase",
+"rank": 416,
+"tags": [
+"colloquial",
+"slang2"
+]
+},
+{
+"lemma": "נוּ",
+"plain": "נו",
+"translit": "nu",
+"gloss": "well? come on",
+"pos": "phrase",
+"rank": 417,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "פְרַייֶר",
+"plain": "פראייר",
+"translit": "fráyer",
+"gloss": "sucker, pushover",
+"pos": "phrase",
+"rank": 418,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "נוּדְנִיק",
+"plain": "נודניק",
+"translit": "núdnik",
+"gloss": "pest, nag",
+"pos": "phrase",
+"rank": 419,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "פְּלוֹנְטֶר",
+"plain": "פלונטר",
+"translit": "plónter",
+"gloss": "tangle, mess",
+"pos": "phrase",
+"rank": 420,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "שְׁוִויץ",
+"plain": "שוויץ",
+"translit": "shvits",
+"gloss": "showing off",
+"pos": "phrase",
+"rank": 421,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "קְוֶוטְשׁ",
+"plain": "קווטש",
+"translit": "kvetch",
+"gloss": "whiner; to whine",
+"pos": "phrase",
+"rank": 422,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "שְׁפִּיץ",
+"plain": "שפיץ",
+"translit": "shpits",
+"gloss": "tip, point",
+"pos": "phrase",
+"rank": 423,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "בָּלָגָן",
+"plain": "בלגן",
+"translit": "balagán",
+"gloss": "mess, chaos",
+"pos": "phrase",
+"rank": 424,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "צִ'יזְבָּט",
+"plain": "צ'יזבט",
+"translit": "chízbat",
+"gloss": "tall tale",
+"pos": "phrase",
+"rank": 425,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "סוֹרִי",
+"plain": "סורי",
+"translit": "sóri",
+"gloss": "sorry",
+"pos": "phrase",
+"rank": 426,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "פַאק",
+"plain": "פאק",
+"translit": "fak",
+"gloss": "screw-up, slip",
+"pos": "phrase",
+"rank": 427,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "פַשְׁלָה",
+"plain": "פשלה",
+"translit": "fáshla",
+"gloss": "blunder",
+"pos": "phrase",
+"rank": 428,
+"tags": [
+"colloquial",
+"slang3"
+]
+},
+{
+"lemma": "טִירוֹנוּת",
+"plain": "טירונות",
+"translit": "tironút",
+"gloss": "basic training",
+"pos": "phrase",
+"rank": 429,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "מִלּוּאִים",
+"plain": "מילואים",
+"translit": "milu'ím",
+"gloss": "reserve duty",
+"pos": "phrase",
+"rank": 430,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "שִׁחְרוּר",
+"plain": "שחרור",
+"translit": "shikhrúr",
+"gloss": "discharge from the army",
+"pos": "phrase",
+"rank": 431,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "גִּימֶ״ל",
+"plain": "גימ\"ל",
+"translit": "gímel",
+"gloss": "sick leave",
+"pos": "phrase",
+"rank": 432,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "שַׁ״ג",
+"plain": "ש\"ג",
+"translit": "shag",
+"gloss": "gate guard post",
+"pos": "phrase",
+"rank": 433,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "פַּקָּ״ל",
+"plain": "פק\"ל",
+"translit": "pakál",
+"gloss": "kit; routine",
+"pos": "phrase",
+"rank": 434,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "צ'וּפָּר",
+"plain": "צ'ופר",
+"translit": "chúpar",
+"gloss": "treat, bonus",
+"pos": "phrase",
+"rank": 435,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "לִסְגֹּר שַׁבָּת",
+"plain": "לסגור שבת",
+"translit": "lisgor shabát",
+"gloss": "stay on base over Shabbat",
+"pos": "phrase",
+"rank": 436,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "רַס״ר",
+"plain": "רס\"ר",
+"translit": "rasár",
+"gloss": "sergeant major",
+"pos": "phrase",
+"rank": 437,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "קַצִּין",
+"plain": "קצין",
+"translit": "katsín",
+"gloss": "officer",
+"pos": "phrase",
+"rank": 438,
+"tags": [
+"colloquial",
+"slang4"
+]
+},
+{
+"lemma": "חחח",
+"plain": "חחח",
+"translit": "khakhakha",
+"gloss": "haha",
+"pos": "phrase",
+"rank": 439,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "אח״כ",
+"plain": "אח\"כ",
+"translit": "akhar kakh",
+"gloss": "afterwards",
+"pos": "phrase",
+"rank": 440,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "כ״כ",
+"plain": "כ\"כ",
+"translit": "kol kakh",
+"gloss": "so (very)",
+"pos": "phrase",
+"rank": 441,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "בְּקִיצּוּר",
+"plain": "בקיצור",
+"translit": "bekitsúr",
+"gloss": "in short; anyway",
+"pos": "phrase",
+"rank": 442,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "תּוֹדָה רַבָּה!!!",
+"plain": "תודה רבה!!!",
+"translit": "todá rabá",
+"gloss": "thanks a lot",
+"pos": "phrase",
+"rank": 443,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "מָאמִי",
+"plain": "מאמי",
+"translit": "mámi",
+"gloss": "sweetie",
+"pos": "phrase",
+"rank": 444,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "כַּפְרָה עָלֶיךָ",
+"plain": "כפרה עליך",
+"translit": "kapára alékha",
+"gloss": "you're a darling",
+"pos": "phrase",
+"rank": 445,
+"tags": [
+"slang5",
+"colloquial"
+]
+},
+{
+"lemma": "בּוֹקֶר טוֹב",
+"plain": "בוקר טוב",
+"translit": "bóker tov",
+"gloss": "good morning",
+"pos": "phrase",
+"rank": 446,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "יוֹם טוֹב",
+"plain": "יום טוב",
+"translit": "yom tov",
+"gloss": "have a good day",
+"pos": "phrase",
+"rank": 447,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "שָׁבוּעַ טוֹב",
+"plain": "שבוע טוב",
+"translit": "shavúa tov",
+"gloss": "have a good week",
+"pos": "phrase",
+"rank": 448,
+"tags": [
+"colloquial",
+"slang5"
+]
+},
+{
+"lemma": "לֵךְ לַעֲזָאזֵל",
+"plain": "לך לעזאזל",
+"translit": "lekh la'azazél",
+"gloss": "go to hell",
+"pos": "phrase",
+"rank": 449,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "יָא חָמוֹר",
+"plain": "יא חמור",
+"translit": "ya khamór",
+"gloss": "you idiot (lit. donkey)",
+"pos": "phrase",
+"rank": 450,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "אִידְיוֹט",
+"plain": "אידיוט",
+"translit": "idyót",
+"gloss": "idiot",
+"pos": "phrase",
+"rank": 451,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "מְטֻמְטָם",
+"plain": "מטומטם",
+"translit": "metumtám",
+"gloss": "stupid",
+"pos": "phrase",
+"rank": 452,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "דָּפוּק",
+"plain": "דפוק",
+"translit": "dafúk",
+"gloss": "messed up, broken",
+"pos": "phrase",
+"rank": 453,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "חָרָא",
+"plain": "חרא",
+"translit": "khára",
+"gloss": "shit",
+"pos": "phrase",
+"rank": 454,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "אוּף",
+"plain": "אוף",
+"translit": "uf",
+"gloss": "ugh",
+"pos": "phrase",
+"rank": 455,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "אַל תִּתְבַּלְבֵּל",
+"plain": "אל תתבלבל",
+"translit": "al titbalbél",
+"gloss": "don't get confused, get real",
+"pos": "phrase",
+"rank": 456,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "סְתֹם",
+"plain": "סתום",
+"translit": "stom",
+"gloss": "shut up",
+"pos": "phrase",
+"rank": 457,
+"tags": [
+"colloquial",
+"slang6"
+]
+},
+{
+"lemma": "לָצֵאת",
+"plain": "לצאת",
+"translit": "latsét",
+"gloss": "to go out",
+"pos": "phrase",
+"rank": 458,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "מְסִבָּה",
+"plain": "מסיבה",
+"translit": "mesibá",
+"gloss": "party",
+"pos": "phrase",
+"rank": 459,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "לְהִשְׁתַּכֵּר",
+"plain": "להשתכר",
+"translit": "lehishtakér",
+"gloss": "to get drunk",
+"pos": "phrase",
+"rank": 460,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "צִ'ייסֶר",
+"plain": "צ'ייסר",
+"translit": "cháser",
+"gloss": "shot",
+"pos": "phrase",
+"rank": 461,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "עַל הַבָּר",
+"plain": "על הבר",
+"translit": "al hábar",
+"gloss": "at the bar",
+"pos": "phrase",
+"rank": 462,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "לְהַזְמִין סִבּוּב",
+"plain": "להזמין סיבוב",
+"translit": "lehazmín sibúv",
+"gloss": "to buy a round",
+"pos": "phrase",
+"rank": 463,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "לְהִתְחַיֵּל עַל",
+"plain": "להתחיל על",
+"translit": "lehatkhíl al",
+"gloss": "to hit on",
+"pos": "phrase",
+"rank": 464,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "דֵּייט",
+"plain": "דייט",
+"translit": "deyt",
+"gloss": "date",
+"pos": "phrase",
+"rank": 465,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "שִׁכּוֹר",
+"plain": "שיכור",
+"translit": "shikór",
+"gloss": "drunk",
+"pos": "phrase",
+"rank": 466,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "לְהִתְפַּרֵק",
+"plain": "להתפרק",
+"translit": "lehitparék",
+"gloss": "to let loose",
+"pos": "phrase",
+"rank": 467,
+"tags": [
+"colloquial",
+"slang7"
+]
+},
+{
+"lemma": "כַּפָּרָה עָלֶיךָ",
+"plain": "כפרה עליך",
+"translit": "kapára alékha",
+"gloss": "you're a darling",
+"pos": "phrase",
+"rank": 468,
+"tags": [
+"colloquial",
+"slang5"
+]
 }
 ]
 }

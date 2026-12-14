@@ -1,0 +1,197 @@
+{
+ "he": "יוֹצְאִים בַּלַּיְלָה",
+ "title": "Nights out",
+ "section": "Colloquial",
+ "goal": "Talk about going out, drinking, dancing and dating.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Tel Aviv nightlife starts late: bars fill after 11 pm and clubs after 1 am. Thursday night is the big night, since Friday is the weekend. The language is a mix of Hebrew, slang and English loans."
+  },
+  {
+   "type": "table",
+   "title": "Words and phrases",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**לָצֵאת**",
+     "latsét",
+     "to go out",
+     "**יוֹצְאִים הָעֶרֶב?** going out tonight?"
+    ],
+    [
+     "**מְסִבָּה**",
+     "mesibá",
+     "party",
+     "**מְסִבַּת טֶבַע** an outdoor trance party."
+    ],
+    [
+     "**לְהִשְׁתַּכֵּר**",
+     "lehishtakér",
+     "to get drunk",
+     "**שִׁכּוֹר** drunk."
+    ],
+    [
+     "**צִ'ייסֶר**",
+     "cháser",
+     "shot",
+     "From English."
+    ],
+    [
+     "**עַל הַבָּר**",
+     "al hábar",
+     "at the bar",
+     "Sitting at the counter."
+    ],
+    [
+     "**לְהַזְמִין סִבּוּב**",
+     "lehazmín sibúv",
+     "to buy a round",
+     "Lit. 'order a round'."
+    ],
+    [
+     "**לְהִתְחַיֵּל עַל**",
+     "lehatkhíl al",
+     "to hit on",
+     "**הוּא הִתְחִיל עָלַיִךְ?** was he hitting on you?"
+    ],
+    [
+     "**דֵּייט**",
+     "deyt",
+     "date",
+     "**יֵשׁ לִי דֵּייט** I've got a date."
+    ],
+    [
+     "**שִׁכּוֹר**",
+     "shikór",
+     "drunk",
+     "**שִׁכּוֹר כְּמוֹ לוֹט** drunk as Lot."
+    ],
+    [
+     "**לְהִתְפַּרֵק**",
+     "lehitparék",
+     "to let loose",
+     "Lit. 'to come apart'."
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**לְהִתְחִיל עִם / עַל** literally 'to start with / on' someone is how Israelis say 'to hit on'. **הִתְחִיל עִם** is more neutral, **הִתְחִיל עַל** more pushy. **לֵצָאת עִם** 'to go out with' is dating."
+  },
+  {
+   "type": "culture",
+   "title": "לְחַיִּים",
+   "text": "**לְחַיִּים!** 'to life' is the toast. Israelis drink less than most Europeans, and a night out can be mostly talking at a bar for hours over one drink. **שִׁכּוֹר כְּמוֹ לוֹט** refers to the biblical Lot."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**לְהִתְפַּרֵק**",
+     "answer": "to let loose",
+     "options": [
+      "to let loose",
+      "date",
+      "at the bar"
+     ],
+     "why": "Lit. 'to come apart'."
+    },
+    {
+     "prompt": "**לָצֵאת**",
+     "answer": "to go out",
+     "options": [
+      "to go out",
+      "shot",
+      "party"
+     ],
+     "why": "**יוֹצְאִים הָעֶרֶב?** going out tonight?"
+    },
+    {
+     "prompt": "**לְהִתְחַיֵּל עַל**",
+     "answer": "to hit on",
+     "options": [
+      "to hit on",
+      "to let loose",
+      "drunk"
+     ],
+     "why": "**הוּא הִתְחִיל עָלַיִךְ?** was he hitting on you?"
+    },
+    {
+     "prompt": "**צִ'ייסֶר**",
+     "answer": "shot",
+     "options": [
+      "shot",
+      "to hit on",
+      "party"
+     ],
+     "why": "From English."
+    },
+    {
+     "prompt": "**עַל הַבָּר**",
+     "answer": "at the bar",
+     "options": [
+      "at the bar",
+      "shot",
+      "to hit on"
+     ],
+     "why": "Sitting at the counter."
+    },
+    {
+     "prompt": "**שִׁכּוֹר**",
+     "answer": "drunk",
+     "options": [
+      "drunk",
+      "to go out",
+      "to hit on"
+     ],
+     "why": "**שִׁכּוֹר כְּמוֹ לוֹט** drunk as Lot."
+    },
+    {
+     "prompt": "**מְסִבָּה**",
+     "answer": "party",
+     "options": [
+      "party",
+      "shot",
+      "to hit on"
+     ],
+     "why": "**מְסִבַּת טֶבַע** an outdoor trance party."
+    },
+    {
+     "prompt": "**דֵּייט**",
+     "answer": "date",
+     "options": [
+      "date",
+      "to hit on",
+      "to let loose"
+     ],
+     "why": "**יֵשׁ לִי דֵּייט** I've got a date."
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "slang7",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "לָצֵאת",
+  "מְסִבָּה",
+  "לְהִשְׁתַּכֵּר",
+  "צִ'ייסֶר",
+  "עַל הַבָּר",
+  "לְהַזְמִין סִבּוּב",
+  "לְהִתְחַיֵּל עַל",
+  "דֵּייט",
+  "שִׁכּוֹר",
+  "לְהִתְפַּרֵק"
+ ]
+}

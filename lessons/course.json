@@ -527,17 +527,67 @@
   {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
-   "colloquial": true,
    "lessons": [
     {
      "id": "slang-basics",
-     "he": "סְלֶנְג בְּסִיסִי",
-     "title": "Everyday slang: סבבה, יאללה, אחלה"
+     "he": "עִבְרִית שֶׁל רְחוֹב",
+     "title": "Everyday slang and fillers",
+     "file": "slang-basics.json"
     },
     {
      "id": "slang-arabic",
-     "he": "מִלִּים מֵעֲרָבִית",
-     "title": "Words from Arabic in Israeli speech"
+     "he": "עֲרָבִית בָּעִבְרִית",
+     "title": "Arabic in Israeli Hebrew",
+     "file": "slang-arabic.json"
+    },
+    {
+     "id": "slang-yiddish",
+     "he": "יִידִישׁ, רוּסִית וְאַנְגְּלִית",
+     "title": "Yiddish, Russian and English",
+     "file": "slang-yiddish.json"
+    },
+    {
+     "id": "slang-army",
+     "he": "עִבְרִית שֶׁל צָבָא",
+     "title": "Army Hebrew",
+     "file": "slang-army.json"
+    },
+    {
+     "id": "slang-texting",
+     "he": "וָואטְסְאַפּ",
+     "title": "WhatsApp Hebrew",
+     "file": "slang-texting.json"
+    }
+   ]
+  },
+  {
+   "label": "Colloquial · Unit 2",
+   "title": "Swearing and nights out",
+   "lessons": [
+    {
+     "id": "slang-swearing",
+     "he": "קְלָלוֹת",
+     "title": "Swearing and insults",
+     "file": "slang-swearing.json"
+    },
+    {
+     "id": "slang-nightlife",
+     "he": "יוֹצְאִים בַּלַּיְלָה",
+     "title": "Nights out",
+     "file": "slang-nightlife.json"
+    }
+   ]
+  },
+  {
+   "label": "Colloquial · Unit 3",
+   "title": "Putting it together",
+   "lessons": [
+    {
+     "id": "slang-dialogues",
+     "he": "שִׂיחוֹת אֲמִתִּיּוֹת",
+     "title": "Real conversations",
+     "file": "slang-dialogues.json",
+     "reading": true
     }
    ]
   }
