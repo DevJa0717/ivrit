@@ -2352,6 +2352,421 @@
 "tags": [
 "questions"
 ]
+},
+{
+"lemma": "יָמִינָה",
+"plain": "ימינה",
+"translit": "yamína",
+"gloss": "to the right",
+"pos": "adverb",
+"rank": 204,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "שְׂמֹאלָה",
+"plain": "שמאלה",
+"translit": "smóla",
+"gloss": "to the left",
+"pos": "adverb",
+"rank": 205,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "יָשָׁר",
+"plain": "ישר",
+"translit": "yashár",
+"gloss": "straight on",
+"pos": "adverb",
+"rank": 206,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "רָחוֹק",
+"plain": "רחוק",
+"translit": "rakhók",
+"gloss": "far",
+"pos": "adjective",
+"rank": 207,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "קָרוֹב",
+"plain": "קרוב",
+"translit": "karóv",
+"gloss": "near",
+"pos": "adjective",
+"rank": 208,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "תַּחֲנָה",
+"plain": "תחנה",
+"translit": "takhaná",
+"gloss": "station; stop",
+"pos": "noun",
+"rank": 209,
+"gender": "f",
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "רַמְזוֹר",
+"plain": "רמזור",
+"translit": "ramzór",
+"gloss": "traffic light",
+"pos": "noun",
+"rank": 210,
+"gender": "m",
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "פִּנָּה",
+"plain": "פינה",
+"translit": "piná",
+"gloss": "corner",
+"pos": "noun",
+"rank": 211,
+"gender": "f",
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "פּוֹנֶה",
+"plain": "פונה",
+"translit": "poné",
+"gloss": "turn (m. sg.)",
+"pos": "verb",
+"rank": 212,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "מוֹנִית",
+"plain": "מונית",
+"translit": "monít",
+"gloss": "taxi",
+"pos": "noun",
+"rank": 213,
+"gender": "f",
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "רַכֶּבֶת",
+"plain": "רכבת",
+"translit": "rakévet",
+"gloss": "train",
+"pos": "noun",
+"rank": 214,
+"gender": "f",
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "לְיַד",
+"plain": "ליד",
+"translit": "leyád",
+"gloss": "next to",
+"pos": "preposition",
+"rank": 215,
+"tags": [
+"dir"
+]
+},
+{
+"lemma": "פָלָאפֶל",
+"plain": "פלאפל",
+"translit": "faláfel",
+"gloss": "falafel",
+"pos": "noun",
+"rank": 216,
+"gender": "m",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "פִּיתָה",
+"plain": "פיתה",
+"translit": "píta",
+"gloss": "pita",
+"pos": "noun",
+"rank": 217,
+"gender": "f",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "חוּמוּס",
+"plain": "חומוס",
+"translit": "khúmus",
+"gloss": "hummus",
+"pos": "noun",
+"rank": 218,
+"gender": "m",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "עַגְבָנִיָּה",
+"plain": "עגבנייה",
+"translit": "agvaniyá",
+"gloss": "tomato",
+"pos": "noun",
+"rank": 219,
+"gender": "f",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "מְלָפְפוֹן",
+"plain": "מלפפון",
+"translit": "melafefón",
+"gloss": "cucumber",
+"pos": "noun",
+"rank": 220,
+"gender": "m",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "חָרִיף",
+"plain": "חריף",
+"translit": "kharíf",
+"gloss": "spicy",
+"pos": "adjective",
+"rank": 221,
+"tags": [
+"food"
+]
+},
+{
+"lemma": "טָעִים",
+"plain": "טעים",
+"translit": "ta'ím",
+"gloss": "tasty",
+"pos": "adjective",
+"rank": 222,
+"tags": [
+"food"
+]
+},
+{
+"lemma": "שׁוּק",
+"plain": "שוק",
+"translit": "shuk",
+"gloss": "market",
+"pos": "noun",
+"rank": 223,
+"gender": "m",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "קִילוֹ",
+"plain": "קילו",
+"translit": "kílo",
+"gloss": "kilo",
+"pos": "noun",
+"rank": 224,
+"gender": "m",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "תַּפּוּחַ",
+"plain": "תפוח",
+"translit": "tapú'akh",
+"gloss": "apple",
+"pos": "noun",
+"rank": 225,
+"gender": "m",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "בָּנָנָה",
+"plain": "בננה",
+"translit": "banána",
+"gloss": "banana",
+"pos": "noun",
+"rank": 226,
+"gender": "f",
+"tags": [
+"food"
+]
+},
+{
+"lemma": "זוֹל",
+"plain": "זול",
+"translit": "zol",
+"gloss": "cheap",
+"pos": "adjective",
+"rank": 227,
+"tags": [
+"food"
+]
+},
+{
+"lemma": "יָקָר",
+"plain": "יקר",
+"translit": "yakár",
+"gloss": "expensive; dear",
+"pos": "adjective",
+"rank": 228,
+"tags": [
+"food"
+]
+},
+{
+"lemma": "הַכֹּל",
+"plain": "הכול",
+"translit": "hakól",
+"gloss": "everything",
+"pos": "pronoun",
+"rank": 229,
+"tags": [
+"food"
+]
+},
+{
+"lemma": "הַלּוֹ",
+"plain": "הלו",
+"translit": "hálo",
+"gloss": "hello (on the phone)",
+"pos": "phrase",
+"rank": 230,
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "רֶגַע",
+"plain": "רגע",
+"translit": "réga",
+"gloss": "moment; just a moment",
+"pos": "noun",
+"rank": 231,
+"gender": "m",
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "מְדַבֶּרֶת",
+"plain": "מדברת",
+"translit": "medabéret",
+"gloss": "speak (f. sg.)",
+"pos": "verb",
+"rank": 232,
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "מִסְפָּר",
+"plain": "מספר",
+"translit": "mispár",
+"gloss": "number",
+"pos": "noun",
+"rank": 233,
+"gender": "m",
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "הוֹדָעָה",
+"plain": "הודעה",
+"translit": "hoda'á",
+"gloss": "message",
+"pos": "noun",
+"rank": 234,
+"gender": "f",
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "מִשְׂרָד",
+"plain": "משרד",
+"translit": "misrád",
+"gloss": "office",
+"pos": "noun",
+"rank": 235,
+"gender": "m",
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "פְּגִישָׁה",
+"plain": "פגישה",
+"translit": "pgishá",
+"gloss": "meeting; appointment",
+"pos": "noun",
+"rank": 236,
+"gender": "f",
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "בְּסֵדֶר",
+"plain": "בסדר",
+"translit": "beséder",
+"gloss": "OK; fine",
+"pos": "phrase",
+"rank": 237,
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "אוּלַי",
+"plain": "אולי",
+"translit": "úlay",
+"gloss": "maybe",
+"pos": "adverb",
+"rank": 238,
+"tags": [
+"phone"
+]
+},
+{
+"lemma": "בָּרוּר",
+"plain": "ברור",
+"translit": "barúr",
+"gloss": "of course; clear",
+"pos": "adjective",
+"rank": 239,
+"tags": [
+"phone"
+]
 }
 ]
 }

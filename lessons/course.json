@@ -139,6 +139,40 @@
    ]
   },
   {
+   "label": "A1 · Dialogues",
+   "title": "Listen and answer",
+   "lessons": [
+    {
+     "id": "dlg-a1-directions",
+     "he": "אֵיךְ מַגִּיעִים לַתַּחֲנָה?",
+     "title": "Asking the way",
+     "file": "dlg-a1-directions.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-a1-falafel",
+     "he": "בַּדּוּכָן שֶׁל הַפָלָאפֶל",
+     "title": "At the falafel stand",
+     "file": "dlg-a1-falafel.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-a1-phone",
+     "he": "בַּטֶּלֶפוֹן",
+     "title": "A phone call",
+     "file": "dlg-a1-phone.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-a1-shuk",
+     "he": "בַּשּׁוּק",
+     "title": "At the market",
+     "file": "dlg-a1-shuk.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "A2 · Unit 4",
    "title": "Roots and patterns",
    "lessons": [

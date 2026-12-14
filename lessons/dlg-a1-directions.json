@@ -1,0 +1,255 @@
+{
+ "he": "אֵיךְ מַגִּיעִים לַתַּחֲנָה?",
+ "title": "Asking the way",
+ "section": "A1 · Dialogues",
+ "goal": "Ask for and follow simple directions.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "אֵיךְ מַגִּיעִים?",
+   "setting": "A tourist (Sam) asks a woman in the street for the bus station.",
+   "lines": [
+    {
+     "who": "סֶם",
+     "voice": "m",
+     "he": "סְלִיחָה, אֵיךְ מַגִּיעִים לַתַּחֲנָה הַמֶּרְכָּזִית?",
+     "en": "Excuse me, how do I get to the central bus station?"
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "זֶה לֹא רָחוֹק. אַתָּה הוֹלֵךְ יָשָׁר עַד הָרַמְזוֹר.",
+     "en": "It's not far. You go straight on as far as the traffic light."
+    },
+    {
+     "who": "סֶם",
+     "voice": "m",
+     "he": "וְאַחַר כָּךְ?",
+     "en": "And then?"
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "בָּרַמְזוֹר פּוֹנִים שְׂמֹאלָה, וְהַתַּחֲנָה מִיָּמִין, לְיַד הַבַּנְק.",
+     "en": "At the light you turn left, and the station is on the right, next to the bank."
+    },
+    {
+     "who": "סֶם",
+     "voice": "m",
+     "he": "כַּמָּה זְמַן זֶה בָּרֶגֶל?",
+     "en": "How long is it on foot?"
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "בְּעֵרֶךְ עֶשֶׂר דַּקּוֹת.",
+     "en": "About ten minutes."
+    },
+    {
+     "who": "סֶם",
+     "voice": "m",
+     "he": "תּוֹדָה רַבָּה!",
+     "en": "Thank you very much!"
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "בְּכֵיף!",
+     "en": "My pleasure!"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Where does Sam want to go?",
+     "answer": "the central bus station",
+     "options": [
+      "the central bus station",
+      "the bank",
+      "the train station"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which way does he turn at the light?",
+     "answer": "left",
+     "options": [
+      "left",
+      "right",
+      "he goes straight on"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How long is the walk?",
+     "answer": "about ten minutes",
+     "options": [
+      "about ten minutes",
+      "about five minutes",
+      "half an hour"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מַגִּיעִים": "(one) gets to",
+    "הַמֶּרְכָּזִית": "the central",
+    "עַד": "until, as far as",
+    "אַחַר כָּךְ": "afterwards",
+    "פּוֹנִים": "(one) turns",
+    "מִיָּמִין": "on the right",
+    "הַבַּנְק": "the bank",
+    "בָּרֶגֶל": "on foot",
+    "בְּעֵרֶךְ": "about",
+    "דַּקּוֹת": "minutes",
+    "רַבָּה": "much (f.)",
+    "בְּכֵיף": "with pleasure (casual)"
+   }
+  },
+  {
+   "type": "vocab",
+   "title": "Directions",
+   "tag": "dir"
+  },
+  {
+   "type": "callout",
+   "text": "**One** in Hebrew directions is the masculine plural with no pronoun: **פּוֹנִים שְׂמֹאלָה** '(you / one) turn left', **אֵיךְ מַגִּיעִים...?** 'how does one get to...?'. It is the polite, impersonal way to ask and give directions."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**יָמִינָה**",
+     "answer": "to the right",
+     "options": [
+      "to the right",
+      "to the left",
+      "straight on"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שְׂמֹאלָה**",
+     "answer": "to the left",
+     "options": [
+      "to the left",
+      "to the right",
+      "back"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יָשָׁר**",
+     "answer": "straight on",
+     "options": [
+      "straight on",
+      "far",
+      "near"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְיַד הַבַּנְק**",
+     "answer": "next to the bank",
+     "options": [
+      "next to the bank",
+      "in the bank",
+      "far from the bank"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'How do I get to the sea?'",
+     "answer": "אֵיךְ מַגִּיעִים לַיָּם?",
+     "options": [
+      "אֵיךְ מַגִּיעִים לַיָּם?",
+      "אֵיפֹה הַיָּם מַגִּיעַ?",
+      "לְאָן הַיָּם?"
+     ],
+     "why": "The impersonal plural."
+    },
+    {
+     "prompt": "What does **בְּכֵיף** mean?",
+     "answer": "with pleasure",
+     "options": [
+      "with pleasure",
+      "quickly",
+      "on foot"
+     ],
+     "why": "From Arabic kef, 'fun'."
+    },
+    {
+     "prompt": "**רַכֶּבֶת**",
+     "answer": "train",
+     "options": [
+      "train",
+      "taxi",
+      "bus stop"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מוֹנִית**",
+     "answer": "taxi",
+     "options": [
+      "taxi",
+      "train",
+      "traffic light"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **near**",
+     "answer": "קרוב",
+     "accept": [
+      "קרוב",
+      "קָרוֹב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **far**",
+     "answer": "רחוק",
+     "accept": [
+      "רחוק",
+      "רָחוֹק"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **station**",
+     "answer": "תחנה",
+     "accept": [
+      "תחנה",
+      "תַּחֲנָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **thank you very much**",
+     "answer": "תודה רבה",
+     "accept": [
+      "תודה רבה",
+      "תּוֹדָה רַבָּה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "יָמִינָה",
+  "שְׂמֹאלָה",
+  "יָשָׁר",
+  "רָחוֹק",
+  "קָרוֹב",
+  "תַּחֲנָה",
+  "לְיַד"
+ ]
+}

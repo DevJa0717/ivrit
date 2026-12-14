@@ -1,0 +1,229 @@
+{
+ "he": "בַּדּוּכָן שֶׁל הַפָלָאפֶל",
+ "title": "At the falafel stand",
+ "section": "A1 · Dialogues",
+ "goal": "Order street food and say what you want in it.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "מָנָה בְּפִיתָה",
+   "setting": "Lunchtime at a falafel stand. Avi runs it; Lior orders.",
+   "lines": [
+    {
+     "who": "אָבִי",
+     "voice": "m",
+     "he": "כֵּן, אָחִי, מָה לָתֵת לְךָ?",
+     "en": "Yes, bro, what can I give you?"
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "מָנָה פָלָאפֶל בְּפִיתָה, בְּבַקָּשָׁה.",
+     "en": "A falafel portion in a pita, please."
+    },
+    {
+     "who": "אָבִי",
+     "voice": "m",
+     "he": "עִם הַכֹּל?",
+     "en": "With everything?"
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "כֵּן, אֲבָל בְּלִי חָרִיף. וְהַרְבֵּה חוּמוּס.",
+     "en": "Yes, but no hot sauce. And lots of hummus."
+    },
+    {
+     "who": "אָבִי",
+     "voice": "m",
+     "he": "סָלָט? עַגְבָנִיָּה, מְלָפְפוֹן?",
+     "en": "Salad? Tomato, cucumber?"
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "כֵּן, וְגַם צִ׳יפְּס. כַּמָּה זֶה?",
+     "en": "Yes, and chips too. How much is it?"
+    },
+    {
+     "who": "אָבִי",
+     "voice": "m",
+     "he": "עֶשְׂרִים וְחָמֵשׁ שֶׁקֶל. בְּתֵאָבוֹן!",
+     "en": "Twenty-five shekels. Enjoy your meal!"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What doesn't Lior want?",
+     "answer": "hot sauce",
+     "options": [
+      "hot sauce",
+      "hummus",
+      "salad"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does he want a lot of?",
+     "answer": "hummus",
+     "options": [
+      "hummus",
+      "chips",
+      "tomato"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How much does it cost?",
+     "answer": "25 shekels",
+     "options": [
+      "25 shekels",
+      "20 shekels",
+      "35 shekels"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "אָחִי": "bro (lit. my brother)",
+    "לָתֵת": "to give",
+    "מָנָה": "portion, serving",
+    "בְּפִיתָה": "in a pita",
+    "הַרְבֵּה": "a lot of",
+    "צִ׳יפְּס": "chips, fries",
+    "עֶשְׂרִים": "twenty",
+    "בְּתֵאָבוֹן": "enjoy your meal",
+    "שֶׁקֶל": "shekel"
+   }
+  },
+  {
+   "type": "vocab",
+   "title": "Food words",
+   "tag": "food"
+  },
+  {
+   "type": "culture",
+   "title": "Street food",
+   "text": "Falafel, **סַבִּיחַ** (pita with fried aubergine and egg, brought by Iraqi Jews) and **שָׁוַרְמָה** are Israel's fast food. At a stand you build your pita: **עִם הַכֹּל** 'with everything' means salads, tahini and pickles. **אָחִי** 'my brother' and **אָחוֹתִי** 'my sister' are friendly ways to address strangers."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'with everything'",
+     "answer": "עִם הַכֹּל",
+     "options": [
+      "עִם הַכֹּל",
+      "בְּלִי הַכֹּל",
+      "הַכֹּל עִם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'without hot sauce'",
+     "answer": "בְּלִי חָרִיף",
+     "options": [
+      "בְּלִי חָרִיף",
+      "עִם חָרִיף",
+      "לֹא חָרִיף בְּלִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טָעִים**",
+     "answer": "tasty",
+     "options": [
+      "tasty",
+      "spicy",
+      "cheap",
+      "expensive"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עַגְבָנִיָּה**",
+     "answer": "tomato",
+     "options": [
+      "tomato",
+      "cucumber",
+      "apple",
+      "onion"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do you say to someone about to eat?",
+     "answer": "בְּתֵאָבוֹן",
+     "options": [
+      "בְּתֵאָבוֹן",
+      "בְּכֵיף",
+      "לְחַיִּים"
+     ],
+     "why": "לְחַיִּים is 'cheers' when drinking."
+    },
+    {
+     "prompt": "**שׁוּק**",
+     "answer": "market",
+     "options": [
+      "market",
+      "shop",
+      "street",
+      "stand"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **hummus**",
+     "answer": "חומוס",
+     "accept": [
+      "חומוס",
+      "חוּמוּס"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **tasty**",
+     "answer": "טעים",
+     "accept": [
+      "טעים",
+      "טָעִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **cucumber**",
+     "answer": "מלפפון",
+     "accept": [
+      "מלפפון",
+      "מְלָפְפוֹן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **spicy**",
+     "answer": "חריף",
+     "accept": [
+      "חריף",
+      "חָרִיף"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "פָלָאפֶל",
+  "פִּיתָה",
+  "חוּמוּס",
+  "חָרִיף",
+  "טָעִים",
+  "עַגְבָנִיָּה"
+ ]
+}

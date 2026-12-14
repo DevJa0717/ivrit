@@ -1,0 +1,217 @@
+{
+ "he": "בַּשּׁוּק",
+ "title": "At the market",
+ "section": "A1 · Dialogues",
+ "goal": "Buy fruit and vegetables by the kilo and bargain a little.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "כַּמָּה הַקִּילוֹ?",
+   "setting": "Machane Yehuda market, Jerusalem. Esti buys fruit from Moshe.",
+   "lines": [
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "תַּפּוּחִים טְרִיִּים! עֶשֶׂר שֶׁקֶל הַקִּילוֹ!",
+     "en": "Fresh apples! Ten shekels a kilo!"
+    },
+    {
+     "who": "אֶסְתִּי",
+     "voice": "f",
+     "he": "כַּמָּה עוֹלוֹת הַבָּנָנוֹת?",
+     "en": "How much are the bananas?"
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "שְׁמוֹנֶה שֶׁקֶל, גְּבֶרֶת. זוֹל מְאוֹד!",
+     "en": "Eight shekels, madam. Very cheap!"
+    },
+    {
+     "who": "אֶסְתִּי",
+     "voice": "f",
+     "he": "זֶה יָקָר! בַּדּוּכָן הַשֵּׁנִי זֶה שֵׁשׁ.",
+     "en": "That's expensive! At the other stall it's six."
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "נוּ, בִּשְׁבִילֵךְ שֶׁבַע. כַּמָּה לָתֵת?",
+     "en": "Well, for you, seven. How much shall I give you?"
+    },
+    {
+     "who": "אֶסְתִּי",
+     "voice": "f",
+     "he": "קִילוֹ בָּנָנוֹת וּשְׁנֵי קִילוֹ תַּפּוּחִים.",
+     "en": "A kilo of bananas and two kilos of apples."
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "בְּבַקָּשָׁה. עֶשְׂרִים וְשֶׁבַע שֶׁקֶל.",
+     "en": "Here you are. Twenty-seven shekels."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "How much did the bananas cost in the end?",
+     "answer": "seven shekels a kilo",
+     "options": [
+      "seven shekels a kilo",
+      "eight shekels a kilo",
+      "six shekels a kilo"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How many kilos of apples does Esti buy?",
+     "answer": "two",
+     "options": [
+      "two",
+      "one",
+      "three"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "טְרִיִּים": "fresh (m. pl.)",
+    "עוֹלוֹת": "cost (f. pl.)",
+    "הַבָּנָנוֹת": "the bananas",
+    "גְּבֶרֶת": "madam",
+    "בַּדּוּכָן": "at the stall",
+    "הַשֵּׁנִי": "the other, the second",
+    "נוּ": "well, come on",
+    "בִּשְׁבִילֵךְ": "for you (f.)",
+    "לָתֵת": "to give",
+    "וּשְׁנֵי": "and two (m., before a noun)",
+    "תַּפּוּחִים": "apples",
+    "עֶשְׂרִים": "twenty"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "The shuk",
+   "text": "Every city has its **שׁוּק**: Machane Yehuda in Jerusalem, the Carmel market in Tel Aviv, Talpiot in Haifa. Sellers shout prices, offer tastes (**תִּטְעֲמִי!** 'taste!') and expect light bargaining. On Friday mornings the markets are at their busiest, as everyone shops before Shabbat; on Thursday nights some turn into bar streets."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**זוֹל**",
+     "answer": "cheap",
+     "options": [
+      "cheap",
+      "expensive",
+      "fresh",
+      "tasty"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יָקָר**",
+     "answer": "expensive",
+     "options": [
+      "expensive",
+      "cheap",
+      "near",
+      "far"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'How much is a kilo?'",
+     "answer": "כַּמָּה הַקִּילוֹ?",
+     "options": [
+      "כַּמָּה הַקִּילוֹ?",
+      "מָה הַקִּילוֹ?",
+      "אֵיפֹה הַקִּילוֹ?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תַּפּוּחַ**",
+     "answer": "apple",
+     "options": [
+      "apple",
+      "banana",
+      "orange",
+      "tomato"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'That's expensive!'",
+     "answer": "זֶה יָקָר!",
+     "options": [
+      "זֶה יָקָר!",
+      "זֶה זוֹל!",
+      "זֶה טָעִים!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When are markets busiest?",
+     "answer": "Friday morning",
+     "options": [
+      "Friday morning",
+      "Sunday morning",
+      "Saturday afternoon"
+     ],
+     "why": "Everyone shops before Shabbat."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **market**",
+     "answer": "שוק",
+     "accept": [
+      "שוק",
+      "שׁוּק"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **cheap**",
+     "answer": "זול",
+     "accept": [
+      "זול",
+      "זוֹל"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **everything**",
+     "answer": "הכול",
+     "accept": [
+      "הכול",
+      "הַכֹּל",
+      "הכל"
+     ],
+     "why": "Everyday spelling adds ו: הכול."
+    },
+    {
+     "prompt": "Write in Hebrew: **banana**",
+     "answer": "בננה",
+     "accept": [
+      "בננה",
+      "בָּנָנָה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "שׁוּק",
+  "קִילוֹ",
+  "תַּפּוּחַ",
+  "זוֹל",
+  "יָקָר"
+ ]
+}

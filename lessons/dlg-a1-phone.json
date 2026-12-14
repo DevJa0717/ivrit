@@ -1,0 +1,216 @@
+{
+ "he": "בַּטֶּלֶפוֹן",
+ "title": "A phone call",
+ "section": "A1 · Dialogues",
+ "goal": "Answer the phone, ask for someone, and arrange a time.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "אֶפְשָׁר לְדַבֵּר עִם...?",
+   "setting": "Gal calls an office to move an appointment.",
+   "lines": [
+    {
+     "who": "מַזְכִּירָה",
+     "voice": "f",
+     "he": "הַלּוֹ, מִשְׂרַד עוֹרְכֵי דִּין כֹּהֵן, שָׁלוֹם.",
+     "en": "Hello, Cohen law office, good morning."
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "שָׁלוֹם, אֶפְשָׁר לְדַבֵּר עִם עוֹרֶכֶת הַדִּין לֵוִי?",
+     "en": "Hello, may I speak to Ms Levi, the lawyer?"
+    },
+    {
+     "who": "מַזְכִּירָה",
+     "voice": "f",
+     "he": "הִיא בִּפְגִישָׁה עַכְשָׁו. מִי מְדַבֵּר?",
+     "en": "She's in a meeting now. Who's speaking?"
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "גַּל שָׁמִיר. יֵשׁ לִי פְּגִישָׁה אִתָּהּ מָחָר בְּעֶשֶׂר, אֲבָל אֲנִי לֹא יָכוֹל.",
+     "en": "Gal Shamir. I have an appointment with her tomorrow at ten, but I can't make it."
+    },
+    {
+     "who": "מַזְכִּירָה",
+     "voice": "f",
+     "he": "אֵין בְּעָיָה. אוּלַי בְּיוֹם חֲמִישִׁי בְּאַחַת?",
+     "en": "No problem. Maybe on Thursday at one?"
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "בְּסֵדֶר גָּמוּר. תּוֹדָה רַבָּה.",
+     "en": "That's perfectly fine. Thank you very much."
+    },
+    {
+     "who": "מַזְכִּירָה",
+     "voice": "f",
+     "he": "בְּבַקָּשָׁה. יוֹם טוֹב!",
+     "en": "You're welcome. Have a good day!"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why can't Gal speak to the lawyer?",
+     "answer": "she's in a meeting",
+     "options": [
+      "she's in a meeting",
+      "she's on holiday",
+      "she's at home"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When is the new appointment?",
+     "answer": "Thursday at one",
+     "options": [
+      "Thursday at one",
+      "tomorrow at ten",
+      "Thursday at ten"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מַזְכִּירָה": "secretary",
+    "מִשְׂרַד": "office (of)",
+    "עוֹרְכֵי דִּין": "lawyers",
+    "עוֹרֶכֶת הַדִּין": "the lawyer (f.)",
+    "לְדַבֵּר": "to speak",
+    "בִּפְגִישָׁה": "in a meeting",
+    "אִתָּהּ": "with her",
+    "יָכוֹל": "can, able (m.)",
+    "גָּמוּר": "complete(ly)",
+    "בְּאַחַת": "at one"
+   }
+  },
+  {
+   "type": "vocab",
+   "title": "Phone and office words",
+   "tag": "phone"
+  },
+  {
+   "type": "callout",
+   "text": "**Answering the phone** Israelis say **הַלּוֹ** or **כֵּן?** 'yes?'. To leave a message: **אֶפְשָׁר לְהַשְׁאִיר הוֹדָעָה?** To spell a name or give a number, digits are read one by one, in the feminine counting form: 052-3… = **אֶפֶס, חָמֵשׁ, שְׁתַּיִם, שָׁלוֹשׁ…**"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "How do Israelis answer the phone?",
+     "answer": "הַלּוֹ",
+     "options": [
+      "הַלּוֹ",
+      "שָׁלוֹם רַב",
+      "בְּתֵאָבוֹן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Who's speaking?'",
+     "answer": "מִי מְדַבֵּר?",
+     "options": [
+      "מִי מְדַבֵּר?",
+      "מָה מְדַבֵּר?",
+      "אֵיפֹה מְדַבֵּר?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'May I speak to Dana?'",
+     "answer": "אֶפְשָׁר לְדַבֵּר עִם דָּנָה?",
+     "options": [
+      "אֶפְשָׁר לְדַבֵּר עִם דָּנָה?",
+      "יֵשׁ דָּנָה לְדַבֵּר?",
+      "דָּנָה מְדַבֶּרֶת?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּסֵדֶר גָּמוּר**",
+     "answer": "perfectly fine",
+     "options": [
+      "perfectly fine",
+      "not OK",
+      "in order of"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פְּגִישָׁה**",
+     "answer": "meeting, appointment",
+     "options": [
+      "meeting, appointment",
+      "message",
+      "office"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הוֹדָעָה**",
+     "answer": "message",
+     "options": [
+      "message",
+      "number",
+      "meeting"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **OK**",
+     "answer": "בסדר",
+     "accept": [
+      "בסדר",
+      "בְּסֵדֶר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **maybe**",
+     "answer": "אולי",
+     "accept": [
+      "אולי",
+      "אוּלַי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **number**",
+     "answer": "מספר",
+     "accept": [
+      "מספר",
+      "מִסְפָּר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **just a moment**",
+     "answer": "רגע",
+     "accept": [
+      "רגע",
+      "רֶגַע"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "הַלּוֹ",
+  "רֶגַע",
+  "פְּגִישָׁה",
+  "בְּסֵדֶר",
+  "אוּלַי",
+  "מִסְפָּר"
+ ]
+}
