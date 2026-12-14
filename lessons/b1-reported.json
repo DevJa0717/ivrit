@@ -1,0 +1,108 @@
+{
+ "he": "דִּבּוּר עָקִיף",
+ "title": "Reported speech and questions",
+ "section": "B1 · Sentences",
+ "goal": "Report what someone said or asked, keeping the original tense.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Report a statement with **שֶׁ־** after a verb of saying, thinking or knowing: **הוּא אָמַר שֶׁהוּא עָיֵף** 'he said (that) he was tired'.\n\n**The big difference from English:** Hebrew keeps the **tense of the original words**. He said 'I am tired' → **אָמַר שֶׁהוּא עָיֵף** (present). She said 'I'll come' → **אָמְרָה שֶׁהִיא תָּבוֹא** (future), where English says 'would come'."
+  },
+  {
+   "type": "table",
+   "title": "Reporting questions",
+   "head": [
+    "Direct",
+    "Reported"
+   ],
+   "rows": [
+    [
+     "**אַתָּה בָּא?**",
+     "**הִיא שָׁאֲלָה אִם אֲנִי בָּא**"
+    ],
+    [
+     "**אֵיפֹה אַתְּ גָּרָה?**",
+     "**הוּא שָׁאַל אֵיפֹה אֲנִי גָּרָה**"
+    ],
+    [
+     "**מָתַי הָרַכֶּבֶת יוֹצֵאת?**",
+     "**שָׁאַלְתִּי מָתַי הָרַכֶּבֶת יוֹצֵאת**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Yes/no questions are reported with **אִם** 'if, whether'. Wh-questions keep their question word with no שֶׁ. Useful verbs: **אָמַר** say, **סִפֵּר** tell, **שָׁאַל** ask, **הִסְבִּיר** explain, **חָשַׁב** think, **יָדַע** know, **הִבְטִיחַ** promise."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "הוּא הִבְטִיחַ שֶׁהוּא יִתְקַשֵּׁר",
+     "en": "He promised he would call"
+    },
+    {
+     "he": "לֹא יָדַעְתִּי שֶׁאַתְּ מְדַבֶּרֶת רוּסִית",
+     "en": "I didn't know you spoke Russian"
+    },
+    {
+     "he": "הִיא שָׁאֲלָה אִם יֵשׁ חֲנָיָה",
+     "en": "She asked whether there was parking"
+    },
+    {
+     "he": "אֲנִי לֹא זוֹכֵר אֵיפֹה שַׂמְתִּי אֶת הַמַּפְתְּחוֹת",
+     "en": "I don't remember where I put the keys"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Dan: 'I'm hungry.' → Dan said that he…",
+     "answer": "דָּן אָמַר שֶׁהוּא רָעֵב",
+     "options": [
+      "דָּן אָמַר שֶׁהוּא רָעֵב",
+      "דָּן אָמַר שֶׁהוּא הָיָה רָעֵב",
+      "דָּן אָמַר אִם הוּא רָעֵב"
+     ],
+     "why": "Keep the present."
+    },
+    {
+     "prompt": "Maya: 'I'll come tomorrow.' → She said that she would come…",
+     "answer": "הִיא אָמְרָה שֶׁהִיא תָּבוֹא מָחָר",
+     "options": [
+      "הִיא אָמְרָה שֶׁהִיא תָּבוֹא מָחָר",
+      "הִיא אָמְרָה שֶׁהִיא בָּאָה מָחָר אֶתְמוֹל",
+      "הִיא אָמְרָה שֶׁהִיא הָיְתָה בָּאָה"
+     ],
+     "why": "Keep the future."
+    },
+    {
+     "prompt": "'He asked whether I was coming.'",
+     "answer": "הוּא שָׁאַל אִם אֲנִי בָּא",
+     "options": [
+      "הוּא שָׁאַל אִם אֲנִי בָּא",
+      "הוּא שָׁאַל שֶׁאֲנִי בָּא",
+      "הוּא שָׁאַל הַאִם בָּאתִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I don't know where she lives.'",
+     "answer": "אֲנִי לֹא יוֹדֵעַ אֵיפֹה הִיא גָּרָה",
+     "options": [
+      "אֲנִי לֹא יוֹדֵעַ אֵיפֹה הִיא גָּרָה",
+      "אֲנִי לֹא יוֹדֵעַ שֶׁאֵיפֹה הִיא גָּרָה",
+      "אֲנִי לֹא יוֹדֵעַ אֵיפֹה הִיא גָּרָה הָיְתָה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

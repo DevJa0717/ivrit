@@ -1,0 +1,138 @@
+{
+ "he": "פֻּעַל וְהֻפְעַל",
+ "title": "Pu'al and huf'al: passive participles",
+ "section": "B1",
+ "goal": "Recognise the passives of pi'el and hif'il, used mostly as adjectives.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The last two binyanim are the **passives of pi'el and hif'il**. Their vowel is **u** (written **ֻ** or ו). In speech they are used mainly in the present, as **adjectives**: **מְסֻדָּר** 'tidy, organised', **מֻזְמָן** 'invited'."
+  },
+  {
+   "type": "table",
+   "title": "Active and passive",
+   "head": [
+    "Active",
+    "Passive",
+    "Present (adj.)"
+   ],
+   "rows": [
+    [
+     "pi'el **סִדֵּר** arrange",
+     "pu'al **סֻדַּר** was arranged",
+     "**מְסֻדָּר** organised"
+    ],
+    [
+     "pi'el **בִּשֵּׁל** cook",
+     "pu'al **בֻּשַּׁל** was cooked",
+     "**מְבֻשָּׁל** cooked"
+    ],
+    [
+     "pi'el **עִשֵּׁן** smoke",
+     "pu'al **עֻשַּׁן** was smoked",
+     "**מְעֻשָּׁן** smoked"
+    ],
+    [
+     "hif'il **הִזְמִין** invite",
+     "huf'al **הֻזְמַן** was invited",
+     "**מֻזְמָן** invited"
+    ],
+    [
+     "hif'il **הִכְנִיס** put in",
+     "huf'al **הֻכְנַס** was put in",
+     "**מֻכְנָס** inserted"
+    ],
+    [
+     "hif'il **הִכִּיר** know",
+     "huf'al **הֻכַּר** was recognised",
+     "**מֻכָּר** familiar"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Fixed adjectives** worth learning as words: **מְעַנְיֵן** is active 'interesting' but **מְעֻנְיָן** is passive 'interested'; **מְאֻשָּׁר** 'happy', **מְפֻרְסָם** 'famous', **מְסֻכָּן** 'dangerous', **מֻכָּן** 'ready', **מֻתָּר** 'allowed'. In news and official texts you'll see the past too: **הַחֹק אֻשַּׁר** 'the law was approved'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מְסֻדָּר** means…",
+     "answer": "tidy, organised",
+     "options": [
+      "tidy, organised",
+      "organising",
+      "to organise"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I'm interested' (man)",
+     "answer": "אֲנִי מְעֻנְיָן",
+     "options": [
+      "אֲנִי מְעֻנְיָן",
+      "אֲנִי מְעַנְיֵן",
+      "אֲנִי מִתְעַנֵּן"
+     ],
+     "why": "מְעַנְיֵן = interesting."
+    },
+    {
+     "prompt": "**הֻזְמַנְתִּי** means…",
+     "answer": "I was invited",
+     "options": [
+      "I was invited",
+      "I invited",
+      "I ordered"
+     ],
+     "why": "Huf'al."
+    },
+    {
+     "prompt": "**מְסֻכָּן**",
+     "answer": "dangerous",
+     "options": [
+      "dangerous",
+      "poor",
+      "ready"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַחֹק אֻשַּׁר** means…",
+     "answer": "the law was approved",
+     "options": [
+      "the law was approved",
+      "the law approves",
+      "the law will be approved"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **famous** (m.)",
+     "answer": "מפורסם",
+     "accept": [
+      "מפורסם",
+      "מְפֻרְסָם"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **ready** (m.)",
+     "answer": "מוכן",
+     "accept": [
+      "מוכן",
+      "מֻכָּן"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -343,6 +343,84 @@
    ]
   },
   {
+   "label": "B1 · Unit 6",
+   "title": "The verb system in depth",
+   "lessons": [
+    {
+     "id": "b1-paal-families",
+     "he": "גִּזְרוֹת בְּפָעַל",
+     "title": "Pa'al verb families",
+     "file": "b1-paal-families.json"
+    },
+    {
+     "id": "b1-piel",
+     "he": "בִּנְיַן פִּעֵל",
+     "title": "Pi'el in depth",
+     "file": "b1-piel.json"
+    },
+    {
+     "id": "b1-hifil",
+     "he": "בִּנְיַן הִפְעִיל",
+     "title": "Hif'il in depth",
+     "file": "b1-hifil.json"
+    },
+    {
+     "id": "b1-hitpael",
+     "he": "בִּנְיַן הִתְפַּעֵל",
+     "title": "Hitpa'el in depth",
+     "file": "b1-hitpael.json"
+    },
+    {
+     "id": "b1-nifal",
+     "he": "בִּנְיַן נִפְעַל",
+     "title": "Nif'al: the passive and more",
+     "file": "b1-nifal.json"
+    },
+    {
+     "id": "b1-passive-pual",
+     "he": "פֻּעַל וְהֻפְעַל",
+     "title": "Pu'al and huf'al",
+     "file": "b1-passive-pual.json"
+    }
+   ]
+  },
+  {
+   "label": "B1 · Unit 7",
+   "title": "Building sentences",
+   "lessons": [
+    {
+     "id": "b1-relatives",
+     "he": "מִשְׁפְּטֵי זִיקָה",
+     "title": "Relative clauses with שֶׁ",
+     "file": "b1-relatives.json"
+    },
+    {
+     "id": "b1-reported",
+     "he": "דִּבּוּר עָקִיף",
+     "title": "Reported speech and questions",
+     "file": "b1-reported.json"
+    },
+    {
+     "id": "b1-time-cause",
+     "he": "זְמַן, סִבָּה וְתַכְלִית",
+     "title": "Time, cause and purpose",
+     "file": "b1-time-cause.json"
+    },
+    {
+     "id": "b1-conditionals",
+     "he": "מִשְׁפְּטֵי תְּנַאי",
+     "title": "Conditionals",
+     "file": "b1-conditionals.json"
+    },
+    {
+     "id": "b1-comparison",
+     "he": "הַשְׁוָאָה",
+     "title": "Comparison",
+     "file": "b1-comparison.json"
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "colloquial": true,

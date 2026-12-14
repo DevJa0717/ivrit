@@ -1,0 +1,198 @@
+{
+ "he": "בִּנְיַן פִּעֵל",
+ "title": "Pi'el in depth",
+ "section": "B1",
+ "goal": "Conjugate pi'el in all tenses and recognise its meanings.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Pi'el has a **doubled middle root letter** (a dagesh where the letter allows) and the prefix **מְ־** in the present. It often makes an action intensive or causative, or forms verbs from nouns: **סִפֵּר** 'tell' (from ס־פ־ר), **טִלְפֵּן** 'phone' (from טֶלֶפוֹן), **בִּקֵּר** 'visit'."
+  },
+  {
+   "type": "table",
+   "title": "ד־ב־ר speak",
+   "head": [
+    "",
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "rows": [
+    [
+     "I",
+     "**דִּבַּרְתִּי**",
+     "**מְדַבֵּר / מְדַבֶּרֶת**",
+     "**אֲדַבֵּר**"
+    ],
+    [
+     "you m.",
+     "**דִּבַּרְתָּ**",
+     "**מְדַבֵּר**",
+     "**תְּדַבֵּר**"
+    ],
+    [
+     "you f.",
+     "**דִּבַּרְתְּ**",
+     "**מְדַבֶּרֶת**",
+     "**תְּדַבְּרִי**"
+    ],
+    [
+     "he",
+     "**דִּבֵּר**",
+     "**מְדַבֵּר**",
+     "**יְדַבֵּר**"
+    ],
+    [
+     "she",
+     "**דִּבְּרָה**",
+     "**מְדַבֶּרֶת**",
+     "**תְּדַבֵּר**"
+    ],
+    [
+     "we",
+     "**דִּבַּרְנוּ**",
+     "**מְדַבְּרִים**",
+     "**נְדַבֵּר**"
+    ],
+    [
+     "they",
+     "**דִּבְּרוּ**",
+     "**מְדַבְּרִים / מְדַבְּרוֹת**",
+     "**יְדַבְּרוּ**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Infinitive **לְדַבֵּר**. Four-letter roots fit into pi'el naturally: **טִלְפֵּן, תִּרְגֵּם** 'translate', **פִּרְסֵם** 'publish', and new slang verbs like **סִמֵּס** 'text' and **גִּגֵּל** 'google'. With a guttural middle letter there is no doubling and the vowel lengthens: **בֵּרַךְ** 'bless', **מְבָרֵךְ**."
+  },
+  {
+   "type": "examples",
+   "title": "Common pi'el verbs",
+   "items": [
+    {
+     "he": "שִׁלַּמְתִּי בְּמְזֻמָּן",
+     "en": "I paid in cash"
+    },
+    {
+     "he": "הוּא מְחַפֵּשׂ עֲבוֹדָה",
+     "en": "He's looking for a job"
+    },
+    {
+     "he": "נְבַקֵּר אֶצְלְכֶם בְּשַׁבָּת",
+     "en": "We'll visit you on Shabbat"
+    },
+    {
+     "he": "סַפְּרִי לִי מָה קָרָה",
+     "en": "Tell me what happened (to a woman)"
+    },
+    {
+     "he": "הִיא מְטַפֶּלֶת בַּיְּלָדִים",
+     "en": "She looks after the children"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הִיא ___** (spoke, past)",
+     "answer": "דִּבְּרָה",
+     "options": [
+      "דִּבְּרָה",
+      "דִּבֵּר",
+      "מְדַבֶּרֶת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲנַחְנוּ ___** (will speak)",
+     "answer": "נְדַבֵּר",
+     "options": [
+      "נְדַבֵּר",
+      "נִדְבַּר",
+      "מְדַבְּרִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'He's looking for' (present)",
+     "answer": "מְחַפֵּשׂ",
+     "options": [
+      "מְחַפֵּשׂ",
+      "חוֹפֵשׂ",
+      "מַחְפִּישׂ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Infinitive of **שִׁלֵּם** 'pay'",
+     "answer": "לְשַׁלֵּם",
+     "options": [
+      "לְשַׁלֵּם",
+      "לִשְׁלֹם",
+      "לְהַשְׁלִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סִמֵּס** means…",
+     "answer": "texted",
+     "options": [
+      "texted",
+      "smiled",
+      "signed"
+     ],
+     "why": "From SMS."
+    },
+    {
+     "prompt": "**אֲנִי ___** (visited)",
+     "answer": "בִּקַּרְתִּי",
+     "options": [
+      "בִּקַּרְתִּי",
+      "בִּקֵּר",
+      "מְבַקֵּר"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **to speak**",
+     "answer": "לדבר",
+     "accept": [
+      "לדבר",
+      "לְדַבֵּר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **he told** (pi'el ס־פ־ר)",
+     "answer": "סיפר",
+     "accept": [
+      "סיפר",
+      "סִפֵּר",
+      "ספר"
+     ],
+     "why": "Ktiv male adds י: סיפר."
+    },
+    {
+     "prompt": "Write in Hebrew: **we paid**",
+     "answer": "שילמנו",
+     "accept": [
+      "שילמנו",
+      "שִׁלַּמְנוּ",
+      "שלמנו"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

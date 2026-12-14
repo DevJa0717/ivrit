@@ -1,0 +1,119 @@
+{
+ "he": "מִשְׁפְּטֵי זִיקָה",
+ "title": "Relative clauses with שֶׁ",
+ "section": "B1 · Sentences",
+ "goal": "Join sentences with שֶׁ 'who, which, that', including the pronoun that comes back at the end.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**שֶׁ־** joins onto the next word and covers 'who', 'which' and 'that': **הָאִישׁ שֶׁגָּר לְמַטָּה** 'the man who lives downstairs', **הַסֶּרֶט שֶׁרָאִינוּ** 'the film (that) we saw'. It is never left out, unlike English 'that'."
+  },
+  {
+   "type": "callout",
+   "text": "**The returning pronoun.** When the noun is not the subject or direct object, Hebrew repeats it as a pronoun ending inside the clause: **הַחֲבֵרָה שֶׁדִּבַּרְתִּי אִתָּהּ** 'the friend I talked **with her**' = the friend I talked with. **הָעִיר שֶׁגַּרְתִּי בָּהּ** 'the city I lived **in it**'. **הָאִישׁ שֶׁהַבַּיִת שֶׁלּוֹ…** 'the man whose house…'."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "זֹאת הַמִּסְעָדָה שֶׁסִּפַּרְתִּי לְךָ עָלֶיהָ",
+     "en": "This is the restaurant I told you about"
+    },
+    {
+     "he": "יֵשׁ לִי שָׁכֵן שֶׁמְּנַגֵּן בְּתֻפִּים",
+     "en": "I have a neighbour who plays the drums"
+    },
+    {
+     "he": "הַבַּחוּרָה שֶׁיָּשַׁבְתִּי לְיָדָהּ",
+     "en": "The young woman I sat next to"
+    },
+    {
+     "he": "כָּל מָה שֶׁאַתָּה צָרִיךְ",
+     "en": "Everything (that) you need"
+    },
+    {
+     "he": "מִי שֶׁרוֹצֶה, יָכוֹל לָבוֹא",
+     "en": "Whoever wants to can come"
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "אֲשֶׁר",
+   "text": "In formal and biblical-style Hebrew you'll meet **אֲשֶׁר** in place of שֶׁ: **הָאָרֶץ אֲשֶׁר אַרְאֶךָּ** 'the land that I will show you'. Newspapers use it in headlines; speech almost never."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'the city I live in'",
+     "answer": "הָעִיר שֶׁאֲנִי גָּר בָּהּ",
+     "options": [
+      "הָעִיר שֶׁאֲנִי גָּר בָּהּ",
+      "הָעִיר אֲנִי גָּר בָּהּ",
+      "הָעִיר שֶׁאֲנִי גָּר"
+     ],
+     "why": "שֶׁ is required, and so is בָּהּ."
+    },
+    {
+     "prompt": "'the man I spoke with'",
+     "answer": "הָאִישׁ שֶׁדִּבַּרְתִּי אִתּוֹ",
+     "options": [
+      "הָאִישׁ שֶׁדִּבַּרְתִּי אִתּוֹ",
+      "הָאִישׁ שֶׁדִּבַּרְתִּי עִם",
+      "הָאִישׁ דִּבַּרְתִּי אִתּוֹ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'everything you want'",
+     "answer": "כָּל מָה שֶׁאַתָּה רוֹצֶה",
+     "options": [
+      "כָּל מָה שֶׁאַתָּה רוֹצֶה",
+      "כָּל שֶׁאַתָּה רוֹצֶה מָה",
+      "הַכֹּל אַתָּה רוֹצֶה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִי שֶׁ…** means…",
+     "answer": "whoever, the one who",
+     "options": [
+      "whoever, the one who",
+      "who? (question)",
+      "whose"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'the girl whose father…'",
+     "answer": "הַיַּלְדָּה שֶׁאַבָּא שֶׁלָּהּ…",
+     "options": [
+      "הַיַּלְדָּה שֶׁאַבָּא שֶׁלָּהּ…",
+      "הַיַּלְדָּה שֶׁל אַבָּא…",
+      "הַיַּלְדָּה מִי אַבָּא…"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **the book that I read**",
+     "answer": "הספר שקראתי",
+     "accept": [
+      "הספר שקראתי",
+      "הַסֵּפֶר שֶׁקָּרָאתִי"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,171 @@
+{
+ "he": "בִּנְיַן הִתְפַּעֵל",
+ "title": "Hitpa'el in depth",
+ "section": "B1",
+ "goal": "Conjugate hitpa'el, spot the letter-swap rule, and use it for reflexive, reciprocal and change-of-state verbs.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hitpa'el has the prefix **הִתְ־** (past, infinitive) or **מִתְ־** (present), with a doubled middle letter like pi'el. It is often **reflexive** (**הִתְלַבֵּשׁ** dress oneself), **reciprocal** (**הִתְכַּתְּבוּ** wrote to each other) or describes a **change of state** (**הִתְאַהֵב** fall in love)."
+  },
+  {
+   "type": "table",
+   "title": "ל־ב־ש get dressed",
+   "head": [
+    "",
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "rows": [
+    [
+     "I",
+     "**הִתְלַבַּשְׁתִּי**",
+     "**מִתְלַבֵּשׁ / מִתְלַבֶּשֶׁת**",
+     "**אֶתְלַבֵּשׁ**"
+    ],
+    [
+     "he",
+     "**הִתְלַבֵּשׁ**",
+     "**מִתְלַבֵּשׁ**",
+     "**יִתְלַבֵּשׁ**"
+    ],
+    [
+     "she",
+     "**הִתְלַבְּשָׁה**",
+     "**מִתְלַבֶּשֶׁת**",
+     "**תִּתְלַבֵּשׁ**"
+    ],
+    [
+     "we",
+     "**הִתְלַבַּשְׁנוּ**",
+     "**מִתְלַבְּשִׁים**",
+     "**נִתְלַבֵּשׁ**"
+    ],
+    [
+     "they",
+     "**הִתְלַבְּשׁוּ**",
+     "**מִתְלַבְּשִׁים**",
+     "**יִתְלַבְּשׁוּ**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The swap rule.** When a root starts with a hissing sound, the ת of the prefix swaps places with it: **ס־כ־ל → הִסְתַּכֵּל** 'look' (not *הִתְסַכֵּל*), **ש־מ־ש → הִשְׁתַּמֵּשׁ** 'use'. After **צ** the ת becomes **ט**: **הִצְטַלֵּם** 'have a photo taken'. After **ז** it becomes **ד**: **הִזְדַּקֵּן** 'grow old'. Recognising this saves a lot of dictionary time."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "הֵם הִתְחַתְּנוּ בַּשָּׁנָה שֶׁעָבְרָה",
+     "en": "They got married last year"
+    },
+    {
+     "he": "אֲנִי מִשְׁתַּמֶּשֶׁת בָּאַפְּלִיקַצְיָה הַזֹּאת כָּל יוֹם",
+     "en": "I use this app every day"
+    },
+    {
+     "he": "תִּתְקַשֵּׁר אֵלַי כְּשֶׁאַתָּה מַגִּיעַ",
+     "en": "Call me when you arrive"
+    },
+    {
+     "he": "הִסְתַּכַּלְתִּי עָלָיו וְהִתְחַלְתִּי לִצְחֹק",
+     "en": "I looked at him and started laughing"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הִיא ___** (got dressed)",
+     "answer": "הִתְלַבְּשָׁה",
+     "options": [
+      "הִתְלַבְּשָׁה",
+      "מִתְלַבֶּשֶׁת",
+      "הִלְבִּישָׁה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Root of **הִסְתַּכֵּל**",
+     "answer": "ס־כ־ל",
+     "options": [
+      "ס־כ־ל",
+      "ת־כ־ל",
+      "ס־ת־כ"
+     ],
+     "why": "The ת swaps with ס."
+    },
+    {
+     "prompt": "Root of **הִצְטַלֵּם**",
+     "answer": "צ־ל־ם",
+     "options": [
+      "צ־ל־ם",
+      "ט־ל־ם",
+      "צ־ט־ל"
+     ],
+     "why": "After צ the ת becomes ט."
+    },
+    {
+     "prompt": "**הֵם הִתְחַתְּנוּ** means…",
+     "answer": "they got married",
+     "options": [
+      "they got married",
+      "they will marry",
+      "they married us off"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Call me' (to a man, everyday)",
+     "answer": "תִּתְקַשֵּׁר אֵלַי",
+     "options": [
+      "תִּתְקַשֵּׁר אֵלַי",
+      "הִתְקַשֵּׁר אֵלַי אֶתְמוֹל",
+      "מִתְקַשֵּׁר אוֹתִי"
+     ],
+     "why": "Future as imperative."
+    },
+    {
+     "prompt": "Infinitive of **הִשְׁתַּמֵּשׁ**",
+     "answer": "לְהִשְׁתַּמֵּשׁ",
+     "options": [
+      "לְהִשְׁתַּמֵּשׁ",
+      "לְהִתְשַׁמֵּשׁ",
+      "לְשַׁמֵּשׁ"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **to get dressed**",
+     "answer": "להתלבש",
+     "accept": [
+      "להתלבש",
+      "לְהִתְלַבֵּשׁ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **I looked** (at)",
+     "answer": "הסתכלתי",
+     "accept": [
+      "הסתכלתי",
+      "הִסְתַּכַּלְתִּי"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

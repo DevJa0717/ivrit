@@ -1,0 +1,205 @@
+{
+ "he": "בִּנְיַן הִפְעִיל",
+ "title": "Hif'il in depth",
+ "section": "B1",
+ "goal": "Conjugate hif'il, including the common hollow and פ״נ types, and use it as the causative.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hif'il is marked by **ה** in the past and infinitive, **מַ־** in the present, and an **י** in most forms: **הִזְמִין, מַזְמִין, יַזְמִין, לְהַזְמִין**. It is often **causative**: **רָקַד** 'dance' → **הִרְקִיד** 'make dance'; **אָכַל** 'eat' → **הֶאֱכִיל** 'feed'; **נִכְנַס** 'enter' → **הִכְנִיס** 'put in'."
+  },
+  {
+   "type": "table",
+   "title": "ז־מ־ן order, invite",
+   "head": [
+    "",
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "rows": [
+    [
+     "I",
+     "**הִזְמַנְתִּי**",
+     "**מַזְמִין / מַזְמִינָה**",
+     "**אַזְמִין**"
+    ],
+    [
+     "you m.",
+     "**הִזְמַנְתָּ**",
+     "**מַזְמִין**",
+     "**תַּזְמִין**"
+    ],
+    [
+     "he",
+     "**הִזְמִין**",
+     "**מַזְמִין**",
+     "**יַזְמִין**"
+    ],
+    [
+     "she",
+     "**הִזְמִינָה**",
+     "**מַזְמִינָה**",
+     "**תַּזְמִין**"
+    ],
+    [
+     "we",
+     "**הִזְמַנּוּ**",
+     "**מַזְמִינִים**",
+     "**נַזְמִין**"
+    ],
+    [
+     "they",
+     "**הִזְמִינוּ**",
+     "**מַזְמִינִים / מַזְמִינוֹת**",
+     "**יַזְמִינוּ**"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Two very common types",
+   "head": [
+    "Type",
+    "Past (he)",
+    "Present",
+    "Future (he)",
+    "Infinitive"
+   ],
+   "rows": [
+    [
+     "פ״נ: נ־ג־ע arrive",
+     "**הִגִּיעַ**",
+     "**מַגִּיעַ**",
+     "**יַגִּיעַ**",
+     "**לְהַגִּיעַ**"
+    ],
+    [
+     "פ״נ: נ־ג־ד say, tell",
+     "**הִגִּיד**",
+     "**מַגִּיד**",
+     "**יַגִּיד**",
+     "**לְהַגִּיד**"
+    ],
+    [
+     "Hollow: ב־י־ן understand",
+     "**הֵבִין**",
+     "**מֵבִין**",
+     "**יָבִין**",
+     "**לְהָבִין**"
+    ],
+    [
+     "Hollow: כ־י־ר know (a person)",
+     "**הִכִּיר**",
+     "**מַכִּיר**",
+     "**יַכִּיר**",
+     "**לְהַכִּיר**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**נָעִים לְהַכִּיר** 'nice to meet you' is a hif'il infinitive. **אֲנִי לֹא מֵבִין** is the phrase you'll use most in your first year. Other everyday hif'il verbs: **הִתְחִיל** start, **הִרְגִּישׁ** feel, **הִסְבִּיר** explain, **הִמְלִיץ** recommend, **הִסְכִּים** agree."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אֲנִי ___** (ordered)",
+     "answer": "הִזְמַנְתִּי",
+     "options": [
+      "הִזְמַנְתִּי",
+      "הִזְמִין",
+      "מַזְמִין"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַרַכֶּבֶת ___** (arrives)",
+     "answer": "מַגִּיעָה",
+     "options": [
+      "מַגִּיעָה",
+      "הִגִּיעָה",
+      "נוֹגַעַת"
+     ],
+     "why": "פ״נ hif'il: present מַגִּיעַ."
+    },
+    {
+     "prompt": "'I don't understand.' (woman)",
+     "answer": "אֲנִי לֹא מְבִינָה",
+     "options": [
+      "אֲנִי לֹא מְבִינָה",
+      "אֲנִי לֹא מַבִּינָה",
+      "אֲנִי לֹא הֵבִינָה"
+     ],
+     "why": "Hollow: מֵבִין / מְבִינָה."
+    },
+    {
+     "prompt": "**הֶאֱכִיל** means…",
+     "answer": "fed",
+     "options": [
+      "fed",
+      "ate",
+      "was eaten"
+     ],
+     "why": "Causative of אָכַל."
+    },
+    {
+     "prompt": "Infinitive of **הִתְחִיל**",
+     "answer": "לְהַתְחִיל",
+     "options": [
+      "לְהַתְחִיל",
+      "לְהִתְחִיל",
+      "לִתְחֹל"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נַגִּיעַ** means…",
+     "answer": "we'll arrive",
+     "options": [
+      "we'll arrive",
+      "we arrived",
+      "they arrive"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **to understand**",
+     "answer": "להבין",
+     "accept": [
+      "להבין",
+      "לְהָבִין"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **she arrived**",
+     "answer": "הגיעה",
+     "accept": [
+      "הגיעה",
+      "הִגִּיעָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **I'll explain**",
+     "answer": "אסביר",
+     "accept": [
+      "אסביר",
+      "אַסְבִּיר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

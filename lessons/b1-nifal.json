@@ -1,0 +1,209 @@
+{
+ "he": "בִּנְיַן נִפְעַל",
+ "title": "Nif'al: the passive and more",
+ "section": "B1",
+ "goal": "Conjugate nif'al and use it as the passive of pa'al, and for common verbs like enter, stay and meet.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Nif'al has **נִ־** in the past and present, and a **doubled first letter** in the future and infinitive: **נִכְנַס, נִכְנָס, יִכָּנֵס, לְהִכָּנֵס**. It is the usual **passive of pa'al** (**כָּתַב** wrote → **נִכְתַּב** was written; **סָגַר** closed → **נִסְגַּר** was closed), but many everyday verbs live only in nif'al."
+  },
+  {
+   "type": "table",
+   "title": "כ־נ־ס enter",
+   "head": [
+    "",
+    "Past",
+    "Present",
+    "Future"
+   ],
+   "rows": [
+    [
+     "I",
+     "**נִכְנַסְתִּי**",
+     "**נִכְנָס / נִכְנֶסֶת**",
+     "**אֶכָּנֵס**"
+    ],
+    [
+     "he",
+     "**נִכְנַס**",
+     "**נִכְנָס**",
+     "**יִכָּנֵס**"
+    ],
+    [
+     "she",
+     "**נִכְנְסָה**",
+     "**נִכְנֶסֶת**",
+     "**תִּכָּנֵס**"
+    ],
+    [
+     "we",
+     "**נִכְנַסְנוּ**",
+     "**נִכְנָסִים**",
+     "**נִכָּנֵס**"
+    ],
+    [
+     "they",
+     "**נִכְנְסוּ**",
+     "**נִכְנָסִים**",
+     "**יִכָּנְסוּ**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Past or present?** **נִכְנַס** (he entered) and **נִכְנָס** (he enters) differ only in one vowel, and unpointed they are both **נכנס**. Context and the feminine help: past **נִכְנְסָה**, present **נִכְנֶסֶת**."
+  },
+  {
+   "type": "table",
+   "title": "Everyday nif'al verbs",
+   "head": [
+    "Verb",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**נִשְׁאַר**",
+     "stay, remain"
+    ],
+    [
+     "**נִפְגַּשׁ**",
+     "meet (each other)"
+    ],
+    [
+     "**נִרְדַּם**",
+     "fall asleep"
+    ],
+    [
+     "**נִזְכַּר**",
+     "remember (suddenly)"
+    ],
+    [
+     "**נִהְיָה**",
+     "become"
+    ],
+    [
+     "**נִמְצָא**",
+     "be located, be found"
+    ],
+    [
+     "**נִגְמַר**",
+     "end, run out"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "הַחֲנוּת נִסְגֶּרֶת בְּתֵשַׁע",
+     "en": "The shop closes at nine"
+    },
+    {
+     "he": "הַסֵּפֶר נִכְתַּב בִּשְׁנַת 1948",
+     "en": "The book was written in 1948"
+    },
+    {
+     "he": "נִפָּגֵשׁ בַּשָּׁעָה שְׁמוֹנֶה?",
+     "en": "Shall we meet at eight?"
+    },
+    {
+     "he": "נִגְמַר הֶחָלָב",
+     "en": "We've run out of milk (lit. the milk ended)"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַמִּכְתָּב ___** (was written)",
+     "answer": "נִכְתַּב",
+     "options": [
+      "נִכְתַּב",
+      "כָּתַב",
+      "הִכְתִּיב"
+     ],
+     "why": "Passive of pa'al."
+    },
+    {
+     "prompt": "**אֲנִי ___** (will enter)",
+     "answer": "אֶכָּנֵס",
+     "options": [
+      "אֶכָּנֵס",
+      "אֶנְכַּנֵס",
+      "נִכְנַסְתִּי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Shall we meet at eight?'",
+     "answer": "נִפָּגֵשׁ בִּשְׁמוֹנֶה?",
+     "options": [
+      "נִפָּגֵשׁ בִּשְׁמוֹנֶה?",
+      "נִפְגַּשְׁנוּ בִּשְׁמוֹנֶה?",
+      "נִפְגֹּשׁ בִּשְׁמוֹנֶה?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נִגְמַר הַקָּפֶה** means…",
+     "answer": "the coffee has run out",
+     "options": [
+      "the coffee has run out",
+      "the coffee is ready",
+      "finish your coffee"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הִיא ___** (stayed)",
+     "answer": "נִשְׁאֲרָה",
+     "options": [
+      "נִשְׁאֲרָה",
+      "נִשְׁאֶרֶת",
+      "שָׁאֲלָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נִרְדַּמְתִּי** means…",
+     "answer": "I fell asleep",
+     "options": [
+      "I fell asleep",
+      "I woke up",
+      "I'm sleepy"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **to enter**",
+     "answer": "להיכנס",
+     "accept": [
+      "להיכנס",
+      "לְהִכָּנֵס"
+     ],
+     "why": "Ktiv male: להיכנס."
+    },
+    {
+     "prompt": "Write in Hebrew: **he stayed**",
+     "answer": "נשאר",
+     "accept": [
+      "נשאר",
+      "נִשְׁאַר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

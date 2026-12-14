@@ -1,0 +1,242 @@
+{
+ "he": "גִּזְרוֹת בְּפָעַל",
+ "title": "Pa'al verb families",
+ "section": "B1",
+ "goal": "Recognise the main irregular pa'al families: guttural, פ״נ, פ״י and ל״ה, and predict their future and infinitive.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A **גִּזְרָה** is a family of roots that behave alike because of one 'weak' letter. Once you know the family, the forms are predictable. Strong verbs like **כָּתַב** are the model; the families change a vowel or drop a letter."
+  },
+  {
+   "type": "table",
+   "title": "The families at a glance",
+   "head": [
+    "Family",
+    "Example",
+    "he past",
+    "he future",
+    "Infinitive"
+   ],
+   "rows": [
+    [
+     "Strong",
+     "כ־ת־ב write",
+     "**כָּתַב**",
+     "**יִכְתֹּב**",
+     "**לִכְתֹּב**"
+    ],
+    [
+     "Guttural first (ע, ח, ה)",
+     "ע־ב־ד work",
+     "**עָבַד**",
+     "**יַעֲבֹד**",
+     "**לַעֲבֹד**"
+    ],
+    [
+     "פ״א (some)",
+     "א־כ־ל eat",
+     "**אָכַל**",
+     "**יֹאכַל**",
+     "**לֶאֱכֹל**"
+    ],
+    [
+     "פ״נ (נ drops)",
+     "נ־ס־ע travel",
+     "**נָסַע**",
+     "**יִסַּע**",
+     "**לִנְסֹעַ**"
+    ],
+    [
+     "פ״י (י drops)",
+     "י־שׁ־ב sit",
+     "**יָשַׁב**",
+     "**יֵשֵׁב**",
+     "**לָשֶׁבֶת**"
+    ],
+    [
+     "ל״ה",
+     "ק־נ־ה buy",
+     "**קָנָה**",
+     "**יִקְנֶה**",
+     "**לִקְנוֹת**"
+    ],
+    [
+     "ע״ו hollow",
+     "ק־ו־ם get up",
+     "**קָם**",
+     "**יָקוּם**",
+     "**לָקוּם**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Clues in the future:** a **dagesh after the prefix** with no visible first letter (**יִסַּע, יִפֹּל**) means a lost **נ**. A prefix with **ֵ** and a short stem (**יֵשֵׁב, יֵרֵד, יֵצֵא**) means a lost **י**. A prefix with **ַ** (**יַעֲבֹד, יַחְשֹׁב**) means a guttural. The ending **־ֶה** means ל״ה."
+  },
+  {
+   "type": "table",
+   "title": "More you need",
+   "head": [
+    "Root",
+    "Meaning",
+    "he future",
+    "Infinitive"
+   ],
+   "rows": [
+    [
+     "נ־פ־ל",
+     "fall",
+     "**יִפֹּל**",
+     "**לִפֹּל**"
+    ],
+    [
+     "י־ר־ד",
+     "go down",
+     "**יֵרֵד**",
+     "**לָרֶדֶת**"
+    ],
+    [
+     "י־צ־א",
+     "go out",
+     "**יֵצֵא**",
+     "**לָצֵאת**"
+    ],
+    [
+     "י־ד־ע",
+     "know",
+     "**יֵדַע**",
+     "**לָדַעַת**"
+    ],
+    [
+     "ח־שׁ־ב",
+     "think",
+     "**יַחְשֹׁב**",
+     "**לַחְשֹׁב**"
+    ],
+    [
+     "ע־שׂ־ה",
+     "do",
+     "**יַעֲשֶׂה**",
+     "**לַעֲשׂוֹת**"
+    ],
+    [
+     "ב־ו־א",
+     "come",
+     "**יָבוֹא**",
+     "**לָבוֹא**"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Future (he) of **נָסַע**",
+     "answer": "יִסַּע",
+     "options": [
+      "יִסַּע",
+      "יִנְסַע",
+      "יָסַע"
+     ],
+     "why": "פ״נ: the נ drops, dagesh in ס."
+    },
+    {
+     "prompt": "Future (he) of **יָשַׁב**",
+     "answer": "יֵשֵׁב",
+     "options": [
+      "יֵשֵׁב",
+      "יִישַׁב",
+      "יַשְׁב"
+     ],
+     "why": "פ״י."
+    },
+    {
+     "prompt": "Infinitive of **יָרַד**",
+     "answer": "לָרֶדֶת",
+     "options": [
+      "לָרֶדֶת",
+      "לִירֹד",
+      "לְהוֹרִיד"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Future (he) of **עָבַד**",
+     "answer": "יַעֲבֹד",
+     "options": [
+      "יַעֲבֹד",
+      "יִעְבֹּד",
+      "יְעַבֵּד"
+     ],
+     "why": "Guttural: ַ under the prefix."
+    },
+    {
+     "prompt": "Infinitive of **עָשָׂה**",
+     "answer": "לַעֲשׂוֹת",
+     "options": [
+      "לַעֲשׂוֹת",
+      "לַעֲשֶׂה",
+      "לִעְשׂוֹת"
+     ],
+     "why": "ל״ה: ־וֹת."
+    },
+    {
+     "prompt": "**יִפֹּל** comes from root…",
+     "answer": "נ־פ־ל",
+     "options": [
+      "נ־פ־ל",
+      "י־פ־ל",
+      "פ־ל־ל"
+     ],
+     "why": "Dagesh after the prefix: a hidden נ."
+    },
+    {
+     "prompt": "Future (he) of **קָם**",
+     "answer": "יָקוּם",
+     "options": [
+      "יָקוּם",
+      "יִקְוֹם",
+      "יַקִּים"
+     ],
+     "why": "Hollow."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write the infinitive: **to sit**",
+     "answer": "לשבת",
+     "accept": [
+      "לשבת",
+      "לָשֶׁבֶת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write the infinitive: **to know**",
+     "answer": "לדעת",
+     "accept": [
+      "לדעת",
+      "לָדַעַת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **he will go out**",
+     "answer": "יצא",
+     "accept": [
+      "יצא",
+      "יֵצֵא"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

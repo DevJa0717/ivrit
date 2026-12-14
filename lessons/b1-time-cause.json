@@ -1,0 +1,174 @@
+{
+ "he": "זְמַן, סִבָּה וְתַכְלִית",
+ "title": "Time, cause and purpose",
+ "section": "B1 · Sentences",
+ "goal": "Link ideas with when, before, after, until, because, so and in order to.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Time",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**כְּשֶׁ־**",
+     "when",
+     "**כְּשֶׁהָיִיתִי יֶלֶד…** When I was a child…"
+    ],
+    [
+     "**לִפְנֵי שֶׁ־**",
+     "before",
+     "**לִפְנֵי שֶׁאַתָּה יוֹצֵא, תִּסְגֹּר אֶת הַחַלּוֹן**"
+    ],
+    [
+     "**אַחֲרֵי שֶׁ־**",
+     "after",
+     "**אַחֲרֵי שֶׁאָכַלְנוּ, הָלַכְנוּ לַיָּם**"
+    ],
+    [
+     "**עַד שֶׁ־**",
+     "until",
+     "**חַכֶּה עַד שֶׁאֲנִי אַגִּיעַ**"
+    ],
+    [
+     "**בְּזְמַן שֶׁ־**",
+     "while",
+     "**בְּזְמַן שֶׁהִיא בִּשְּׁלָה, הוּא סִדֵּר**"
+    ],
+    [
+     "**מֵאָז שֶׁ־**",
+     "since",
+     "**מֵאָז שֶׁעָבַרְנוּ, הַכֹּל טוֹב**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Future after 'when'.** For a future event Hebrew uses the future in both halves, unlike English: **כְּשֶׁאַגִּיעַ, אֶתְקַשֵּׁר** 'when I arrive (lit. will arrive), I'll call'. With a noun, drop שֶׁ: **לִפְנֵי הָאֲרוּחָה**, **אַחֲרֵי הָעֲבוֹדָה**."
+  },
+  {
+   "type": "table",
+   "title": "Cause, result and purpose",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Takes"
+   ],
+   "rows": [
+    [
+     "**כִּי**",
+     "because",
+     "a clause"
+    ],
+    [
+     "**בִּגְלַל**",
+     "because of",
+     "a noun: **בִּגְלַל הַגֶּשֶׁם**"
+    ],
+    [
+     "**מִפְּנֵי שֶׁ־ / מִכֵּיוָן שֶׁ־**",
+     "since, because (formal)",
+     "a clause"
+    ],
+    [
+     "**לָכֵן / אָז**",
+     "so, therefore",
+     "a clause"
+    ],
+    [
+     "**כְּדֵי לְ־**",
+     "in order to",
+     "an infinitive"
+    ],
+    [
+     "**כְּדֵי שֶׁ־**",
+     "so that",
+     "a future clause"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "לֹא בָּאתִי כִּי הָיִיתִי חוֹלָה",
+     "en": "I didn't come because I was ill (f.)"
+    },
+    {
+     "he": "הַטִּיסָה בּוּטְּלָה בִּגְלַל מֶזֶג הָאֲוִיר",
+     "en": "The flight was cancelled because of the weather"
+    },
+    {
+     "he": "הוּא לוֹמֵד עִבְרִית כְּדֵי לְדַבֵּר עִם הַסַּבְתָּא שֶׁלּוֹ",
+     "en": "He's learning Hebrew to talk with his grandma"
+    },
+    {
+     "he": "אֲנִי מַסְבִּירָה לְאַט כְּדֵי שֶׁתָּבִינוּ",
+     "en": "I'm explaining slowly so that you'll understand"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'When I arrive, I'll call.'",
+     "answer": "כְּשֶׁאַגִּיעַ, אֶתְקַשֵּׁר",
+     "options": [
+      "כְּשֶׁאַגִּיעַ, אֶתְקַשֵּׁר",
+      "כְּשֶׁאֲנִי מַגִּיעַ, הִתְקַשַּׁרְתִּי",
+      "כְּשֶׁהִגַּעְתִּי, אֶתְקַשֵּׁר"
+     ],
+     "why": "Future in both parts."
+    },
+    {
+     "prompt": "'because of the traffic'",
+     "answer": "בִּגְלַל הַפְּקָקִים",
+     "options": [
+      "בִּגְלַל הַפְּקָקִים",
+      "כִּי הַפְּקָקִים",
+      "מִפְּנֵי שֶׁהַפְּקָקִים"
+     ],
+     "why": "בִּגְלַל + noun."
+    },
+    {
+     "prompt": "'in order to save money'",
+     "answer": "כְּדֵי לַחְסֹךְ כֶּסֶף",
+     "options": [
+      "כְּדֵי לַחְסֹךְ כֶּסֶף",
+      "כְּדֵי שֶׁחוֹסֵךְ כֶּסֶף",
+      "בִּשְׁבִיל שֶׁחָסַךְ כֶּסֶף"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Wait until I come back.'",
+     "answer": "חַכֶּה עַד שֶׁאֲנִי אֶחְזֹר",
+     "options": [
+      "חַכֶּה עַד שֶׁאֲנִי אֶחְזֹר",
+      "חַכֶּה עַד אֲנִי חָזַרְתִּי",
+      "חַכֶּה לִפְנֵי שֶׁאֲנִי חוֹזֵר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לָכֵן** means…",
+     "answer": "therefore",
+     "options": [
+      "therefore",
+      "because",
+      "although"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

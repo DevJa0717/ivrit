@@ -1,0 +1,101 @@
+{
+ "he": "מִשְׁפְּטֵי תְּנַאי",
+ "title": "Conditionals",
+ "section": "B1 · Sentences",
+ "goal": "Say 'if' about real possibilities and about things that are not, or were not, true.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**Real conditions** use **אִם** with the present or future: **אִם יֵרֵד גֶּשֶׁם, נִשָּׁאֵר בַּבַּיִת** 'if it rains, we'll stay home'. **אִם אַתָּה רָעֵב, יֵשׁ אֹכֶל בַּמְּקָרֵר** 'if you're hungry, there's food in the fridge'."
+  },
+  {
+   "type": "text",
+   "text": "**Unreal conditions** use **הָיָה + present participle** in both halves. The same pattern covers present and past: **אִם הָיִיתִי יוֹדֵעַ, הָיִיתִי בָּא** = 'if I knew, I would come' **or** 'if I had known, I would have come'. Context decides.\n\nFormal Hebrew opens unreal conditions with **אִלּוּ** or **לוּ** instead of אִם, and **אִלְמָלֵא** for 'if not': **אִלְמָלֵא הָעֶזְרָה שֶׁלְּךָ…** 'were it not for your help…'.",
+   "title": "Unreal conditions"
+  },
+  {
+   "type": "callout",
+   "text": "**Wishes:** **הַלְוַאי** + past or future: **הַלְוַאי שֶׁיִּהְיֶה שֶׁקֶט** 'I hope it will be quiet', **הַלְוַאי שֶׁהָיִיתִי שָׁם** 'I wish I'd been there'. And the polite 'would': **הָיִיתִי רוֹצֶה קָפֶה** 'I'd like a coffee'."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "אִם תִּרְצִי, אֲנִי אֶבְחַר בִּשְׁבִילֵךְ",
+     "en": "If you like, I'll choose for you (f.)"
+    },
+    {
+     "he": "אִם הָיָה לִי כֶּסֶף, הָיִיתִי קוֹנֶה דִּירָה",
+     "en": "If I had money, I'd buy a flat"
+    },
+    {
+     "he": "אִם הָיִיתָ מַגִּיעַ בַּזְּמַן, לֹא הָיִינוּ מְפַסְפְסִים אֶת הָרַכֶּבֶת",
+     "en": "If you'd come on time, we wouldn't have missed the train"
+    },
+    {
+     "he": "הַלְוַאי!",
+     "en": "If only! / I wish!"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'If it rains, we'll stay home.'",
+     "answer": "אִם יֵרֵד גֶּשֶׁם, נִשָּׁאֵר בַּבַּיִת",
+     "options": [
+      "אִם יֵרֵד גֶּשֶׁם, נִשָּׁאֵר בַּבַּיִת",
+      "אִם הָיָה יוֹרֵד גֶּשֶׁם, נִשְׁאַרְנוּ",
+      "אִם יָרַד גֶּשֶׁם, נִשָּׁאֵר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'If I'd known, I'd have come.'",
+     "answer": "אִם הָיִיתִי יוֹדֵעַ, הָיִיתִי בָּא",
+     "options": [
+      "אִם הָיִיתִי יוֹדֵעַ, הָיִיתִי בָּא",
+      "אִם יָדַעְתִּי, בָּאתִי",
+      "אִם אֵדַע, אָבוֹא"
+     ],
+     "why": "הָיָה + participle in both halves."
+    },
+    {
+     "prompt": "**הָיִיתִי רוֹצֶה** means…",
+     "answer": "I would like",
+     "options": [
+      "I would like",
+      "I wanted",
+      "I will want"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַלְוַאי** means…",
+     "answer": "if only, I hope",
+     "options": [
+      "if only, I hope",
+      "maybe",
+      "never mind"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אִלּוּ** is…",
+     "answer": "a formal 'if' for unreal conditions",
+     "options": [
+      "a formal 'if' for unreal conditions",
+      "'unless'",
+      "'whether'"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

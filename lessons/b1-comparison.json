@@ -1,0 +1,134 @@
+{
+ "he": "הַשְׁוָאָה",
+ "title": "Comparison",
+ "section": "B1 · Sentences",
+ "goal": "Compare with more, less, as … as, the most and the same.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The patterns",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**יוֹתֵר גָּדוֹל מִ־**",
+     "bigger than"
+    ],
+    [
+     "**פָּחוֹת יָקָר מִ־**",
+     "less expensive than"
+    ],
+    [
+     "**גָּדוֹל מִ־** (formal)",
+     "bigger than"
+    ],
+    [
+     "**הֲכִי טוֹב**",
+     "the best"
+    ],
+    [
+     "**הַטּוֹב בְּיוֹתֵר** (formal)",
+     "the best"
+    ],
+    [
+     "**כְּמוֹ**",
+     "like, as"
+    ],
+    [
+     "**בְּדִיּוּק כְּמוֹ**",
+     "exactly like"
+    ],
+    [
+     "**אוֹתוֹ / אוֹתָהּ / אוֹתָם**",
+     "the same"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**מִ־ 'than'** takes pronoun endings: **מִמֶּנִּי** than me, **מִמְּךָ** than you, **מִמֶּנּוּ** than him, **מִמֶּנָּה** than her, **מֵהֶם** than them. **הוּא יוֹתֵר גָּבוֹהַּ מִמֶּנִּי** 'he's taller than me'. In speech **מֵאֲנִי** is sometimes heard but is wrong. **'The same'** is **אוֹתוֹ** + noun: **אוֹתוֹ דָּבָר** 'the same thing', **בְּאוֹתָהּ שָׁעָה** 'at the same time'."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "חֵיפָה יוֹתֵר שְׁקֵטָה מִתֵּל אָבִיב",
+     "en": "Haifa is quieter than Tel Aviv"
+    },
+    {
+     "he": "זֶה הַפָלָאפֶל הֲכִי טָעִים בָּעִיר",
+     "en": "This is the tastiest falafel in town"
+    },
+    {
+     "he": "הִיא מְדַבֶּרֶת עִבְרִית כְּמוֹ יִשְׂרְאֵלִית",
+     "en": "She speaks Hebrew like an Israeli"
+    },
+    {
+     "he": "גַּם אֲנִי הִזְמַנְתִּי אוֹתוֹ דָּבָר",
+     "en": "I ordered the same thing too"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'cheaper than'",
+     "answer": "יוֹתֵר זוֹל מִ־",
+     "options": [
+      "יוֹתֵר זוֹל מִ־",
+      "זוֹל יוֹתֵר שֶׁל",
+      "פָּחוֹת זוֹל מִ־"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'taller than me'",
+     "answer": "יוֹתֵר גָּבוֹהַּ מִמֶּנִּי",
+     "options": [
+      "יוֹתֵר גָּבוֹהַּ מִמֶּנִּי",
+      "יוֹתֵר גָּבוֹהַּ מֵאֲנִי",
+      "יוֹתֵר גָּבוֹהַּ מִלִּי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'the best'",
+     "answer": "הֲכִי טוֹב",
+     "options": [
+      "הֲכִי טוֹב",
+      "יוֹתֵר טוֹב",
+      "מְאוֹד טוֹב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'the same thing'",
+     "answer": "אוֹתוֹ דָּבָר",
+     "options": [
+      "אוֹתוֹ דָּבָר",
+      "הַדָּבָר הַזֶּה",
+      "דָּבָר אוֹתוֹ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַגָּדוֹל בְּיוֹתֵר** means…",
+     "answer": "the biggest",
+     "options": [
+      "the biggest",
+      "very big",
+      "bigger"
+     ],
+     "why": "Formal superlative."
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
