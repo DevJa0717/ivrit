@@ -1,0 +1,187 @@
+{
+ "he": "בְּמִשְׂרַד הַפְּנִים",
+ "title": "At the Interior Ministry",
+ "section": "B1 · Dialogues",
+ "goal": "Survive an office visit: queues, forms and missing documents.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "חָסֵר לָךְ מִסְמָךְ",
+   "setting": "Anna needs to renew her ID card.",
+   "lines": [
+    {
+     "who": "פָּקִיד",
+     "voice": "m",
+     "he": "מִסְפָּר מֵאָה שְׁלוֹשִׁים וְשֶׁבַע, לְעֶמְדָה חָמֵשׁ.",
+     "en": "Number 137, to counter five."
+    },
+    {
+     "who": "אַנָּה",
+     "voice": "f",
+     "he": "שָׁלוֹם, בָּאתִי לְחַדֵּשׁ אֶת תְּעוּדַת הַזֶּהוּת.",
+     "en": "Hello, I've come to renew my ID card."
+    },
+    {
+     "who": "פָּקִיד",
+     "voice": "m",
+     "he": "קָבַעְתְּ תּוֹר דֶּרֶךְ הָאִינְטֶרְנֶט?",
+     "en": "Did you book an appointment online?"
+    },
+    {
+     "who": "אַנָּה",
+     "voice": "f",
+     "he": "כֵּן, הִנֵּה הָאִשּׁוּר.",
+     "en": "Yes, here's the confirmation."
+    },
+    {
+     "who": "פָּקִיד",
+     "voice": "m",
+     "he": "יֵשׁ לָךְ תְּמוּנַת פַּסְפּוֹרְט וְאֶת הַתְּעוּדָה הַיְּשָׁנָה?",
+     "en": "Do you have a passport photo and the old card?"
+    },
+    {
+     "who": "אַנָּה",
+     "voice": "f",
+     "he": "אֶת הַתְּמוּנָה כֵּן. הַתְּעוּדָה הַיְּשָׁנָה הָלְכָה לְאִבּוּד.",
+     "en": "The photo, yes. The old card got lost."
+    },
+    {
+     "who": "פָּקִיד",
+     "voice": "m",
+     "he": "אָז אַתְּ צְרִיכָה לְמַלֵּא טֹפֶס אֲבֵדָה וּלְשַׁלֵּם אַגְרָה. אֶפְשָׁר בַּקֻּפָּה בַּקּוֹמָה הַשְּׁנִיָּה.",
+     "en": "Then you need to fill out a loss form and pay a fee. You can do it at the cashier on the second floor."
+    },
+    {
+     "who": "אַנָּה",
+     "voice": "f",
+     "he": "וְאַחַר כָּךְ אֲנִי צְרִיכָה לְחַכּוֹת שׁוּב בַּתּוֹר?",
+     "en": "And then do I have to wait in the queue again?"
+    },
+    {
+     "who": "פָּקִיד",
+     "voice": "m",
+     "he": "לֹא, תַּחְזְרִי יָשָׁר אֵלַי. אֲנִי אֶשְׁמֹר לָךְ אֶת הַמָּקוֹם.",
+     "en": "No, come straight back to me. I'll keep your place for you."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why is Anna there?",
+     "answer": "to renew her ID card",
+     "options": [
+      "to renew her ID card",
+      "to get a passport",
+      "to register a birth"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What's missing?",
+     "answer": "the old ID card",
+     "options": [
+      "the old ID card",
+      "a photo",
+      "the appointment"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where does she pay?",
+     "answer": "at the cashier on the second floor",
+     "options": [
+      "at the cashier on the second floor",
+      "at counter five",
+      "online"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "עֶמְדָה": "counter, station",
+    "לְחַדֵּשׁ": "to renew",
+    "תְּעוּדַת זֶהוּת": "ID card",
+    "קָבַעְתְּ תּוֹר": "you (f.) booked an appointment",
+    "אִשּׁוּר": "confirmation",
+    "הָלְכָה לְאִבּוּד": "got lost",
+    "לְמַלֵּא": "to fill in",
+    "טֹפֶס": "form",
+    "אֲבֵדָה": "loss",
+    "אַגְרָה": "fee",
+    "תּוֹר": "queue; appointment",
+    "אֶשְׁמֹר": "I'll keep"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**תּוֹר** means both 'queue' and 'appointment': **לִקְבֹּעַ תּוֹר** book an appointment, **לְחַכּוֹת בַּתּוֹר** wait in the queue, **מִי אַחֲרוֹן?** 'who's last?' is how you join one. Every resident carries a **תְּעוּדַת זֶהוּת**, and its number is asked for everywhere."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**טֹפֶס** means…",
+     "answer": "form",
+     "options": [
+      "form",
+      "counter, station",
+      "got lost"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אִשּׁוּר** means…",
+     "answer": "confirmation",
+     "options": [
+      "confirmation",
+      "loss",
+      "got lost"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲבֵדָה** means…",
+     "answer": "loss",
+     "options": [
+      "loss",
+      "I'll keep",
+      "form"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָלְכָה לְאִבּוּד** means…",
+     "answer": "got lost",
+     "options": [
+      "got lost",
+      "queue; appointment",
+      "you (f.) booked an appointment"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תְּעוּדַת זֶהוּת** means…",
+     "answer": "ID card",
+     "options": [
+      "ID card",
+      "fee",
+      "counter, station"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קָבַעְתְּ תּוֹר** means…",
+     "answer": "you (f.) booked an appointment",
+     "options": [
+      "you (f.) booked an appointment",
+      "I'll keep",
+      "queue; appointment"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

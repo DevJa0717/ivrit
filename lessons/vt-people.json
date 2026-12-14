@@ -1,0 +1,139 @@
+{
+ "he": "אֲנָשִׁים וְאֹפִי",
+ "title": "People and character",
+ "section": "B1 · Vocabulary themes",
+ "goal": "Describe people's looks and personality.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "People and character",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**גָּבוֹהַּ**",
+     "gavó'ah",
+     "tall"
+    ],
+    [
+     "**נָמוּךְ**",
+     "namúkh",
+     "short"
+    ],
+    [
+     "**רָזֶה**",
+     "razé",
+     "thin"
+    ],
+    [
+     "**שְׂעָרוֹת**",
+     "se'arót",
+     "hair (strands)"
+    ],
+    [
+     "**מִשְׁקָפַיִם**",
+     "mishkafáyim",
+     "glasses"
+    ],
+    [
+     "**זָקָן**",
+     "zakán",
+     "beard"
+    ],
+    [
+     "**נֶחְמָד**",
+     "nekhmád",
+     "nice"
+    ],
+    [
+     "**חָכָם**",
+     "khakhám",
+     "wise, clever"
+    ],
+    [
+     "**מַצְחִיק**",
+     "matskhík",
+     "funny"
+    ],
+    [
+     "**בַּיְשָׁן**",
+     "bayshán",
+     "shy"
+    ],
+    [
+     "**עַצְלָן**",
+     "atslán",
+     "lazy"
+    ],
+    [
+     "**רְצִינִי**",
+     "retsiní",
+     "serious"
+    ],
+    [
+     "**נָדִיב**",
+     "nadív",
+     "generous"
+    ],
+    [
+     "**עַקְשָׁן**",
+     "akshán",
+     "stubborn"
+    ],
+    [
+     "**סַבְלָנִי**",
+     "savlaní",
+     "patient"
+    ],
+    [
+     "**חוּצְפָּה**",
+     "khútspa",
+     "cheek, nerve"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**־ָן for character:** the pattern **קַטְלָן** makes 'someone who always does X': **בַּיְשָׁן** shy (from בּוּשָׁה shame), **עַצְלָן** lazy, **עַקְשָׁן** stubborn, **פַּחְדָן** coward. **חוּצְפָּה** is cheek or nerve: rude, or admirably bold, depending on who's talking."
+  },
+  {
+   "type": "vocab",
+   "title": "People and character",
+   "tag": "vt-people"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-people",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-people",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "גָּבוֹהַּ",
+  "נָמוּךְ",
+  "רָזֶה",
+  "שְׂעָרוֹת",
+  "מִשְׁקָפַיִם",
+  "זָקָן",
+  "נֶחְמָד",
+  "חָכָם",
+  "מַצְחִיק",
+  "בַּיְשָׁן",
+  "עַצְלָן",
+  "רְצִינִי",
+  "נָדִיב",
+  "עַקְשָׁן",
+  "סַבְלָנִי",
+  "חוּצְפָּה"
+ ]
+}

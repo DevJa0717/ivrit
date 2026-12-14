@@ -1,0 +1,134 @@
+{
+ "he": "טֶבַע",
+ "title": "Birds over Israel",
+ "section": "B1 · Graded readings",
+ "goal": "Read a short popular-science text.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "כְּבִישׁ מָהִיר בַּשָּׁמַיִם",
+   "text": "מְעַטִּים יוֹדְעִים שֶׁיִּשְׂרָאֵל הִיא אַחַת מִנְּקֻדּוֹת הַנְּדִידָה הַחֲשׁוּבוֹת בָּעוֹלָם. פַּעֲמַיִם בְּשָׁנָה עוֹבְרִים מֵעַל הָאָרֶץ כַּחֲצִי מִילְיַארְד צִפּוֹרִים, בַּדֶּרֶךְ בֵּין אֵירוֹפָּה לְאַפְרִיקָה. הַסִּבָּה פְּשׁוּטָה: הַצִּפּוֹרִים הַגְּדוֹלוֹת, כְּמוֹ חֲסִידוֹת וְעַיִט, לֹא אוֹהֲבוֹת לָעוּף מֵעַל הַיָּם, וְיִשְׂרָאֵל הִיא גֶּשֶׁר יַבָּשָׁה צַר בֵּין הַיָּם לַמִּדְבָּר. בְּעֵמֶק הַחוּלָה, בַּצָּפוֹן, נֶעֱצָרִים כָּל חֹרֶף עֲשָׂרוֹת אֲלָפִים עֲגוּרִים. הַחַקְלָאִים כָּעֲסוּ כִּי הָעֲגוּרִים אָכְלוּ לָהֶם אֶת הַיְּבוּל, וְלָכֵן הַיּוֹם מַאֲכִילִים אוֹתָם בְּתִירָס בְּאֵזוֹר מְיֻחָד, וְהַתַּיָּרִים בָּאִים לִרְאוֹת.",
+   "en": "Few people know that Israel is one of the most important migration points in the world. Twice a year about half a billion birds pass over the country on the way between Europe and Africa. The reason is simple: large birds like storks and eagles don't like flying over the sea, and Israel is a narrow land bridge between the sea and the desert. In the Hula Valley, in the north, tens of thousands of cranes stop every winter. The farmers were angry because the cranes ate their crops, so today they are fed corn in a special area, and the tourists come to watch.",
+   "questions": [
+    {
+     "prompt": "How many birds pass over Israel each year?",
+     "answer": "about half a billion, twice a year",
+     "options": [
+      "about half a billion, twice a year",
+      "about five thousand",
+      "about a million"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why do big birds fly over Israel?",
+     "answer": "they avoid flying over the sea",
+     "options": [
+      "they avoid flying over the sea",
+      "there is more food",
+      "it's warmer"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How was the problem with the farmers solved?",
+     "answer": "the cranes are fed corn in a special area",
+     "options": [
+      "the cranes are fed corn in a special area",
+      "the cranes were moved",
+      "the farmers left"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "כְּבִישׁ מָהִיר": "motorway",
+    "מְעַטִּים": "few (people)",
+    "נְקֻדּוֹת": "points",
+    "הַנְּדִידָה": "migration",
+    "עוֹבְרִים": "pass",
+    "מֵעַל": "above",
+    "צִפּוֹרִים": "birds",
+    "חֲסִידוֹת": "storks",
+    "עַיִט": "eagle (a kind of)",
+    "לָעוּף": "to fly",
+    "גֶּשֶׁר יַבָּשָׁה": "land bridge",
+    "צַר": "narrow",
+    "עֲגוּרִים": "cranes",
+    "חַקְלָאִים": "farmers",
+    "כָּעֲסוּ": "were angry",
+    "הַיְּבוּל": "the crop",
+    "מַאֲכִילִים": "(they) feed",
+    "תִּירָס": "corn"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מֵעַל** means…",
+     "answer": "above",
+     "options": [
+      "above",
+      "(they) feed",
+      "corn"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַנְּדִידָה** means…",
+     "answer": "migration",
+     "options": [
+      "migration",
+      "birds",
+      "(they) feed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כָּעֲסוּ** means…",
+     "answer": "were angry",
+     "options": [
+      "were angry",
+      "to fly",
+      "the crop"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תִּירָס** means…",
+     "answer": "corn",
+     "options": [
+      "corn",
+      "eagle (a kind of)",
+      "birds"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַאֲכִילִים** means…",
+     "answer": "(they) feed",
+     "options": [
+      "(they) feed",
+      "eagle (a kind of)",
+      "migration"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חַקְלָאִים** means…",
+     "answer": "farmers",
+     "options": [
+      "farmers",
+      "land bridge",
+      "above"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

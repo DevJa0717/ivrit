@@ -1,0 +1,139 @@
+{
+ "he": "הַגּוּף",
+ "title": "The body",
+ "section": "B1 · Vocabulary themes",
+ "goal": "Name parts of the body and use them in common expressions.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The body",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**רֹאשׁ**",
+     "rosh",
+     "head"
+    ],
+    [
+     "**פָּנִים**",
+     "paním",
+     "face"
+    ],
+    [
+     "**עַיִן**",
+     "áyin",
+     "eye"
+    ],
+    [
+     "**אֹזֶן**",
+     "ózen",
+     "ear"
+    ],
+    [
+     "**אַף**",
+     "af",
+     "nose"
+    ],
+    [
+     "**פֶּה**",
+     "pe",
+     "mouth"
+    ],
+    [
+     "**שֵׁן**",
+     "shen",
+     "tooth"
+    ],
+    [
+     "**צַוָּאר**",
+     "tsavár",
+     "neck"
+    ],
+    [
+     "**גַּב**",
+     "gav",
+     "back"
+    ],
+    [
+     "**יָד**",
+     "yad",
+     "hand, arm"
+    ],
+    [
+     "**אֶצְבַּע**",
+     "etsbá",
+     "finger"
+    ],
+    [
+     "**רֶגֶל**",
+     "régel",
+     "leg, foot"
+    ],
+    [
+     "**בֶּטֶן**",
+     "béten",
+     "belly"
+    ],
+    [
+     "**לֵב**",
+     "lev",
+     "heart"
+    ],
+    [
+     "**כָּתֵף**",
+     "katéf",
+     "shoulder"
+    ],
+    [
+     "**בֶּרֶךְ**",
+     "bérekh",
+     "knee"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Pairs are feminine and take the dual:** **עֵינַיִם** eyes, **אָזְנַיִם** ears, **יָדַיִם** hands, **רַגְלַיִם** legs, **שִׁנַּיִם** teeth. Idioms: **עַל הָרֹאשׁ שֶׁלִּי** 'it's on me, I'll take care of it', **שִׂים לֵב** 'pay attention' (lit. put heart), **בְּעַל פֶּה** 'by heart' (lit. by mouth)."
+  },
+  {
+   "type": "vocab",
+   "title": "The body",
+   "tag": "vt-body"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-body",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-body",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "רֹאשׁ",
+  "פָּנִים",
+  "עַיִן",
+  "אֹזֶן",
+  "אַף",
+  "פֶּה",
+  "שֵׁן",
+  "צַוָּאר",
+  "גַּב",
+  "יָד",
+  "אֶצְבַּע",
+  "רֶגֶל",
+  "בֶּטֶן",
+  "לֵב",
+  "כָּתֵף",
+  "בֶּרֶךְ"
+ ]
+}

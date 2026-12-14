@@ -1,0 +1,190 @@
+{
+ "he": "רֵאָיוֹן עֲבוֹדָה",
+ "title": "A job interview",
+ "section": "B1 · Dialogues",
+ "goal": "Follow a job interview and the questions you'll be asked.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "סַפְּרִי לִי עַל עַצְמֵךְ",
+   "setting": "Gal interviews Lena for a customer-service job at a tech company.",
+   "lines": [
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "אָז לֵנָה, סַפְּרִי לִי קְצָת עַל עַצְמֵךְ.",
+     "en": "So Lena, tell me a bit about yourself."
+    },
+    {
+     "who": "לֵנָה",
+     "voice": "f",
+     "he": "עָלִיתִי מֵאוּקְרָאִינָה לִפְנֵי שָׁלוֹשׁ שָׁנִים. לָמַדְתִּי בָּאֻלְפָּן, וְעָבַדְתִּי שְׁנָתַיִם בְּמוֹקֵד שֵׁרוּת.",
+     "en": "I immigrated from Ukraine three years ago. I studied at the ulpan, and worked for two years in a call centre."
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "לָמָּה אַתְּ רוֹצָה לַעֲזֹב?",
+     "en": "Why do you want to leave?"
+    },
+    {
+     "who": "לֵנָה",
+     "voice": "f",
+     "he": "אֲנִי מְחַפֶּשֶׂת מָקוֹם שֶׁאֶפְשָׁר לְהִתְקַדֵּם בּוֹ. וְאֲנִי מְדַבֶּרֶת אַרְבַּע שָׂפוֹת, אָז חָשַׁבְתִּי שֶׁזֶּה יַתְאִים לָכֶם.",
+     "en": "I'm looking for a place where I can advance. And I speak four languages, so I thought it would suit you."
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "מְצֻיָּן. מָה הַחֻלְשָׁה הֲכִי גְּדוֹלָה שֶׁלָּךְ?",
+     "en": "Excellent. What's your biggest weakness?"
+    },
+    {
+     "who": "לֵנָה",
+     "voice": "f",
+     "he": "לִפְעָמִים אֲנִי פֶּרְפֶקְצְיוֹנִיסְטִית מִדַּי. אֲבָל אֲנִי לוֹמֶדֶת לְשַׁחְרֵר.",
+     "en": "Sometimes I'm too much of a perfectionist. But I'm learning to let go."
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "וּמָה צִפִּיּוֹת הַשָּׂכָר שֶׁלָּךְ?",
+     "en": "And what are your salary expectations?"
+    },
+    {
+     "who": "לֵנָה",
+     "voice": "f",
+     "he": "בְּעֵרֶךְ שְׁמוֹנַת אֲלָפִים בְּרוּטוֹ, אֲבָל זֶה גָּמִישׁ.",
+     "en": "About eight thousand gross, but it's flexible."
+    },
+    {
+     "who": "גַּל",
+     "voice": "m",
+     "he": "טוֹב, נַחְזֹר אֵלַיִךְ עַד סוֹף הַשָּׁבוּעַ.",
+     "en": "Good, we'll get back to you by the end of the week."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Where did Lena learn Hebrew?",
+     "answer": "at an ulpan",
+     "options": [
+      "at an ulpan",
+      "at university",
+      "at school"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How many languages does she speak?",
+     "answer": "four",
+     "options": [
+      "four",
+      "three",
+      "two"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When will Gal get back to her?",
+     "answer": "by the end of the week",
+     "options": [
+      "by the end of the week",
+      "tomorrow",
+      "next month"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "עַצְמֵךְ": "yourself (f.)",
+    "עָלִיתִי": "I immigrated",
+    "אֻלְפָּן": "intensive Hebrew school",
+    "מוֹקֵד שֵׁרוּת": "call centre",
+    "לַעֲזֹב": "to leave",
+    "לְהִתְקַדֵּם": "to advance",
+    "יַתְאִים": "will suit",
+    "חֻלְשָׁה": "weakness",
+    "לְשַׁחְרֵר": "to let go",
+    "צִפִּיּוֹת": "expectations",
+    "שָׂכָר": "salary",
+    "בְּרוּטוֹ": "gross",
+    "גָּמִישׁ": "flexible",
+    "נַחְזֹר אֵלַיִךְ": "we'll get back to you (f.)"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "אֻלְפָּן",
+   "text": "**The אֻלְפָּן** is the state-funded intensive Hebrew course for new immigrants, five mornings a week for five months. Salaries in Israel are quoted **monthly** and **gross** (בְּרוּטוֹ); take-home pay is **נֶטוֹ**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**עָלִיתִי** means…",
+     "answer": "I immigrated",
+     "options": [
+      "I immigrated",
+      "to advance",
+      "flexible"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צִפִּיּוֹת** means…",
+     "answer": "expectations",
+     "options": [
+      "expectations",
+      "to leave",
+      "we'll get back to you (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּרוּטוֹ** means…",
+     "answer": "gross",
+     "options": [
+      "gross",
+      "flexible",
+      "I immigrated"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שָׂכָר** means…",
+     "answer": "salary",
+     "options": [
+      "salary",
+      "gross",
+      "weakness"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְשַׁחְרֵר** means…",
+     "answer": "to let go",
+     "options": [
+      "to let go",
+      "to leave",
+      "weakness"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מוֹקֵד שֵׁרוּת** means…",
+     "answer": "call centre",
+     "options": [
+      "call centre",
+      "gross",
+      "weakness"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

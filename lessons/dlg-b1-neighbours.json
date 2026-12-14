@@ -1,0 +1,173 @@
+{
+ "he": "שָׁכֵן רוֹעֵשׁ",
+ "title": "A noisy neighbour",
+ "section": "B1 · Dialogues",
+ "goal": "Complain politely, and hear how a complaint is defused.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "אֶפְשָׁר לְדַבֵּר רֶגַע?",
+   "setting": "11 pm. Shira knocks on the door of the flat above.",
+   "lines": [
+    {
+     "who": "שִׁירָה",
+     "voice": "f",
+     "he": "עֶרֶב טוֹב. סְלִיחָה שֶׁאֲנִי מַפְרִיעָה, אֲנִי מִלְּמַטָּה.",
+     "en": "Good evening. Sorry to bother you, I'm from downstairs."
+    },
+    {
+     "who": "אוֹרִי",
+     "voice": "m",
+     "he": "אָה, הַיּי. הַכֹּל בְּסֵדֶר?",
+     "en": "Oh, hi. Everything OK?"
+    },
+    {
+     "who": "שִׁירָה",
+     "voice": "f",
+     "he": "לֹא מַמָּשׁ. כְּבָר שָׁבוּעַ שֶׁיֵּשׁ פֹּה מוּזִיקָה חֲזָקָה עַד אַחַת בַּלַּיְלָה, וַאֲנִי קָמָה בְּשֵׁשׁ לָעֲבוֹדָה.",
+     "en": "Not really. For a week now there's been loud music here until one in the morning, and I get up at six for work."
+    },
+    {
+     "who": "אוֹרִי",
+     "voice": "m",
+     "he": "וַאי, לֹא יָדַעְתִּי שֶׁשּׁוֹמְעִים אֶת זֶה לְמַטָּה. אֲנִי מִצְטַעֵר, בֶּאֱמֶת.",
+     "en": "Oh no, I didn't know you could hear it downstairs. I'm sorry, really."
+    },
+    {
+     "who": "שִׁירָה",
+     "voice": "f",
+     "he": "אֲנִי לֹא רוֹצָה לַעֲשׂוֹת עִנְיָן. רַק אִם אֶפְשָׁר לְהַנְמִיךְ אַחֲרֵי אַחַת עֶשְׂרֵה.",
+     "en": "I don't want to make a fuss. Just if it's possible to turn it down after eleven."
+    },
+    {
+     "who": "אוֹרִי",
+     "voice": "m",
+     "he": "בָּרוּר. וְאִם זֶה קוֹרֶה שׁוּב, תִּשְׁלְחִי לִי הוֹדָעָה וַאֲנִי מְנַמֵּךְ מִיָּד.",
+     "en": "Of course. And if it happens again, send me a message and I'll turn it down right away."
+    },
+    {
+     "who": "שִׁירָה",
+     "voice": "f",
+     "he": "תּוֹדָה, זֶה מְאוֹד נֶחְמָד מִצִּדְּךָ. לַיְלָה טוֹב.",
+     "en": "Thanks, that's very nice of you. Good night."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why can't Shira sleep?",
+     "answer": "loud music upstairs",
+     "options": [
+      "loud music upstairs",
+      "a barking dog",
+      "building works"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What time does she get up?",
+     "answer": "six",
+     "options": [
+      "six",
+      "seven",
+      "one"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Ori suggest?",
+     "answer": "she can message him",
+     "options": [
+      "she can message him",
+      "she should move",
+      "they call the police"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מַפְרִיעָה": "disturbing (f.)",
+    "מִלְּמַטָּה": "from downstairs",
+    "מַמָּשׁ": "really",
+    "חֲזָקָה": "loud, strong (f.)",
+    "מִצְטַעֵר": "sorry (m.)",
+    "לַעֲשׂוֹת עִנְיָן": "to make a fuss",
+    "לְהַנְמִיךְ": "to turn down",
+    "קוֹרֶה": "happens",
+    "מִיָּד": "immediately",
+    "מִצִּדְּךָ": "of you, on your part"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**סְלִיחָה שֶׁאֲנִי מַפְרִיעַ/ה** 'sorry to bother you' and **אֲנִי לֹא רוֹצֶה לַעֲשׂוֹת עִנְיָן** 'I don't want to make a thing of it' are the classic softeners before a complaint. **כְּבָר שָׁבוּעַ שֶׁ…** 'for a week now…' takes the **present** in Hebrew."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מִצִּדְּךָ** means…",
+     "answer": "of you, on your part",
+     "options": [
+      "of you, on your part",
+      "loud, strong (f.)",
+      "happens"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַפְרִיעָה** means…",
+     "answer": "disturbing (f.)",
+     "options": [
+      "disturbing (f.)",
+      "immediately",
+      "to make a fuss"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהַנְמִיךְ** means…",
+     "answer": "to turn down",
+     "options": [
+      "to turn down",
+      "really",
+      "disturbing (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֲזָקָה** means…",
+     "answer": "loud, strong (f.)",
+     "options": [
+      "loud, strong (f.)",
+      "of you, on your part",
+      "immediately"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִצְטַעֵר** means…",
+     "answer": "sorry (m.)",
+     "options": [
+      "sorry (m.)",
+      "to turn down",
+      "from downstairs"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִיָּד** means…",
+     "answer": "immediately",
+     "options": [
+      "immediately",
+      "loud, strong (f.)",
+      "to make a fuss"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

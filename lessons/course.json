@@ -421,6 +421,110 @@
    ]
   },
   {
+   "label": "B1 · Vocabulary themes",
+   "title": "Everyday vocabulary in depth",
+   "lessons": [
+    {
+     "id": "vt-food",
+     "he": "אֹכֶל וּמִטְבָּח",
+     "title": "Food and cooking",
+     "file": "vt-food.json"
+    },
+    {
+     "id": "vt-home",
+     "he": "בַּיִת וְרָהִיטִים",
+     "title": "Home and furniture",
+     "file": "vt-home.json"
+    },
+    {
+     "id": "vt-body",
+     "he": "הַגּוּף",
+     "title": "The body",
+     "file": "vt-body.json"
+    },
+    {
+     "id": "vt-nature",
+     "he": "טֶבַע וּמֶזֶג אֲוִיר",
+     "title": "Nature and weather",
+     "file": "vt-nature.json"
+    },
+    {
+     "id": "vt-people",
+     "he": "אֲנָשִׁים וְאֹפִי",
+     "title": "People and character",
+     "file": "vt-people.json"
+    }
+   ]
+  },
+  {
+   "label": "B1 · Dialogues",
+   "title": "Complain, apply, deal, celebrate",
+   "lessons": [
+    {
+     "id": "dlg-b1-neighbours",
+     "he": "שָׁכֵן רוֹעֵשׁ",
+     "title": "A noisy neighbour",
+     "file": "dlg-b1-neighbours.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-b1-job-interview",
+     "he": "רֵאָיוֹן עֲבוֹדָה",
+     "title": "A job interview",
+     "file": "dlg-b1-job-interview.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-b1-bureaucracy",
+     "he": "בְּמִשְׂרַד הַפְּנִים",
+     "title": "At the Interior Ministry",
+     "file": "dlg-b1-bureaucracy.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-b1-family-dinner",
+     "he": "אֲרוּחַת שִׁשִּׁי",
+     "title": "Friday-night dinner",
+     "file": "dlg-b1-family-dinner.json",
+     "reading": true
+    }
+   ]
+  },
+  {
+   "label": "B1 · Graded readings",
+   "title": "News, history, nature, work",
+   "lessons": [
+    {
+     "id": "read-b1-media",
+     "he": "חֲדָשׁוֹת",
+     "title": "A news item",
+     "file": "read-b1-media.json",
+     "reading": true
+    },
+    {
+     "id": "read-b1-history",
+     "he": "מְצָדָה",
+     "title": "Masada",
+     "file": "read-b1-history.json",
+     "reading": true
+    },
+    {
+     "id": "read-b1-nature",
+     "he": "טֶבַע",
+     "title": "Birds over Israel",
+     "file": "read-b1-nature.json",
+     "reading": true
+    },
+    {
+     "id": "read-b1-work-life",
+     "he": "עֲבוֹדָה",
+     "title": "Working life",
+     "file": "read-b1-work-life.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "colloquial": true,

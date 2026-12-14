@@ -1,0 +1,139 @@
+{
+ "he": "טֶבַע וּמֶזֶג אֲוִיר",
+ "title": "Nature and weather",
+ "section": "B1 · Vocabulary themes",
+ "goal": "Talk about the landscape, the seasons and the weather.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Nature and weather",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מֶזֶג אֲוִיר**",
+     "mézeg avír",
+     "weather"
+    ],
+    [
+     "**שֶׁמֶשׁ**",
+     "shémesh",
+     "sun"
+    ],
+    [
+     "**גֶּשֶׁם**",
+     "géshem",
+     "rain"
+    ],
+    [
+     "**רוּחַ**",
+     "rú'akh",
+     "wind"
+    ],
+    [
+     "**עָנָן**",
+     "anán",
+     "cloud"
+    ],
+    [
+     "**שֶׁלֶג**",
+     "shéleg",
+     "snow"
+    ],
+    [
+     "**חַמְסִין**",
+     "khamsín",
+     "heatwave (dry, dusty)"
+    ],
+    [
+     "**קַיִץ**",
+     "káyits",
+     "summer"
+    ],
+    [
+     "**חֹרֶף**",
+     "khóref",
+     "winter"
+    ],
+    [
+     "**אָבִיב**",
+     "avív",
+     "spring"
+    ],
+    [
+     "**סְתָו**",
+     "stav",
+     "autumn"
+    ],
+    [
+     "**הַר**",
+     "har",
+     "mountain"
+    ],
+    [
+     "**עֵמֶק**",
+     "émek",
+     "valley"
+    ],
+    [
+     "**נַחַל**",
+     "nákhal",
+     "stream, wadi"
+    ],
+    [
+     "**עֵץ**",
+     "ets",
+     "tree"
+    ],
+    [
+     "**פֶּרַח**",
+     "pérakh",
+     "flower"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Weather talk:** **חַם** hot, **קַר** cold, **יוֹרֵד גֶּשֶׁם** it's raining (lit. rain goes down), **יֵשׁ שָׁרָב** there's a heatwave. **חַמְסִין** and **שָׁרָב** are the dusty desert heatwaves of spring and autumn. **רוּחַ** also means 'spirit'."
+  },
+  {
+   "type": "vocab",
+   "title": "Nature and weather",
+   "tag": "vt-nature"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-nature",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-nature",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "מֶזֶג אֲוִיר",
+  "שֶׁמֶשׁ",
+  "גֶּשֶׁם",
+  "רוּחַ",
+  "עָנָן",
+  "שֶׁלֶג",
+  "חַמְסִין",
+  "קַיִץ",
+  "חֹרֶף",
+  "אָבִיב",
+  "סְתָו",
+  "הַר",
+  "עֵמֶק",
+  "נַחַל",
+  "עֵץ",
+  "פֶּרַח"
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "he": "עֲבוֹדָה",
+ "title": "Working life",
+ "section": "B1 · Graded readings",
+ "goal": "Read an opinion piece about Israeli working culture.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "לָמָּה אֲנַחְנוּ עוֹבְדִים כָּל כָּךְ הַרְבֵּה?",
+   "text": "יִשְׂרְאֵלִים עוֹבְדִים יוֹתֵר שָׁעוֹת מֵרֹב הָאֵירוֹפִּים. שְׁבוּעַ הָעֲבוֹדָה הָרִשְׁמִי הוּא אַרְבָּעִים וּשְׁתַּיִם שָׁעוֹת, מִיּוֹם רִאשׁוֹן עַד יוֹם חֲמִישִׁי, וְרַבִּים עוֹבְדִים גַּם בְּיוֹם שִׁשִּׁי בַּבֹּקֶר. בְּחֶבְרוֹת הַהַיְטֶק אֵין כִּמְעַט גְּבוּל בֵּין הָעֲבוֹדָה לַבַּיִת: מְקַבְּלִים מֵיילִים בָּעֶרֶב, וְעוֹנִים לְוָואטְסְאַפּ בַּחֻפְשָׁה. מִצַּד שֵׁנִי, הַמִּשְׂרָדִים פָּחוֹת פוֹרְמָלִיִּים: כֻּלָּם מְדַבְּרִים עִם הַמְּנַהֶלֶת בְּשֵׁם פְּרָטִי, וְלִפְעָמִים בָּאִים לָעֲבוֹדָה בְּסַנְדָּלִים. אוּלַי זֶה הַסּוֹד: עוֹבְדִים קָשֶׁה, אֲבָל לֹא מַרְגִּישִׁים שֶׁזֶּה מָקוֹם זָר.",
+   "en": "Israelis work more hours than most Europeans. The official working week is 42 hours, from Sunday to Thursday, and many also work on Friday morning. In high-tech companies there is almost no boundary between work and home: you get emails in the evening and answer WhatsApp on holiday. On the other hand, offices are less formal: everyone talks to the boss by her first name, and sometimes people come to work in sandals. Maybe that's the secret: you work hard, but it doesn't feel like a foreign place.",
+   "questions": [
+    {
+     "prompt": "Which days make up the working week?",
+     "answer": "Sunday to Thursday",
+     "options": [
+      "Sunday to Thursday",
+      "Monday to Friday",
+      "Sunday to Friday"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is said about high-tech?",
+     "answer": "work and home blur together",
+     "options": [
+      "work and home blur together",
+      "people work fewer hours",
+      "offices are formal"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What makes offices feel less formal?",
+     "answer": "first names and sandals",
+     "options": [
+      "first names and sandals",
+      "free food",
+      "short hours"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "שָׁעוֹת": "hours",
+    "הָרִשְׁמִי": "the official",
+    "הַיְטֶק": "high-tech",
+    "גְּבוּל": "border, boundary",
+    "מְקַבְּלִים": "(people) receive",
+    "עוֹנִים": "answer",
+    "מִצַּד שֵׁנִי": "on the other hand",
+    "הַמְּנַהֶלֶת": "the manager (f.)",
+    "בְּשֵׁם פְּרָטִי": "by first name",
+    "סַנְדָּלִים": "sandals",
+    "הַסּוֹד": "the secret",
+    "קָשֶׁה": "hard",
+    "זָר": "foreign, strange"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מְקַבְּלִים** means…",
+     "answer": "(people) receive",
+     "options": [
+      "(people) receive",
+      "border, boundary",
+      "hard"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**זָר** means…",
+     "answer": "foreign, strange",
+     "options": [
+      "foreign, strange",
+      "hard",
+      "high-tech"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַסּוֹד** means…",
+     "answer": "the secret",
+     "options": [
+      "the secret",
+      "high-tech",
+      "the official"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַיְטֶק** means…",
+     "answer": "high-tech",
+     "options": [
+      "high-tech",
+      "sandals",
+      "(people) receive"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גְּבוּל** means…",
+     "answer": "border, boundary",
+     "options": [
+      "border, boundary",
+      "foreign, strange",
+      "answer"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סַנְדָּלִים** means…",
+     "answer": "sandals",
+     "options": [
+      "sandals",
+      "hours",
+      "on the other hand"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

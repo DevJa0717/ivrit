@@ -1,0 +1,182 @@
+{
+ "he": "אֲרוּחַת שִׁשִּׁי",
+ "title": "Friday-night dinner",
+ "section": "B1 · Dialogues",
+ "goal": "Follow fast family conversation round the table.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "עוֹד קְצָת?",
+   "setting": "Friday night at the Cohens'. Daniel has brought his girlfriend Maya for the first time.",
+   "lines": [
+    {
+     "who": "אִמָּא",
+     "voice": "f",
+     "he": "מָיָה, תִּקְחִי עוֹד קְצָת קוּגֶל. אַתְּ לֹא אוֹכֶלֶת כְּלוּם!",
+     "en": "Maya, have some more kugel. You're not eating anything!"
+    },
+    {
+     "who": "מָיָה",
+     "voice": "f",
+     "he": "תּוֹדָה, זֶה מַמָּשׁ טָעִים, אֲבָל אֲנִי כְּבָר מְפוֹצֶצֶת.",
+     "en": "Thanks, it's really tasty, but I'm already stuffed."
+    },
+    {
+     "who": "סַבָּא",
+     "voice": "m",
+     "he": "אָז מָה אַתְּ עוֹשָׂה, מָיָה?",
+     "en": "So what do you do, Maya?"
+    },
+    {
+     "who": "מָיָה",
+     "voice": "f",
+     "he": "אֲנִי סְטוּדֶנְטִית לְאַדְרִיכָלוּת בַּטֶּכְנִיּוֹן.",
+     "en": "I'm an architecture student at the Technion."
+    },
+    {
+     "who": "סַבָּא",
+     "voice": "m",
+     "he": "אַדְרִיכָלוּת! אָז אוּלַי תַּסְבִּירִי לִי לָמָּה כָּל הַבִּנְיָנִים הַחֲדָשִׁים נִרְאִים אוֹתוֹ דָּבָר?",
+     "en": "Architecture! So maybe you can explain to me why all the new buildings look the same?"
+    },
+    {
+     "who": "דָּנִיֵּאל",
+     "voice": "m",
+     "he": "סַבָּא, בְּבַקָּשָׁה, לֹא עַכְשָׁו…",
+     "en": "Grandpa, please, not now…"
+    },
+    {
+     "who": "מָיָה",
+     "voice": "f",
+     "he": "לֹא, זֶה בְּסֵדֶר! הוּא צוֹדֵק, בְּעֶצֶם. זֶה עִנְיָן שֶׁל כֶּסֶף.",
+     "en": "No, it's fine! He's right, actually. It's a matter of money."
+    },
+    {
+     "who": "אִמָּא",
+     "voice": "f",
+     "he": "נוּ, דַּי עִם הַפּוֹלִיטִיקָה. מִי רוֹצֶה קִנּוּחַ?",
+     "en": "Come on, enough politics. Who wants dessert?"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why won't Maya eat more?",
+     "answer": "she's full",
+     "options": [
+      "she's full",
+      "she doesn't like it",
+      "she's vegetarian"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Maya study?",
+     "answer": "architecture",
+     "options": [
+      "architecture",
+      "medicine",
+      "politics"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How does Maya react to Grandpa's question?",
+     "answer": "she agrees with him",
+     "options": [
+      "she agrees with him",
+      "she's offended",
+      "she ignores it"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "עוֹד קְצָת": "a bit more",
+    "קוּגֶל": "kugel (baked pudding)",
+    "כְּלוּם": "nothing",
+    "מְפוֹצֶצֶת": "stuffed, full (f., slang)",
+    "אַדְרִיכָלוּת": "architecture",
+    "נִרְאִים": "look, appear",
+    "צוֹדֵק": "right (m.)",
+    "בְּעֶצֶם": "actually",
+    "עִנְיָן": "matter",
+    "נוּ": "come on, well",
+    "דַּי": "enough",
+    "קִנּוּחַ": "dessert"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "אֲרוּחַת שִׁשִּׁי",
+   "text": "**אֲרוּחַת שִׁשִּׁי** is the fixed point of the Israeli week, religious or not: the whole family, too much food, everyone talking at once. **נוּ** (from Yiddish) does a lot: 'well?', 'come on', 'hurry up'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בְּעֶצֶם** means…",
+     "answer": "actually",
+     "options": [
+      "actually",
+      "a bit more",
+      "look, appear"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אַדְרִיכָלוּת** means…",
+     "answer": "architecture",
+     "options": [
+      "architecture",
+      "matter",
+      "look, appear"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עִנְיָן** means…",
+     "answer": "matter",
+     "options": [
+      "matter",
+      "dessert",
+      "actually"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נִרְאִים** means…",
+     "answer": "look, appear",
+     "options": [
+      "look, appear",
+      "enough",
+      "stuffed, full (f., slang)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כְּלוּם** means…",
+     "answer": "nothing",
+     "options": [
+      "nothing",
+      "come on, well",
+      "a bit more"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְפוֹצֶצֶת** means…",
+     "answer": "stuffed, full (f., slang)",
+     "options": [
+      "stuffed, full (f., slang)",
+      "dessert",
+      "enough"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

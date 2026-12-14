@@ -587,7 +587,9 @@
 "rank": 51,
 "gender": "m",
 "tags": [
-"read"
+"b1",
+"read",
+"vt-home"
 ]
 },
 {
@@ -599,7 +601,9 @@
 "rank": 52,
 "gender": "m",
 "tags": [
-"read"
+"b1",
+"read",
+"vt-home"
 ]
 },
 {
@@ -611,7 +615,9 @@
 "rank": 53,
 "gender": "f",
 "tags": [
-"read"
+"b1",
+"read",
+"vt-home"
 ]
 },
 {
@@ -623,7 +629,9 @@
 "rank": 54,
 "gender": "m",
 "tags": [
-"read"
+"b1",
+"read",
+"vt-home"
 ]
 },
 {
@@ -767,7 +775,9 @@
 "rank": 66,
 "gender": "f",
 "tags": [
-"read"
+"b1",
+"read",
+"vt-nature"
 ]
 },
 {
@@ -1977,7 +1987,9 @@
 "rank": 169,
 "gender": "f",
 "tags": [
-"gender"
+"b1",
+"gender",
+"vt-body"
 ]
 },
 {
@@ -1989,7 +2001,9 @@
 "rank": 170,
 "gender": "f",
 "tags": [
-"gender"
+"b1",
+"gender",
+"vt-body"
 ]
 },
 {
@@ -2001,7 +2015,9 @@
 "rank": 171,
 "gender": "f",
 "tags": [
-"gender"
+"b1",
+"gender",
+"vt-body"
 ]
 },
 {
@@ -2013,7 +2029,9 @@
 "rank": 172,
 "gender": "f",
 "tags": [
-"gender"
+"b1",
+"gender",
+"vt-body"
 ]
 },
 {
@@ -3664,6 +3682,963 @@
 "gender": "m",
 "tags": [
 "trip"
+]
+},
+{
+"lemma": "בָּצָל",
+"plain": "בצל",
+"translit": "batsál",
+"gloss": "onion",
+"pos": "noun",
+"rank": 315,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "שׁוּם",
+"plain": "שום",
+"translit": "shum",
+"gloss": "garlic",
+"pos": "noun",
+"rank": 316,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "תַּפּוּחַ אֲדָמָה",
+"plain": "תפוח אדמה",
+"translit": "tapú'akh adamá",
+"gloss": "potato",
+"pos": "noun",
+"rank": 317,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "גֶּזֶר",
+"plain": "גזר",
+"translit": "gézer",
+"gloss": "carrot",
+"pos": "noun",
+"rank": 318,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "אֹרֶז",
+"plain": "אורז",
+"translit": "órez",
+"gloss": "rice",
+"pos": "noun",
+"rank": 319,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "עוֹף",
+"plain": "עוף",
+"translit": "of",
+"gloss": "chicken (meat)",
+"pos": "noun",
+"rank": 320,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "דָּג",
+"plain": "דג",
+"translit": "dag",
+"gloss": "fish",
+"pos": "noun",
+"rank": 321,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "בֵּיצָה",
+"plain": "ביצה",
+"translit": "beytsá",
+"gloss": "egg",
+"pos": "noun",
+"rank": 322,
+"gender": "f",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "שֶׁמֶן",
+"plain": "שמן",
+"translit": "shémen",
+"gloss": "oil",
+"pos": "noun",
+"rank": 323,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "מֶלַח",
+"plain": "מלח",
+"translit": "mélakh",
+"gloss": "salt",
+"pos": "noun",
+"rank": 324,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "סִיר",
+"plain": "סיר",
+"translit": "sir",
+"gloss": "pot",
+"pos": "noun",
+"rank": 325,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "מַחֲבַת",
+"plain": "מחבת",
+"translit": "makhavát",
+"gloss": "frying pan",
+"pos": "noun",
+"rank": 326,
+"gender": "f",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "תַּנּוּר",
+"plain": "תנור",
+"translit": "tanúr",
+"gloss": "oven",
+"pos": "noun",
+"rank": 327,
+"gender": "m",
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "לְבַשֵּׁל",
+"plain": "לבשל",
+"translit": "levashél",
+"gloss": "to cook",
+"pos": "verb",
+"rank": 328,
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "לְטַגֵּן",
+"plain": "לטגן",
+"translit": "letagén",
+"gloss": "to fry",
+"pos": "verb",
+"rank": 329,
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "לַחְתֹּךְ",
+"plain": "לחתוך",
+"translit": "lakhtókh",
+"gloss": "to cut",
+"pos": "verb",
+"rank": 330,
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "מָתוֹק",
+"plain": "מתוק",
+"translit": "matók",
+"gloss": "sweet",
+"pos": "adjective",
+"rank": 331,
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "מָלוּחַ",
+"plain": "מלוח",
+"translit": "malú'akh",
+"gloss": "salty",
+"pos": "adjective",
+"rank": 332,
+"tags": [
+"b1",
+"vt-food"
+]
+},
+{
+"lemma": "סָלוֹן",
+"plain": "סלון",
+"translit": "salón",
+"gloss": "living room",
+"pos": "noun",
+"rank": 333,
+"gender": "m",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מִטְבָּח",
+"plain": "מטבח",
+"translit": "mitbákh",
+"gloss": "kitchen",
+"pos": "noun",
+"rank": 334,
+"gender": "m",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "חֲדַר אַמְבַּטְיָה",
+"plain": "חדר אמבטיה",
+"translit": "khadár ambátya",
+"gloss": "bathroom",
+"pos": "noun",
+"rank": 335,
+"gender": "m",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "שֵׁרוּתִים",
+"plain": "שירותים",
+"translit": "sherutím",
+"gloss": "toilet",
+"pos": "noun",
+"rank": 336,
+"gender": "m",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מִרְפֶּסֶת",
+"plain": "מרפסת",
+"translit": "mirpéset",
+"gloss": "balcony",
+"pos": "noun",
+"rank": 337,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מַדְרֵגוֹת",
+"plain": "מדרגות",
+"translit": "madregót",
+"gloss": "stairs",
+"pos": "noun",
+"rank": 338,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מַעֲלִית",
+"plain": "מעלית",
+"translit": "ma'alít",
+"gloss": "lift, elevator",
+"pos": "noun",
+"rank": 339,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "קוֹמָה",
+"plain": "קומה",
+"translit": "komá",
+"gloss": "floor, storey",
+"pos": "noun",
+"rank": 340,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מִטָּה",
+"plain": "מיטה",
+"translit": "mitá",
+"gloss": "bed",
+"pos": "noun",
+"rank": 341,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "סַפָּה",
+"plain": "ספה",
+"translit": "sapá",
+"gloss": "sofa",
+"pos": "noun",
+"rank": 342,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "אָרוֹן",
+"plain": "ארון",
+"translit": "arón",
+"gloss": "cupboard, wardrobe",
+"pos": "noun",
+"rank": 343,
+"gender": "m",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מְנוֹרָה",
+"plain": "מנורה",
+"translit": "menorá",
+"gloss": "lamp",
+"pos": "noun",
+"rank": 344,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "מְכוֹנַת כְּבִיסָה",
+"plain": "מכונת כביסה",
+"translit": "mekhonát kvisá",
+"gloss": "washing machine",
+"pos": "noun",
+"rank": 345,
+"gender": "f",
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "לְנַקּוֹת",
+"plain": "לנקות",
+"translit": "lenakót",
+"gloss": "to clean",
+"pos": "verb",
+"rank": 346,
+"tags": [
+"b1",
+"vt-home"
+]
+},
+{
+"lemma": "רֹאשׁ",
+"plain": "ראש",
+"translit": "rosh",
+"gloss": "head",
+"pos": "noun",
+"rank": 347,
+"gender": "m",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "פָּנִים",
+"plain": "פנים",
+"translit": "paním",
+"gloss": "face",
+"pos": "noun",
+"rank": 348,
+"gender": "f",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "אַף",
+"plain": "אף",
+"translit": "af",
+"gloss": "nose",
+"pos": "noun",
+"rank": 349,
+"gender": "m",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "פֶּה",
+"plain": "פה",
+"translit": "pe",
+"gloss": "mouth",
+"pos": "noun",
+"rank": 350,
+"gender": "m",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "שֵׁן",
+"plain": "שן",
+"translit": "shen",
+"gloss": "tooth",
+"pos": "noun",
+"rank": 351,
+"gender": "f",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "צַוָּאר",
+"plain": "צוואר",
+"translit": "tsavár",
+"gloss": "neck",
+"pos": "noun",
+"rank": 352,
+"gender": "m",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "גַּב",
+"plain": "גב",
+"translit": "gav",
+"gloss": "back",
+"pos": "noun",
+"rank": 353,
+"gender": "m",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "אֶצְבַּע",
+"plain": "אצבע",
+"translit": "etsbá",
+"gloss": "finger",
+"pos": "noun",
+"rank": 354,
+"gender": "f",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "בֶּטֶן",
+"plain": "בטן",
+"translit": "béten",
+"gloss": "belly",
+"pos": "noun",
+"rank": 355,
+"gender": "f",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "לֵב",
+"plain": "לב",
+"translit": "lev",
+"gloss": "heart",
+"pos": "noun",
+"rank": 356,
+"gender": "m",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "כָּתֵף",
+"plain": "כתף",
+"translit": "katéf",
+"gloss": "shoulder",
+"pos": "noun",
+"rank": 357,
+"gender": "f",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "בֶּרֶךְ",
+"plain": "ברך",
+"translit": "bérekh",
+"gloss": "knee",
+"pos": "noun",
+"rank": 358,
+"gender": "f",
+"tags": [
+"b1",
+"vt-body"
+]
+},
+{
+"lemma": "מֶזֶג אֲוִיר",
+"plain": "מזג אוויר",
+"translit": "mézeg avír",
+"gloss": "weather",
+"pos": "noun",
+"rank": 359,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "גֶּשֶׁם",
+"plain": "גשם",
+"translit": "géshem",
+"gloss": "rain",
+"pos": "noun",
+"rank": 360,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "רוּחַ",
+"plain": "רוח",
+"translit": "rú'akh",
+"gloss": "wind",
+"pos": "noun",
+"rank": 361,
+"gender": "f",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "עָנָן",
+"plain": "ענן",
+"translit": "anán",
+"gloss": "cloud",
+"pos": "noun",
+"rank": 362,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "שֶׁלֶג",
+"plain": "שלג",
+"translit": "shéleg",
+"gloss": "snow",
+"pos": "noun",
+"rank": 363,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "חַמְסִין",
+"plain": "חמסין",
+"translit": "khamsín",
+"gloss": "heatwave (dry, dusty)",
+"pos": "noun",
+"rank": 364,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "קַיִץ",
+"plain": "קיץ",
+"translit": "káyits",
+"gloss": "summer",
+"pos": "noun",
+"rank": 365,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "חֹרֶף",
+"plain": "חורף",
+"translit": "khóref",
+"gloss": "winter",
+"pos": "noun",
+"rank": 366,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "אָבִיב",
+"plain": "אביב",
+"translit": "avív",
+"gloss": "spring",
+"pos": "noun",
+"rank": 367,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "סְתָו",
+"plain": "סתיו",
+"translit": "stav",
+"gloss": "autumn",
+"pos": "noun",
+"rank": 368,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "הַר",
+"plain": "הר",
+"translit": "har",
+"gloss": "mountain",
+"pos": "noun",
+"rank": 369,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "עֵמֶק",
+"plain": "עמק",
+"translit": "émek",
+"gloss": "valley",
+"pos": "noun",
+"rank": 370,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "נַחַל",
+"plain": "נחל",
+"translit": "nákhal",
+"gloss": "stream, wadi",
+"pos": "noun",
+"rank": 371,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "עֵץ",
+"plain": "עץ",
+"translit": "ets",
+"gloss": "tree",
+"pos": "noun",
+"rank": 372,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "פֶּרַח",
+"plain": "פרח",
+"translit": "pérakh",
+"gloss": "flower",
+"pos": "noun",
+"rank": 373,
+"gender": "m",
+"tags": [
+"b1",
+"vt-nature"
+]
+},
+{
+"lemma": "גָּבוֹהַּ",
+"plain": "גבוה",
+"translit": "gavó'ah",
+"gloss": "tall",
+"pos": "adjective",
+"rank": 374,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "נָמוּךְ",
+"plain": "נמוך",
+"translit": "namúkh",
+"gloss": "short",
+"pos": "adjective",
+"rank": 375,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "רָזֶה",
+"plain": "רזה",
+"translit": "razé",
+"gloss": "thin",
+"pos": "adjective",
+"rank": 376,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "שְׂעָרוֹת",
+"plain": "שערות",
+"translit": "se'arót",
+"gloss": "hair (strands)",
+"pos": "noun",
+"rank": 377,
+"gender": "f",
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "מִשְׁקָפַיִם",
+"plain": "משקפיים",
+"translit": "mishkafáyim",
+"gloss": "glasses",
+"pos": "noun",
+"rank": 378,
+"gender": "m",
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "זָקָן",
+"plain": "זקן",
+"translit": "zakán",
+"gloss": "beard",
+"pos": "noun",
+"rank": 379,
+"gender": "m",
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "נֶחְמָד",
+"plain": "נחמד",
+"translit": "nekhmád",
+"gloss": "nice",
+"pos": "adjective",
+"rank": 380,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "חָכָם",
+"plain": "חכם",
+"translit": "khakhám",
+"gloss": "wise, clever",
+"pos": "adjective",
+"rank": 381,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "מַצְחִיק",
+"plain": "מצחיק",
+"translit": "matskhík",
+"gloss": "funny",
+"pos": "adjective",
+"rank": 382,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "בַּיְשָׁן",
+"plain": "ביישן",
+"translit": "bayshán",
+"gloss": "shy",
+"pos": "adjective",
+"rank": 383,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "עַצְלָן",
+"plain": "עצלן",
+"translit": "atslán",
+"gloss": "lazy",
+"pos": "adjective",
+"rank": 384,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "רְצִינִי",
+"plain": "רציני",
+"translit": "retsiní",
+"gloss": "serious",
+"pos": "adjective",
+"rank": 385,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "נָדִיב",
+"plain": "נדיב",
+"translit": "nadív",
+"gloss": "generous",
+"pos": "adjective",
+"rank": 386,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "עַקְשָׁן",
+"plain": "עקשן",
+"translit": "akshán",
+"gloss": "stubborn",
+"pos": "adjective",
+"rank": 387,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "סַבְלָנִי",
+"plain": "סבלני",
+"translit": "savlaní",
+"gloss": "patient",
+"pos": "adjective",
+"rank": 388,
+"tags": [
+"b1",
+"vt-people"
+]
+},
+{
+"lemma": "חוּצְפָּה",
+"plain": "חוצפה",
+"translit": "khútspa",
+"gloss": "cheek, nerve",
+"pos": "noun",
+"rank": 389,
+"gender": "f",
+"tags": [
+"b1",
+"vt-people"
 ]
 }
 ]

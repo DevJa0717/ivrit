@@ -1,0 +1,151 @@
+{
+ "he": "אֹכֶל וּמִטְבָּח",
+ "title": "Food and cooking",
+ "section": "B1 · Vocabulary themes",
+ "goal": "Name ingredients, dishes and kitchen actions.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Food and cooking",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בָּצָל**",
+     "batsál",
+     "onion"
+    ],
+    [
+     "**שׁוּם**",
+     "shum",
+     "garlic"
+    ],
+    [
+     "**תַּפּוּחַ אֲדָמָה**",
+     "tapú'akh adamá",
+     "potato"
+    ],
+    [
+     "**גֶּזֶר**",
+     "gézer",
+     "carrot"
+    ],
+    [
+     "**אֹרֶז**",
+     "órez",
+     "rice"
+    ],
+    [
+     "**עוֹף**",
+     "of",
+     "chicken (meat)"
+    ],
+    [
+     "**דָּג**",
+     "dag",
+     "fish"
+    ],
+    [
+     "**בֵּיצָה**",
+     "beytsá",
+     "egg"
+    ],
+    [
+     "**שֶׁמֶן**",
+     "shémen",
+     "oil"
+    ],
+    [
+     "**מֶלַח**",
+     "mélakh",
+     "salt"
+    ],
+    [
+     "**סִיר**",
+     "sir",
+     "pot"
+    ],
+    [
+     "**מַחֲבַת**",
+     "makhavát",
+     "frying pan"
+    ],
+    [
+     "**תַּנּוּר**",
+     "tanúr",
+     "oven"
+    ],
+    [
+     "**לְבַשֵּׁל**",
+     "levashél",
+     "to cook"
+    ],
+    [
+     "**לְטַגֵּן**",
+     "letagén",
+     "to fry"
+    ],
+    [
+     "**לַחְתֹּךְ**",
+     "lakhtókh",
+     "to cut"
+    ],
+    [
+     "**מָתוֹק**",
+     "matók",
+     "sweet"
+    ],
+    [
+     "**מָלוּחַ**",
+     "malú'akh",
+     "salty"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Root families help here:** **בִּשֵּׁל** cook → **מְבֻשָּׁל** cooked → **בִּשּׁוּל** cooking. **טִגֵּן** fry → **מְטֻגָּן** fried. Israeli home cooking leans on **שַׁקְשׁוּקָה** (eggs in tomato sauce), **מַרַק עוֹף** chicken soup and **אֹרֶז** with everything."
+  },
+  {
+   "type": "vocab",
+   "title": "Food and cooking",
+   "tag": "vt-food"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-food",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-food",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "בָּצָל",
+  "שׁוּם",
+  "תַּפּוּחַ אֲדָמָה",
+  "גֶּזֶר",
+  "אֹרֶז",
+  "עוֹף",
+  "דָּג",
+  "בֵּיצָה",
+  "שֶׁמֶן",
+  "מֶלַח",
+  "סִיר",
+  "מַחֲבַת",
+  "תַּנּוּר",
+  "לְבַשֵּׁל",
+  "לְטַגֵּן",
+  "לַחְתֹּךְ",
+  "מָתוֹק",
+  "מָלוּחַ"
+ ]
+}

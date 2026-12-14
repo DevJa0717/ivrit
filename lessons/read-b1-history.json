@@ -1,0 +1,131 @@
+{
+ "he": "תּוֹלְדוֹת",
+ "title": "Masada",
+ "section": "B1 · Graded readings",
+ "goal": "Read a short history text, with the past tense and nif'al.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מְצָדָה",
+   "text": "מְצָדָה הִיא מִבְצָר עַל רֹאשׁ הַר בּוֹדֵד לְיַד יַם הַמֶּלַח. הַמֶּלֶךְ הוֹרְדוֹס בָּנָה בָּהּ אַרְמוֹנוֹת בַּמֵּאָה הָרִאשׁוֹנָה לִפְנֵי הַסְּפִירָה. אַחֲרֵי חֻרְבַּן יְרוּשָׁלַיִם בִּשְׁנַת 70, קְבוּצָה שֶׁל מוֹרְדִים יְהוּדִים בָּרְחָה לִמְצָדָה. לְפִי הַהִיסְטוֹרְיוֹן יוֹסֵף בֶּן מַתִּתְיָהוּ, כְּשֶׁהָרוֹמָאִים כִּמְעַט נִכְנְסוּ לַמִּבְצָר, הַמּוֹרְדִים הֶחְלִיטוּ לָמוּת וְלֹא לְהִכָּנַע. הַיּוֹם הַהִיסְטוֹרְיוֹנִים מִתְוַכְּחִים כַּמָּה מֵהַסִּפּוּר הוּא אֱמֶת. כָּל שָׁנָה מְבַקְּרִים בַּמָּקוֹם מֵאוֹת אַלְפֵי תַּיָּרִים, וְרַבִּים עוֹלִים בָּרֶגֶל בִּשְׁבִיל הַנָּחָשׁ לִפְנֵי הַזְּרִיחָה.",
+   "en": "Masada is a fortress on top of an isolated mountain near the Dead Sea. King Herod built palaces there in the first century BCE. After the destruction of Jerusalem in 70, a group of Jewish rebels fled to Masada. According to the historian Josephus, when the Romans had almost entered the fortress, the rebels decided to die rather than surrender. Today historians argue about how much of the story is true. Every year hundreds of thousands of tourists visit, and many climb on foot by the Snake Path before sunrise.",
+   "questions": [
+    {
+     "prompt": "Who built palaces at Masada?",
+     "answer": "Herod",
+     "options": [
+      "Herod",
+      "the Romans",
+      "Josephus"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do historians argue about?",
+     "answer": "how much of the story is true",
+     "options": [
+      "how much of the story is true",
+      "where Masada is",
+      "who Herod was"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When do many visitors climb?",
+     "answer": "before sunrise",
+     "options": [
+      "before sunrise",
+      "at midday",
+      "at night"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מִבְצָר": "fortress",
+    "בּוֹדֵד": "isolated",
+    "יַם הַמֶּלַח": "the Dead Sea",
+    "בָּנָה": "built",
+    "אַרְמוֹנוֹת": "palaces",
+    "לִפְנֵי הַסְּפִירָה": "BCE",
+    "חֻרְבַּן": "destruction of",
+    "מוֹרְדִים": "rebels",
+    "בָּרְחָה": "fled (f.)",
+    "כִּמְעַט": "almost",
+    "לְהִכָּנַע": "to surrender",
+    "מִתְוַכְּחִים": "argue",
+    "תַּיָּרִים": "tourists",
+    "הַנָּחָשׁ": "the snake",
+    "הַזְּרִיחָה": "sunrise"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בָּנָה** means…",
+     "answer": "built",
+     "options": [
+      "built",
+      "palaces",
+      "fortress"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִבְצָר** means…",
+     "answer": "fortress",
+     "options": [
+      "fortress",
+      "isolated",
+      "the snake"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בָּרְחָה** means…",
+     "answer": "fled (f.)",
+     "options": [
+      "fled (f.)",
+      "argue",
+      "the Dead Sea"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִתְוַכְּחִים** means…",
+     "answer": "argue",
+     "options": [
+      "argue",
+      "sunrise",
+      "tourists"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַנָּחָשׁ** means…",
+     "answer": "the snake",
+     "options": [
+      "the snake",
+      "BCE",
+      "built"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יַם הַמֶּלַח** means…",
+     "answer": "the Dead Sea",
+     "options": [
+      "the Dead Sea",
+      "isolated",
+      "destruction of"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

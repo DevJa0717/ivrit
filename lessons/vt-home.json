@@ -1,0 +1,151 @@
+{
+ "he": "בַּיִת וְרָהִיטִים",
+ "title": "Home and furniture",
+ "section": "B1 · Vocabulary themes",
+ "goal": "Describe a home, its rooms and furniture.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Home and furniture",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**סָלוֹן**",
+     "salón",
+     "living room"
+    ],
+    [
+     "**מִטְבָּח**",
+     "mitbákh",
+     "kitchen"
+    ],
+    [
+     "**חֲדַר אַמְבַּטְיָה**",
+     "khadár ambátya",
+     "bathroom"
+    ],
+    [
+     "**שֵׁרוּתִים**",
+     "sherutím",
+     "toilet"
+    ],
+    [
+     "**מִרְפֶּסֶת**",
+     "mirpéset",
+     "balcony"
+    ],
+    [
+     "**מַדְרֵגוֹת**",
+     "madregót",
+     "stairs"
+    ],
+    [
+     "**מַעֲלִית**",
+     "ma'alít",
+     "lift, elevator"
+    ],
+    [
+     "**קוֹמָה**",
+     "komá",
+     "floor, storey"
+    ],
+    [
+     "**חַלּוֹן**",
+     "khalón",
+     "window"
+    ],
+    [
+     "**דֶּלֶת**",
+     "délet",
+     "door"
+    ],
+    [
+     "**מִטָּה**",
+     "mitá",
+     "bed"
+    ],
+    [
+     "**כִּסֵּא**",
+     "kisé",
+     "chair"
+    ],
+    [
+     "**שֻׁלְחָן**",
+     "shulkhán",
+     "table"
+    ],
+    [
+     "**סַפָּה**",
+     "sapá",
+     "sofa"
+    ],
+    [
+     "**אָרוֹן**",
+     "arón",
+     "cupboard, wardrobe"
+    ],
+    [
+     "**מְנוֹרָה**",
+     "menorá",
+     "lamp"
+    ],
+    [
+     "**מְכוֹנַת כְּבִיסָה**",
+     "mekhonát kvisá",
+     "washing machine"
+    ],
+    [
+     "**לְנַקּוֹת**",
+     "lenakót",
+     "to clean"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Floors:** the ground floor is **קוֹמַת קַרְקַע**, and 'first floor' means one up, as in Britain: **אֲנִי גָּר בַּקּוֹמָה הַשְּׁלִישִׁית** 'I live on the third floor'. **שֵׁרוּתִים** is always plural."
+  },
+  {
+   "type": "vocab",
+   "title": "Home and furniture",
+   "tag": "vt-home"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-home",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-home",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "סָלוֹן",
+  "מִטְבָּח",
+  "חֲדַר אַמְבַּטְיָה",
+  "שֵׁרוּתִים",
+  "מִרְפֶּסֶת",
+  "מַדְרֵגוֹת",
+  "מַעֲלִית",
+  "קוֹמָה",
+  "חַלּוֹן",
+  "דֶּלֶת",
+  "מִטָּה",
+  "כִּסֵּא",
+  "שֻׁלְחָן",
+  "סַפָּה",
+  "אָרוֹן",
+  "מְנוֹרָה",
+  "מְכוֹנַת כְּבִיסָה",
+  "לְנַקּוֹת"
+ ]
+}
