@@ -1,0 +1,178 @@
+{
+ "he": "מְחַפְּשִׂים דִּירָה",
+ "title": "Looking at a flat",
+ "section": "A2 · Dialogues",
+ "goal": "Ask the right questions when viewing a flat.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "דִּירָה בְּפְלוֹרֶנְטִין",
+   "setting": "Yoni is viewing a flat in Tel Aviv. Michal is the landlord.",
+   "lines": [
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "הִנֵּה הַסָּלוֹן. יֵשׁ מִרְפֶּסֶת קְטַנָּה, וְהַחַלּוֹנוֹת לְכִוּוּן הַיָּם.",
+     "en": "Here's the living room. There's a small balcony, and the windows face the sea."
+    },
+    {
+     "who": "יוֹנִי",
+     "voice": "m",
+     "he": "יָפֶה. כַּמָּה חֲדָרֵי שֵׁנָה יֵשׁ?",
+     "en": "Nice. How many bedrooms are there?"
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "שְׁנַיִם. זֹאת דִּירַת שְׁלוֹשָׁה חֲדָרִים.",
+     "en": "Two. It's a three-room flat."
+    },
+    {
+     "who": "יוֹנִי",
+     "voice": "m",
+     "he": "וְכַמָּה שְׂכַר הַדִּירָה?",
+     "en": "And how much is the rent?"
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "שֵׁשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת לְחֹדֶשׁ, בְּלִי אַרְנוֹנָה וּבְלִי וַעַד בַּיִת.",
+     "en": "Six thousand five hundred a month, without council tax or building fees."
+    },
+    {
+     "who": "יוֹנִי",
+     "voice": "m",
+     "he": "יֵשׁ מַמָ״ד?",
+     "en": "Is there a safe room?"
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "לֹא, אֲבָל יֵשׁ מִקְלָט בַּבִּנְיָן.",
+     "en": "No, but there's a shelter in the building."
+    },
+    {
+     "who": "יוֹנִי",
+     "voice": "m",
+     "he": "וּמָה עִם חֲנָיָה?",
+     "en": "And what about parking?"
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "אֵין חֲנָיָה. אֲבָל הָאוֹטוֹבּוּס מַמָּשׁ לְיַד.",
+     "en": "No parking. But the bus is right nearby."
+    },
+    {
+     "who": "יוֹנִי",
+     "voice": "m",
+     "he": "אֲנִי צָרִיךְ לַחְשֹׁב עַל זֶה. אֲנִי אֶתְקַשֵּׁר אֵלַיִךְ מָחָר.",
+     "en": "I need to think about it. I'll call you tomorrow."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "How many bedrooms?",
+     "answer": "two",
+     "options": [
+      "two",
+      "three",
+      "one"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Is council tax included?",
+     "answer": "no",
+     "options": [
+      "no",
+      "yes",
+      "only in summer"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does the building have instead of a safe room?",
+     "answer": "a shelter",
+     "options": [
+      "a shelter",
+      "a garage",
+      "a lift"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "הַסָּלוֹן": "the living room",
+    "מִרְפֶּסֶת": "balcony",
+    "הַחַלּוֹנוֹת": "the windows",
+    "לְכִוּוּן": "towards",
+    "אֲלָפִים": "thousands",
+    "לְחֹדֶשׁ": "per month",
+    "מִקְלָט": "bomb shelter",
+    "הַבִּנְיָן": "the building",
+    "חֲנָיָה": "parking",
+    "מַמָּשׁ": "really, right",
+    "לַחְשֹׁב": "to think",
+    "אֶתְקַשֵּׁר": "I'll call"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "פְלוֹרֶנְטִין",
+   "text": "**Florentin** is a south Tel Aviv neighbourhood of workshops, bars and street art, popular with students and young renters."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מִרְפֶּסֶת**",
+     "answer": "balcony",
+     "options": [
+      "balcony",
+      "shelter",
+      "parking"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'6,500 a month'",
+     "answer": "שֵׁשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת לְחֹדֶשׁ",
+     "options": [
+      "שֵׁשֶׁת אֲלָפִים וַחֲמֵשׁ מֵאוֹת לְחֹדֶשׁ",
+      "שֵׁשׁ אֶלֶף חָמֵשׁ מֵאָה לְחֹדֶשׁ",
+      "שִׁשָּׁה אֲלָפִים וַחֲמִשָּׁה מֵאוֹת לְחֹדֶשׁ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I'll call you tomorrow' (to a woman)",
+     "answer": "אֲנִי אֶתְקַשֵּׁר אֵלַיִךְ מָחָר",
+     "options": [
+      "אֲנִי אֶתְקַשֵּׁר אֵלַיִךְ מָחָר",
+      "אֲנִי מִתְקַשֵּׁר אוֹתָךְ אֶתְמוֹל",
+      "אֲנִי אֶקְרָא לָךְ מָחָר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִקְלָט**",
+     "answer": "shelter",
+     "options": [
+      "shelter",
+      "floor",
+      "neighbour"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "דִּירָה",
+  "שְׂכַר דִּירָה",
+  "מָחָר"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "he": "תֵּל אָבִיב",
+ "title": "Tel Aviv",
+ "section": "A2 · Graded readings",
+ "goal": "Read a short text about a city, mostly in the present and past.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הָעִיר שֶׁלֹּא עוֹצֶרֶת",
+   "text": "תֵּל אָבִיב הִיא עִיר צְעִירָה. הִיא נוֹלְדָה בִּשְׁנַת 1909, כְּשֶׁשִּׁשִּׁים וְשֵׁשׁ מִשְׁפָּחוֹת חִלְּקוּ אֶת הַחוֹל לְיַד יָפוֹ. הַיּוֹם גָּרִים בָּהּ יוֹתֵר מֵאַרְבַּע מֵאוֹת אֶלֶף אֲנָשִׁים. בְּמֶרְכַּז הָעִיר יֵשׁ אַלְפֵי בִּנְיָנִים לְבָנִים בְּסִגְנוֹן בָּאוּהָאוּס, וּבִגְלָלָם קוֹרְאִים לָהּ \"הָעִיר הַלְּבָנָה\". בַּיּוֹם אֲנָשִׁים עוֹבְדִים בַּמִּגְדָּלִים וְיוֹשְׁבִים בְּבָתֵּי קָפֶה, וּבָעֶרֶב כֻּלָּם הוֹלְכִים לַחוֹף אוֹ לַבָּרִים. אוֹמְרִים שֶׁזּוֹ \"הָעִיר שֶׁלֹּא עוֹצֶרֶת\".",
+   "en": "Tel Aviv is a young city. It was born in 1909, when sixty-six families divided up the sand near Jaffa. Today more than four hundred thousand people live there. In the city centre there are thousands of white Bauhaus-style buildings, and because of them it is called 'the White City'. By day people work in the towers and sit in cafés, and in the evening everyone goes to the beach or the bars. They say it is 'the city that never stops'.",
+   "questions": [
+    {
+     "prompt": "When was Tel Aviv founded?",
+     "answer": "1909",
+     "options": [
+      "1909",
+      "1948",
+      "1880"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why is it called 'the White City'?",
+     "answer": "its Bauhaus buildings",
+     "options": [
+      "its Bauhaus buildings",
+      "its beaches",
+      "its sand"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do people do in the evening?",
+     "answer": "go to the beach or bars",
+     "options": [
+      "go to the beach or bars",
+      "work in towers",
+      "go to Jaffa"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "עוֹצֶרֶת": "stops (f.)",
+    "נוֹלְדָה": "was born",
+    "כְּשֶׁ": "when",
+    "חִלְּקוּ": "divided",
+    "הַחוֹל": "the sand",
+    "יוֹתֵר מֵ": "more than",
+    "אַלְפֵי": "thousands of",
+    "בְּסִגְנוֹן": "in the style",
+    "בִּגְלָלָם": "because of them",
+    "קוֹרְאִים לָהּ": "they call it",
+    "הַמִּגְדָּלִים": "the towers",
+    "כֻּלָּם": "everyone"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בְּסִגְנוֹן** means…",
+     "answer": "in the style",
+     "options": [
+      "in the style",
+      "stops (f.)",
+      "more than"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַחוֹל** means…",
+     "answer": "the sand",
+     "options": [
+      "the sand",
+      "because of them",
+      "more than"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בִּגְלָלָם** means…",
+     "answer": "because of them",
+     "options": [
+      "because of them",
+      "everyone",
+      "in the style"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יוֹתֵר מֵ** means…",
+     "answer": "more than",
+     "options": [
+      "more than",
+      "the towers",
+      "divided"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כְּשֶׁ** means…",
+     "answer": "when",
+     "options": [
+      "when",
+      "they call it",
+      "stops (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חִלְּקוּ** means…",
+     "answer": "divided",
+     "options": [
+      "divided",
+      "everyone",
+      "the towers"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,171 @@
+{
+ "he": "בְּמִרְפָּאָה",
+ "title": "At the clinic",
+ "section": "A2 · Dialogues",
+ "goal": "Follow a short consultation with a GP.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "מָה כּוֹאֵב?",
+   "setting": "Noa sees the family doctor at her health fund clinic.",
+   "lines": [
+    {
+     "who": "ד״ר לֵוִי",
+     "voice": "m",
+     "he": "שָׁלוֹם, נוֹעָה. שְׁבִי. מָה קָרָה?",
+     "en": "Hello, Noa. Sit down. What happened?"
+    },
+    {
+     "who": "נוֹעָה",
+     "voice": "f",
+     "he": "כְּבָר שְׁלוֹשָׁה יָמִים כּוֹאֵב לִי הַגָּרוֹן, וְאֶתְמוֹל הָיָה לִי חֹם.",
+     "en": "My throat has hurt for three days already, and yesterday I had a fever."
+    },
+    {
+     "who": "ד״ר לֵוִי",
+     "voice": "m",
+     "he": "כַּמָּה חֹם?",
+     "en": "How high a fever?"
+    },
+    {
+     "who": "נוֹעָה",
+     "voice": "f",
+     "he": "שְׁלוֹשִׁים וּשְׁמוֹנֶה וַחֲצִי.",
+     "en": "Thirty-eight and a half."
+    },
+    {
+     "who": "ד״ר לֵוִי",
+     "voice": "m",
+     "he": "תִּפְתְּחִי אֶת הַפֶּה, בְּבַקָּשָׁה. כֵּן, הַגָּרוֹן אָדֹם. זֶה וִירוּס.",
+     "en": "Open your mouth, please. Yes, the throat is red. It's a virus."
+    },
+    {
+     "who": "נוֹעָה",
+     "voice": "f",
+     "he": "אֲנִי צְרִיכָה אַנְטִיבְּיוֹטִיקָה?",
+     "en": "Do I need antibiotics?"
+    },
+    {
+     "who": "ד״ר לֵוִי",
+     "voice": "m",
+     "he": "לֹא. תִּשְׁתִּי הַרְבֵּה, תָּנוּחִי, וְאִם הַחֹם לֹא יוֹרֵד אַחֲרֵי יוֹמַיִם, תָּבוֹאִי שׁוּב.",
+     "en": "No. Drink a lot, rest, and if the fever doesn't come down after two days, come back."
+    },
+    {
+     "who": "נוֹעָה",
+     "voice": "f",
+     "he": "תּוֹדָה, דּוֹקְטוֹר. אֲנִי צְרִיכָה אִשּׁוּר מַחֲלָה לָעֲבוֹדָה.",
+     "en": "Thanks, doctor. I need a sick note for work."
+    },
+    {
+     "who": "ד״ר לֵוִי",
+     "voice": "m",
+     "he": "אֵין בְּעָיָה. רְפוּאָה שְׁלֵמָה!",
+     "en": "No problem. Get well soon!"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "How long has Noa's throat hurt?",
+     "answer": "three days",
+     "options": [
+      "three days",
+      "two days",
+      "a week"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does the doctor prescribe?",
+     "answer": "rest and fluids",
+     "options": [
+      "rest and fluids",
+      "antibiotics",
+      "nothing at all"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Noa ask for at the end?",
+     "answer": "a sick note",
+     "options": [
+      "a sick note",
+      "a prescription",
+      "an appointment"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "קָרָה": "happened",
+    "כְּבָר": "already",
+    "הַגָּרוֹן": "the throat",
+    "הַפֶּה": "the mouth",
+    "אָדֹם": "red",
+    "הַרְבֵּה": "a lot",
+    "תָּנוּחִי": "rest (f.)",
+    "יוֹרֵד": "goes down",
+    "יוֹמַיִם": "two days",
+    "שׁוּב": "again",
+    "אִשּׁוּר מַחֲלָה": "sick note",
+    "בְּעָיָה": "problem"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "Notice the doctor's instructions are all **future forms**: **תִּשְׁתִּי, תָּנוּחִי, תָּבוֹאִי**. That is the normal, polite way to tell someone what to do. **יוֹמַיִם** 'two days' is a dual, like **שְׁבוּעַיִם** 'two weeks'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**תִּפְתְּחִי אֶת הַפֶּה** means…",
+     "answer": "Open your mouth",
+     "options": [
+      "Open your mouth",
+      "Close your mouth",
+      "Your mouth is open"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'two days'",
+     "answer": "יוֹמַיִם",
+     "options": [
+      "יוֹמַיִם",
+      "שְׁנֵי יוֹם",
+      "שְׁתֵּי יָמִים"
+     ],
+     "why": "Dual."
+    },
+    {
+     "prompt": "**אִשּׁוּר מַחֲלָה**",
+     "answer": "sick note",
+     "options": [
+      "sick note",
+      "prescription",
+      "health fund"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַגָּרוֹן אָדֹם**",
+     "answer": "the throat is red",
+     "options": [
+      "the throat is red",
+      "the throat hurts",
+      "the throat is fine"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "רוֹפֵא",
+  "חֹם",
+  "תְּרוּפָה"
+ ]
+}

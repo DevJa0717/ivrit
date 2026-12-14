@@ -1,0 +1,130 @@
+{
+ "he": "אֹכֶל יִשְׂרְאֵלִי",
+ "title": "Israeli food",
+ "section": "A2 · Graded readings",
+ "goal": "Read about food in a mix of tenses.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מָה אוֹכְלִים בְּיִשְׂרָאֵל?",
+   "text": "הָאֹכֶל הַיִּשְׂרְאֵלִי הוּא מִטְבָּח שֶׁל עוֹלִים. כָּל מִשְׁפָּחָה הֵבִיאָה אִתָּהּ מַתְכּוֹנִים: מִמָּרוֹקוֹ, מִתֵּימָן, מִפּוֹלִין, מֵעִירָאק. הַשְּׁכֵנִים הָעֲרָבִים לִמְּדוּ אֶת כֻּלָּם לֶאֱכֹל חוּמוּס וּפָלָאפֶל. בַּבֹּקֶר אוֹכְלִים אֲרוּחַת בֹּקֶר גְּדוֹלָה: בֵּיצִים, סָלָט קָצוּץ, גְּבִינוֹת וְלֶחֶם. בְּיוֹם שִׁשִּׁי בַּצָּהֳרַיִם רַבִּים קוֹנִים חַלָּה, וּבָעֶרֶב כָּל הַמִּשְׁפָּחָה אוֹכֶלֶת יַחַד אֲרוּחַת שַׁבָּת. אִם תָּבוֹא לְבִקּוּר, אַל תֹּאכַל לִפְנֵי: תָּמִיד יִהְיֶה יוֹתֵר מִדַּי אֹכֶל!",
+   "en": "Israeli food is an immigrants' cuisine. Every family brought recipes with it: from Morocco, from Yemen, from Poland, from Iraq. The Arab neighbours taught everyone to eat hummus and falafel. In the morning people eat a big breakfast: eggs, chopped salad, cheeses and bread. On Friday at midday many buy challah, and in the evening the whole family eats Shabbat dinner together. If you come to visit, don't eat beforehand: there will always be too much food!",
+   "questions": [
+    {
+     "prompt": "Where did the recipes come from?",
+     "answer": "immigrant families",
+     "options": [
+      "immigrant families",
+      "restaurants",
+      "the army"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is a typical breakfast?",
+     "answer": "eggs, salad, cheese, bread",
+     "options": [
+      "eggs, salad, cheese, bread",
+      "just coffee",
+      "falafel"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What advice does the text give a guest?",
+     "answer": "don't eat beforehand",
+     "options": [
+      "don't eat beforehand",
+      "bring food",
+      "come late"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מִטְבָּח": "cuisine; kitchen",
+    "עוֹלִים": "immigrants (to Israel)",
+    "הֵבִיאָה": "brought (she)",
+    "מַתְכּוֹנִים": "recipes",
+    "לִמְּדוּ": "taught",
+    "בֵּיצִים": "eggs",
+    "קָצוּץ": "chopped",
+    "גְּבִינוֹת": "cheeses",
+    "בַּצָּהֳרַיִם": "at noon",
+    "חַלָּה": "challah",
+    "יַחַד": "together",
+    "לְבִקּוּר": "for a visit",
+    "לִפְנֵי": "before",
+    "יוֹתֵר מִדַּי": "too much"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**עוֹלִים** means…",
+     "answer": "immigrants (to Israel)",
+     "options": [
+      "immigrants (to Israel)",
+      "eggs",
+      "before"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חַלָּה** means…",
+     "answer": "challah",
+     "options": [
+      "challah",
+      "taught",
+      "too much"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְבִקּוּר** means…",
+     "answer": "for a visit",
+     "options": [
+      "for a visit",
+      "before",
+      "immigrants (to Israel)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יַחַד** means…",
+     "answer": "together",
+     "options": [
+      "together",
+      "for a visit",
+      "cheeses"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בַּצָּהֳרַיִם** means…",
+     "answer": "at noon",
+     "options": [
+      "at noon",
+      "taught",
+      "cheeses"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַתְכּוֹנִים** means…",
+     "answer": "recipes",
+     "options": [
+      "recipes",
+      "for a visit",
+      "cheeses"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

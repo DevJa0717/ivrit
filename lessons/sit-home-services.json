@@ -1,0 +1,149 @@
+{
+ "he": "בַּבַּיִת",
+ "title": "At home and services",
+ "section": "A2 · Everyday situations",
+ "goal": "Rent a flat, deal with the landlord and neighbours, and call a technician.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Key phrases",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**כַּמָּה חֲדָרִים יֵשׁ בַּדִּירָה?**",
+     "How many rooms does the flat have?"
+    ],
+    [
+     "**כַּמָּה שְׂכַר הַדִּירָה?**",
+     "How much is the rent?"
+    ],
+    [
+     "**הָאַרְנוֹנָה כְּלוּלָה?**",
+     "Is the council tax included?"
+    ],
+    [
+     "**הַמַּזְגָן לֹא עוֹבֵד**",
+     "The air conditioner isn't working"
+    ],
+    [
+     "**מָתַי הַטֶּכְנַאי יָכוֹל לָבוֹא?**",
+     "When can the technician come?"
+    ],
+    [
+     "**יֵשׁ נְזִילָה בָּאַמְבַּטְיָה**",
+     "There's a leak in the bathroom"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "דִּירָה",
+   "text": "**Rooms and the מַמָ״ד.** Israeli flats are counted by **rooms including the living room**: a **דִּירַת שָׁלוֹשׁ חֲדָרִים** has two bedrooms. Newer flats have a **מַמָ״ד** (מֶרְחָב מוּגָן דִּירָתִי), a reinforced safe room that doubles as a bedroom or study. Tenants usually pay the **אַרְנוֹנָה** (council tax) and **וַעַד בַּיִת** (building fees)."
+  },
+  {
+   "type": "vocab",
+   "title": "Home",
+   "tag": "home"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "A **דִּירַת שָׁלוֹשׁ חֲדָרִים** has…",
+     "answer": "two bedrooms and a living room",
+     "options": [
+      "two bedrooms and a living room",
+      "three bedrooms and a living room",
+      "three rooms in total plus a kitchen as a room"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַמָ״ד** is…",
+     "answer": "a reinforced safe room",
+     "options": [
+      "a reinforced safe room",
+      "a lift",
+      "a balcony"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'The fridge isn't working.'",
+     "answer": "הַמְּקָרֵר לֹא עוֹבֵד",
+     "options": [
+      "הַמְּקָרֵר לֹא עוֹבֵד",
+      "הַמְּקָרֵר לֹא הוֹלֵךְ",
+      "אֵין עוֹבֵד מְקָרֵר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שְׂכַר דִּירָה**",
+     "answer": "rent",
+     "options": [
+      "rent",
+      "council tax",
+      "deposit"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שְׁכֵנִים**",
+     "answer": "neighbours",
+     "options": [
+      "neighbours",
+      "tenants",
+      "technicians"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **flat**",
+     "answer": "דירה",
+     "accept": [
+      "דירה",
+      "דִּירָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **air conditioner**",
+     "answer": "מזגן",
+     "accept": [
+      "מזגן",
+      "מַזְגָן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **fridge**",
+     "answer": "מקרר",
+     "accept": [
+      "מקרר",
+      "מְקָרֵר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "דִּירָה",
+  "שְׂכַר דִּירָה",
+  "שְׁכֵנִים",
+  "מְקָרֵר",
+  "מַזְגָן",
+  "טֶכְנַאי"
+ ]
+}

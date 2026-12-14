@@ -1,0 +1,181 @@
+{
+ "he": "אֵיךְ הָיְתָה הַחֻפְשָׁה?",
+ "title": "How was the holiday?",
+ "section": "A2 · Dialogues",
+ "goal": "Tell and follow a story in the past tense.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "בְּמִצְפֵּה רָמוֹן",
+   "setting": "Back at work, Tamar asks Eyal about his trip.",
+   "lines": [
+    {
+     "who": "תָּמָר",
+     "voice": "f",
+     "he": "אֵיךְ הָיְתָה הַחֻפְשָׁה?",
+     "en": "How was the holiday?"
+    },
+    {
+     "who": "אֱיָל",
+     "voice": "m",
+     "he": "מְדַהֶמֶת! נָסַעְנוּ לְמִצְפֵּה רָמוֹן לְשָׁלוֹשׁ לֵילוֹת.",
+     "en": "Amazing! We went to Mitzpe Ramon for three nights."
+    },
+    {
+     "who": "תָּמָר",
+     "voice": "f",
+     "he": "אֵיפֹה יְשַׁנְתֶּם?",
+     "en": "Where did you sleep?"
+    },
+    {
+     "who": "אֱיָל",
+     "voice": "m",
+     "he": "בְּצִימֶר קָטָן עַל שְׂפַת הַמַּכְתֵּשׁ. בַּלַּיְלָה רָאִינוּ מִלְיוֹן כּוֹכָבִים.",
+     "en": "In a little B&B on the edge of the crater. At night we saw a million stars."
+    },
+    {
+     "who": "תָּמָר",
+     "voice": "f",
+     "he": "וְמָה עֲשִׂיתֶם בַּיּוֹם?",
+     "en": "And what did you do in the daytime?"
+    },
+    {
+     "who": "אֱיָל",
+     "voice": "m",
+     "he": "טִיַּלְנוּ בַּמִּדְבָּר, וְהַיְּלָדִים רָכְבוּ עַל גְּמַלִּים. הָיָה חַם נוֹרָא.",
+     "en": "We hiked in the desert, and the kids rode camels. It was terribly hot."
+    },
+    {
+     "who": "תָּמָר",
+     "voice": "f",
+     "he": "אֲנִי מְקַנְּאָה! אֲנַחְנוּ לֹא יָצָאנוּ מִתֵּל אָבִיב כָּל הַקַּיִץ.",
+     "en": "I'm jealous! We didn't leave Tel Aviv all summer."
+    },
+    {
+     "who": "אֱיָל",
+     "voice": "m",
+     "he": "אַתֶּם חַיָּבִים לִנְסֹעַ. בַּפַּעַם הַבָּאָה תָּבוֹאוּ אִתָּנוּ!",
+     "en": "You have to go. Next time come with us!"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "How many nights did Eyal stay?",
+     "answer": "three",
+     "options": [
+      "three",
+      "two",
+      "a week"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did they see at night?",
+     "answer": "stars",
+     "options": [
+      "stars",
+      "camels",
+      "the sea"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did the children do?",
+     "answer": "rode camels",
+     "options": [
+      "rode camels",
+      "swam",
+      "slept all day"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מְדַהֶמֶת": "amazing (f.)",
+    "נָסַעְנוּ": "we travelled",
+    "לֵילוֹת": "nights",
+    "יְשַׁנְתֶּם": "you (pl.) slept",
+    "צִימֶר": "holiday cabin, B&B",
+    "שְׂפַת": "edge of",
+    "הַמַּכְתֵּשׁ": "the crater",
+    "כּוֹכָבִים": "stars",
+    "טִיַּלְנוּ": "we hiked, toured",
+    "רָכְבוּ": "they rode",
+    "גְּמַלִּים": "camels",
+    "נוֹרָא": "terribly",
+    "מְקַנְּאָה": "jealous (f.)",
+    "יָצָאנוּ": "we went out",
+    "הַקַּיִץ": "the summer",
+    "בַּפַּעַם הַבָּאָה": "next time"
+   }
+  },
+  {
+   "type": "culture",
+   "title": "מַכְתֵּשׁ רָמוֹן",
+   "text": "**מַכְתֵּשׁ רָמוֹן** in the Negev is a huge erosion crater, 40 km long. Israelis love a **צִימֶר** (from German *Zimmer*) for a short break, and **טִיּוּל** 'hiking, a trip' is close to a national pastime."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**נָסַעְנוּ**",
+     "answer": "we travelled",
+     "options": [
+      "we travelled",
+      "we will travel",
+      "they travelled"
+     ],
+     "why": "־נוּ = we."
+    },
+    {
+     "prompt": "**רָאִינוּ**",
+     "answer": "we saw",
+     "options": [
+      "we saw",
+      "we see",
+      "they saw"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָיָה חַם נוֹרָא**",
+     "answer": "it was terribly hot",
+     "options": [
+      "it was terribly hot",
+      "it's very cold",
+      "it will be hot"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צִימֶר** comes from…",
+     "answer": "German",
+     "options": [
+      "German",
+      "Arabic",
+      "English"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יְשַׁנְתֶּם** is the past of…",
+     "answer": "sleep",
+     "options": [
+      "sleep",
+      "travel",
+      "see"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "חֻפְשָׁה",
+  "מִדְבָּר",
+  "הָיָה",
+  "רָאָה"
+ ]
+}

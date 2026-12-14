@@ -779,7 +779,8 @@
 "rank": 67,
 "gender": "m",
 "tags": [
-"read"
+"read",
+"trip"
 ]
 },
 {
@@ -876,7 +877,8 @@
 "rank": 75,
 "gender": "m",
 "tags": [
-"read"
+"read",
+"travel"
 ]
 },
 {
@@ -1613,7 +1615,8 @@
 "rank": 139,
 "gender": "m",
 "tags": [
-"cafe"
+"cafe",
+"eat"
 ]
 },
 {
@@ -1637,7 +1640,8 @@
 "rank": 141,
 "gender": "m",
 "tags": [
-"cafe"
+"cafe",
+"eat"
 ]
 },
 {
@@ -1649,7 +1653,8 @@
 "rank": 142,
 "gender": "m",
 "tags": [
-"cafe"
+"cafe",
+"eat"
 ]
 },
 {
@@ -3309,11 +3314,356 @@
 "plain": "אל",
 "translit": "al",
 "gloss": "don't (with future)",
-"pos": "part",
+"pos": "phrase",
 "rank": 285,
 "tags": [
 "a2",
 "imperative"
+]
+},
+{
+"lemma": "חֲנוּת",
+"plain": "חנות",
+"translit": "khanút",
+"gloss": "shop",
+"pos": "noun",
+"rank": 286,
+"gender": "f",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "קֻפָּה",
+"plain": "קופה",
+"translit": "kupá",
+"gloss": "checkout; till",
+"pos": "noun",
+"rank": 287,
+"gender": "f",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "מִדָּה",
+"plain": "מידה",
+"translit": "midá",
+"gloss": "size",
+"pos": "noun",
+"rank": 288,
+"gender": "f",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "מְחִיר",
+"plain": "מחיר",
+"translit": "mekhír",
+"gloss": "price",
+"pos": "noun",
+"rank": 289,
+"gender": "m",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "הֲנָחָה",
+"plain": "הנחה",
+"translit": "hanakhá",
+"gloss": "discount",
+"pos": "noun",
+"rank": 290,
+"gender": "f",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "קַבָּלָה",
+"plain": "קבלה",
+"translit": "kabalá",
+"gloss": "receipt",
+"pos": "noun",
+"rank": 291,
+"gender": "f",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "לְהַחֲלִיף",
+"plain": "להחליף",
+"translit": "lehakhlíf",
+"gloss": "to exchange",
+"pos": "verb",
+"rank": 292,
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "שַׂקִּית",
+"plain": "שקית",
+"translit": "sakít",
+"gloss": "bag (plastic)",
+"pos": "noun",
+"rank": 293,
+"gender": "f",
+"tags": [
+"shop"
+]
+},
+{
+"lemma": "מִסְעָדָה",
+"plain": "מסעדה",
+"translit": "mis'adá",
+"gloss": "restaurant",
+"pos": "noun",
+"rank": 294,
+"gender": "f",
+"tags": [
+"eat"
+]
+},
+{
+"lemma": "טִיפ",
+"plain": "טיפ",
+"translit": "tip",
+"gloss": "tip",
+"pos": "noun",
+"rank": 295,
+"gender": "m",
+"tags": [
+"eat"
+]
+},
+{
+"lemma": "צִמְחוֹנִי",
+"plain": "צמחוני",
+"translit": "tsimkhoní",
+"gloss": "vegetarian",
+"pos": "adjective",
+"rank": 296,
+"tags": [
+"eat"
+]
+},
+{
+"lemma": "כַּרְטִיס",
+"plain": "כרטיס",
+"translit": "kartís",
+"gloss": "ticket; card",
+"pos": "noun",
+"rank": 297,
+"gender": "m",
+"tags": [
+"travel"
+]
+},
+{
+"lemma": "רַב־קַו",
+"plain": "רב־קו",
+"translit": "rav-kav",
+"gloss": "Rav-Kav travel card",
+"pos": "noun",
+"rank": 298,
+"gender": "m",
+"tags": [
+"travel"
+]
+},
+{
+"lemma": "נֶהָג",
+"plain": "נהג",
+"translit": "nehág",
+"gloss": "driver",
+"pos": "noun",
+"rank": 299,
+"gender": "m",
+"tags": [
+"travel"
+]
+},
+{
+"lemma": "רוֹפֵא",
+"plain": "רופא",
+"translit": "rofé",
+"gloss": "doctor",
+"pos": "noun",
+"rank": 300,
+"gender": "m",
+"tags": [
+"health"
+]
+},
+{
+"lemma": "כּוֹאֵב",
+"plain": "כואב",
+"translit": "ko'év",
+"gloss": "hurts (m. sg.)",
+"pos": "verb",
+"rank": 301,
+"tags": [
+"health"
+]
+},
+{
+"lemma": "חֹם",
+"plain": "חום",
+"translit": "khom",
+"gloss": "fever; heat",
+"pos": "noun",
+"rank": 302,
+"gender": "m",
+"tags": [
+"health"
+]
+},
+{
+"lemma": "תְּרוּפָה",
+"plain": "תרופה",
+"translit": "trufá",
+"gloss": "medicine",
+"pos": "noun",
+"rank": 303,
+"gender": "f",
+"tags": [
+"health"
+]
+},
+{
+"lemma": "בֵּית מִרְקַחַת",
+"plain": "בית מרקחת",
+"translit": "bet mirkákhat",
+"gloss": "pharmacy",
+"pos": "noun",
+"rank": 304,
+"gender": "m",
+"tags": [
+"health"
+]
+},
+{
+"lemma": "קֻפַּת חוֹלִים",
+"plain": "קופת חולים",
+"translit": "kupát kholím",
+"gloss": "health fund (HMO)",
+"pos": "noun",
+"rank": 305,
+"gender": "f",
+"tags": [
+"health"
+]
+},
+{
+"lemma": "דִּירָה",
+"plain": "דירה",
+"translit": "dirá",
+"gloss": "flat, apartment",
+"pos": "noun",
+"rank": 306,
+"gender": "f",
+"tags": [
+"home"
+]
+},
+{
+"lemma": "שְׂכַר דִּירָה",
+"plain": "שכר דירה",
+"translit": "skhar dirá",
+"gloss": "rent",
+"pos": "noun",
+"rank": 307,
+"gender": "m",
+"tags": [
+"home"
+]
+},
+{
+"lemma": "שְׁכֵנִים",
+"plain": "שכנים",
+"translit": "shkhením",
+"gloss": "neighbours",
+"pos": "noun",
+"rank": 308,
+"gender": "m",
+"tags": [
+"home"
+]
+},
+{
+"lemma": "מְקָרֵר",
+"plain": "מקרר",
+"translit": "mekarér",
+"gloss": "fridge",
+"pos": "noun",
+"rank": 309,
+"gender": "m",
+"tags": [
+"home"
+]
+},
+{
+"lemma": "מַזְגָן",
+"plain": "מזגן",
+"translit": "mazgán",
+"gloss": "air conditioner",
+"pos": "noun",
+"rank": 310,
+"gender": "m",
+"tags": [
+"home"
+]
+},
+{
+"lemma": "טֶכְנַאי",
+"plain": "טכנאי",
+"translit": "tekhnáy",
+"gloss": "technician",
+"pos": "noun",
+"rank": 311,
+"gender": "m",
+"tags": [
+"home"
+]
+},
+{
+"lemma": "חֻפְשָׁה",
+"plain": "חופשה",
+"translit": "khufshá",
+"gloss": "holiday, vacation",
+"pos": "noun",
+"rank": 312,
+"gender": "f",
+"tags": [
+"trip"
+]
+},
+{
+"lemma": "מָלוֹן",
+"plain": "מלון",
+"translit": "malón",
+"gloss": "hotel",
+"pos": "noun",
+"rank": 313,
+"gender": "m",
+"tags": [
+"trip"
+]
+},
+{
+"lemma": "מִדְבָּר",
+"plain": "מדבר",
+"translit": "midbár",
+"gloss": "desert",
+"pos": "noun",
+"rank": 314,
+"gender": "m",
+"tags": [
+"trip"
 ]
 }
 ]

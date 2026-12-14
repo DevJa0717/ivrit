@@ -1,0 +1,176 @@
+{
+ "he": "בַּחֲנוּת",
+ "title": "Shopping",
+ "section": "A2 · Everyday situations",
+ "goal": "Ask for a size, a price and a discount, pay, and exchange something.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "In an Israeli shop the assistant will often start: **אֶפְשָׁר לַעֲזֹר?** 'Can I help?'. Useful replies: **רַק מִסְתַּכֵּל, תּוֹדָה** 'just looking' (a woman says **מִסְתַּכֶּלֶת**), or ask directly for what you want."
+  },
+  {
+   "type": "table",
+   "title": "Key phrases",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**יֵשׁ לָכֶם אֶת זֶה בְּמִדָּה M?**",
+     "Do you have this in M?"
+    ],
+    [
+     "**כַּמָּה זֶה עוֹלֶה?**",
+     "How much is it?"
+    ],
+    [
+     "**אֶפְשָׁר לִמְדֹּד?**",
+     "Can I try it on?"
+    ],
+    [
+     "**זֶה גָּדוֹל / קָטָן עָלַי**",
+     "It's too big / small on me"
+    ],
+    [
+     "**יֵשׁ הֲנָחָה?**",
+     "Is there a discount?"
+    ],
+    [
+     "**אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס?**",
+     "Can I pay by card?"
+    ],
+    [
+     "**אֶפְשָׁר לְקַבֵּל קַבָּלָה?**",
+     "Can I have a receipt?"
+    ],
+    [
+     "**אֲנִי רוֹצֶה לְהַחֲלִיף אֶת זֶה**",
+     "I'd like to exchange this"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "תַּשְׁלוּמִים",
+   "text": "**Payments in installments.** At the till you may hear **בְּכַמָּה תַּשְׁלוּמִים?** 'in how many payments?'. Israelis routinely split even modest purchases into **תַּשְׁלוּמִים** on a credit card. For a single payment say **בְּתַשְׁלוּם אֶחָד**. Shops issue a **פֶּתֶק הַחְלָפָה** 'exchange slip' for gifts."
+  },
+  {
+   "type": "vocab",
+   "title": "Shopping",
+   "tag": "shop"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'How much is it?'",
+     "answer": "כַּמָּה זֶה עוֹלֶה?",
+     "options": [
+      "כַּמָּה זֶה עוֹלֶה?",
+      "מָה זֶה עוֹלֶה?",
+      "אֵיפֹה זֶה עוֹלֶה?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קֻפָּה**",
+     "answer": "checkout",
+     "options": [
+      "checkout",
+      "size",
+      "bag"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הֲנָחָה**",
+     "answer": "discount",
+     "options": [
+      "discount",
+      "receipt",
+      "price"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Can I try it on?'",
+     "answer": "אֶפְשָׁר לִמְדֹּד?",
+     "options": [
+      "אֶפְשָׁר לִמְדֹּד?",
+      "אֶפְשָׁר לִקְנוֹת?",
+      "אֶפְשָׁר לְהַחֲלִיף?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּכַמָּה תַּשְׁלוּמִים?** asks…",
+     "answer": "how many installments",
+     "options": [
+      "how many installments",
+      "how many items",
+      "how much change"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'It's too small on me.'",
+     "answer": "זֶה קָטָן עָלַי",
+     "options": [
+      "זֶה קָטָן עָלַי",
+      "זֶה קָטָן לִי",
+      "אֲנִי קָטָן"
+     ],
+     "why": "עַל + me."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **receipt**",
+     "answer": "קבלה",
+     "accept": [
+      "קבלה",
+      "קַבָּלָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **price**",
+     "answer": "מחיר",
+     "accept": [
+      "מחיר",
+      "מְחִיר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **shop**",
+     "answer": "חנות",
+     "accept": [
+      "חנות",
+      "חֲנוּת"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "shop",
+   "n": 8
+  }
+ ],
+ "vocab": [
+  "חֲנוּת",
+  "קֻפָּה",
+  "מִדָּה",
+  "מְחִיר",
+  "הֲנָחָה",
+  "קַבָּלָה"
+ ]
+}

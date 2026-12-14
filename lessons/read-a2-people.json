@@ -1,0 +1,131 @@
+{
+ "he": "אֱלִיעֶזֶר בֶּן־יְהוּדָה",
+ "title": "Eliezer Ben-Yehuda",
+ "section": "A2 · Graded readings",
+ "goal": "Read a short biography in the past tense.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הָאִישׁ שֶׁהֶחֱיָה מִלִּים",
+   "text": "אֱלִיעֶזֶר בֶּן־יְהוּדָה נוֹלַד בְּלִיטָא בִּשְׁנַת 1858. בִּשְׁנַת 1881 הוּא עָלָה לִירוּשָׁלַיִם, וְהֶחְלִיט שֶׁבַּבַּיִת שֶׁלּוֹ מְדַבְּרִים רַק עִבְרִית. הַבֵּן שֶׁלּוֹ, בֶּן־צִיּוֹן, הָיָה הַיֶּלֶד הָרִאשׁוֹן בַּזְּמַן הֶחָדָשׁ שֶׁגָּדַל עִם עִבְרִית כִּשְׂפַת אֵם. לְעִבְרִית לֹא הָיוּ מִלִּים לְהַרְבֵּה דְּבָרִים מוֹדֶרְנִיִּים, אָז בֶּן־יְהוּדָה הִמְצִיא אוֹתָן אוֹ מָצָא אוֹתָן בִּסְפָרִים יְשָׁנִים: מִלִּים כְּמוֹ \"עִתּוֹן\", \"מִלּוֹן\" וּ\"גְלִידָה\". הוּא כָּתַב מִלּוֹן גָּדוֹל, וְעָבַד עָלָיו עַד שֶׁמֵּת בִּשְׁנַת 1922. הַיּוֹם בְּכָל עִיר בְּיִשְׂרָאֵל יֵשׁ רְחוֹב בֶּן־יְהוּדָה.",
+   "en": "Eliezer Ben-Yehuda was born in Lithuania in 1858. In 1881 he moved to Jerusalem and decided that in his home they would speak only Hebrew. His son, Ben-Zion, was the first child of modern times to grow up with Hebrew as his mother tongue. Hebrew had no words for many modern things, so Ben-Yehuda invented them or found them in old books: words like 'newspaper', 'dictionary' and 'ice cream'. He wrote a big dictionary and worked on it until he died in 1922. Today every city in Israel has a Ben-Yehuda Street.",
+   "questions": [
+    {
+     "prompt": "Where was Ben-Yehuda born?",
+     "answer": "Lithuania",
+     "options": [
+      "Lithuania",
+      "Jerusalem",
+      "Poland"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What was special about his son?",
+     "answer": "Hebrew was his mother tongue",
+     "options": [
+      "Hebrew was his mother tongue",
+      "he wrote the dictionary",
+      "he was born in 1922"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which word does the text say he brought into use?",
+     "answer": "גְּלִידָה",
+     "options": [
+      "גְּלִידָה",
+      "שָׁלוֹם",
+      "תּוֹרָה"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "הֶחֱיָה": "revived",
+    "נוֹלַד": "was born",
+    "עָלָה": "immigrated (lit. went up)",
+    "הֶחְלִיט": "decided",
+    "גָּדַל": "grew up",
+    "כִּשְׂפַת אֵם": "as a mother tongue",
+    "דְּבָרִים": "things",
+    "הִמְצִיא": "invented",
+    "מָצָא": "found",
+    "יְשָׁנִים": "old",
+    "עִתּוֹן": "newspaper",
+    "מִלּוֹן": "dictionary",
+    "גְלִידָה": "ice cream",
+    "מֵת": "died",
+    "רְחוֹב": "street"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הֶחְלִיט** means…",
+     "answer": "decided",
+     "options": [
+      "decided",
+      "grew up",
+      "revived"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הֶחֱיָה** means…",
+     "answer": "revived",
+     "options": [
+      "revived",
+      "was born",
+      "died"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מָצָא** means…",
+     "answer": "found",
+     "options": [
+      "found",
+      "dictionary",
+      "immigrated (lit. went up)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִלּוֹן** means…",
+     "answer": "dictionary",
+     "options": [
+      "dictionary",
+      "street",
+      "ice cream"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מֵת** means…",
+     "answer": "died",
+     "options": [
+      "died",
+      "as a mother tongue",
+      "decided"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עָלָה** means…",
+     "answer": "immigrated (lit. went up)",
+     "options": [
+      "immigrated (lit. went up)",
+      "was born",
+      "things"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

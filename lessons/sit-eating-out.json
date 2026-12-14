@@ -1,0 +1,165 @@
+{
+ "he": "בַּמִּסְעָדָה",
+ "title": "Eating out",
+ "section": "A2 · Everyday situations",
+ "goal": "Book a table, order, ask about ingredients, and pay the bill.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Key phrases",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שֻׁלְחָן לִשְׁנַיִם, בְּבַקָּשָׁה**",
+     "A table for two, please"
+    ],
+    [
+     "**אֶפְשָׁר תַּפְרִיט?**",
+     "Could we have a menu?"
+    ],
+    [
+     "**מָה אַתָּה מַמְלִיץ?**",
+     "What do you recommend?"
+    ],
+    [
+     "**יֵשׁ לָכֶם מַשֶּׁהוּ צִמְחוֹנִי / טִבְעוֹנִי?**",
+     "Do you have something vegetarian / vegan?"
+    ],
+    [
+     "**אֲנִי אֶקַּח אֶת…**",
+     "I'll have the…"
+    ],
+    [
+     "**בְּלִי בָּצָל, בְּבַקָּשָׁה**",
+     "Without onion, please"
+    ],
+    [
+     "**אֶפְשָׁר אֶת הַחֶשְׁבּוֹן?**",
+     "Could we have the bill?"
+    ],
+    [
+     "**הַשֵּׁרוּת כָּלוּל?**",
+     "Is service included?"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "כָּשֵׁר",
+   "text": "**Kosher and tipping.** A **כָּשֵׁר** restaurant serves either meat (**בְּשָׂרִי**) or dairy (**חָלָבִי**), never both: no cheeseburger, and no milk in your coffee after a meat meal. Many close on Shabbat. **Tips** are usually 10–15%, and waiters' pay depends on them; the bill rarely includes service."
+  },
+  {
+   "type": "callout",
+   "text": "**אֲנִי אֶקַּח** 'I'll take' is the standard way to order: the future of לָקַח is irregular (**אֶקַּח, תִּקַּח, יִקַּח**). In speech you'll also hear **אֲנִי רוֹצֶה…** or just **אֶפְשָׁר…**."
+  },
+  {
+   "type": "vocab",
+   "title": "At the restaurant",
+   "tag": "eat"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'A table for two, please.'",
+     "answer": "שֻׁלְחָן לִשְׁנַיִם, בְּבַקָּשָׁה",
+     "options": [
+      "שֻׁלְחָן לִשְׁנַיִם, בְּבַקָּשָׁה",
+      "שְׁנֵי שֻׁלְחָנוֹת, בְּבַקָּשָׁה",
+      "שֻׁלְחָן שְׁנַיִם, בְּבַקָּשָׁה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חָלָבִי** restaurant serves…",
+     "answer": "dairy, no meat",
+     "options": [
+      "dairy, no meat",
+      "meat, no dairy",
+      "only fish"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Could we have the bill?'",
+     "answer": "אֶפְשָׁר אֶת הַחֶשְׁבּוֹן?",
+     "options": [
+      "אֶפְשָׁר אֶת הַחֶשְׁבּוֹן?",
+      "אֶפְשָׁר אֶת הַתַּפְרִיט?",
+      "אֶפְשָׁר אֶת הַמֶּלְצַר?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I'll have the salad.'",
+     "answer": "אֲנִי אֶקַּח אֶת הַסָּלָט",
+     "options": [
+      "אֲנִי אֶקַּח אֶת הַסָּלָט",
+      "אֲנִי לָקַחְתִּי אֶת הַסָּלָט",
+      "אֲנִי לוֹקֵחַ סָלָט אֶת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "A usual tip in Israel",
+     "answer": "10–15%",
+     "options": [
+      "10–15%",
+      "none",
+      "always included"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **menu**",
+     "answer": "תפריט",
+     "accept": [
+      "תפריט",
+      "תַּפְרִיט"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **bill**",
+     "answer": "חשבון",
+     "accept": [
+      "חשבון",
+      "חֶשְׁבּוֹן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **restaurant**",
+     "answer": "מסעדה",
+     "accept": [
+      "מסעדה",
+      "מִסְעָדָה"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "eat",
+   "n": 6
+  }
+ ],
+ "vocab": [
+  "מִסְעָדָה",
+  "תַּפְרִיט",
+  "חֶשְׁבּוֹן",
+  "מֶלְצַר",
+  "צִמְחוֹנִי"
+ ]
+}

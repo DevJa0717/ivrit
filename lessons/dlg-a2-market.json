@@ -1,0 +1,179 @@
+{
+ "he": "בְּשׁוּק הַכַּרְמֶל",
+ "title": "Bargaining at the market",
+ "section": "A2 · Dialogues",
+ "goal": "Haggle politely and follow the fast patter of a market seller.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "כָּל הַקּוּפְסָה בַּעֲשָׂרָה!",
+   "setting": "Friday morning at the Carmel Market. Dina buys fruit from Moshe.",
+   "lines": [
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "בּוֹאִי, מֹתֶק, תּוּתִים מְתוּקִים! כָּל הַקּוּפְסָה בַּעֲשָׂרָה שְׁקָלִים!",
+     "en": "Come, sweetie, sweet strawberries! The whole box for ten shekels!"
+    },
+    {
+     "who": "דִּינָה",
+     "voice": "f",
+     "he": "הֵם טְרִיִּים?",
+     "en": "Are they fresh?"
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "טְרִיִּים? הֵם הִגִּיעוּ הַבֹּקֶר מֵהַשָּׂדֶה! תִּטְעֲמִי.",
+     "en": "Fresh? They arrived this morning from the field! Taste."
+    },
+    {
+     "who": "דִּינָה",
+     "voice": "f",
+     "he": "וָואוּ, בֶּאֱמֶת טְעִימִים. וְכַמָּה הָאֲבַטִּיחַ?",
+     "en": "Wow, really tasty. And how much is the watermelon?"
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "שְׁלוֹשָׁה שְׁקָלִים לַקִּילוֹ.",
+     "en": "Three shekels a kilo."
+    },
+    {
+     "who": "דִּינָה",
+     "voice": "f",
+     "he": "אִם אֲנִי לוֹקַחַת שְׁתֵּי קוּפְסוֹת תּוּתִים וַאֲבַטִּיחַ, תַּעֲשֶׂה לִי מְחִיר?",
+     "en": "If I take two boxes of strawberries and a watermelon, will you give me a price?"
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "בִּשְׁבִילֵךְ? הַכֹּל בִּשְׁלוֹשִׁים וְחָמֵשׁ.",
+     "en": "For you? The lot for thirty-five."
+    },
+    {
+     "who": "דִּינָה",
+     "voice": "f",
+     "he": "שְׁלוֹשִׁים?",
+     "en": "Thirty?"
+    },
+    {
+     "who": "מֹשֶׁה",
+     "voice": "m",
+     "he": "יָאלְלָה, שְׁלוֹשִׁים וּשְׁתַּיִם, וְזֶה רַק כִּי אַתְּ חֲמוּדָה.",
+     "en": "Come on, thirty-two, and that's only because you're sweet."
+    },
+    {
+     "who": "דִּינָה",
+     "voice": "f",
+     "he": "סָגַרְנוּ!",
+     "en": "Deal!"
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What does Moshe sell by the box?",
+     "answer": "strawberries",
+     "options": [
+      "strawberries",
+      "watermelons",
+      "tomatoes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What price do they agree?",
+     "answer": "32 shekels",
+     "options": [
+      "32 shekels",
+      "30 shekels",
+      "35 shekels"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why are the strawberries fresh, according to Moshe?",
+     "answer": "they arrived this morning",
+     "options": [
+      "they arrived this morning",
+      "they're from his garden",
+      "they're frozen"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מֹתֶק": "sweetie",
+    "תּוּתִים": "strawberries",
+    "מְתוּקִים": "sweet",
+    "הַקּוּפְסָה": "the box",
+    "טְרִיִּים": "fresh",
+    "הַשָּׂדֶה": "the field",
+    "תִּטְעֲמִי": "taste (f.)",
+    "בֶּאֱמֶת": "really",
+    "הָאֲבַטִּיחַ": "the watermelon",
+    "בִּשְׁבִילֵךְ": "for you (f.)",
+    "יָאלְלָה": "come on (from Arabic)",
+    "חֲמוּדָה": "cute, sweet",
+    "סָגַרְנוּ": "deal (lit. we closed)"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**תַּעֲשֶׂה לִי מְחִיר?** 'will you make me a price?' is the stock bargaining line. **סָגַרְנוּ** 'we've closed (it)' seals any deal. Market sellers call everyone **מֹתֶק, חַבִּיבִּי, נְשָׁמָה**: it's friendly, not personal."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**סָגַרְנוּ!**",
+     "answer": "Deal!",
+     "options": [
+      "Deal!",
+      "We're closed!",
+      "Close the box!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תַּעֲשֶׂה לִי מְחִיר?**",
+     "answer": "Will you give me a good price?",
+     "options": [
+      "Will you give me a good price?",
+      "What's the price?",
+      "Make it more expensive?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טְרִיִּים**",
+     "answer": "fresh",
+     "options": [
+      "fresh",
+      "sweet",
+      "cheap"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יָאלְלָה** comes from…",
+     "answer": "Arabic",
+     "options": [
+      "Arabic",
+      "Yiddish",
+      "English"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "שׁוּק",
+  "קִילוֹ",
+  "הַכֹּל",
+  "זוֹל"
+ ]
+}

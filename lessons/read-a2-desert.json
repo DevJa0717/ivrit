@@ -1,0 +1,130 @@
+{
+ "he": "קִבּוּץ בַּנֶּגֶב",
+ "title": "A kibbutz in the Negev",
+ "section": "A2 · Graded readings",
+ "goal": "Read a short personal story in the past tense.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "סַבְתָּא שֶׁלִּי בַּקִּבּוּץ",
+   "text": "סַבְתָּא שֶׁלִּי, רָחֵל, הִגִּיעָה לַנֶּגֶב בִּשְׁנַת 1952. הִיא הָיְתָה בַּת עֶשְׂרִים, וְהַקִּבּוּץ הָיָה רַק כַּמָּה צְרִיפִים בַּמִּדְבָּר. לֹא הָיוּ מַיִם, לֹא הָיָה חַשְׁמַל, וּבַקַּיִץ הָיָה חַם מְאוֹד. כֻּלָּם עָבְדוּ בַּשָּׂדוֹת, וְהַיְּלָדִים יָשְׁנוּ בְּבֵית יְלָדִים, לֹא אֵצֶל הַהוֹרִים. סַבְתָּא אוֹמֶרֶת שֶׁהַחַיִּים הָיוּ קָשִׁים, אֲבָל הֵם הָיוּ צְעִירִים וּמְאֻשָּׁרִים. הַיּוֹם יֵשׁ בַּקִּבּוּץ בְּרֵכָה, מִפְעָל וְדֶשֶׁא יָרֹק, וְהִיא עֲדַיִן גָּרָה שָׁם.",
+   "en": "My grandmother, Rachel, arrived in the Negev in 1952. She was twenty, and the kibbutz was just a few huts in the desert. There was no water, there was no electricity, and in summer it was very hot. Everyone worked in the fields, and the children slept in a children's house, not with their parents. Grandma says life was hard, but they were young and happy. Today the kibbutz has a swimming pool, a factory and green lawns, and she still lives there.",
+   "questions": [
+    {
+     "prompt": "How old was Rachel when she arrived?",
+     "answer": "twenty",
+     "options": [
+      "twenty",
+      "fifty-two",
+      "twelve"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where did the children sleep?",
+     "answer": "in a children's house",
+     "options": [
+      "in a children's house",
+      "with their parents",
+      "in the fields"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where does Rachel live today?",
+     "answer": "still on the kibbutz",
+     "options": [
+      "still on the kibbutz",
+      "in Tel Aviv",
+      "in Jerusalem"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "סַבְתָּא": "grandma",
+    "הִגִּיעָה": "arrived (she)",
+    "בַּת עֶשְׂרִים": "twenty years old (f.)",
+    "צְרִיפִים": "huts",
+    "חַשְׁמַל": "electricity",
+    "הַשָּׂדוֹת": "the fields",
+    "יָשְׁנוּ": "slept (they)",
+    "הַהוֹרִים": "the parents",
+    "קָשִׁים": "hard",
+    "מְאֻשָּׁרִים": "happy",
+    "בְּרֵכָה": "swimming pool",
+    "מִפְעָל": "factory",
+    "דֶּשֶׁא": "lawn",
+    "עֲדַיִן": "still"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הִגִּיעָה** means…",
+     "answer": "arrived (she)",
+     "options": [
+      "arrived (she)",
+      "the fields",
+      "lawn"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְאֻשָּׁרִים** means…",
+     "answer": "happy",
+     "options": [
+      "happy",
+      "electricity",
+      "still"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִפְעָל** means…",
+     "answer": "factory",
+     "options": [
+      "factory",
+      "lawn",
+      "arrived (she)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּרֵכָה** means…",
+     "answer": "swimming pool",
+     "options": [
+      "swimming pool",
+      "factory",
+      "the parents"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קָשִׁים** means…",
+     "answer": "hard",
+     "options": [
+      "hard",
+      "electricity",
+      "the parents"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צְרִיפִים** means…",
+     "answer": "huts",
+     "options": [
+      "huts",
+      "factory",
+      "the parents"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

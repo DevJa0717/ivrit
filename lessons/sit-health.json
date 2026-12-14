@@ -1,0 +1,180 @@
+{
+ "he": "אֵצֶל הָרוֹפֵא",
+ "title": "Health",
+ "section": "A2 · Everyday situations",
+ "goal": "Say what hurts, describe symptoms, and get medicine.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**כּוֹאֵב לִי** 'it hurts me' is the key structure. The verb agrees with the body part: **כּוֹאֵב לִי הָרֹאשׁ** 'I have a headache', **כּוֹאֶבֶת לִי הַבֶּטֶן** 'I have a stomach ache', **כּוֹאֲבוֹת לִי הָרַגְלַיִם** 'my legs hurt'."
+  },
+  {
+   "type": "table",
+   "title": "Symptoms",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**יֵשׁ לִי חֹם**",
+     "I have a fever"
+    ],
+    [
+     "**אֲנִי מְשֻׁעֶלֶת / מְשַׁעֵל**",
+     "I'm coughing (f. / m.)"
+    ],
+    [
+     "**אֲנִי מֻצְנָן / מֻצְנֶנֶת**",
+     "I have a cold"
+    ],
+    [
+     "**אֲנִי מַרְגִּישׁ לֹא טוֹב**",
+     "I don't feel well"
+    ],
+    [
+     "**יֵשׁ לִי אַלֶּרְגְּיָה לְ…**",
+     "I'm allergic to…"
+    ],
+    [
+     "**סְחַרְחֹרֶת**",
+     "dizziness"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "קֻפַּת חוֹלִים",
+   "text": "**קֻפַּת חוֹלִים.** Every resident belongs to a health fund (**כְּלָלִית, מַכַּבִּי, מְאוּחֶדֶת, לְאֻמִּית**). You book a GP through its app, and the pharmacist (**רוֹקֵחַ**) at the **בֵּית מִרְקַחַת** gives a lot of advice. In an emergency call **101** for **מָגֵן דָּוִד אָדֹם**, the ambulance service."
+  },
+  {
+   "type": "examples",
+   "title": "At the doctor's",
+   "items": [
+    {
+     "he": "מָה הַבְּעָיָה?",
+     "en": "What's the problem?"
+    },
+    {
+     "he": "מֵאָז מָתַי?",
+     "en": "Since when?"
+    },
+    {
+     "he": "קַח אֶת הַתְּרוּפָה שָׁלוֹשׁ פְּעָמִים בַּיּוֹם",
+     "en": "Take the medicine three times a day"
+    },
+    {
+     "he": "רְפוּאָה שְׁלֵמָה!",
+     "en": "Get well soon! (lit. a complete healing)"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "title": "Health",
+   "tag": "health"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'I have a headache.'",
+     "answer": "כּוֹאֵב לִי הָרֹאשׁ",
+     "options": [
+      "כּוֹאֵב לִי הָרֹאשׁ",
+      "אֲנִי כּוֹאֵב רֹאשׁ",
+      "יֵשׁ לִי כּוֹאֵב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'My stomach hurts.'",
+     "answer": "כּוֹאֶבֶת לִי הַבֶּטֶן",
+     "options": [
+      "כּוֹאֶבֶת לִי הַבֶּטֶן",
+      "כּוֹאֵב לִי הַבֶּטֶן",
+      "אֲנִי כּוֹאֶבֶת בֶּטֶן"
+     ],
+     "why": "בֶּטֶן is feminine."
+    },
+    {
+     "prompt": "'I have a fever.'",
+     "answer": "יֵשׁ לִי חֹם",
+     "options": [
+      "יֵשׁ לִי חֹם",
+      "אֲנִי חֹם",
+      "חַם לִי"
+     ],
+     "why": "חַם לִי = I'm hot."
+    },
+    {
+     "prompt": "**רְפוּאָה שְׁלֵמָה** means…",
+     "answer": "Get well soon",
+     "options": [
+      "Get well soon",
+      "Good appetite",
+      "Congratulations"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The ambulance number",
+     "answer": "101",
+     "options": [
+      "101",
+      "100",
+      "102"
+     ],
+     "why": "100 police, 102 fire."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **doctor**",
+     "answer": "רופא",
+     "accept": [
+      "רופא",
+      "רוֹפֵא"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **medicine**",
+     "answer": "תרופה",
+     "accept": [
+      "תרופה",
+      "תְּרוּפָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **pharmacy**",
+     "answer": "בית מרקחת",
+     "accept": [
+      "בית מרקחת",
+      "בֵּית מִרְקַחַת"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "health",
+   "n": 6
+  }
+ ],
+ "vocab": [
+  "רוֹפֵא",
+  "כּוֹאֵב",
+  "חֹם",
+  "תְּרוּפָה",
+  "בֵּית מִרְקַחַת",
+  "קֻפַּת חוֹלִים"
+ ]
+}

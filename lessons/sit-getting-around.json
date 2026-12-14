@@ -1,0 +1,152 @@
+{
+ "he": "תַּחְבּוּרָה צִבּוּרִית",
+ "title": "Getting around",
+ "section": "A2 · Everyday situations",
+ "goal": "Take buses and trains, use a Rav-Kav, and ask the driver.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Key phrases",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**הָאוֹטוֹבּוּס הַזֶּה נוֹסֵעַ לְ…?**",
+     "Does this bus go to…?"
+    ],
+    [
+     "**מֵאֵיזֶה רָצִיף יוֹצֵאת הָרַכֶּבֶת לְחֵיפָה?**",
+     "Which platform does the train to Haifa leave from?"
+    ],
+    [
+     "**תַּגִּיד לִי מָתַי לָרֶדֶת?**",
+     "Will you tell me when to get off?"
+    ],
+    [
+     "**הַתַּחֲנָה הַבָּאָה**",
+     "The next stop"
+    ],
+    [
+     "**אֲנִי צָרִיךְ לַעֲלוֹת / לָרֶדֶת**",
+     "I need to get on / off"
+    ],
+    [
+     "**כַּמָּה זְמַן הַנְּסִיעָה?**",
+     "How long is the journey?"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Up and down.** You **עוֹלֶה** 'go up' onto a bus and **יוֹרֵד** 'go down' off it: **עָלִיתִי עַל קַו 5** 'I got on the number 5'. A bus route is a **קַו** 'line'. 'Up' also means going **to Jerusalem** or **to Israel**: **עֲלִיָּה** is immigration to Israel."
+  },
+  {
+   "type": "culture",
+   "title": "רַב־קַו",
+   "text": "**The Rav-Kav and Shabbat.** Buses and trains take a **רַב־קַו** smart card or a payment app, not cash. Most public transport **stops from Friday afternoon to Saturday evening**; shared taxis (**שֵׁרוּת**, yellow vans with a route number) run in Tel Aviv and between some cities on Shabbat."
+  },
+  {
+   "type": "vocab",
+   "title": "Getting around",
+   "tag": "travel"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'Does this bus go to the beach?'",
+     "answer": "הָאוֹטוֹבּוּס הַזֶּה נוֹסֵעַ לַחוֹף?",
+     "options": [
+      "הָאוֹטוֹבּוּס הַזֶּה נוֹסֵעַ לַחוֹף?",
+      "הָאוֹטוֹבּוּס הַזֶּה הוֹלֵךְ חוֹף?",
+      "זֶה הַחוֹף אוֹטוֹבּוּס?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I need to get off.'",
+     "answer": "אֲנִי צָרִיךְ לָרֶדֶת",
+     "options": [
+      "אֲנִי צָרִיךְ לָרֶדֶת",
+      "אֲנִי צָרִיךְ לַעֲלוֹת",
+      "אֲנִי צָרִיךְ לָצֵאת הָאוֹטוֹבּוּס"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שֵׁרוּת** is…",
+     "answer": "a shared taxi",
+     "options": [
+      "a shared taxi",
+      "a train",
+      "a ticket"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קַו 18** means…",
+     "answer": "bus route 18",
+     "options": [
+      "bus route 18",
+      "platform 18",
+      "stop 18"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Public transport on Shabbat…",
+     "answer": "mostly stops",
+     "options": [
+      "mostly stops",
+      "runs as usual",
+      "is free"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **bus**",
+     "answer": "אוטובוס",
+     "accept": [
+      "אוטובוס",
+      "אוֹטוֹבּוּס"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **ticket**",
+     "answer": "כרטיס",
+     "accept": [
+      "כרטיס",
+      "כַּרְטִיס"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **driver**",
+     "answer": "נהג",
+     "accept": [
+      "נהג",
+      "נֶהָג"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "אוֹטוֹבּוּס",
+  "כַּרְטִיס",
+  "רַב־קַו",
+  "נֶהָג",
+  "תַּחֲנָה"
+ ]
+}

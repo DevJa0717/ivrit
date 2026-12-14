@@ -239,6 +239,110 @@
    ]
   },
   {
+   "label": "A2 · Everyday situations",
+   "title": "Real life in Hebrew",
+   "lessons": [
+    {
+     "id": "sit-shopping",
+     "he": "בַּחֲנוּת",
+     "title": "Shopping",
+     "file": "sit-shopping.json"
+    },
+    {
+     "id": "sit-eating-out",
+     "he": "בַּמִּסְעָדָה",
+     "title": "Eating out",
+     "file": "sit-eating-out.json"
+    },
+    {
+     "id": "sit-getting-around",
+     "he": "תַּחְבּוּרָה צִבּוּרִית",
+     "title": "Getting around",
+     "file": "sit-getting-around.json"
+    },
+    {
+     "id": "sit-health",
+     "he": "אֵצֶל הָרוֹפֵא",
+     "title": "Health",
+     "file": "sit-health.json"
+    },
+    {
+     "id": "sit-home-services",
+     "he": "בַּבַּיִת",
+     "title": "At home and services",
+     "file": "sit-home-services.json"
+    }
+   ]
+  },
+  {
+   "label": "A2 · Dialogues",
+   "title": "Listen and answer",
+   "lessons": [
+    {
+     "id": "dlg-a2-doctor",
+     "he": "בְּמִרְפָּאָה",
+     "title": "At the clinic",
+     "file": "dlg-a2-doctor.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-a2-renting",
+     "he": "מְחַפְּשִׂים דִּירָה",
+     "title": "Looking at a flat",
+     "file": "dlg-a2-renting.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-a2-market",
+     "he": "בְּשׁוּק הַכַּרְמֶל",
+     "title": "Bargaining at the market",
+     "file": "dlg-a2-market.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-a2-holidays",
+     "he": "אֵיךְ הָיְתָה הַחֻפְשָׁה?",
+     "title": "How was the holiday?",
+     "file": "dlg-a2-holidays.json",
+     "reading": true
+    }
+   ]
+  },
+  {
+   "label": "A2 · Graded readings",
+   "title": "Read for pleasure",
+   "lessons": [
+    {
+     "id": "read-a2-city",
+     "he": "תֵּל אָבִיב",
+     "title": "Tel Aviv",
+     "file": "read-a2-city.json",
+     "reading": true
+    },
+    {
+     "id": "read-a2-desert",
+     "he": "קִבּוּץ בַּנֶּגֶב",
+     "title": "A kibbutz in the Negev",
+     "file": "read-a2-desert.json",
+     "reading": true
+    },
+    {
+     "id": "read-a2-food",
+     "he": "אֹכֶל יִשְׂרְאֵלִי",
+     "title": "Israeli food",
+     "file": "read-a2-food.json",
+     "reading": true
+    },
+    {
+     "id": "read-a2-people",
+     "he": "אֱלִיעֶזֶר בֶּן־יְהוּדָה",
+     "title": "Eliezer Ben-Yehuda",
+     "file": "read-a2-people.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "colloquial": true,
