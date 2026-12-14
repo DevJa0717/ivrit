@@ -1,0 +1,168 @@
+{
+ "he": "סְמִיכוּת",
+ "title": "Construct state (smikhut)",
+ "section": "A2 · Unit 4",
+ "goal": "Join two nouns into one phrase (בֵּית סֵפֶר 'school'), with the right form of the first noun and the article on the second.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew makes compound nouns by putting two nouns side by side: **בֵּית סֵפֶר** 'house of book' = school. This is **סְמִיכוּת**. The **first** noun is the head and may change its form; the **second** stays as it is.\n\n**בַּיִת → בֵּית**: **בֵּית קָפֶה** café, **בֵּית חוֹלִים** hospital\n\nFeminine **־ָה → ־ַת**: **עוּגָה → עוּגַת שׁוֹקוֹלָד** chocolate cake, **שָׁנָה → שְׁנַת לִימּוּדִים** school year\n\nMasculine plural **־ִים → ־ֵי**: **סְפָרִים → סִפְרֵי יְלָדִים** children's books"
+  },
+  {
+   "type": "callout",
+   "text": "**'The' goes on the second noun** and makes the whole phrase definite: **בֵּית הַסֵּפֶר** 'the school', **עוּגַת הַשּׁוֹקוֹלָד** 'the chocolate cake'. An adjective comes after the whole phrase and agrees with the **first** noun: **בֵּית סֵפֶר חָדָשׁ** 'a new school', **בֵּית הַסֵּפֶר הֶחָדָשׁ** 'the new school'."
+  },
+  {
+   "type": "table",
+   "title": "Common compounds",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בֵּית סֵפֶר**",
+     "school"
+    ],
+    [
+     "**בֵּית חוֹלִים**",
+     "hospital"
+    ],
+    [
+     "**חֲדַר שֵׁנָה**",
+     "bedroom"
+    ],
+    [
+     "**יוֹם הֻלֶּדֶת**",
+     "birthday"
+    ],
+    [
+     "**כַּרְטִיס אַשְׁרַאי**",
+     "credit card"
+    ],
+    [
+     "**עוֹרֵךְ דִּין**",
+     "lawyer"
+    ],
+    [
+     "**תַּחֲנַת אוֹטוֹבּוּס**",
+     "bus stop"
+    ],
+    [
+     "**עִירִיַּת תֵּל אָבִיב**",
+     "Tel Aviv municipality"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Everyday shortcut.** In speech, many smikhut phrases are replaced by **שֶׁל**: **הַסְּפָרִים שֶׁל הַיְּלָדִים** instead of **סִפְרֵי הַיְּלָדִים**. Fixed compounds such as **בֵּית סֵפֶר** stay as they are."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'the school'",
+     "answer": "בֵּית הַסֵּפֶר",
+     "options": [
+      "בֵּית הַסֵּפֶר",
+      "הַבֵּית סֵפֶר",
+      "הַבַּיִת הַסֵּפֶר"
+     ],
+     "why": "ה on the second noun."
+    },
+    {
+     "prompt": "'a bus stop' (תַּחֲנָה + אוֹטוֹבּוּס)",
+     "answer": "תַּחֲנַת אוֹטוֹבּוּס",
+     "options": [
+      "תַּחֲנַת אוֹטוֹבּוּס",
+      "תַּחֲנָה אוֹטוֹבּוּס",
+      "תַּחֲנוֹת אוֹטוֹבּוּס"
+     ],
+     "why": "־ָה → ־ַת."
+    },
+    {
+     "prompt": "'children's books'",
+     "answer": "סִפְרֵי יְלָדִים",
+     "options": [
+      "סִפְרֵי יְלָדִים",
+      "סְפָרִים יְלָדִים",
+      "סֵפֶר יְלָדִים"
+     ],
+     "why": "־ִים → ־ֵי."
+    },
+    {
+     "prompt": "'the new hospital'",
+     "answer": "בֵּית הַחוֹלִים הֶחָדָשׁ",
+     "options": [
+      "בֵּית הַחוֹלִים הֶחָדָשׁ",
+      "בֵּית הַחוֹלִים הַחֲדָשִׁים",
+      "הַבֵּית חוֹלִים חָדָשׁ"
+     ],
+     "why": "The adjective agrees with בַּיִת (m. sg.)."
+    },
+    {
+     "prompt": "What does **חֲדַר שֵׁנָה** mean?",
+     "answer": "bedroom",
+     "options": [
+      "bedroom",
+      "sleeping time",
+      "hotel"
+     ],
+     "why": "חֶדֶר room + שֵׁנָה sleep."
+    },
+    {
+     "prompt": "What does **יוֹם הֻלֶּדֶת** mean?",
+     "answer": "birthday",
+     "options": [
+      "birthday",
+      "holiday",
+      "Sunday"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **café** (house of coffee)",
+     "answer": "בית קפה",
+     "accept": [
+      "בית קפה",
+      "בֵּית קָפֶה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **the hospital**",
+     "answer": "בית החולים",
+     "accept": [
+      "בית החולים",
+      "בֵּית הַחוֹלִים"
+     ],
+     "why": "ה on the second noun."
+    },
+    {
+     "prompt": "Write in Hebrew: **chocolate cake**",
+     "answer": "עוגת שוקולד",
+     "accept": [
+      "עוגת שוקולד",
+      "עוּגַת שׁוֹקוֹלָד"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "בֵּית סֵפֶר",
+  "בֵּית חוֹלִים",
+  "חֲדַר שֵׁנָה",
+  "יוֹם הֻלֶּדֶת",
+  "עוּגַת שׁוֹקוֹלָד"
+ ]
+}

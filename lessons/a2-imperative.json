@@ -1,0 +1,223 @@
+{
+ "he": "צִוּוּי",
+ "title": "Imperative and requests",
+ "section": "A2",
+ "goal": "Give instructions and make requests the way Israelis do: future-as-imperative, the short forms that survive, and אַל.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Textbook Hebrew has an imperative built from the future without its prefix: **תִּכְתֹּב → כְּתֹב** 'write!', **תִּכְתְּבִי → כִּתְבִי**, **תִּכְתְּבוּ → כִּתְבוּ**.\n\nIn everyday speech, though, most people simply use the **future**: **תִּכְתֹּב לִי** 'write to me', **תַּגִּידִי לוֹ** 'tell him'. It sounds softer and more natural. The short imperative survives in a handful of very common verbs, and in formal writing."
+  },
+  {
+   "type": "table",
+   "title": "Short imperatives you will hear every day",
+   "head": [
+    "To a man",
+    "To a woman",
+    "To a group",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**בּוֹא**",
+     "**בּוֹאִי**",
+     "**בּוֹאוּ**",
+     "come"
+    ],
+    [
+     "**לֵךְ**",
+     "**לְכִי**",
+     "**לְכוּ**",
+     "go"
+    ],
+    [
+     "**שֵׁב**",
+     "**שְׁבִי**",
+     "**שְׁבוּ**",
+     "sit"
+    ],
+    [
+     "**תֵּן**",
+     "**תְּנִי**",
+     "**תְּנוּ**",
+     "give"
+    ],
+    [
+     "**קַח**",
+     "**קְחִי**",
+     "**קְחוּ**",
+     "take"
+    ],
+    [
+     "**תִּרְאֶה / רְאֵה**",
+     "**תִּרְאִי**",
+     "**תִּרְאוּ**",
+     "look"
+    ],
+    [
+     "**חַכֶּה**",
+     "**חַכִּי**",
+     "**חַכּוּ**",
+     "wait"
+    ],
+    [
+     "**סַע**",
+     "**סְעִי**",
+     "**סְעוּ**",
+     "drive, go (by vehicle)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**'Don't' is always אַל + future**, never the short form: **אַל תִּדְאַג** 'don't worry', **אַל תִּשְׁכְּחִי** 'don't forget' (to a woman), **אַל תִּגְעוּ** 'don't touch' (to a group). **לֹא** is for statements, **אַל** for commands."
+  },
+  {
+   "type": "culture",
+   "title": "בְּבַקָּשָׁה",
+   "text": "**Softening a request.** **בְּבַקָּשָׁה** 'please' goes anywhere in the sentence. **אֶפְשָׁר…?** and **אַתָּה יָכוֹל…?** are polite questions. **רַק רֶגַע** 'just a moment' and **סְלִיחָה** start most requests to strangers. Israelis are direct: **תֵּן לִי קָפֶה** in a café is not rude."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "בּוֹאוּ נֵלֵךְ!",
+     "en": "Let's go!"
+    },
+    {
+     "he": "שְׁבִי, בְּבַקָּשָׁה",
+     "en": "Sit down, please (to a woman)"
+    },
+    {
+     "he": "אַל תִּדְאַג, יִהְיֶה בְּסֵדֶר",
+     "en": "Don't worry, it'll be fine"
+    },
+    {
+     "he": "תִּתְקַשֵּׁר אֵלַי מָחָר",
+     "en": "Call me tomorrow (to a man)"
+    },
+    {
+     "he": "חַכֶּה רֶגַע!",
+     "en": "Wait a moment!"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'Come!' (to a woman)",
+     "answer": "בּוֹאִי!",
+     "options": [
+      "בּוֹאִי!",
+      "בּוֹא!",
+      "בּוֹאוּ!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Don't worry!' (to a man)",
+     "answer": "אַל תִּדְאַג!",
+     "options": [
+      "אַל תִּדְאַג!",
+      "לֹא תִּדְאַג!",
+      "אַל דְּאַג!"
+     ],
+     "why": "אַל + future."
+    },
+    {
+     "prompt": "'Give me the key.' (to a man)",
+     "answer": "תֵּן לִי אֶת הַמַּפְתֵּחַ",
+     "options": [
+      "תֵּן לִי אֶת הַמַּפְתֵּחַ",
+      "תְּנִי לִי אֶת הַמַּפְתֵּחַ",
+      "נוֹתֵן לִי אֶת הַמַּפְתֵּחַ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Sit down!' (to a group)",
+     "answer": "שְׁבוּ!",
+     "options": [
+      "שְׁבוּ!",
+      "שֵׁב!",
+      "שְׁבִי!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בּוֹאוּ נֵלֵךְ** means…",
+     "answer": "Let's go",
+     "options": [
+      "Let's go",
+      "Come here",
+      "Go away"
+     ],
+     "why": "בּוֹאוּ + we-future = let's."
+    },
+    {
+     "prompt": "Everyday way to say 'write to me' (to a man)",
+     "answer": "תִּכְתֹּב לִי",
+     "options": [
+      "תִּכְתֹּב לִי",
+      "כּוֹתֵב לִי",
+      "כָּתַב לִי"
+     ],
+     "why": "Future as imperative."
+    },
+    {
+     "prompt": "'Don't forget!' (to a woman)",
+     "answer": "אַל תִּשְׁכְּחִי!",
+     "options": [
+      "אַל תִּשְׁכְּחִי!",
+      "אַל תִּשְׁכַּח!",
+      "לֹא שׁוֹכַחַת!"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **come!** (to a man)",
+     "answer": "בוא",
+     "accept": [
+      "בוא",
+      "בּוֹא"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **wait!** (to a man)",
+     "answer": "חכה",
+     "accept": [
+      "חכה",
+      "חַכֶּה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **don't worry** (to a man)",
+     "answer": "אל תדאג",
+     "accept": [
+      "אל תדאג",
+      "אַל תִּדְאַג"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "בּוֹא",
+  "לֵךְ",
+  "תֵּן",
+  "אַל",
+  "בְּבַקָּשָׁה"
+ ]
+}

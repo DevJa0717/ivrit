@@ -33,7 +33,9 @@
 "pos": "phrase",
 "rank": 3,
 "tags": [
-"greet"
+"a2",
+"greet",
+"imperative"
 ]
 },
 {
@@ -1036,7 +1038,9 @@
 "pos": "adverb",
 "rank": 89,
 "tags": [
-"read"
+"a2",
+"read",
+"time"
 ]
 },
 {
@@ -1047,7 +1051,9 @@
 "pos": "adverb",
 "rank": 90,
 "tags": [
-"read"
+"a2",
+"read",
+"time"
 ]
 },
 {
@@ -1271,6 +1277,7 @@
 "pos": "verb",
 "rank": 110,
 "tags": [
+"a2",
 "greet",
 "read"
 ]
@@ -1713,7 +1720,9 @@
 "pos": "adverb",
 "rank": 148,
 "tags": [
-"cafe"
+"a2",
+"cafe",
+"modal"
 ]
 },
 {
@@ -2766,6 +2775,545 @@
 "rank": 239,
 "tags": [
 "phone"
+]
+},
+{
+"lemma": "שֹׁרֶשׁ",
+"plain": "שורש",
+"translit": "shóresh",
+"gloss": "root",
+"pos": "noun",
+"rank": 240,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "בִּנְיָן",
+"plain": "בניין",
+"translit": "binyán",
+"gloss": "verb pattern; building",
+"pos": "noun",
+"rank": 241,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "בֵּית סֵפֶר",
+"plain": "בית ספר",
+"translit": "beyt séfer",
+"gloss": "school",
+"pos": "noun",
+"rank": 242,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "בֵּית חוֹלִים",
+"plain": "בית חולים",
+"translit": "beyt kholím",
+"gloss": "hospital",
+"pos": "noun",
+"rank": 243,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "עוּגַת שׁוֹקוֹלָד",
+"plain": "עוגת שוקולד",
+"translit": "ugat shokolád",
+"gloss": "chocolate cake",
+"pos": "noun",
+"rank": 244,
+"gender": "f",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "חֲדַר שֵׁנָה",
+"plain": "חדר שינה",
+"translit": "khadar shená",
+"gloss": "bedroom",
+"pos": "noun",
+"rank": 245,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "יוֹם הֻלֶּדֶת",
+"plain": "יום הולדת",
+"translit": "yom hulédet",
+"gloss": "birthday",
+"pos": "noun",
+"rank": 246,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "מִכְתָּב",
+"plain": "מכתב",
+"translit": "mikhtáv",
+"gloss": "letter (mail)",
+"pos": "noun",
+"rank": 247,
+"gender": "m",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "כְּתֹבֶת",
+"plain": "כתובת",
+"translit": "któvet",
+"gloss": "address",
+"pos": "noun",
+"rank": 248,
+"gender": "f",
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "מַזְמִין",
+"plain": "מזמין",
+"translit": "mazmín",
+"gloss": "order; invite (m. sg.)",
+"pos": "verb",
+"rank": 249,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "מִתְלַבֵּשׁ",
+"plain": "מתלבש",
+"translit": "mitlabésh",
+"gloss": "get dressed (m. sg.)",
+"pos": "verb",
+"rank": 250,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "נִכְנָס",
+"plain": "נכנס",
+"translit": "nikhnás",
+"gloss": "enter (m. sg.)",
+"pos": "verb",
+"rank": 251,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "אוֹתִי",
+"plain": "אותי",
+"translit": "otí",
+"gloss": "me (object)",
+"pos": "pronoun",
+"rank": 252,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "אוֹתוֹ",
+"plain": "אותו",
+"translit": "otó",
+"gloss": "him; it (object)",
+"pos": "pronoun",
+"rank": 253,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "אִתִּי",
+"plain": "איתי",
+"translit": "ití",
+"gloss": "with me",
+"pos": "pronoun",
+"rank": 254,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "אֵצֶל",
+"plain": "אצל",
+"translit": "étsel",
+"gloss": "at (someone's place)",
+"pos": "preposition",
+"rank": 255,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "עֶשְׂרִים",
+"plain": "עשרים",
+"translit": "esrím",
+"gloss": "twenty",
+"pos": "numeral",
+"rank": 256,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "שְׁלוֹשִׁים",
+"plain": "שלושים",
+"translit": "shloshím",
+"gloss": "thirty",
+"pos": "numeral",
+"rank": 257,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "מֵאָה",
+"plain": "מאה",
+"translit": "me'á",
+"gloss": "hundred",
+"pos": "numeral",
+"rank": 258,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "אֶלֶף",
+"plain": "אלף",
+"translit": "élef",
+"gloss": "thousand",
+"pos": "numeral",
+"rank": 259,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "אֶחָד",
+"plain": "אחד",
+"translit": "ekhád",
+"gloss": "one (m.)",
+"pos": "numeral",
+"rank": 260,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "שְׁלוֹשָׁה",
+"plain": "שלושה",
+"translit": "shloshá",
+"gloss": "three (m.)",
+"pos": "numeral",
+"rank": 261,
+"tags": [
+"a2"
+]
+},
+{
+"lemma": "כָּתַב",
+"plain": "כתב",
+"translit": "katáv",
+"gloss": "wrote (he)",
+"pos": "verb",
+"rank": 262,
+"tags": [
+"a2",
+"past"
+]
+},
+{
+"lemma": "הָיָה",
+"plain": "היה",
+"translit": "hayá",
+"gloss": "was (he)",
+"pos": "verb",
+"rank": 263,
+"tags": [
+"a2",
+"past"
+]
+},
+{
+"lemma": "הָלַךְ",
+"plain": "הלך",
+"translit": "halákh",
+"gloss": "went (he)",
+"pos": "verb",
+"rank": 264,
+"tags": [
+"past"
+]
+},
+{
+"lemma": "קָנָה",
+"plain": "קנה",
+"translit": "kaná",
+"gloss": "bought (he)",
+"pos": "verb",
+"rank": 265,
+"tags": [
+"a2",
+"past"
+]
+},
+{
+"lemma": "אֶתְמוֹל בַּלַּיְלָה",
+"plain": "אתמול בלילה",
+"translit": "etmól baláyla",
+"gloss": "last night",
+"pos": "phrase",
+"rank": 266,
+"tags": [
+"past"
+]
+},
+{
+"lemma": "לִפְנֵי",
+"plain": "לפני",
+"translit": "lifnéy",
+"gloss": "before; ago",
+"pos": "preposition",
+"rank": 267,
+"tags": [
+"past"
+]
+},
+{
+"lemma": "יִהְיֶה",
+"plain": "יהיה",
+"translit": "yihyé",
+"gloss": "will be (he)",
+"pos": "verb",
+"rank": 268,
+"tags": [
+"a2",
+"future"
+]
+},
+{
+"lemma": "בַּשָּׁבוּעַ הַבָּא",
+"plain": "בשבוע הבא",
+"translit": "bashavúa habá",
+"gloss": "next week",
+"pos": "phrase",
+"rank": 269,
+"tags": [
+"future"
+]
+},
+{
+"lemma": "לִכְתֹּב",
+"plain": "לכתוב",
+"translit": "likhtóv",
+"gloss": "to write",
+"pos": "verb",
+"rank": 270,
+"tags": [
+"inf"
+]
+},
+{
+"lemma": "לָלֶכֶת",
+"plain": "ללכת",
+"translit": "laléket",
+"gloss": "to go; to walk",
+"pos": "verb",
+"rank": 271,
+"tags": [
+"a2",
+"inf",
+"modal"
+]
+},
+{
+"lemma": "לֶאֱכֹל",
+"plain": "לאכול",
+"translit": "le'ekhól",
+"gloss": "to eat",
+"pos": "verb",
+"rank": 272,
+"tags": [
+"a2",
+"inf",
+"modal"
+]
+},
+{
+"lemma": "צָרִיךְ",
+"plain": "צריך",
+"translit": "tsaríkh",
+"gloss": "need; must (m. sg.)",
+"pos": "verb",
+"rank": 273,
+"tags": [
+"a2",
+"inf",
+"modal"
+]
+},
+{
+"lemma": "יָכוֹל",
+"plain": "יכול",
+"translit": "yakhól",
+"gloss": "can; be able (m. sg.)",
+"pos": "verb",
+"rank": 274,
+"tags": [
+"a2",
+"inf",
+"modal"
+]
+},
+{
+"lemma": "אָסוּר",
+"plain": "אסור",
+"translit": "asúr",
+"gloss": "forbidden; mustn't",
+"pos": "adjective",
+"rank": 275,
+"tags": [
+"a2",
+"inf",
+"modal"
+]
+},
+{
+"lemma": "מֻתָּר",
+"plain": "מותר",
+"translit": "mutár",
+"gloss": "allowed; may",
+"pos": "adjective",
+"rank": 276,
+"tags": [
+"a2",
+"inf",
+"modal"
+]
+},
+{
+"lemma": "חַיָּב",
+"plain": "חייב",
+"translit": "khayáv",
+"gloss": "must; owe (m. sg.)",
+"pos": "adjective",
+"rank": 277,
+"tags": [
+"inf"
+]
+},
+{
+"lemma": "רָאָה",
+"plain": "ראה",
+"translit": "ra'á",
+"gloss": "saw (he); see",
+"pos": "verb",
+"rank": 278,
+"tags": [
+"a2",
+"past"
+]
+},
+{
+"lemma": "עָשָׂה",
+"plain": "עשה",
+"translit": "asá",
+"gloss": "did, made (he); do",
+"pos": "verb",
+"rank": 279,
+"tags": [
+"a2",
+"past"
+]
+},
+{
+"lemma": "אֶכְתֹּב",
+"plain": "אכתוב",
+"translit": "ekhtóv",
+"gloss": "I will write",
+"pos": "verb",
+"rank": 280,
+"tags": [
+"a2",
+"future"
+]
+},
+{
+"lemma": "אֵלֵךְ",
+"plain": "אלך",
+"translit": "elékh",
+"gloss": "I will go",
+"pos": "verb",
+"rank": 281,
+"tags": [
+"a2",
+"future"
+]
+},
+{
+"lemma": "בּוֹא",
+"plain": "בוא",
+"translit": "bo",
+"gloss": "come! (to a man)",
+"pos": "verb",
+"rank": 282,
+"tags": [
+"a2",
+"imperative"
+]
+},
+{
+"lemma": "לֵךְ",
+"plain": "לך",
+"translit": "lekh",
+"gloss": "go! (to a man)",
+"pos": "verb",
+"rank": 283,
+"tags": [
+"a2",
+"imperative"
+]
+},
+{
+"lemma": "תֵּן",
+"plain": "תן",
+"translit": "ten",
+"gloss": "give! (to a man)",
+"pos": "verb",
+"rank": 284,
+"tags": [
+"a2",
+"imperative"
+]
+},
+{
+"lemma": "אַל",
+"plain": "אל",
+"translit": "al",
+"gloss": "don't (with future)",
+"pos": "part",
+"rank": 285,
+"tags": [
+"a2",
+"imperative"
 ]
 }
 ]

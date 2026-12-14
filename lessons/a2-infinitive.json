@@ -1,0 +1,272 @@
+{
+ "he": "שֵׁם הַפֹּעַל וּמִלּוֹת הַצֹּרֶךְ",
+ "title": "Infinitive and modals",
+ "section": "A2",
+ "goal": "Use the infinitive after want, need, can, must and may, and with אָסוּר and אֶפְשָׁר.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The infinitive is the 'to' form. It begins with **לְ־** (or **לִ־** / **לָ־**) and doesn't change for person: **לִכְתֹּב** to write, **לִקְנוֹת** to buy, **לָגוּר** to live, **לְדַבֵּר** to speak, **לְהַזְמִין** to order, **לְהִתְלַבֵּשׁ** to get dressed.\n\nYou already have one modal from A1: **אֲנִי רוֹצֶה לִשְׁתּוֹת** 'I want to drink'."
+  },
+  {
+   "type": "table",
+   "title": "Common irregular infinitives",
+   "head": [
+    "Infinitive",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**לֶאֱכֹל**",
+     "to eat"
+    ],
+    [
+     "**לָלֶכֶת**",
+     "to go"
+    ],
+    [
+     "**לָשֶׁבֶת**",
+     "to sit"
+    ],
+    [
+     "**לָתֵת**",
+     "to give"
+    ],
+    [
+     "**לָקַחַת**",
+     "to take"
+    ],
+    [
+     "**לָדַעַת**",
+     "to know"
+    ],
+    [
+     "**לָצֵאת**",
+     "to go out"
+    ],
+    [
+     "**לִהְיוֹת**",
+     "to be"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Modals",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Agrees?"
+   ],
+   "rows": [
+    [
+     "**צָרִיךְ / צְרִיכָה / צְרִיכִים**",
+     "need to, have to",
+     "yes"
+    ],
+    [
+     "**יָכוֹל / יְכוֹלָה / יְכוֹלִים**",
+     "can, be able",
+     "yes"
+    ],
+    [
+     "**חַיָּב / חַיֶּבֶת / חַיָּבִים**",
+     "must",
+     "yes"
+    ],
+    [
+     "**אֶפְשָׁר**",
+     "it's possible, one may",
+     "no"
+    ],
+    [
+     "**אִי אֶפְשָׁר**",
+     "it's impossible",
+     "no"
+    ],
+    [
+     "**אָסוּר**",
+     "it's forbidden",
+     "no"
+    ],
+    [
+     "**מֻתָּר**",
+     "it's allowed",
+     "no"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**With a person, the impersonal ones take לְ־:** **אָסוּר לְךָ לְעַשֵּׁן** 'you mustn't smoke', **מֻתָּר לָנוּ לְהִכָּנֵס?** 'are we allowed in?'. Without a person they are general rules: **אָסוּר לְעַשֵּׁן** 'no smoking'. **אֶפְשָׁר…?** is the everyday way to ask for something: **אֶפְשָׁר לְקַבֵּל מַיִם?** 'Could I get some water?'"
+  },
+  {
+   "type": "culture",
+   "title": "שְׁלָטִים",
+   "text": "**Signs and instructions** use the infinitive as a polite order: **נָא לֹא לָגַעַת** 'please do not touch', **לִדְחֹף** 'push' on a door, **לִמְשֹׁךְ** 'pull'. You'll see them on every shop door."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "אֲנִי צָרִיךְ לָלֶכֶת",
+     "en": "I have to go"
+    },
+    {
+     "he": "אַתְּ יְכוֹלָה לַעֲזֹר לִי?",
+     "en": "Can you help me? (to a woman)"
+    },
+    {
+     "he": "אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס?",
+     "en": "Can I pay by card?"
+    },
+    {
+     "he": "אָסוּר לְדַבֵּר בַּטֶּלֶפוֹן כָּאן",
+     "en": "Talking on the phone is not allowed here"
+    },
+    {
+     "he": "הָיִינוּ צְרִיכִים לָצֵאת מֻקְדָּם",
+     "en": "We had to leave early"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'I want to eat.'",
+     "answer": "אֲנִי רוֹצֶה לֶאֱכֹל",
+     "options": [
+      "אֲנִי רוֹצֶה לֶאֱכֹל",
+      "אֲנִי רוֹצֶה אוֹכֵל",
+      "אֲנִי רוֹצֶה אֹכַל"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'She needs to go.'",
+     "answer": "הִיא צְרִיכָה לָלֶכֶת",
+     "options": [
+      "הִיא צְרִיכָה לָלֶכֶת",
+      "הִיא צָרִיךְ לָלֶכֶת",
+      "הִיא צְרִיכָה הוֹלֶכֶת"
+     ],
+     "why": "צָרִיךְ agrees: צְרִיכָה."
+    },
+    {
+     "prompt": "'Can I pay by card?'",
+     "answer": "אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס?",
+     "options": [
+      "אֶפְשָׁר לְשַׁלֵּם בְּכַרְטִיס?",
+      "אָסוּר לְשַׁלֵּם בְּכַרְטִיס?",
+      "יָכוֹל לְשַׁלֵּם בְּכַרְטִיס?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אָסוּר לְעַשֵּׁן** means…",
+     "answer": "No smoking",
+     "options": [
+      "No smoking",
+      "Smoking area",
+      "You may smoke"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'You (m.) mustn't park here.'",
+     "answer": "אָסוּר לְךָ לַחֲנוֹת כָּאן",
+     "options": [
+      "אָסוּר לְךָ לַחֲנוֹת כָּאן",
+      "אָסוּר אַתָּה לַחֲנוֹת כָּאן",
+      "אַתָּה אָסוּר לַחֲנוֹת כָּאן"
+     ],
+     "why": "Person with לְ־."
+    },
+    {
+     "prompt": "'We can't come.'",
+     "answer": "אֲנַחְנוּ לֹא יְכוֹלִים לָבוֹא",
+     "options": [
+      "אֲנַחְנוּ לֹא יְכוֹלִים לָבוֹא",
+      "אֲנַחְנוּ לֹא יָכוֹל לָבוֹא",
+      "אֲנַחְנוּ לֹא יְכוֹלִים בָּאִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The infinitive of **לוֹקֵחַ** 'takes'",
+     "answer": "לָקַחַת",
+     "options": [
+      "לָקַחַת",
+      "לִלְקֹחַ",
+      "לְלַקֵּחַ"
+     ],
+     "why": "Irregular."
+    },
+    {
+     "prompt": "**לִמְשֹׁךְ** on a door means…",
+     "answer": "pull",
+     "options": [
+      "pull",
+      "push",
+      "closed"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **to go**",
+     "answer": "ללכת",
+     "accept": [
+      "ללכת",
+      "לָלֶכֶת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **to eat**",
+     "answer": "לאכול",
+     "accept": [
+      "לאכול",
+      "לֶאֱכֹל"
+     ],
+     "why": "Ktiv male: לאכול."
+    },
+    {
+     "prompt": "Write in Hebrew: **it's forbidden**",
+     "answer": "אסור",
+     "accept": [
+      "אסור",
+      "אָסוּר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **to give**",
+     "answer": "לתת",
+     "accept": [
+      "לתת",
+      "לָתֵת"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "צָרִיךְ",
+  "יָכוֹל",
+  "אֶפְשָׁר",
+  "אָסוּר",
+  "מֻתָּר",
+  "לָלֶכֶת",
+  "לֶאֱכֹל"
+ ]
+}

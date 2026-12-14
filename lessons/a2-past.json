@@ -1,0 +1,325 @@
+{
+ "he": "עָבָר",
+ "title": "Past tense",
+ "section": "A2",
+ "goal": "Say what you did: the past of pa'al verbs, the ל״ה and hollow types, and a first look at pi'el and hif'il.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The past is built on the stem **כָּתַב** 'he wrote' plus **endings for the person**. Learn the endings once and they work for every binyan.\n\nUnlike the present, the past changes for **person** (I, you, he) as well as gender and number, so the pronoun is often dropped: **כָּתַבְתִּי** is 'I wrote' on its own."
+  },
+  {
+   "type": "table",
+   "title": "Pa'al past: כ־ת־ב 'write'",
+   "head": [
+    "",
+    "Form",
+    "Say it"
+   ],
+   "rows": [
+    [
+     "I",
+     "**כָּתַבְתִּי**",
+     "katávti"
+    ],
+    [
+     "you m.",
+     "**כָּתַבְתָּ**",
+     "katávta"
+    ],
+    [
+     "you f.",
+     "**כָּתַבְתְּ**",
+     "katávt"
+    ],
+    [
+     "he",
+     "**כָּתַב**",
+     "katáv"
+    ],
+    [
+     "she",
+     "**כָּתְבָה**",
+     "katvá"
+    ],
+    [
+     "we",
+     "**כָּתַבְנוּ**",
+     "katávnu"
+    ],
+    [
+     "you pl.",
+     "**כְּתַבְתֶּם / כְּתַבְתֶּן**",
+     "ktavtém / ktavtén"
+    ],
+    [
+     "they",
+     "**כָּתְבוּ**",
+     "katvú"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The endings:** ־תִּי I · ־תָּ / ־תְּ you · (nothing) he · ־ָה she · ־נוּ we · ־תֶּם / ־תֶּן you pl. · ־וּ they. In speech the stress sits on the stem in the first and second persons (**katávti**) and on the ending in **katvá**, **katvú**. Everyday speech uses **־תֶּם** for 'you pl.' and stresses it on the stem: *katávtem*."
+  },
+  {
+   "type": "table",
+   "title": "Two common types",
+   "head": [
+    "",
+    "ל״ה: קָנָה 'buy'",
+    "Hollow: גָּר 'live'"
+   ],
+   "rows": [
+    [
+     "I",
+     "**קָנִיתִי**",
+     "**גַּרְתִּי**"
+    ],
+    [
+     "you m.",
+     "**קָנִיתָ**",
+     "**גַּרְתָּ**"
+    ],
+    [
+     "you f.",
+     "**קָנִית**",
+     "**גַּרְתְּ**"
+    ],
+    [
+     "he",
+     "**קָנָה**",
+     "**גָּר**"
+    ],
+    [
+     "she",
+     "**קָנְתָה**",
+     "**גָּרָה**"
+    ],
+    [
+     "we",
+     "**קָנִינוּ**",
+     "**גַּרְנוּ**"
+    ],
+    [
+     "they",
+     "**קָנוּ**",
+     "**גָּרוּ**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**ל״ה verbs** (root ends in ה: קנה, ראה, שתה, עשה, היה) swap the ה for **י** before the endings: **רָאִיתִי** I saw, **שָׁתִינוּ** we drank, **עָשִׂיתָ** you did. **Hollow verbs** (middle ו or י: גר, קם, בא, שם) use the short stem: **קַמְתִּי** I got up, **בָּאנוּ** we came. **Present גָּר and past גָּר look the same**: context tells you which."
+  },
+  {
+   "type": "table",
+   "title": "Other binyanim, same endings",
+   "head": [
+    "Binyan",
+    "he",
+    "I"
+   ],
+   "rows": [
+    [
+     "Pi'el דִּבֵּר 'speak'",
+     "**דִּבֵּר**",
+     "**דִּבַּרְתִּי**"
+    ],
+    [
+     "Hif'il הִזְמִין 'order'",
+     "**הִזְמִין**",
+     "**הִזְמַנְתִּי**"
+    ],
+    [
+     "Hitpa'el הִתְלַבֵּשׁ 'get dressed'",
+     "**הִתְלַבֵּשׁ**",
+     "**הִתְלַבַּשְׁתִּי**"
+    ],
+    [
+     "Nif'al נִכְנַס 'enter'",
+     "**נִכְנַס**",
+     "**נִכְנַסְתִּי**"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "הָיָה",
+   "text": "**הָיָה** 'was' is the most useful past verb of all. **הָיִיתִי בְּאֵילַת** 'I was in Eilat'. It also turns the present into a habitual past: **הָיִיתִי עוֹבֵד שָׁם** 'I used to work there', and makes the past of יֵשׁ: **הָיָה לִי כֶּלֶב** 'I had a dog', **הָיְתָה לִי מְכוֹנִית** 'I had a car' (agrees with the thing you had)."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "אֶתְמוֹל רָאִינוּ סֶרֶט טוֹב",
+     "en": "Yesterday we saw a good film"
+    },
+    {
+     "he": "מָה עָשִׂיתָ בְּסוֹף הַשָּׁבוּעַ?",
+     "en": "What did you do at the weekend?"
+    },
+    {
+     "he": "הִיא גָּרָה בְּחֵיפָה שָׁלוֹשׁ שָׁנִים",
+     "en": "She lived in Haifa for three years"
+    },
+    {
+     "he": "דִּבַּרְתִּי עִם אִמָּא שֶׁלִּי",
+     "en": "I spoke with my mother"
+    },
+    {
+     "he": "הָיָה לָנוּ כֵּיף!",
+     "en": "We had fun!"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אֲנִי ___** (wrote)",
+     "answer": "כָּתַבְתִּי",
+     "options": [
+      "כָּתַבְתִּי",
+      "כָּתַבְנוּ",
+      "כָּתְבָה"
+     ],
+     "why": "־תִּי = I."
+    },
+    {
+     "prompt": "**הִיא ___** (wrote)",
+     "answer": "כָּתְבָה",
+     "options": [
+      "כָּתְבָה",
+      "כָּתַב",
+      "כָּתַבְתְּ"
+     ],
+     "why": "־ָה = she."
+    },
+    {
+     "prompt": "**הֵם ___** (bought)",
+     "answer": "קָנוּ",
+     "options": [
+      "קָנוּ",
+      "קָנִינוּ",
+      "קָנָה"
+     ],
+     "why": "־וּ = they."
+    },
+    {
+     "prompt": "**אֲנַחְנוּ ___** (saw)",
+     "answer": "רָאִינוּ",
+     "options": [
+      "רָאִינוּ",
+      "רָאוּ",
+      "רוֹאִים"
+     ],
+     "why": "ל״ה: ה → י before ־נוּ."
+    },
+    {
+     "prompt": "**אַתְּ ___** (lived)",
+     "answer": "גַּרְתְּ",
+     "options": [
+      "גַּרְתְּ",
+      "גַּרְתָּ",
+      "גָּרָה"
+     ],
+     "why": "־תְּ = you f."
+    },
+    {
+     "prompt": "**אֲנִי ___** (spoke)",
+     "answer": "דִּבַּרְתִּי",
+     "options": [
+      "דִּבַּרְתִּי",
+      "מְדַבֵּר",
+      "דִּבֵּר"
+     ],
+     "why": "Pi'el past + ־תִּי."
+    },
+    {
+     "prompt": "'I had a car.'",
+     "answer": "הָיְתָה לִי מְכוֹנִית",
+     "options": [
+      "הָיְתָה לִי מְכוֹנִית",
+      "הָיָה לִי מְכוֹנִית",
+      "הָיִיתִי מְכוֹנִית"
+     ],
+     "why": "הָיְתָה agrees with מְכוֹנִית (f.)."
+    },
+    {
+     "prompt": "**מָה עָשִׂיתָ?** means…",
+     "answer": "What did you do?",
+     "options": [
+      "What did you do?",
+      "What are you doing?",
+      "What will you do?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I used to work there.'",
+     "answer": "הָיִיתִי עוֹבֵד שָׁם",
+     "options": [
+      "הָיִיתִי עוֹבֵד שָׁם",
+      "עָבַדְתִּי עוֹבֵד שָׁם",
+      "אֲנִי עוֹבֵד שָׁם"
+     ],
+     "why": "הָיָה + present = habitual past."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **I wrote**",
+     "answer": "כתבתי",
+     "accept": [
+      "כתבתי",
+      "כָּתַבְתִּי"
+     ],
+     "why": "katávti"
+    },
+    {
+     "prompt": "Write in Hebrew: **we bought**",
+     "answer": "קנינו",
+     "accept": [
+      "קנינו",
+      "קָנִינוּ"
+     ],
+     "why": "kanínu"
+    },
+    {
+     "prompt": "Write in Hebrew: **I was**",
+     "answer": "הייתי",
+     "accept": [
+      "הייתי",
+      "הָיִיתִי"
+     ],
+     "why": "hayíti"
+    },
+    {
+     "prompt": "Write in Hebrew: **they lived**",
+     "answer": "גרו",
+     "accept": [
+      "גרו",
+      "גָּרוּ"
+     ],
+     "why": "gáru"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "כָּתַב",
+  "קָנָה",
+  "הָיָה",
+  "רָאָה",
+  "עָשָׂה",
+  "אֶתְמוֹל"
+ ]
+}

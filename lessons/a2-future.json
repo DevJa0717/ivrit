@@ -1,0 +1,312 @@
+{
+ "he": "עָתִיד",
+ "title": "Future tense",
+ "section": "A2",
+ "goal": "Say what you will do: the future prefixes (אֵיתָ״ן), pa'al and ל״ה futures, and what Israelis actually say.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The future works the other way round from the past: the person is shown mainly by a **prefix**. Four letters do the job, remembered as **אֵיתָ״ן**: **א** I, **י** he/they, **ת** you and she, **נ** we. Some forms add an ending as well (־ִי you f., ־וּ plural)."
+  },
+  {
+   "type": "table",
+   "title": "Pa'al future: כ־ת־ב",
+   "head": [
+    "",
+    "Form",
+    "Say it"
+   ],
+   "rows": [
+    [
+     "I",
+     "**אֶכְתֹּב**",
+     "ekhtóv"
+    ],
+    [
+     "you m.",
+     "**תִּכְתֹּב**",
+     "tikhtóv"
+    ],
+    [
+     "you f.",
+     "**תִּכְתְּבִי**",
+     "tikhtví"
+    ],
+    [
+     "he",
+     "**יִכְתֹּב**",
+     "yikhtóv"
+    ],
+    [
+     "she",
+     "**תִּכְתֹּב**",
+     "tikhtóv"
+    ],
+    [
+     "we",
+     "**נִכְתֹּב**",
+     "nikhtóv"
+    ],
+    [
+     "you pl.",
+     "**תִּכְתְּבוּ**",
+     "tikhtvú"
+    ],
+    [
+     "they",
+     "**יִכְתְּבוּ**",
+     "yikhtvú"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**'You' (m.) and 'she' are the same form:** **תִּכְתֹּב**. Context or the pronoun tells them apart: **הִיא תִּכְתֹּב** 'she will write'. Formal Hebrew has a separate feminine plural (**תִּכְתֹּבְנָה**), but everyday speech uses **־וּ** for all plurals."
+  },
+  {
+   "type": "table",
+   "title": "ל״ה future: ק־נ־ה 'buy'",
+   "head": [
+    "",
+    "Form"
+   ],
+   "rows": [
+    [
+     "I",
+     "**אֶקְנֶה**"
+    ],
+    [
+     "you m. / she",
+     "**תִּקְנֶה**"
+    ],
+    [
+     "you f.",
+     "**תִּקְנִי**"
+    ],
+    [
+     "he",
+     "**יִקְנֶה**"
+    ],
+    [
+     "we",
+     "**נִקְנֶה**"
+    ],
+    [
+     "you pl.",
+     "**תִּקְנוּ**"
+    ],
+    [
+     "they",
+     "**יִקְנוּ**"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Other binyanim",
+   "head": [
+    "Binyan",
+    "I will",
+    "he will"
+   ],
+   "rows": [
+    [
+     "Pi'el (speak)",
+     "**אֲדַבֵּר**",
+     "**יְדַבֵּר**"
+    ],
+    [
+     "Hif'il (order)",
+     "**אַזְמִין**",
+     "**יַזְמִין**"
+    ],
+    [
+     "Hitpa'el (get dressed)",
+     "**אֶתְלַבֵּשׁ**",
+     "**יִתְלַבֵּשׁ**"
+    ],
+    [
+     "Irregular: go",
+     "**אֵלֵךְ**",
+     "**יֵלֵךְ**"
+    ],
+    [
+     "Irregular: eat",
+     "**אֹכַל**",
+     "**יֹאכַל**"
+    ],
+    [
+     "Irregular: be",
+     "**אֶהְיֶה**",
+     "**יִהְיֶה**"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "מָה שׁוֹמְעִים בָּרְחוֹב",
+   "text": "**What you will hear.** Many Israelis say **אֲנִי יִכְתֹּב** or **אֲנִי נִכְתֹּב** for 'I will write', using the he- or we-form for 'I'. It is very common, especially among younger speakers, but counts as non-standard: use **א** yourself. The future also does the work of polite requests: **תַּגִּיד לִי…** 'tell me…'. And **'going to'** is simply **הוֹלֵךְ לְ־**: **אֲנִי הוֹלֵךְ לִקְנוֹת** 'I'm going to buy'."
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "מָחָר אֲנִי אֶכְתֹּב לְךָ",
+     "en": "Tomorrow I'll write to you"
+    },
+    {
+     "he": "מָה תִּקְנִי לוֹ?",
+     "en": "What will you buy him? (to a woman)"
+    },
+    {
+     "he": "נִהְיֶה בַּבַּיִת בְּשֶׁבַע",
+     "en": "We'll be home at seven"
+    },
+    {
+     "he": "הוּא יְדַבֵּר עִם הַמְּנַהֵל",
+     "en": "He'll speak with the manager"
+    },
+    {
+     "he": "בְּשָׁנָה הַבָּאָה הֵם יִגְרוּ בִּירוּשָׁלַיִם",
+     "en": "Next year they'll live in Jerusalem"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**אֲנִי ___** (will write)",
+     "answer": "אֶכְתֹּב",
+     "options": [
+      "אֶכְתֹּב",
+      "יִכְתֹּב",
+      "נִכְתֹּב"
+     ],
+     "why": "א = I."
+    },
+    {
+     "prompt": "**אֲנַחְנוּ ___** (will write)",
+     "answer": "נִכְתֹּב",
+     "options": [
+      "נִכְתֹּב",
+      "תִּכְתֹּב",
+      "יִכְתְּבוּ"
+     ],
+     "why": "נ = we."
+    },
+    {
+     "prompt": "**הִיא ___** (will write)",
+     "answer": "תִּכְתֹּב",
+     "options": [
+      "תִּכְתֹּב",
+      "יִכְתֹּב",
+      "תִּכְתְּבִי"
+     ],
+     "why": "ת = you m. and she."
+    },
+    {
+     "prompt": "**אַתְּ ___** (will buy)",
+     "answer": "תִּקְנִי",
+     "options": [
+      "תִּקְנִי",
+      "תִּקְנֶה",
+      "יִקְנֶה"
+     ],
+     "why": "ת + ־ִי = you f."
+    },
+    {
+     "prompt": "**הֵם ___** (will buy)",
+     "answer": "יִקְנוּ",
+     "options": [
+      "יִקְנוּ",
+      "תִּקְנוּ",
+      "נִקְנֶה"
+     ],
+     "why": "י + ־וּ = they."
+    },
+    {
+     "prompt": "**אֲנִי ___** (will be)",
+     "answer": "אֶהְיֶה",
+     "options": [
+      "אֶהְיֶה",
+      "יִהְיֶה",
+      "הָיִיתִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲנִי ___** (will go)",
+     "answer": "אֵלֵךְ",
+     "options": [
+      "אֵלֵךְ",
+      "אֶהֱלֹךְ",
+      "הוֹלֵךְ"
+     ],
+     "why": "Irregular."
+    },
+    {
+     "prompt": "'I'm going to buy bread.'",
+     "answer": "אֲנִי הוֹלֵךְ לִקְנוֹת לֶחֶם",
+     "options": [
+      "אֲנִי הוֹלֵךְ לִקְנוֹת לֶחֶם",
+      "אֲנִי הוֹלֵךְ קָנָה לֶחֶם",
+      "אֲנִי לִקְנוֹת לֶחֶם"
+     ],
+     "why": "הוֹלֵךְ + infinitive."
+    },
+    {
+     "prompt": "In **אֲנִי יִכְתֹּב** the speaker…",
+     "answer": "uses a common non-standard form",
+     "options": [
+      "uses a common non-standard form",
+      "is talking about someone else",
+      "is using the past"
+     ],
+     "why": "Standard is אֶכְתֹּב."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **I will write**",
+     "answer": "אכתוב",
+     "accept": [
+      "אכתוב",
+      "אֶכְתֹּב"
+     ],
+     "why": "Future ktiv male adds ו: אכתוב."
+    },
+    {
+     "prompt": "Write in Hebrew: **we will buy**",
+     "answer": "נקנה",
+     "accept": [
+      "נקנה",
+      "נִקְנֶה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **he will be**",
+     "answer": "יהיה",
+     "accept": [
+      "יהיה",
+      "יִהְיֶה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "מָחָר",
+  "אֶכְתֹּב",
+  "יִהְיֶה",
+  "אֵלֵךְ"
+ ]
+}

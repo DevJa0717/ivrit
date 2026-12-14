@@ -179,32 +179,62 @@
     {
      "id": "a2-roots",
      "he": "שֹׁרֶשׁ וּמִשְׁקָל",
-     "title": "Roots and noun patterns"
+     "title": "Roots and noun patterns",
+     "file": "a2-roots.json"
     },
     {
      "id": "a2-binyanim",
      "he": "הַבִּנְיָנִים",
-     "title": "The seven binyanim: an overview"
-    },
-    {
-     "id": "a2-past",
-     "he": "עָבָר",
-     "title": "Past tense"
-    },
-    {
-     "id": "a2-future",
-     "he": "עָתִיד",
-     "title": "Future tense"
+     "title": "The seven binyanim: an overview",
+     "file": "a2-binyanim.json"
     },
     {
      "id": "a2-smikhut",
      "he": "סְמִיכוּת",
-     "title": "Construct state (smikhut)"
+     "title": "Construct state (smikhut)",
+     "file": "a2-smikhut.json"
     },
     {
      "id": "a2-et-shel",
      "he": "אֶת, שֶׁל וְנִטְיוֹת",
-     "title": "את, של and prepositions with suffixes"
+     "title": "אֶת, שֶׁל and prepositions with endings",
+     "file": "a2-et-shel.json"
+    },
+    {
+     "id": "a2-numbers",
+     "he": "מִסְפָּרִים",
+     "title": "Numbers: masculine forms, tens and hundreds",
+     "file": "a2-numbers.json"
+    }
+   ]
+  },
+  {
+   "label": "A2 · Unit 5",
+   "title": "Past, future and requests",
+   "lessons": [
+    {
+     "id": "a2-past",
+     "he": "עָבָר",
+     "title": "Past tense",
+     "file": "a2-past.json"
+    },
+    {
+     "id": "a2-future",
+     "he": "עָתִיד",
+     "title": "Future tense",
+     "file": "a2-future.json"
+    },
+    {
+     "id": "a2-infinitive",
+     "he": "שֵׁם הַפֹּעַל",
+     "title": "Infinitive and modals",
+     "file": "a2-infinitive.json"
+    },
+    {
+     "id": "a2-imperative",
+     "he": "צִוּוּי",
+     "title": "Imperative and requests",
+     "file": "a2-imperative.json"
     }
    ]
   },

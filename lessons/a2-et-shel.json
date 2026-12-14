@@ -1,0 +1,227 @@
+{
+ "he": "אֶת, שֶׁל וּמִלּוֹת יַחַס עִם כִּנּוּיִים",
+ "title": "אֶת, שֶׁל and prepositions with endings",
+ "section": "A2 · Unit 4",
+ "goal": "Mark a definite object with אֶת, and attach personal endings to אֶת, עִם, אֵצֶל, בְּ־ and לְ־.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**אֶת** has no translation: it marks a **definite direct object**. **אֲנִי רוֹאֶה סֶרֶט** 'I'm watching a film' but **אֲנִי רוֹאֶה אֶת הַסֶּרֶט** 'I'm watching the film', **אֲנִי אוֹהֵב אֶת דָּנָה** 'I love Dana'. With an indefinite object there is no אֶת.\n\nPrepositions take the person as an ending: 'with me' is **אִתִּי**, not *עִם אֲנִי*."
+  },
+  {
+   "type": "table",
+   "title": "Endings on prepositions",
+   "head": [
+    "",
+    "אֶת (object)",
+    "עִם (with)",
+    "אֵצֶל (at the home of)",
+    "לְ־ (to)"
+   ],
+   "rows": [
+    [
+     "me",
+     "**אוֹתִי**",
+     "**אִתִּי**",
+     "**אֶצְלִי**",
+     "**לִי**"
+    ],
+    [
+     "you m.",
+     "**אוֹתְךָ**",
+     "**אִתְּךָ**",
+     "**אֶצְלְךָ**",
+     "**לְךָ**"
+    ],
+    [
+     "you f.",
+     "**אוֹתָךְ**",
+     "**אִתָּךְ**",
+     "**אֶצְלֵךְ**",
+     "**לָךְ**"
+    ],
+    [
+     "him",
+     "**אוֹתוֹ**",
+     "**אִתּוֹ**",
+     "**אֶצְלוֹ**",
+     "**לוֹ**"
+    ],
+    [
+     "her",
+     "**אוֹתָהּ**",
+     "**אִתָּהּ**",
+     "**אֶצְלָהּ**",
+     "**לָהּ**"
+    ],
+    [
+     "us",
+     "**אוֹתָנוּ**",
+     "**אִתָּנוּ**",
+     "**אֶצְלֵנוּ**",
+     "**לָנוּ**"
+    ],
+    [
+     "you pl.",
+     "**אֶתְכֶם**",
+     "**אִתְּכֶם**",
+     "**אֶצְלְכֶם**",
+     "**לָכֶם**"
+    ],
+    [
+     "them",
+     "**אוֹתָם**",
+     "**אִתָּם**",
+     "**אֶצְלָם**",
+     "**לָהֶם**"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "אַתָּה רוֹאֶה אוֹתִי?",
+     "en": "Can you see me?"
+    },
+    {
+     "he": "בּוֹאִי אִתָּנוּ!",
+     "en": "Come with us! (to a woman)"
+    },
+    {
+     "he": "אֲנַחְנוּ אֶצְלָהּ בְּשַׁבָּת",
+     "en": "We're at her place on Shabbat"
+    },
+    {
+     "he": "אֲנִי מַכִּיר אוֹתוֹ",
+     "en": "I know him"
+    },
+    {
+     "he": "תֵּן לִי אֶת זֶה",
+     "en": "Give me that"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**אֵצֶל** has no single English word: **אֶצְלִי** 'at my place', 'with me', 'in my case': **אֶצְלִי הַכֹּל בְּסֵדֶר** 'everything's fine with me'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'I see the dog.'",
+     "answer": "אֲנִי רוֹאֶה אֶת הַכֶּלֶב",
+     "options": [
+      "אֲנִי רוֹאֶה אֶת הַכֶּלֶב",
+      "אֲנִי רוֹאֶה הַכֶּלֶב",
+      "אֲנִי רוֹאֶה אֶת כֶּלֶב"
+     ],
+     "why": "Definite object: אֶת."
+    },
+    {
+     "prompt": "'I see a dog.'",
+     "answer": "אֲנִי רוֹאֶה כֶּלֶב",
+     "options": [
+      "אֲנִי רוֹאֶה כֶּלֶב",
+      "אֲנִי רוֹאֶה אֶת כֶּלֶב",
+      "אֲנִי רוֹאֶה אֶת הַכֶּלֶב"
+     ],
+     "why": "Indefinite: no אֶת."
+    },
+    {
+     "prompt": "'with her'",
+     "answer": "אִתָּהּ",
+     "options": [
+      "אִתָּהּ",
+      "אוֹתָהּ",
+      "לָהּ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I love you' (to a woman)",
+     "answer": "אֲנִי אוֹהֵב אוֹתָךְ",
+     "options": [
+      "אֲנִי אוֹהֵב אוֹתָךְ",
+      "אֲנִי אוֹהֵב אִתָּךְ",
+      "אֲנִי אוֹהֵב לָךְ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'at our place'",
+     "answer": "אֶצְלֵנוּ",
+     "options": [
+      "אֶצְלֵנוּ",
+      "אִתָּנוּ",
+      "אוֹתָנוּ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Come with me!' (to a man)",
+     "answer": "בּוֹא אִתִּי!",
+     "options": [
+      "בּוֹא אִתִּי!",
+      "בּוֹא אוֹתִי!",
+      "בּוֹא עִם אֲנִי!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I know them.'",
+     "answer": "אֲנִי מַכִּיר אוֹתָם",
+     "options": [
+      "אֲנִי מַכִּיר אוֹתָם",
+      "אֲנִי מַכִּיר אִתָּם",
+      "אֲנִי מַכִּיר לָהֶם"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **me** (object)",
+     "answer": "אותי",
+     "accept": [
+      "אותי",
+      "אוֹתִי"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **with me**",
+     "answer": "איתי",
+     "accept": [
+      "איתי",
+      "אִתִּי",
+      "אתי"
+     ],
+     "why": "Everyday spelling adds י: איתי."
+    },
+    {
+     "prompt": "Write in Hebrew: **him** (object)",
+     "answer": "אותו",
+     "accept": [
+      "אותו",
+      "אוֹתוֹ"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "אוֹתִי",
+  "אוֹתוֹ",
+  "אִתִּי",
+  "אֵצֶל"
+ ]
+}

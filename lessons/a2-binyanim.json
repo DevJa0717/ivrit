@@ -1,0 +1,202 @@
+{
+ "he": "הַבִּנְיָנִים",
+ "title": "The seven binyanim: an overview",
+ "section": "A2 · Unit 4",
+ "goal": "Recognise the seven verb patterns in the present tense and what each usually means.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew verbs come in seven patterns, the **בִּנְיָנִים** ('buildings'). The same root in different binyanim gives related meanings: **כּוֹתֵב** writes, **נִכְתָּב** is written, **מַכְתִּיב** dictates, **מִתְכַּתֵּב** corresponds (with someone)."
+  },
+  {
+   "type": "table",
+   "title": "The seven binyanim (present, m. sg.)",
+   "head": [
+    "Binyan",
+    "Present",
+    "Usual meaning"
+   ],
+   "rows": [
+    [
+     "**פָּעַל** pa'al",
+     "**כּוֹתֵב** writes",
+     "basic action"
+    ],
+    [
+     "**נִפְעַל** nif'al",
+     "**נִכְנָס** enters · **נִכְתָּב** is written",
+     "passive of pa'al, or one-sided action"
+    ],
+    [
+     "**פִּעֵל** pi'el",
+     "**מְדַבֵּר** speaks",
+     "active; often intensive"
+    ],
+    [
+     "**פֻּעַל** pu'al",
+     "**מְדֻבָּר** is spoken of",
+     "passive of pi'el"
+    ],
+    [
+     "**הִפְעִיל** hif'il",
+     "**מַזְמִין** orders, invites",
+     "causes something to happen"
+    ],
+    [
+     "**הֻפְעַל** huf'al",
+     "**מֻזְמָן** is invited",
+     "passive of hif'il"
+    ],
+    [
+     "**הִתְפַּעֵל** hitpa'el",
+     "**מִתְלַבֵּשׁ** gets dressed",
+     "reflexive, reciprocal"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Spot the binyan by the present tense.** Starts with **מְ־** → pi'el (מְדַבֵּר); **מַ־ / מֵ־** with **־ִי־** → hif'il (מַזְמִין); **מִתְ־** → hitpa'el (מִתְלַבֵּשׁ); **נִ־** → nif'al (נִכְנָס); **ו** after the first root letter → pa'al (כּוֹתֵב)."
+  },
+  {
+   "type": "examples",
+   "title": "One root, several binyanim (ל־ב־ש)",
+   "items": [
+    {
+     "he": "לוֹבֵשׁ",
+     "en": "wears (pa'al)"
+    },
+    {
+     "he": "מַלְבִּישׁ",
+     "en": "dresses (someone) (hif'il)"
+    },
+    {
+     "he": "מִתְלַבֵּשׁ",
+     "en": "gets dressed (hitpa'el)"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Binyan of **מְדַבֵּר**",
+     "answer": "pi'el",
+     "options": [
+      "pi'el",
+      "pa'al",
+      "hif'il",
+      "hitpa'el"
+     ],
+     "why": "מְ־ + root."
+    },
+    {
+     "prompt": "Binyan of **מַזְמִין**",
+     "answer": "hif'il",
+     "options": [
+      "hif'il",
+      "pi'el",
+      "nif'al",
+      "pa'al"
+     ],
+     "why": "מַ־ + ־ִי־."
+    },
+    {
+     "prompt": "Binyan of **מִתְלַבֵּשׁ**",
+     "answer": "hitpa'el",
+     "options": [
+      "hitpa'el",
+      "pi'el",
+      "hif'il",
+      "nif'al"
+     ],
+     "why": "מִתְ־."
+    },
+    {
+     "prompt": "Binyan of **נִכְנָס**",
+     "answer": "nif'al",
+     "options": [
+      "nif'al",
+      "pa'al",
+      "hitpa'el",
+      "hif'il"
+     ],
+     "why": "נִ־."
+    },
+    {
+     "prompt": "Binyan of **לוֹמֵד**",
+     "answer": "pa'al",
+     "options": [
+      "pa'al",
+      "pi'el",
+      "hif'il",
+      "nif'al"
+     ],
+     "why": "ו after the first root letter."
+    },
+    {
+     "prompt": "Which binyan is usually reflexive?",
+     "answer": "hitpa'el",
+     "options": [
+      "hitpa'el",
+      "hif'il",
+      "pa'al"
+     ],
+     "why": "מִתְלַבֵּשׁ 'dresses oneself'."
+    },
+    {
+     "prompt": "Which binyan usually means 'cause to'?",
+     "answer": "hif'il",
+     "options": [
+      "hif'il",
+      "nif'al",
+      "pu'al"
+     ],
+     "why": "מַלְבִּישׁ 'makes someone wear'."
+    },
+    {
+     "prompt": "**נִכְתָּב** means…",
+     "answer": "is written",
+     "options": [
+      "is written",
+      "writes",
+      "dictates"
+     ],
+     "why": "Nif'al: passive of pa'al."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write the pi'el present (m. sg.) meaning 'speaks'",
+     "answer": "מדבר",
+     "accept": [
+      "מדבר",
+      "מְדַבֵּר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write the hitpa'el present (m. sg.) meaning 'gets dressed'",
+     "answer": "מתלבש",
+     "accept": [
+      "מתלבש",
+      "מִתְלַבֵּשׁ"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "בִּנְיָן",
+  "מְדַבֵּר",
+  "מַזְמִין",
+  "מִתְלַבֵּשׁ",
+  "נִכְנָס"
+ ]
+}

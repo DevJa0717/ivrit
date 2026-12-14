@@ -1,0 +1,201 @@
+{
+ "he": "שֹׁרֶשׁ וּמִשְׁקָל",
+ "title": "Roots and noun patterns",
+ "section": "A2 · Unit 4",
+ "goal": "See the three-letter root inside related words, and guess meanings from root + pattern.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Most Hebrew words are built from a **root** (*שֹׁרֶשׁ*) of three consonants placed into a **pattern** (*מִשְׁקָל* for nouns, *בִּנְיָן* for verbs). The root carries the meaning; the pattern says what kind of word it is.\n\nThe root **כ־ת־ב** 'writing' gives **כּוֹתֵב** writes, **מִכְתָּב** letter, **כְּתֹבֶת** address, **כְּתִיב** spelling, **כַּתָּב** reporter, **הִכְתִּיב** dictated."
+  },
+  {
+   "type": "table",
+   "title": "One root, many words",
+   "head": [
+    "Root",
+    "Words"
+   ],
+   "rows": [
+    [
+     "**ל־מ־ד** learn",
+     "**לוֹמֵד** learns · **תַּלְמִיד** pupil · **מְלַמֵּד** teaches · **לִמּוּדִים** studies"
+    ],
+    [
+     "**ס־פ־ר** count / tell",
+     "**סֵפֶר** book · **סִפְרִיָּה** library · **מִסְפָּר** number · **סִפּוּר** story · **סוֹפֵר** writer"
+    ],
+    [
+     "**ע־ב־ד** work",
+     "**עוֹבֵד** works · **עֲבוֹדָה** work · **מַעְבָּדָה** laboratory · **עַבְדוּת** slavery"
+    ],
+    [
+     "**ש־ב־ת** rest",
+     "**שַׁבָּת** Sabbath · **שְׁבִיתָה** strike · **שׁוֹבֵת** on strike"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Some noun patterns",
+   "head": [
+    "Pattern",
+    "Meaning",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "**מִ־ ־ָ־**",
+     "place or thing",
+     "**מִשְׂרָד** office · **מִכְתָּב** letter · **מִטְבָּח** kitchen"
+    ],
+    [
+     "**־ִ־ּוּ־**",
+     "action, result",
+     "**סִפּוּר** story · **שִׁעוּר** lesson · **טִיּוּל** trip"
+    ],
+    [
+     "**־ַ־ָּ־**",
+     "profession",
+     "**טַבָּח** cook · **צַלָּם** photographer · **נַגָּר** carpenter"
+    ],
+    [
+     "**־ִ־ְ־ָה / ־ִיָּה**",
+     "place",
+     "**סִפְרִיָּה** library · **מִסְעָדָה** restaurant"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Using roots.** Dictionaries and children list words under their root, and so do Hebrew speakers in their heads. When you meet a new word, strip prefixes (מ, ת, ה, נ...) and suffixes (־ים, ־ות, ־ה...) and look for three letters you already know. Guessing **מִסְפָּרָה** 'barbershop' from **ס־פ־ר** 'cut hair' and the place pattern **מִ־ ־ָ־ָה** is how Israelis read too."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Root of **מִכְתָּב** 'letter'",
+     "answer": "כ־ת־ב",
+     "options": [
+      "כ־ת־ב",
+      "מ־כ־ת",
+      "מ־ת־ב"
+     ],
+     "why": "מ is part of the pattern."
+    },
+    {
+     "prompt": "Root of **תַּלְמִיד** 'pupil'",
+     "answer": "ל־מ־ד",
+     "options": [
+      "ל־מ־ד",
+      "ת־ל־מ",
+      "ת־מ־ד"
+     ],
+     "why": "ת and י belong to the pattern."
+    },
+    {
+     "prompt": "Root of **עֲבוֹדָה** 'work'",
+     "answer": "ע־ב־ד",
+     "options": [
+      "ע־ב־ד",
+      "ע־ב־ו",
+      "ב־ו־ד"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Root of **מִשְׂרָד** 'office'",
+     "answer": "ש־ר־ד",
+     "options": [
+      "ש־ר־ד",
+      "מ־ש־ר",
+      "מ־ר־ד"
+     ],
+     "why": "Root ש־ר־ד 'serve' (office: a place of service)."
+    },
+    {
+     "prompt": "Which word is **not** from ס־פ־ר?",
+     "answer": "מִשְׁפָּט",
+     "options": [
+      "מִשְׁפָּט",
+      "סִפּוּר",
+      "סִפְרִיָּה",
+      "מִסְפָּר"
+     ],
+     "why": "מִשְׁפָּט \"sentence, trial\" is from ש־פ־ט \"judge\". The מִ־ is pattern, like in מִסְפָּר."
+    },
+    {
+     "prompt": "**מִטְבָּח** (root ט־ב־ח 'cook') is probably…",
+     "answer": "a kitchen",
+     "options": [
+      "a kitchen",
+      "a cook",
+      "cooking"
+     ],
+     "why": "מִ־ ־ָ־ = a place or thing."
+    },
+    {
+     "prompt": "**טַבָּח** (root ט־ב־ח) is probably…",
+     "answer": "a cook",
+     "options": [
+      "a cook",
+      "a kitchen",
+      "a meal"
+     ],
+     "why": "־ַ־ָּ־ = profession."
+    },
+    {
+     "prompt": "**שִׁעוּר** is…",
+     "answer": "a lesson",
+     "options": [
+      "a lesson",
+      "a teacher",
+      "a school"
+     ],
+     "why": "־ִ־ּוּ־ = action or result."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Root letters of **כותב** (three letters, no dashes)",
+     "answer": "כתב",
+     "accept": [
+      "כתב",
+      "כ־ת־ב",
+      "כ-ת-ב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Root letters of **לומדים**",
+     "answer": "למד",
+     "accept": [
+      "למד",
+      "ל־מ־ד",
+      "ל-מ-ד"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Root letters of **מספר**",
+     "answer": "ספר",
+     "accept": [
+      "ספר",
+      "ס־פ־ר",
+      "ס-פ-ר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "שֹׁרֶשׁ",
+  "מִכְתָּב",
+  "כְּתֹבֶת"
+ ]
+}

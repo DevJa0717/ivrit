@@ -1,0 +1,273 @@
+{
+ "he": "מִסְפָּרִים: זָכָר וּנְקֵבָה, עֲשָׂרוֹת וּמֵאוֹת",
+ "title": "Numbers: masculine forms, tens and hundreds",
+ "section": "A2 · Unit 4",
+ "goal": "Count masculine nouns, say numbers to 1000, and know when Israelis use which form.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "With a noun, the number agrees with the noun's gender. The surprise: the **masculine** numbers 3 to 10 end in **־ָה**, which looks feminine.\n\n**שָׁלוֹשׁ בָּנוֹת** three girls · **שְׁלוֹשָׁה בָּנִים** three boys\n\nThe number comes **before** the noun, except **one**, which comes after like an adjective: **יֶלֶד אֶחָד, יַלְדָּה אַחַת**. 'Two' before a noun shortens: **שְׁנֵי יְלָדִים**, **שְׁתֵּי יְלָדוֹת**."
+  },
+  {
+   "type": "table",
+   "title": "1–10 with nouns",
+   "head": [
+    "",
+    "With a masculine noun",
+    "With a feminine noun"
+   ],
+   "rows": [
+    [
+     "1",
+     "**אֶחָד** (after the noun)",
+     "**אַחַת** (after the noun)"
+    ],
+    [
+     "2",
+     "**שְׁנַיִם / שְׁנֵי**",
+     "**שְׁתַּיִם / שְׁתֵּי**"
+    ],
+    [
+     "3",
+     "**שְׁלוֹשָׁה**",
+     "**שָׁלוֹשׁ**"
+    ],
+    [
+     "4",
+     "**אַרְבָּעָה**",
+     "**אַרְבַּע**"
+    ],
+    [
+     "5",
+     "**חֲמִשָּׁה**",
+     "**חָמֵשׁ**"
+    ],
+    [
+     "6",
+     "**שִׁשָּׁה**",
+     "**שֵׁשׁ**"
+    ],
+    [
+     "7",
+     "**שִׁבְעָה**",
+     "**שֶׁבַע**"
+    ],
+    [
+     "8",
+     "**שְׁמוֹנָה**",
+     "**שְׁמוֹנֶה**"
+    ],
+    [
+     "9",
+     "**תִּשְׁעָה**",
+     "**תֵּשַׁע**"
+    ],
+    [
+     "10",
+     "**עֲשָׂרָה**",
+     "**עֶשֶׂר**"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Tens, hundreds, thousands",
+   "head": [
+    "Number",
+    "Hebrew"
+   ],
+   "rows": [
+    [
+     "20",
+     "**עֶשְׂרִים**"
+    ],
+    [
+     "30",
+     "**שְׁלוֹשִׁים**"
+    ],
+    [
+     "40",
+     "**אַרְבָּעִים**"
+    ],
+    [
+     "50",
+     "**חֲמִשִּׁים**"
+    ],
+    [
+     "60",
+     "**שִׁשִּׁים**"
+    ],
+    [
+     "70",
+     "**שִׁבְעִים**"
+    ],
+    [
+     "80",
+     "**שְׁמוֹנִים**"
+    ],
+    [
+     "90",
+     "**תִּשְׁעִים**"
+    ],
+    [
+     "100",
+     "**מֵאָה**"
+    ],
+    [
+     "200",
+     "**מָאתַיִם**"
+    ],
+    [
+     "1000",
+     "**אֶלֶף**"
+    ],
+    [
+     "2000",
+     "**אַלְפַּיִם**"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Compound numbers** join with **וְ**: 25 = **עֶשְׂרִים וְחָמֵשׁ**, 137 = **מֵאָה שְׁלוֹשִׁים וְשֶׁבַע**. **In real life** most Israelis use the feminine forms everywhere in casual speech (*שָׁלוֹשׁ שְׁקָלִים*), but the news, teachers and careful speakers keep the masculine ones. You need to recognise both."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'three boys'",
+     "answer": "שְׁלוֹשָׁה בָּנִים",
+     "options": [
+      "שְׁלוֹשָׁה בָּנִים",
+      "שָׁלוֹשׁ בָּנִים",
+      "בָּנִים שְׁלוֹשָׁה"
+     ],
+     "why": "Masculine noun: the number ends in ־ָה."
+    },
+    {
+     "prompt": "'three girls'",
+     "answer": "שָׁלוֹשׁ בָּנוֹת",
+     "options": [
+      "שָׁלוֹשׁ בָּנוֹת",
+      "שְׁלוֹשָׁה בָּנוֹת",
+      "בָּנוֹת שָׁלוֹשׁ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'one book'",
+     "answer": "סֵפֶר אֶחָד",
+     "options": [
+      "סֵפֶר אֶחָד",
+      "אֶחָד סֵפֶר",
+      "סֵפֶר אַחַת"
+     ],
+     "why": "One comes after the noun."
+    },
+    {
+     "prompt": "'two children'",
+     "answer": "שְׁנֵי יְלָדִים",
+     "options": [
+      "שְׁנֵי יְלָדִים",
+      "שְׁנַיִם יְלָדִים",
+      "שְׁתֵּי יְלָדִים"
+     ],
+     "why": "Before a noun: שְׁנֵי."
+    },
+    {
+     "prompt": "**חֲמִשִּׁים**",
+     "answer": "50",
+     "options": [
+      "50",
+      "15",
+      "5",
+      "500"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מָאתַיִם**",
+     "answer": "200",
+     "options": [
+      "200",
+      "2000",
+      "20",
+      "102"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'25' (counting)",
+     "answer": "עֶשְׂרִים וְחָמֵשׁ",
+     "options": [
+      "עֶשְׂרִים וְחָמֵשׁ",
+      "חָמֵשׁ וְעֶשְׂרִים",
+      "עֶשְׂרִים חָמֵשׁ"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'five days' (יוֹם is masculine)",
+     "answer": "חֲמִשָּׁה יָמִים",
+     "options": [
+      "חֲמִשָּׁה יָמִים",
+      "חָמֵשׁ יָמִים",
+      "יָמִים חֲמִשָּׁה"
+     ],
+     "why": "Careful speech; you will also hear חָמֵשׁ יָמִים."
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **20**",
+     "answer": "עשרים",
+     "accept": [
+      "עשרים",
+      "עֶשְׂרִים"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **100**",
+     "answer": "מאה",
+     "accept": [
+      "מאה",
+      "מֵאָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **1000**",
+     "answer": "אלף",
+     "accept": [
+      "אלף",
+      "אֶלֶף"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **30**",
+     "answer": "שלושים",
+     "accept": [
+      "שלושים",
+      "שְׁלוֹשִׁים"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "אֶחָד",
+  "שְׁלוֹשָׁה",
+  "עֶשְׂרִים",
+  "שְׁלוֹשִׁים",
+  "מֵאָה",
+  "אֶלֶף"
+ ]
+}
