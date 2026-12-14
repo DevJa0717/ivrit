@@ -1,0 +1,167 @@
+{
+ "he": "רֵאָיוֹן בָּרַדְיוֹ",
+ "title": "A radio interview",
+ "section": "B2 · Dialogues",
+ "goal": "Follow a formal interview with a scientist.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "מַיִם מִן הַיָּם",
+   "setting": "A morning radio programme interviews Dr. Sarah Ben-Ami, a water engineer.",
+   "lines": [
+    {
+     "who": "מַרְאִיֵּן",
+     "voice": "m",
+     "he": "דּוֹקְטוֹר בֶּן־עַמִּי, יִשְׂרָאֵל עָבְרָה מִמַּחְסוֹר בְּמַיִם לְעֹדֶף. אֵיךְ זֶה קָרָה?",
+     "en": "Dr Ben-Ami, Israel has gone from a water shortage to a surplus. How did that happen?"
+    },
+    {
+     "who": "ד״ר בֶּן־עַמִּי",
+     "voice": "f",
+     "he": "בְּשָׁלוֹשׁ דְּרָכִים. רֵאשִׁית, הַתְפָּלָה: הַיּוֹם רֹב מֵי הַשְּׁתִיָּה מַגִּיעִים מִן הַיָּם. שֵׁנִית, מִחְזוּר: כִּשְׁמוֹנִים וְחָמֵשׁ אָחוּז מִמֵּי הַבִּיּוּב מְטֻהָרִים וְחוֹזְרִים לַחַקְלָאוּת.",
+     "en": "In three ways. First, desalination: today most drinking water comes from the sea. Second, recycling: about eighty-five percent of sewage water is treated and goes back to agriculture."
+    },
+    {
+     "who": "מַרְאִיֵּן",
+     "voice": "m",
+     "he": "וְהַשְּׁלִישִׁית?",
+     "en": "And the third?"
+    },
+    {
+     "who": "ד״ר בֶּן־עַמִּי",
+     "voice": "f",
+     "he": "הַחִסָּכוֹן. הַטִּפְטוּף בַּחַקְלָאוּת וְהַמְּחִיר הַגָּבוֹהַּ שֶׁל הַמַּיִם לִמְּדוּ אֶת הַצִּבּוּר לֹא לְבַזְבֵּז.",
+     "en": "Saving. Drip irrigation in farming and the high price of water taught the public not to waste."
+    },
+    {
+     "who": "מַרְאִיֵּן",
+     "voice": "m",
+     "he": "יֵשׁ גַּם בִּקֹּרֶת: הַהַתְפָּלָה צוֹרֶכֶת הַרְבֵּה אֲנֶרְגְּיָה.",
+     "en": "There's also criticism: desalination consumes a lot of energy."
+    },
+    {
+     "who": "ד״ר בֶּן־עַמִּי",
+     "voice": "f",
+     "he": "נָכוֹן, וְזֶה הָאֶתְגָּר הַבָּא שֶׁלָּנוּ: לְחַבֵּר אֶת הַמִּתְקָנִים לַאֲנֶרְגְּיָה סוֹלָרִית.",
+     "en": "True, and that's our next challenge: connecting the plants to solar energy."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Where does most drinking water come from today?",
+     "answer": "the sea",
+     "options": [
+      "the sea",
+      "the Sea of Galilee",
+      "rain"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happens to treated sewage water?",
+     "answer": "it goes to agriculture",
+     "options": [
+      "it goes to agriculture",
+      "people drink it",
+      "it goes back to the sea"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the next challenge?",
+     "answer": "powering plants with solar energy",
+     "options": [
+      "powering plants with solar energy",
+      "building more plants",
+      "lowering prices"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מַחְסוֹר": "shortage",
+    "עֹדֶף": "surplus",
+    "מֵי הַשְּׁתִיָּה": "drinking water",
+    "אָחוּז": "percent",
+    "הַבִּיּוּב": "sewage",
+    "מְטֻהָרִים": "purified",
+    "הַחַקְלָאוּת": "agriculture",
+    "הַחִסָּכוֹן": "saving",
+    "הַצִּבּוּר": "the public",
+    "לְבַזְבֵּז": "to waste",
+    "בִּקֹּרֶת": "criticism",
+    "צוֹרֶכֶת": "consumes",
+    "הָאֶתְגָּר": "the challenge",
+    "הַמִּתְקָנִים": "the plants, facilities"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**עֹדֶף** means…",
+     "answer": "surplus",
+     "options": [
+      "surplus",
+      "purified",
+      "the challenge"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְבַזְבֵּז** means…",
+     "answer": "to waste",
+     "options": [
+      "to waste",
+      "sewage",
+      "the plants, facilities"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צוֹרֶכֶת** means…",
+     "answer": "consumes",
+     "options": [
+      "consumes",
+      "the challenge",
+      "surplus"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בִּקֹּרֶת** means…",
+     "answer": "criticism",
+     "options": [
+      "criticism",
+      "consumes",
+      "saving"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַצִּבּוּר** means…",
+     "answer": "the public",
+     "options": [
+      "the public",
+      "sewage",
+      "saving"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אָחוּז** means…",
+     "answer": "percent",
+     "options": [
+      "percent",
+      "consumes",
+      "saving"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

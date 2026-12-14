@@ -1,0 +1,141 @@
+{
+ "he": "חֶבְרָה",
+ "title": "Society",
+ "section": "B2 · Themes",
+ "goal": "Discuss communities, inequality and social change.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Society",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**חֶבְרָה**",
+     "khevrá",
+     "society; company"
+    ],
+    [
+     "**אֻכְלוּסִיָּה**",
+     "ukhlusiyá",
+     "population"
+    ],
+    [
+     "**קְהִלָּה**",
+     "kehilá",
+     "community"
+    ],
+    [
+     "**שִׁוְיוֹן**",
+     "shivyón",
+     "equality"
+    ],
+    [
+     "**פְּעָרִים**",
+     "pe'arím",
+     "gaps"
+    ],
+    [
+     "**עֹנִי**",
+     "óni",
+     "poverty"
+    ],
+    [
+     "**מִעוּט**",
+     "mi'út",
+     "minority"
+    ],
+    [
+     "**רֹב**",
+     "rov",
+     "majority"
+    ],
+    [
+     "**חִלּוֹנִי**",
+     "khiloní",
+     "secular"
+    ],
+    [
+     "**דָּתִי**",
+     "datí",
+     "religious"
+    ],
+    [
+     "**חֲרֵדִי**",
+     "kharedí",
+     "ultra-Orthodox"
+    ],
+    [
+     "**שִׂיחַ**",
+     "sí'akh",
+     "discourse"
+    ],
+    [
+     "**מְחָאָה**",
+     "mekha'á",
+     "protest"
+    ],
+    [
+     "**סוֹבְלָנוּת**",
+     "sovlanút",
+     "tolerance"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Model paragraph",
+   "items": [
+    {
+     "he": "הַחֶבְרָה הַיִּשְׂרְאֵלִית מְגֻוֶּנֶת: חִלּוֹנִים, דָּתִיִּים, חֲרֵדִים וַעֲרָבִים חַיִּים זֶה לְצַד זֶה.",
+     "en": "Israeli society is diverse: secular, religious, Haredi and Arab citizens live side by side."
+    },
+    {
+     "he": "הַפְּעָרִים בֵּין הַמֶּרְכָּז לַפֶּרִיפֶרְיָה עֲדַיִן גְּדוֹלִים.",
+     "en": "The gaps between the centre and the periphery are still large."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**חֶבְרָה** means both 'society' and 'company' (**חֶבְרַת הַיְטֶק**). **הַפֶּרִיפֶרְיָה** is the standard word for the towns far from Tel Aviv, in the Negev and Galilee."
+  },
+  {
+   "type": "vocab",
+   "title": "Society",
+   "tag": "theme-society"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "theme-society",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "theme-society",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "חֶבְרָה",
+  "אֻכְלוּסִיָּה",
+  "קְהִלָּה",
+  "שִׁוְיוֹן",
+  "פְּעָרִים",
+  "עֹנִי",
+  "מִעוּט",
+  "רֹב",
+  "חִלּוֹנִי",
+  "דָּתִי",
+  "חֲרֵדִי",
+  "שִׂיחַ",
+  "מְחָאָה",
+  "סוֹבְלָנוּת"
+ ]
+}

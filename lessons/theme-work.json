@@ -1,0 +1,141 @@
+{
+ "he": "עֲבוֹדָה וְתַעֲסוּקָה",
+ "title": "Work and employment",
+ "section": "B2 · Themes",
+ "goal": "Discuss jobs, careers and the labour market.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Work and employment",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**תַּעֲסוּקָה**",
+     "ta'asuká",
+     "employment"
+    ],
+    [
+     "**אַבְטָלָה**",
+     "avtalá",
+     "unemployment"
+    ],
+    [
+     "**מַעֲסִיק**",
+     "ma'asík",
+     "employer"
+    ],
+    [
+     "**עוֹבֵד**",
+     "ovéd",
+     "employee, worker"
+    ],
+    [
+     "**מִשְׂרָה**",
+     "misrá",
+     "position, job"
+    ],
+    [
+     "**מִשְׂרָה מְלֵאָה**",
+     "misrá mle'á",
+     "full-time job"
+    ],
+    [
+     "**קוֹרוֹת חַיִּים**",
+     "korót khayím",
+     "CV"
+    ],
+    [
+     "**קִדּוּם**",
+     "kidúm",
+     "promotion"
+    ],
+    [
+     "**פִּטּוּרִים**",
+     "piturím",
+     "dismissal, layoffs"
+    ],
+    [
+     "**הִתְפַּטֵּר**",
+     "hitpatér",
+     "resigned"
+    ],
+    [
+     "**שְׁבִיתָה**",
+     "shvitá",
+     "strike"
+    ],
+    [
+     "**הִסְתַּדְּרוּת**",
+     "histadrút",
+     "trade union federation"
+    ],
+    [
+     "**מַשְׂכֹּרֶת**",
+     "maskóret",
+     "salary"
+    ],
+    [
+     "**זְכֻיּוֹת**",
+     "zkhuyót",
+     "rights"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Model paragraph",
+   "items": [
+    {
+     "he": "שִׁעוּר הָאַבְטָלָה בְּיִשְׂרָאֵל נָמוּךְ, אַךְ רַבִּים עוֹבְדִים בְּמִשְׂרוֹת זְמַנִּיּוֹת.",
+     "en": "Unemployment in Israel is low, but many work in temporary jobs."
+    },
+    {
+     "he": "הָעוֹבְדִים פָּתְחוּ בִּשְׁבִיתָה בְּעִקְבוֹת הַפִּטּוּרִים.",
+     "en": "The workers went on strike following the layoffs."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**פִּטֵּר / הִתְפַּטֵּר:** the pi'el **פִּטֵּר** is 'fired (someone)', the hitpa'el **הִתְפַּטֵּר** is 'resigned (oneself)'. A binyan changes who does what."
+  },
+  {
+   "type": "vocab",
+   "title": "Work and employment",
+   "tag": "theme-work"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "theme-work",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "theme-work",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "תַּעֲסוּקָה",
+  "אַבְטָלָה",
+  "מַעֲסִיק",
+  "עוֹבֵד",
+  "מִשְׂרָה",
+  "מִשְׂרָה מְלֵאָה",
+  "קוֹרוֹת חַיִּים",
+  "קִדּוּם",
+  "פִּטּוּרִים",
+  "הִתְפַּטֵּר",
+  "שְׁבִיתָה",
+  "הִסְתַּדְּרוּת",
+  "מַשְׂכֹּרֶת",
+  "זְכֻיּוֹת"
+ ]
+}

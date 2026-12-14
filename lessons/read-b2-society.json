@@ -1,0 +1,130 @@
+{
+ "he": "חֶבְרָה",
+ "title": "The four tribes",
+ "section": "B2 · Graded readings",
+ "goal": "Read an analytical text about Israeli society.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "אַרְבָּעָה שְׁבָטִים",
+   "text": "בְּנְאוּם שֶׁהִתְפַּרְסֵם בִּשְׁנַת 2015 תֵּאֵר נְשִׂיא הַמְּדִינָה דָּאז, רְאוּבֵן רִיבְלִין, אֶת הַחֶבְרָה הַיִּשְׂרְאֵלִית כְּאַרְבָּעָה \"שְׁבָטִים\": חִלּוֹנִים, דָּתִיִּים־לְאֻמִּיִּים, חֲרֵדִים וַעֲרָבִים. לְדְבָרָיו, בְּעָבָר הָיָה רֹב חִלּוֹנִי בָּרוּר, וְהַשְּׁאָר הָיוּ מִעוּטִים; אוּלָם בִּגְלַל שִׁעוּרֵי יְלוּדָה שׁוֹנִים, הַקְּבוּצוֹת הוֹלְכוֹת וְנַעֲשׂוֹת שָׁווֹת בְּגָדְלָן. כָּל שֵׁבֶט לוֹמֵד בְּמַעֲרֶכֶת חִנּוּךְ נִפְרֶדֶת, גָּר לְרֹב בִּשְׁכוּנוֹת נִפְרָדוֹת, וְקוֹרֵא עִתּוֹנִים אֲחֵרִים. הַשְּׁאֵלָה שֶׁהֶעֱלָה רִיבְלִין לֹא הָיְתָה אֵיךְ לְהָפְכָם לְשֵׁבֶט אֶחָד, אֶלָּא אֵיךְ לִבְנוֹת שֻׁתָּפוּת בֵּינֵיהֶם מִבְּלִי לְוַתֵּר עַל הַזֶּהוּת שֶׁל כָּל אֶחָד.",
+   "en": "In a speech published in 2015, the then President, Reuven Rivlin, described Israeli society as four 'tribes': secular, national-religious, Haredi and Arab. In his words, in the past there was a clear secular majority, and the rest were minorities; however, because of different birth rates, the groups are gradually becoming equal in size. Each tribe studies in a separate education system, mostly lives in separate neighbourhoods and reads different newspapers. The question Rivlin raised was not how to turn them into one tribe, but how to build partnership among them without giving up each one's identity.",
+   "questions": [
+    {
+     "prompt": "Who gave the speech?",
+     "answer": "President Rivlin",
+     "options": [
+      "President Rivlin",
+      "the Prime Minister",
+      "a professor"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why are the groups becoming more equal in size?",
+     "answer": "different birth rates",
+     "options": [
+      "different birth rates",
+      "immigration",
+      "emigration"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What was Rivlin's question?",
+     "answer": "how to build partnership while keeping identities",
+     "options": [
+      "how to build partnership while keeping identities",
+      "how to merge into one tribe",
+      "how to separate the schools"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "שְׁבָטִים": "tribes",
+    "נְאוּם": "speech",
+    "תֵּאֵר": "described",
+    "דָּאז": "at the time, then",
+    "דָּתִיִּים־לְאֻמִּיִּים": "national-religious",
+    "לְדְבָרָיו": "in his words",
+    "שִׁעוּרֵי יְלוּדָה": "birth rates",
+    "הוֹלְכוֹת וְנַעֲשׂוֹת": "are gradually becoming",
+    "בְּגָדְלָן": "in their size",
+    "נִפְרֶדֶת": "separate",
+    "הֶעֱלָה": "raised",
+    "לְהָפְכָם": "to turn them",
+    "שֻׁתָּפוּת": "partnership",
+    "מִבְּלִי לְוַתֵּר": "without giving up"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**נְאוּם** means…",
+     "answer": "speech",
+     "options": [
+      "speech",
+      "in his words",
+      "partnership"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נִפְרֶדֶת** means…",
+     "answer": "separate",
+     "options": [
+      "separate",
+      "national-religious",
+      "without giving up"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהָפְכָם** means…",
+     "answer": "to turn them",
+     "options": [
+      "to turn them",
+      "partnership",
+      "speech"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הֶעֱלָה** means…",
+     "answer": "raised",
+     "options": [
+      "raised",
+      "to turn them",
+      "are gradually becoming"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּגָדְלָן** means…",
+     "answer": "in their size",
+     "options": [
+      "in their size",
+      "national-religious",
+      "are gradually becoming"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דָּאז** means…",
+     "answer": "at the time, then",
+     "options": [
+      "at the time, then",
+      "to turn them",
+      "are gradually becoming"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

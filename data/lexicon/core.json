@@ -1314,7 +1314,9 @@
 "pos": "verb",
 "rank": 112,
 "tags": [
-"read"
+"b2",
+"read",
+"theme-work"
 ]
 },
 {
@@ -1820,7 +1822,9 @@
 "rank": 155,
 "gender": "f",
 "tags": [
-"family"
+"b2",
+"family",
+"theme-health"
 ]
 },
 {
@@ -2115,7 +2119,9 @@
 "rank": 179,
 "gender": "m",
 "tags": [
-"plural"
+"b2",
+"plural",
+"theme-education"
 ]
 },
 {
@@ -2845,7 +2851,9 @@
 "rank": 243,
 "gender": "m",
 "tags": [
-"a2"
+"a2",
+"b2",
+"theme-health"
 ]
 },
 {
@@ -5587,6 +5595,938 @@
 "tags": [
 "colloquial",
 "slang5"
+]
+},
+{
+"lemma": "תַּעֲסוּקָה",
+"plain": "תעסוקה",
+"translit": "ta'asuká",
+"gloss": "employment",
+"pos": "noun",
+"rank": 469,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "אַבְטָלָה",
+"plain": "אבטלה",
+"translit": "avtalá",
+"gloss": "unemployment",
+"pos": "noun",
+"rank": 470,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "מַעֲסִיק",
+"plain": "מעסיק",
+"translit": "ma'asík",
+"gloss": "employer",
+"pos": "noun",
+"rank": 471,
+"gender": "m",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "מִשְׂרָה",
+"plain": "משרה",
+"translit": "misrá",
+"gloss": "position, job",
+"pos": "noun",
+"rank": 472,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "מִשְׂרָה מְלֵאָה",
+"plain": "משרה מלאה",
+"translit": "misrá mle'á",
+"gloss": "full-time job",
+"pos": "noun",
+"rank": 473,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "קוֹרוֹת חַיִּים",
+"plain": "קורות חיים",
+"translit": "korót khayím",
+"gloss": "CV",
+"pos": "noun",
+"rank": 474,
+"gender": "m",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "קִדּוּם",
+"plain": "קידום",
+"translit": "kidúm",
+"gloss": "promotion",
+"pos": "noun",
+"rank": 475,
+"gender": "m",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "פִּטּוּרִים",
+"plain": "פיטורים",
+"translit": "piturím",
+"gloss": "dismissal, layoffs",
+"pos": "noun",
+"rank": 476,
+"gender": "m",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "הִתְפַּטֵּר",
+"plain": "התפטר",
+"translit": "hitpatér",
+"gloss": "resigned",
+"pos": "verb",
+"rank": 477,
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "שְׁבִיתָה",
+"plain": "שביתה",
+"translit": "shvitá",
+"gloss": "strike",
+"pos": "noun",
+"rank": 478,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "הִסְתַּדְּרוּת",
+"plain": "הסתדרות",
+"translit": "histadrút",
+"gloss": "trade union federation",
+"pos": "noun",
+"rank": 479,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "מַשְׂכֹּרֶת",
+"plain": "משכורת",
+"translit": "maskóret",
+"gloss": "salary",
+"pos": "noun",
+"rank": 480,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "זְכֻיּוֹת",
+"plain": "זכויות",
+"translit": "zkhuyót",
+"gloss": "rights",
+"pos": "noun",
+"rank": 481,
+"gender": "f",
+"tags": [
+"b2",
+"theme-work"
+]
+},
+{
+"lemma": "חֶבְרָה",
+"plain": "חברה",
+"translit": "khevrá",
+"gloss": "society; company",
+"pos": "noun",
+"rank": 482,
+"gender": "f",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "אֻכְלוּסִיָּה",
+"plain": "אוכלוסייה",
+"translit": "ukhlusiyá",
+"gloss": "population",
+"pos": "noun",
+"rank": 483,
+"gender": "f",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "קְהִלָּה",
+"plain": "קהילה",
+"translit": "kehilá",
+"gloss": "community",
+"pos": "noun",
+"rank": 484,
+"gender": "f",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "שִׁוְיוֹן",
+"plain": "שוויון",
+"translit": "shivyón",
+"gloss": "equality",
+"pos": "noun",
+"rank": 485,
+"gender": "m",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "פְּעָרִים",
+"plain": "פערים",
+"translit": "pe'arím",
+"gloss": "gaps",
+"pos": "noun",
+"rank": 486,
+"gender": "m",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "עֹנִי",
+"plain": "עוני",
+"translit": "óni",
+"gloss": "poverty",
+"pos": "noun",
+"rank": 487,
+"gender": "m",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "מִעוּט",
+"plain": "מיעוט",
+"translit": "mi'út",
+"gloss": "minority",
+"pos": "noun",
+"rank": 488,
+"gender": "m",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "רֹב",
+"plain": "רוב",
+"translit": "rov",
+"gloss": "majority",
+"pos": "noun",
+"rank": 489,
+"gender": "m",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "חִלּוֹנִי",
+"plain": "חילוני",
+"translit": "khiloní",
+"gloss": "secular",
+"pos": "adjective",
+"rank": 490,
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "דָּתִי",
+"plain": "דתי",
+"translit": "datí",
+"gloss": "religious",
+"pos": "adjective",
+"rank": 491,
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "חֲרֵדִי",
+"plain": "חרדי",
+"translit": "kharedí",
+"gloss": "ultra-Orthodox",
+"pos": "adjective",
+"rank": 492,
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "שִׂיחַ",
+"plain": "שיח",
+"translit": "sí'akh",
+"gloss": "discourse",
+"pos": "noun",
+"rank": 493,
+"gender": "m",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "מְחָאָה",
+"plain": "מחאה",
+"translit": "mekha'á",
+"gloss": "protest",
+"pos": "noun",
+"rank": 494,
+"gender": "f",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "סוֹבְלָנוּת",
+"plain": "סובלנות",
+"translit": "sovlanút",
+"gloss": "tolerance",
+"pos": "noun",
+"rank": 495,
+"gender": "f",
+"tags": [
+"b2",
+"theme-society"
+]
+},
+{
+"lemma": "סְבִיבָה",
+"plain": "סביבה",
+"translit": "svivá",
+"gloss": "environment",
+"pos": "noun",
+"rank": 496,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "אַקְלִים",
+"plain": "אקלים",
+"translit": "aklím",
+"gloss": "climate",
+"pos": "noun",
+"rank": 497,
+"gender": "m",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "זִהוּם",
+"plain": "זיהום",
+"translit": "zihúm",
+"gloss": "pollution",
+"pos": "noun",
+"rank": 498,
+"gender": "m",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "מִחְזוּר",
+"plain": "מיחזור",
+"translit": "mikhzúr",
+"gloss": "recycling",
+"pos": "noun",
+"rank": 499,
+"gender": "m",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "פְּסֹלֶת",
+"plain": "פסולת",
+"translit": "psólet",
+"gloss": "waste",
+"pos": "noun",
+"rank": 500,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "אֲנֶרְגְּיָה סוֹלָרִית",
+"plain": "אנרגיה סולרית",
+"translit": "enérgya solárit",
+"gloss": "solar energy",
+"pos": "noun",
+"rank": 501,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "הַתְפָּלָה",
+"plain": "התפלה",
+"translit": "hatpalá",
+"gloss": "desalination",
+"pos": "noun",
+"rank": 502,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "בַּצֹּרֶת",
+"plain": "בצורת",
+"translit": "batsóret",
+"gloss": "drought",
+"pos": "noun",
+"rank": 503,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "מִשְׁאָבִים",
+"plain": "משאבים",
+"translit": "mash'abím",
+"gloss": "resources",
+"pos": "noun",
+"rank": 504,
+"gender": "m",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "שְׁמוּרַת טֶבַע",
+"plain": "שמורת טבע",
+"translit": "shmurát téva",
+"gloss": "nature reserve",
+"pos": "noun",
+"rank": 505,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "הִתְחַמְּמוּת",
+"plain": "התחממות",
+"translit": "hitkhamemút",
+"gloss": "warming",
+"pos": "noun",
+"rank": 506,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "קַיָּמוּת",
+"plain": "קיימות",
+"translit": "kayamút",
+"gloss": "sustainability",
+"pos": "noun",
+"rank": 507,
+"gender": "f",
+"tags": [
+"b2",
+"theme-environment"
+]
+},
+{
+"lemma": "הַיְטֶק",
+"plain": "הייטק",
+"translit": "háytek",
+"gloss": "high-tech",
+"pos": "noun",
+"rank": 508,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "סְטַארְט־אַפּ",
+"plain": "סטארט־אפ",
+"translit": "start-áp",
+"gloss": "start-up",
+"pos": "noun",
+"rank": 509,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "מְפַתֵּחַ",
+"plain": "מפתח",
+"translit": "mefatéakh",
+"gloss": "developer",
+"pos": "noun",
+"rank": 510,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "יִשּׂוּמוֹן",
+"plain": "יישומון",
+"translit": "yisumón",
+"gloss": "app (official)",
+"pos": "noun",
+"rank": 511,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "פְּרָטִיּוּת",
+"plain": "פרטיות",
+"translit": "pratiyút",
+"gloss": "privacy",
+"pos": "noun",
+"rank": 512,
+"gender": "f",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "מֵידָע",
+"plain": "מידע",
+"translit": "meydá",
+"gloss": "information",
+"pos": "noun",
+"rank": 513,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "בִּינָה מְלָאכוּתִית",
+"plain": "בינה מלאכותית",
+"translit": "biná melakhutít",
+"gloss": "artificial intelligence",
+"pos": "noun",
+"rank": 514,
+"gender": "f",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "מַחְשׁוּב",
+"plain": "מחשוב",
+"translit": "makhshúv",
+"gloss": "computing",
+"pos": "noun",
+"rank": 515,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "רֶשֶׁת",
+"plain": "רשת",
+"translit": "réshet",
+"gloss": "network; the web",
+"pos": "noun",
+"rank": 516,
+"gender": "f",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "סַיְבֶּר",
+"plain": "סייבר",
+"translit": "sáyber",
+"gloss": "cyber security",
+"pos": "noun",
+"rank": 517,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "מַשְׁקִיעִים",
+"plain": "משקיעים",
+"translit": "mashki'ím",
+"gloss": "investors",
+"pos": "noun",
+"rank": 518,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "אֶקְזִיט",
+"plain": "אקזיט",
+"translit": "ékzit",
+"gloss": "exit (sale of a start-up)",
+"pos": "noun",
+"rank": 519,
+"gender": "m",
+"tags": [
+"b2",
+"theme-technology"
+]
+},
+{
+"lemma": "מַעֲרֶכֶת הַבְּרִיאוּת",
+"plain": "מערכת הבריאות",
+"translit": "ma'arékhet habri'út",
+"gloss": "the health system",
+"pos": "noun",
+"rank": 520,
+"gender": "f",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "אִשְׁפּוּז",
+"plain": "אשפוז",
+"translit": "ishpúz",
+"gloss": "hospitalisation",
+"pos": "noun",
+"rank": 521,
+"gender": "m",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "מַחֲלָה",
+"plain": "מחלה",
+"translit": "makhalá",
+"gloss": "illness",
+"pos": "noun",
+"rank": 522,
+"gender": "f",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "טִפּוּל",
+"plain": "טיפול",
+"translit": "tipúl",
+"gloss": "treatment, care",
+"pos": "noun",
+"rank": 523,
+"gender": "m",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "נִתּוּחַ",
+"plain": "ניתוח",
+"translit": "nitú'akh",
+"gloss": "operation; analysis",
+"pos": "noun",
+"rank": 524,
+"gender": "m",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "חִסּוּן",
+"plain": "חיסון",
+"translit": "khisún",
+"gloss": "vaccination",
+"pos": "noun",
+"rank": 525,
+"gender": "m",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "מְנִיעָה",
+"plain": "מניעה",
+"translit": "meni'á",
+"gloss": "prevention",
+"pos": "noun",
+"rank": 526,
+"gender": "f",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "תּוֹחֶלֶת חַיִּים",
+"plain": "תוחלת חיים",
+"translit": "tokhélet khayím",
+"gloss": "life expectancy",
+"pos": "noun",
+"rank": 527,
+"gender": "f",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "בִּטּוּחַ",
+"plain": "ביטוח",
+"translit": "bitú'akh",
+"gloss": "insurance",
+"pos": "noun",
+"rank": 528,
+"gender": "m",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "רְפוּאָה",
+"plain": "רפואה",
+"translit": "refu'á",
+"gloss": "medicine (field)",
+"pos": "noun",
+"rank": 529,
+"gender": "f",
+"tags": [
+"b2",
+"theme-health"
+]
+},
+{
+"lemma": "חִנּוּךְ",
+"plain": "חינוך",
+"translit": "khinúkh",
+"gloss": "education",
+"pos": "noun",
+"rank": 530,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "גַּן יְלָדִים",
+"plain": "גן ילדים",
+"translit": "gan yeladím",
+"gloss": "kindergarten",
+"pos": "noun",
+"rank": 531,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "בֵּית סֵפֶר יְסוֹדִי",
+"plain": "בית ספר יסודי",
+"translit": "bet séfer yesodí",
+"gloss": "primary school",
+"pos": "noun",
+"rank": 532,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "תִּיכוֹן",
+"plain": "תיכון",
+"translit": "tikhón",
+"gloss": "high school",
+"pos": "noun",
+"rank": 533,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "בַּגְרוּת",
+"plain": "בגרות",
+"translit": "bagrút",
+"gloss": "matriculation exams",
+"pos": "noun",
+"rank": 534,
+"gender": "f",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "אוּנִיבֶרְסִיטָה",
+"plain": "אוניברסיטה",
+"translit": "universíta",
+"gloss": "university",
+"pos": "noun",
+"rank": 535,
+"gender": "f",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "תֹּאַר",
+"plain": "תואר",
+"translit": "tó'ar",
+"gloss": "degree",
+"pos": "noun",
+"rank": 536,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "מִלְגָּה",
+"plain": "מלגה",
+"translit": "milgá",
+"gloss": "scholarship",
+"pos": "noun",
+"rank": 537,
+"gender": "f",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "שְׂכַר לִמּוּד",
+"plain": "שכר לימוד",
+"translit": "skhar limúd",
+"gloss": "tuition fees",
+"pos": "noun",
+"rank": 538,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "מְחַנֵּךְ",
+"plain": "מחנך",
+"translit": "mekhanékh",
+"gloss": "homeroom teacher",
+"pos": "noun",
+"rank": 539,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
+]
+},
+{
+"lemma": "מִבְחָן",
+"plain": "מבחן",
+"translit": "mivkhán",
+"gloss": "exam, test",
+"pos": "noun",
+"rank": 540,
+"gender": "m",
+"tags": [
+"b2",
+"theme-education"
 ]
 }
 ]

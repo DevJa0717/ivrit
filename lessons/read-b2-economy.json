@@ -1,0 +1,132 @@
+{
+ "he": "כַּלְכָּלָה",
+ "title": "The cottage cheese protest",
+ "section": "B2 · Graded readings",
+ "goal": "Read about an episode in recent economic history.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מְחָאַת הַקּוֹטֵג'",
+   "text": "בְּיוּנִי 2011 פָּתַח צָעִיר מִבְּנֵי בְּרַק דַּף בְּפֵייסְבּוּק שֶׁקָּרָא לְהַחְרִים אֶת גְּבִינַת הַקּוֹטֵג', שֶׁמְּחִירָהּ עָלָה בְּשָׁלוֹשׁ הַשָּׁנִים הַקּוֹדְמוֹת בְּיוֹתֵר מֵאַרְבָּעִים אָחוּז. תּוֹךְ יָמִים הִצְטָרְפוּ לַדַּף מֵאָה אֶלֶף אִישׁ, וְהַחֲבָרוֹת נֶאֶלְצוּ לְהוֹרִיד אֶת הַמְּחִירִים. הַהַצְלָחָה עוֹרְרָה הַשְׁרָאָה: חֹדֶשׁ לְאַחַר מִכֵּן הֵקִימוּ צְעִירִים אֹהָלִים בִּשְׂדֵרוֹת רוֹטְשִׁילְד בְּתֵל אָבִיב בִּמְחָאָה עַל יֹקֶר הַדִּיּוּר, וּבְשִׂיא הַמְּחָאָה הִפְגִּינוּ כְּאַרְבַּע מֵאוֹת אֶלֶף אִישׁ בְּרַחֲבֵי הָאָרֶץ. לַמְרוֹת שֶׁיֹּקֶר הַמִּחְיָה לֹא יָרַד בְּאֹפֶן מַשְׁמָעוּתִי, הַמְּחָאָה שִׁנְּתָה אֶת סֵדֶר הַיּוֹם הַצִּבּוּרִי.",
+   "en": "In June 2011 a young man from Bnei Brak opened a Facebook page calling for a boycott of cottage cheese, whose price had risen by more than forty percent in the previous three years. Within days a hundred thousand people had joined the page, and the companies were forced to lower prices. The success inspired others: a month later young people put up tents on Rothschild Boulevard in Tel Aviv in protest at the high cost of housing, and at the protest's peak some four hundred thousand people demonstrated around the country. Although the cost of living did not fall significantly, the protest changed the public agenda.",
+   "questions": [
+    {
+     "prompt": "What did the Facebook page call for?",
+     "answer": "a boycott of cottage cheese",
+     "options": [
+      "a boycott of cottage cheese",
+      "a strike",
+      "lower rents"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did the tent protest focus on?",
+     "answer": "the cost of housing",
+     "options": [
+      "the cost of housing",
+      "cheese prices",
+      "wages"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What was the long-term result?",
+     "answer": "it changed the public agenda",
+     "options": [
+      "it changed the public agenda",
+      "prices fell sharply",
+      "the government resigned"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מְחָאָה": "protest",
+    "לְהַחְרִים": "to boycott",
+    "הַקּוֹדְמִים": "the previous",
+    "הִצְטָרְפוּ": "joined",
+    "נֶאֶלְצוּ": "were forced",
+    "עוֹרְרָה הַשְׁרָאָה": "inspired",
+    "הֵקִימוּ": "set up",
+    "אֹהָלִים": "tents",
+    "שְׂדֵרוֹת": "boulevard",
+    "יֹקֶר הַדִּיּוּר": "high cost of housing",
+    "בְּשִׂיא": "at the peak",
+    "הִפְגִּינוּ": "demonstrated",
+    "בְּרַחֲבֵי": "throughout",
+    "יֹקֶר הַמִּחְיָה": "cost of living",
+    "מַשְׁמָעוּתִי": "significant",
+    "סֵדֶר הַיּוֹם": "agenda"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הִפְגִּינוּ** means…",
+     "answer": "demonstrated",
+     "options": [
+      "demonstrated",
+      "tents",
+      "protest"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֹהָלִים** means…",
+     "answer": "tents",
+     "options": [
+      "tents",
+      "set up",
+      "significant"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַשְׁמָעוּתִי** means…",
+     "answer": "significant",
+     "options": [
+      "significant",
+      "at the peak",
+      "demonstrated"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נֶאֶלְצוּ** means…",
+     "answer": "were forced",
+     "options": [
+      "were forced",
+      "inspired",
+      "joined"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הֵקִימוּ** means…",
+     "answer": "set up",
+     "options": [
+      "set up",
+      "demonstrated",
+      "joined"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הִצְטָרְפוּ** means…",
+     "answer": "joined",
+     "options": [
+      "joined",
+      "protest",
+      "inspired"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

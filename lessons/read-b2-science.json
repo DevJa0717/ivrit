@@ -1,0 +1,131 @@
+{
+ "he": "מַדָּע",
+ "title": "The Dead Sea is shrinking",
+ "section": "B2 · Graded readings",
+ "goal": "Read a popular-science article.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַיָּם הַהוֹלֵךְ וְנֶעֱלָם",
+   "text": "מִפְלַס יַם הַמֶּלַח יוֹרֵד בְּקֶצֶב שֶׁל כְּמֶטֶר בְּשָׁנָה. הַסִּבָּה הָעִקָּרִית הִיא שֶׁמֵּי הַיַּרְדֵּן, שֶׁהָיוּ זוֹרְמִים אֵלָיו בֶּעָבָר, מְנֻצָּלִים כַּיּוֹם לִשְׁתִיָּה וּלְחַקְלָאוּת לְאָרְכּוֹ שֶׁל הַנָּהָר. נוֹסָף עַל כָּךְ, מִפְעֲלֵי הַמִּינֵרָלִים שׁוֹאֲבִים מִמֶּנּוּ מַיִם בְּכַמֻּיּוֹת גְּדוֹלוֹת. כְּתוֹצָאָה מִכָּךְ נִפְתְּחוּ לְאֹרֶךְ הַחוֹף אַלְפֵי בּוּלְעָנִים: בּוֹרוֹת פִּתְאוֹמִיִּים בָּאֲדָמָה, שֶׁבָּלְעוּ כְּבִישִׁים וּמִבְנִים. הוּצְעוּ כַּמָּה פִּתְרוֹנוֹת, וּבֵינֵיהֶם תְּעָלָה שֶׁתָּבִיא מַיִם מִיַּם סוּף, אַךְ אַף אֶחָד מֵהֶם לֹא יָצָא לַפֹּעַל עַד כֹּה.",
+   "en": "The level of the Dead Sea is falling at a rate of about a metre a year. The main reason is that the waters of the Jordan, which used to flow into it, are now used for drinking and agriculture along the river. In addition, the mineral plants pump large quantities of water from it. As a result, thousands of sinkholes have opened along the shore: sudden pits in the ground that have swallowed roads and buildings. Several solutions have been proposed, among them a canal that would bring water from the Red Sea, but none of them has been carried out so far.",
+   "questions": [
+    {
+     "prompt": "How fast is the level falling?",
+     "answer": "about a metre a year",
+     "options": [
+      "about a metre a year",
+      "about a centimetre a year",
+      "ten metres a year"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What are בּוּלְעָנִים?",
+     "answer": "sinkholes",
+     "options": [
+      "sinkholes",
+      "mineral plants",
+      "canals"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What has happened with the proposed solutions?",
+     "answer": "none has been carried out",
+     "options": [
+      "none has been carried out",
+      "the canal is being built",
+      "the problem was solved"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מִפְלַס": "level",
+    "בְּקֶצֶב": "at a rate",
+    "הָעִקָּרִית": "the main",
+    "זוֹרְמִים": "flow",
+    "מְנֻצָּלִים": "are used, exploited",
+    "לְאָרְכּוֹ": "along it",
+    "שׁוֹאֲבִים": "pump",
+    "בְּכַמֻּיּוֹת": "in quantities",
+    "בּוּלְעָנִים": "sinkholes",
+    "בּוֹרוֹת": "pits",
+    "בָּלְעוּ": "swallowed",
+    "הוּצְעוּ": "were proposed",
+    "תְּעָלָה": "canal",
+    "יָצָא לַפֹּעַל": "was carried out",
+    "עַד כֹּה": "so far"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**זוֹרְמִים** means…",
+     "answer": "flow",
+     "options": [
+      "flow",
+      "are used, exploited",
+      "level"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִפְלַס** means…",
+     "answer": "level",
+     "options": [
+      "level",
+      "at a rate",
+      "was carried out"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בּוּלְעָנִים** means…",
+     "answer": "sinkholes",
+     "options": [
+      "sinkholes",
+      "were proposed",
+      "the main"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הוּצְעוּ** means…",
+     "answer": "were proposed",
+     "options": [
+      "were proposed",
+      "so far",
+      "canal"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יָצָא לַפֹּעַל** means…",
+     "answer": "was carried out",
+     "options": [
+      "was carried out",
+      "along it",
+      "flow"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָעִקָּרִית** means…",
+     "answer": "the main",
+     "options": [
+      "the main",
+      "at a rate",
+      "pump"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

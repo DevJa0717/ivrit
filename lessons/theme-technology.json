@@ -1,0 +1,129 @@
+{
+ "he": "טֶכְנוֹלוֹגְיָה",
+ "title": "Technology",
+ "section": "B2 · Themes",
+ "goal": "Discuss start-ups, apps, privacy and AI.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Technology",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**הַיְטֶק**",
+     "háytek",
+     "high-tech"
+    ],
+    [
+     "**סְטַארְט־אַפּ**",
+     "start-áp",
+     "start-up"
+    ],
+    [
+     "**מְפַתֵּחַ**",
+     "mefatéakh",
+     "developer"
+    ],
+    [
+     "**יִשּׂוּמוֹן**",
+     "yisumón",
+     "app (official)"
+    ],
+    [
+     "**פְּרָטִיּוּת**",
+     "pratiyút",
+     "privacy"
+    ],
+    [
+     "**מֵידָע**",
+     "meydá",
+     "information"
+    ],
+    [
+     "**בִּינָה מְלָאכוּתִית**",
+     "biná melakhutít",
+     "artificial intelligence"
+    ],
+    [
+     "**מַחְשׁוּב**",
+     "makhshúv",
+     "computing"
+    ],
+    [
+     "**רֶשֶׁת**",
+     "réshet",
+     "network; the web"
+    ],
+    [
+     "**סַיְבֶּר**",
+     "sáyber",
+     "cyber security"
+    ],
+    [
+     "**מַשְׁקִיעִים**",
+     "mashki'ím",
+     "investors"
+    ],
+    [
+     "**אֶקְזִיט**",
+     "ékzit",
+     "exit (sale of a start-up)"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Model paragraph",
+   "items": [
+    {
+     "he": "יִשְׂרָאֵל מְכֻנָּה \"אֻמַּת הַסְּטַארְט־אַפּ\" בִּגְלַל מִסְפַּר הַחֲבָרוֹת הֶחֲדָשׁוֹת.",
+     "en": "Israel is called 'the start-up nation' because of the number of new companies."
+    },
+    {
+     "he": "הַשִּׁמּוּשׁ בְּבִינָה מְלָאכוּתִית מְעוֹרֵר שְׁאֵלוֹת שֶׁל פְּרָטִיּוּת.",
+     "en": "The use of AI raises questions of privacy."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The Academy vs English.** The Academy of the Hebrew Language coins Hebrew words (**יִשּׂוּמוֹן** app, **מִרְשֶׁתֶת** internet), but people mostly say **אַפְּלִיקַצְיָה** and **אִינְטֶרְנֶט**. **בִּינָה מְלָאכוּתִית** did catch on."
+  },
+  {
+   "type": "vocab",
+   "title": "Technology",
+   "tag": "theme-technology"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "theme-technology",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "theme-technology",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "הַיְטֶק",
+  "סְטַארְט־אַפּ",
+  "מְפַתֵּחַ",
+  "יִשּׂוּמוֹן",
+  "פְּרָטִיּוּת",
+  "מֵידָע",
+  "בִּינָה מְלָאכוּתִית",
+  "מַחְשׁוּב",
+  "רֶשֶׁת",
+  "סַיְבֶּר",
+  "מַשְׁקִיעִים",
+  "אֶקְזִיט"
+ ]
+}

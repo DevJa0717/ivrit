@@ -1,0 +1,132 @@
+{
+ "he": "סִפְרוּת",
+ "title": "Yehuda Amichai",
+ "section": "B2 · Graded readings",
+ "goal": "Read a short literary profile.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מְשׁוֹרֵר שֶׁל יוֹם יוֹם",
+   "text": "יְהוּדָה עֲמִיחַי, שֶׁנּוֹלַד בְּגֶרְמַנְיָה בִּשְׁנַת 1924 וְעָלָה לָאָרֶץ כְּיֶלֶד, נֶחְשָׁב לְאֶחָד הַמְּשׁוֹרְרִים הַחֲשׁוּבִים שֶׁל הָעִבְרִית הַחֲדָשָׁה. הוּא הָיָה מִן הָרִאשׁוֹנִים שֶׁכָּתְבוּ שִׁירָה בַּשָּׂפָה הַמְּדֻבֶּרֶת, וְלֹא בְּעִבְרִית גְּבוֹהָה וּמְלִיצִית. בְּשִׁירָיו הוּא שִׁלֵּב בֵּין אַהֲבָה, מִלְחָמָה וְאֱמוּנָה, וְהִרְבָּה לְהִשְׁתַּמֵּשׁ בְּבִטּוּיִים מִן הַתְּפִלָּה וּמִן הַתַּנַ\"ךְ בְּהֶקְשֵׁר חִלּוֹנִי וְאִירוֹנִי. יְרוּשָׁלַיִם, שֶׁבָּהּ חַי רֹב חַיָּיו, מוֹפִיעָה כִּמְעַט בְּכָל סְפָרָיו. שִׁירָיו תֻּרְגְּמוּ לְעֶשְׂרוֹת שָׂפוֹת, וּפְסוּקִים מֵהֶם מְצֻטָּטִים עַד הַיּוֹם בַּחֲתֻנּוֹת, בַּלְוָיוֹת וּבְטִקְסֵי זִכָּרוֹן.",
+   "en": "Yehuda Amichai, who was born in Germany in 1924 and came to the country as a child, is considered one of the most important poets of modern Hebrew. He was one of the first to write poetry in the spoken language rather than in high, flowery Hebrew. In his poems he combined love, war and faith, and often used phrases from the prayer book and the Bible in a secular, ironic context. Jerusalem, where he lived most of his life, appears in almost all his books. His poems have been translated into dozens of languages, and lines from them are quoted to this day at weddings, funerals and memorial ceremonies.",
+   "questions": [
+    {
+     "prompt": "Where was Amichai born?",
+     "answer": "Germany",
+     "options": [
+      "Germany",
+      "Jerusalem",
+      "Poland"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What was new about his language?",
+     "answer": "he wrote in the spoken language",
+     "options": [
+      "he wrote in the spoken language",
+      "he wrote in biblical Hebrew",
+      "he wrote in English"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where are his lines quoted today?",
+     "answer": "weddings, funerals and ceremonies",
+     "options": [
+      "weddings, funerals and ceremonies",
+      "only in schools",
+      "in newspapers"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מְשׁוֹרֵר": "poet",
+    "נֶחְשָׁב": "is considered",
+    "שִׁירָה": "poetry",
+    "הַמְּדֻבֶּרֶת": "spoken",
+    "מְלִיצִית": "flowery",
+    "שִׁלֵּב": "combined",
+    "אֱמוּנָה": "faith",
+    "הִרְבָּה לְ": "often (did)",
+    "בִּטּוּיִים": "expressions",
+    "בְּהֶקְשֵׁר": "in a context",
+    "מוֹפִיעָה": "appears",
+    "תֻּרְגְּמוּ": "were translated",
+    "פְּסוּקִים": "verses, lines",
+    "מְצֻטָּטִים": "are quoted",
+    "לְוָיוֹת": "funerals",
+    "טִקְסֵי זִכָּרוֹן": "memorial ceremonies"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**תֻּרְגְּמוּ** means…",
+     "answer": "were translated",
+     "options": [
+      "were translated",
+      "often (did)",
+      "poet"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הִרְבָּה לְ** means…",
+     "answer": "often (did)",
+     "options": [
+      "often (did)",
+      "faith",
+      "funerals"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְוָיוֹת** means…",
+     "answer": "funerals",
+     "options": [
+      "funerals",
+      "appears",
+      "were translated"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְלִיצִית** means…",
+     "answer": "flowery",
+     "options": [
+      "flowery",
+      "combined",
+      "spoken"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֱמוּנָה** means…",
+     "answer": "faith",
+     "options": [
+      "faith",
+      "were translated",
+      "spoken"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמְּדֻבֶּרֶת** means…",
+     "answer": "spoken",
+     "options": [
+      "spoken",
+      "poet",
+      "combined"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

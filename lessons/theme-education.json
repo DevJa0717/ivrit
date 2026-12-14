@@ -1,0 +1,129 @@
+{
+ "he": "חִנּוּךְ",
+ "title": "Education",
+ "section": "B2 · Themes",
+ "goal": "Discuss schools, universities and learning.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Education",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**חִנּוּךְ**",
+     "khinúkh",
+     "education"
+    ],
+    [
+     "**גַּן יְלָדִים**",
+     "gan yeladím",
+     "kindergarten"
+    ],
+    [
+     "**בֵּית סֵפֶר יְסוֹדִי**",
+     "bet séfer yesodí",
+     "primary school"
+    ],
+    [
+     "**תִּיכוֹן**",
+     "tikhón",
+     "high school"
+    ],
+    [
+     "**בַּגְרוּת**",
+     "bagrút",
+     "matriculation exams"
+    ],
+    [
+     "**אוּנִיבֶרְסִיטָה**",
+     "universíta",
+     "university"
+    ],
+    [
+     "**תֹּאַר**",
+     "tó'ar",
+     "degree"
+    ],
+    [
+     "**מִלְגָּה**",
+     "milgá",
+     "scholarship"
+    ],
+    [
+     "**שְׂכַר לִמּוּד**",
+     "skhar limúd",
+     "tuition fees"
+    ],
+    [
+     "**מְחַנֵּךְ**",
+     "mekhanékh",
+     "homeroom teacher"
+    ],
+    [
+     "**תַּלְמִיד**",
+     "talmíd",
+     "pupil, student"
+    ],
+    [
+     "**מִבְחָן**",
+     "mivkhán",
+     "exam, test"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Model paragraph",
+   "items": [
+    {
+     "he": "רֹב הַצְּעִירִים מַתְחִילִים לִלְמֹד בָּאוּנִיבֶרְסִיטָה רַק אַחֲרֵי הַצָּבָא.",
+     "en": "Most young people start university only after the army."
+    },
+    {
+     "he": "תְּעוּדַת בַּגְרוּת הִיא תְּנַאי לְקַבָּלָה לְרֹב הַמּוֹסָדוֹת.",
+     "en": "A matriculation certificate is a requirement for most institutions."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**בַּגְרוּת** literally means 'maturity'. Students at university are **סְטוּדֶנְטִים**; **תַּלְמִיד** is a school pupil (and a yeshiva student). Israeli students are older than in Europe, usually 21 or more, because of army service."
+  },
+  {
+   "type": "vocab",
+   "title": "Education",
+   "tag": "theme-education"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "theme-education",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "theme-education",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "חִנּוּךְ",
+  "גַּן יְלָדִים",
+  "בֵּית סֵפֶר יְסוֹדִי",
+  "תִּיכוֹן",
+  "בַּגְרוּת",
+  "אוּנִיבֶרְסִיטָה",
+  "תֹּאַר",
+  "מִלְגָּה",
+  "שְׂכַר לִמּוּד",
+  "מְחַנֵּךְ",
+  "תַּלְמִיד",
+  "מִבְחָן"
+ ]
+}

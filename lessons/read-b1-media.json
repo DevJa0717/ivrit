@@ -7,14 +7,14 @@
   {
    "type": "reading",
    "title": "שְׁבִיל יִשְׂרָאֵל: שִׂיא שֶׁל מְטַיְּלִים",
-   "text": "לְפִי נְתוּנִים שֶׁפִּרְסְמָה הַחֶבְרָה לְהַגָּנַת הַטֶּבַע, בַּשָּׁנָה הָאַחֲרוֹנָה הָלְכוּ יוֹתֵר מֵחֲמֵשֶׁת אֲלָפִים אִישׁ אֶת כָּל שְׁבִיל יִשְׂרָאֵל, מִדָּן שֶׁבַּצָּפוֹן וְעַד אֵילַת. הַשְּׁבִיל, שֶׁאָרְכּוֹ כְּאֶלֶף שְׁמוֹנֶה מֵאוֹת קִילוֹמֶטְרִים, נִפְתַּח בִּשְׁנַת 1995. רֹב הַמְּטַיְּלִים הֵם צְעִירִים אַחֲרֵי הַצָּבָא, אֲבָל בַּשָּׁנִים הָאַחֲרוֹנוֹת מִסְפַּר הַפֶּנְסְיוֹנֶרִים עָלָה. \"זֶה הַמָּקוֹם הֲכִי טוֹב לְהַכִּיר אֶת הָאָרֶץ\", אָמְרָה אַחַת הַמְּטַיְּלוֹת, \"וְאֶת הָאֲנָשִׁים שֶׁלָּהּ\". בַּחֶבְרָה מַזְהִירִים מִפְּנֵי הֲלִיכָה בַּמִּדְבָּר בַּקַּיִץ וּמַמְלִיצִים לָצֵאת לַדֶּרֶךְ בָּאָבִיב אוֹ בַּסְּתָו.",
-   "en": "According to figures published by the Society for the Protection of Nature, in the past year more than five thousand people walked the whole Israel National Trail, from Dan in the north to Eilat. The trail, about 1,800 km long, opened in 1995. Most of the hikers are young people after the army, but in recent years the number of pensioners has risen. 'It's the best place to get to know the country,' said one hiker, 'and its people.' The Society warns against walking in the desert in summer and recommends setting off in spring or autumn.",
+   "text": "לְפִי נְתוּנִים שֶׁפִּרְסְמָה הַחֶבְרָה לְהַגָּנַת הַטֶּבַע, בַּשָּׁנָה הָאַחֲרוֹנָה הָלְכוּ אַלְפֵי אֲנָשִׁים אֶת כָּל שְׁבִיל יִשְׂרָאֵל, מִדָּן שֶׁבַּצָּפוֹן וְעַד אֵילַת. הַשְּׁבִיל, שֶׁאָרְכּוֹ כְּאֶלֶף וּמֵאָה קִילוֹמֶטְרִים, נִפְתַּח בִּשְׁנַת 1995. רֹב הַמְּטַיְּלִים הֵם צְעִירִים אַחֲרֵי הַצָּבָא, אֲבָל בַּשָּׁנִים הָאַחֲרוֹנוֹת מִסְפַּר הַפֶּנְסְיוֹנֶרִים עָלָה. \"זֶה הַמָּקוֹם הֲכִי טוֹב לְהַכִּיר אֶת הָאָרֶץ\", אָמְרָה אַחַת הַמְּטַיְּלוֹת, \"וְאֶת הָאֲנָשִׁים שֶׁלָּהּ\". בַּחֶבְרָה מַזְהִירִים מִפְּנֵי הֲלִיכָה בַּמִּדְבָּר בַּקַּיִץ וּמַמְלִיצִים לָצֵאת לַדֶּרֶךְ בָּאָבִיב אוֹ בַּסְּתָו.",
+   "en": "According to figures published by the Society for the Protection of Nature, in the past year thousands of people walked the whole Israel National Trail, from Dan in the north to Eilat. The trail, about 1,100 km long, opened in 1995. Most of the hikers are young people after the army, but in recent years the number of pensioners has risen. 'It's the best place to get to know the country,' said one hiker, 'and its people.' The Society warns against walking in the desert in summer and recommends setting off in spring or autumn.",
    "questions": [
     {
      "prompt": "How long is the trail?",
-     "answer": "about 1,800 km",
+     "answer": "about 1,100 km",
      "options": [
-      "about 1,800 km",
+      "about 1,100 km",
       "about 500 km",
       "about 5,000 km"
      ],

@@ -1,0 +1,176 @@
+{
+ "he": "וִכּוּחַ",
+ "title": "A debate about Shabbat transport",
+ "section": "B2 · Dialogues",
+ "goal": "Follow two people arguing a political point with formal connectors.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "תַּחְבּוּרָה צִבּוּרִית בְּשַׁבָּת",
+   "setting": "A radio panel. Yael supports public transport on Shabbat; Avraham opposes it.",
+   "lines": [
+    {
+     "who": "מַנְחָה",
+     "voice": "m",
+     "he": "הַשְּׁאֵלָה הָעֶרֶב: הַאִם לְהַפְעִיל תַּחְבּוּרָה צִבּוּרִית בְּשַׁבָּת? יָעֵל, בְּבַקָּשָׁה.",
+     "en": "Tonight's question: should public transport run on Shabbat? Yael, please."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "רֵאשִׁית, זֶה עִנְיָן שֶׁל שִׁוְיוֹן. מִי שֶׁאֵין לוֹ מְכוֹנִית תָּקוּעַ בַּבַּיִת יוֹם שָׁלֵם. שֵׁנִית, זֶה יַפְחִית אֶת הַזִּהוּם וְאֶת הַתְּאוּנוֹת.",
+     "en": "Firstly, it's a matter of equality. Whoever doesn't have a car is stuck at home for a whole day. Secondly, it will reduce pollution and accidents."
+    },
+    {
+     "who": "אַבְרָהָם",
+     "voice": "m",
+     "he": "אֲנִי מֵבִין אֶת הַטַּעֲנָה, אוּלָם הַשַּׁבָּת הִיא לֹא רַק עִנְיָן דָּתִי אֶלָּא חֵלֶק מֵהַזֶּהוּת שֶׁל הַמְּדִינָה.",
+     "en": "I understand the argument; however, Shabbat is not just a religious matter but part of the state's identity."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "לַמְרוֹת זֹאת, אַף אֶחָד לֹא מַכְרִיחַ אוֹתְךָ לִנְסֹעַ. זוֹ שְׁאֵלָה שֶׁל חֹפֶשׁ בְּחִירָה.",
+     "en": "Despite that, nobody is forcing you to travel. It's a question of freedom of choice."
+    },
+    {
+     "who": "אַבְרָהָם",
+     "voice": "m",
+     "he": "מִצַּד שֵׁנִי, נֶהָגִים וְעוֹבְדִים יֵאָלְצוּ לַעֲבֹד בְּשַׁבָּת. מָה עִם הַחֹפֶשׁ שֶׁלָּהֶם?",
+     "en": "On the other hand, drivers and workers will be forced to work on Shabbat. What about their freedom?"
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "אֶפְשָׁר לְהַעֲסִיק רַק מִי שֶׁמְּעוּנְיָן. זֶה כְּבָר עוֹבֵד בְּחֵיפָה וּבְתֵל אָבִיב.",
+     "en": "You can employ only those who are interested. It already works in Haifa and Tel Aviv."
+    },
+    {
+     "who": "מַנְחָה",
+     "voice": "m",
+     "he": "לְסִכּוּם, נִרְאֶה שֶׁהַוִּכּוּחַ רָחוֹק מִלְּהִסְתַּיֵּם. תּוֹדָה לִשְׁנֵיכֶם.",
+     "en": "To sum up, it seems the debate is far from over. Thank you both."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What is Yael's first argument?",
+     "answer": "equality",
+     "options": [
+      "equality",
+      "pollution",
+      "tourism"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is Avraham's main point?",
+     "answer": "Shabbat is part of national identity",
+     "options": [
+      "Shabbat is part of national identity",
+      "transport is too expensive",
+      "nobody would use it"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where does Yael say it already works?",
+     "answer": "Haifa and Tel Aviv",
+     "options": [
+      "Haifa and Tel Aviv",
+      "Jerusalem",
+      "nowhere"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "לְהַפְעִיל": "to operate",
+    "תָּקוּעַ": "stuck",
+    "יַפְחִית": "will reduce",
+    "תְּאוּנוֹת": "accidents",
+    "הַטַּעֲנָה": "the claim, argument",
+    "הַזֶּהוּת": "the identity",
+    "מַכְרִיחַ": "forces",
+    "חֹפֶשׁ בְּחִירָה": "freedom of choice",
+    "יֵאָלְצוּ": "will be forced",
+    "לְהַעֲסִיק": "to employ",
+    "מְעוּנְיָן": "interested",
+    "לְהִסְתַּיֵּם": "to end",
+    "לִשְׁנֵיכֶם": "to both of you"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "Notice the debate toolkit: **רֵאשִׁית … שֵׁנִית**, **אוּלָם**, **לֹא רַק … אֶלָּא**, **לַמְרוֹת זֹאת**, **מִצַּד שֵׁנִי**, **לְסִכּוּם**. The nif'al **יֵאָלְצוּ** 'will be forced' is typical of formal speech."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַטַּעֲנָה** means…",
+     "answer": "the claim, argument",
+     "options": [
+      "the claim, argument",
+      "accidents",
+      "to end"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לִשְׁנֵיכֶם** means…",
+     "answer": "to both of you",
+     "options": [
+      "to both of you",
+      "to end",
+      "will reduce"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְעוּנְיָן** means…",
+     "answer": "interested",
+     "options": [
+      "interested",
+      "will reduce",
+      "stuck"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יַפְחִית** means…",
+     "answer": "will reduce",
+     "options": [
+      "will reduce",
+      "to employ",
+      "the claim, argument"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תְּאוּנוֹת** means…",
+     "answer": "accidents",
+     "options": [
+      "accidents",
+      "to both of you",
+      "the identity"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהַעֲסִיק** means…",
+     "answer": "to employ",
+     "options": [
+      "to employ",
+      "to operate",
+      "forces"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

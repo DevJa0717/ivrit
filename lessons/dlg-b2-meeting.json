@@ -1,0 +1,178 @@
+{
+ "he": "יְשִׁיבַת צֶוֶת",
+ "title": "A team meeting",
+ "section": "B2 · Dialogues",
+ "goal": "Follow a work meeting: agenda, disagreement and decisions.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "לוּחַ זְמַנִּים",
+   "setting": "A product team at a Tel Aviv start-up discusses a delayed launch.",
+   "lines": [
+    {
+     "who": "רוֹנִית",
+     "voice": "f",
+     "he": "טוֹב, בּוֹאוּ נַתְחִיל. הַנּוֹשֵׂא הָרִאשׁוֹן: הַהַשָּׁקָה. אֲנַחְנוּ בְּאִחוּר שֶׁל שְׁבוּעַיִם.",
+     "en": "OK, let's start. First topic: the launch. We're two weeks behind."
+    },
+    {
+     "who": "אִיתַי",
+     "voice": "m",
+     "he": "הַבְּעָיָה הִיא לֹא בַּפִּתּוּחַ אֶלָּא בַּבְּדִיקוֹת. מָצָאנוּ כַּמָּה בָּאגִים קְרִיטִיִּים.",
+     "en": "The problem isn't development but testing. We found a few critical bugs."
+    },
+    {
+     "who": "רוֹנִית",
+     "voice": "f",
+     "he": "כַּמָּה זְמַן יִקַּח לְתַקֵּן אוֹתָם?",
+     "en": "How long will it take to fix them?"
+    },
+    {
+     "who": "אִיתַי",
+     "voice": "m",
+     "he": "אִם נִקַּח עוֹד שְׁנֵי מְפַתְּחִים, אוּלַי שָׁבוּעַ.",
+     "en": "If we take on two more developers, maybe a week."
+    },
+    {
+     "who": "מִיכָאֵל",
+     "voice": "m",
+     "he": "אֵין לָנוּ תַּקְצִיב לָזֶה. אֲנִי מַצִּיעַ שֶׁנַּשִּׁיק גִּרְסָה מְצֻמְצֶמֶת בַּזְּמַן, וְאֶת הַשְּׁאָר נוֹסִיף אַחַר כָּךְ.",
+     "en": "We don't have a budget for that. I suggest we launch a reduced version on time and add the rest later."
+    },
+    {
+     "who": "אִיתַי",
+     "voice": "m",
+     "he": "זֶה מְסֻכָּן. אִם הַמּוּצָר לֹא יַעֲבֹד טוֹב, נְאַבֵּד לָקוֹחוֹת.",
+     "en": "That's risky. If the product doesn't work well, we'll lose customers."
+    },
+    {
+     "who": "רוֹנִית",
+     "voice": "f",
+     "he": "אוֹקֵיי. הַחְלָטָה: מִיכָאֵל וְאִיתַי יְגַבְּשׁוּ עַד מָחָר רְשִׁימָה שֶׁל מָה חַיָּב לְהִכָּנֵס. נִפָּגֵשׁ שׁוּב בְּעֶשֶׂר.",
+     "en": "OK. Decision: Michael and Itai will put together by tomorrow a list of what must go in. We'll meet again at ten."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why is the launch late?",
+     "answer": "bugs found in testing",
+     "options": [
+      "bugs found in testing",
+      "development is slow",
+      "no budget for marketing"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Michael propose?",
+     "answer": "launch a reduced version on time",
+     "options": [
+      "launch a reduced version on time",
+      "hire two developers",
+      "cancel the launch"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is decided?",
+     "answer": "a list of must-have features by tomorrow",
+     "options": [
+      "a list of must-have features by tomorrow",
+      "launching next month",
+      "hiring more testers"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "הַנּוֹשֵׂא": "the topic",
+    "הַהַשָּׁקָה": "the launch",
+    "בְּאִחוּר": "late, delayed",
+    "הַפִּתּוּחַ": "development",
+    "בְּדִיקוֹת": "testing",
+    "תַּקְצִיב": "budget",
+    "מַצִּיעַ": "suggest",
+    "גִּרְסָה": "version",
+    "מְצֻמְצֶמֶת": "reduced",
+    "מְסֻכָּן": "risky",
+    "נְאַבֵּד": "we'll lose",
+    "לָקוֹחוֹת": "customers",
+    "הַחְלָטָה": "decision",
+    "יְגַבְּשׁוּ": "will put together",
+    "רְשִׁימָה": "list"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "Israeli meetings are short and blunt: **זֶה מְסֻכָּן** to the boss's face is normal. Office Hebrew is packed with English (**בָּאגִים, קְרִיטִי, דֶּדְלַיין**) wrapped in Hebrew grammar: **לְהַשִּׁיק** 'to launch' is hif'il, **לְגַבֵּשׁ** 'to consolidate' is pi'el."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַפִּתּוּחַ** means…",
+     "answer": "development",
+     "options": [
+      "development",
+      "testing",
+      "the topic"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַנּוֹשֵׂא** means…",
+     "answer": "the topic",
+     "options": [
+      "the topic",
+      "the launch",
+      "will put together"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְצֻמְצֶמֶת** means…",
+     "answer": "reduced",
+     "options": [
+      "reduced",
+      "customers",
+      "late, delayed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לָקוֹחוֹת** means…",
+     "answer": "customers",
+     "options": [
+      "customers",
+      "list",
+      "decision"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יְגַבְּשׁוּ** means…",
+     "answer": "will put together",
+     "options": [
+      "will put together",
+      "budget",
+      "development"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּאִחוּר** means…",
+     "answer": "late, delayed",
+     "options": [
+      "late, delayed",
+      "the launch",
+      "suggest"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

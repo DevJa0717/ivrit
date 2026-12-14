@@ -585,6 +585,109 @@
    ]
   },
   {
+   "label": "B2 · Themes",
+   "title": "Topics for discussion",
+   "lessons": [
+    {
+     "id": "theme-work",
+     "he": "עֲבוֹדָה וְתַעֲסוּקָה",
+     "title": "Work and employment",
+     "file": "theme-work.json"
+    },
+    {
+     "id": "theme-society",
+     "he": "חֶבְרָה",
+     "title": "Society",
+     "file": "theme-society.json"
+    },
+    {
+     "id": "theme-environment",
+     "he": "סְבִיבָה",
+     "title": "The environment",
+     "file": "theme-environment.json"
+    },
+    {
+     "id": "theme-technology",
+     "he": "טֶכְנוֹלוֹגְיָה",
+     "title": "Technology",
+     "file": "theme-technology.json"
+    },
+    {
+     "id": "theme-health",
+     "he": "בְּרִיאוּת",
+     "title": "Health and medicine",
+     "file": "theme-health.json"
+    },
+    {
+     "id": "theme-education",
+     "he": "חִנּוּךְ",
+     "title": "Education",
+     "file": "theme-education.json"
+    }
+   ]
+  },
+  {
+   "label": "B2 · Dialogues",
+   "title": "Argue, interview, decide",
+   "lessons": [
+    {
+     "id": "dlg-b2-debate",
+     "he": "וִכּוּחַ",
+     "title": "A debate about Shabbat transport",
+     "file": "dlg-b2-debate.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-b2-meeting",
+     "he": "יְשִׁיבַת צֶוֶת",
+     "title": "A team meeting",
+     "file": "dlg-b2-meeting.json",
+     "reading": true
+    },
+    {
+     "id": "dlg-b2-radio",
+     "he": "רֵאָיוֹן בָּרַדְיוֹ",
+     "title": "A radio interview",
+     "file": "dlg-b2-radio.json",
+     "reading": true
+    }
+   ]
+  },
+  {
+   "label": "B2 · Graded readings",
+   "title": "Society, science, literature, economy",
+   "lessons": [
+    {
+     "id": "read-b2-society",
+     "he": "אַרְבָּעָה שְׁבָטִים",
+     "title": "The four tribes",
+     "file": "read-b2-society.json",
+     "reading": true
+    },
+    {
+     "id": "read-b2-science",
+     "he": "הַיָּם הַהוֹלֵךְ וְנֶעֱלָם",
+     "title": "The Dead Sea is shrinking",
+     "file": "read-b2-science.json",
+     "reading": true
+    },
+    {
+     "id": "read-b2-literature",
+     "he": "יְהוּדָה עֲמִיחַי",
+     "title": "Yehuda Amichai",
+     "file": "read-b2-literature.json",
+     "reading": true
+    },
+    {
+     "id": "read-b2-economy",
+     "he": "מְחָאַת הַקּוֹטֵג'",
+     "title": "The cottage cheese protest",
+     "file": "read-b2-economy.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "lessons": [

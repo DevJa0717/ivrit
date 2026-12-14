@@ -1,0 +1,129 @@
+{
+ "he": "סְבִיבָה",
+ "title": "The environment",
+ "section": "B2 · Themes",
+ "goal": "Discuss climate, water, energy and nature protection.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The environment",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**סְבִיבָה**",
+     "svivá",
+     "environment"
+    ],
+    [
+     "**אַקְלִים**",
+     "aklím",
+     "climate"
+    ],
+    [
+     "**זִהוּם**",
+     "zihúm",
+     "pollution"
+    ],
+    [
+     "**מִחְזוּר**",
+     "mikhzúr",
+     "recycling"
+    ],
+    [
+     "**פְּסֹלֶת**",
+     "psólet",
+     "waste"
+    ],
+    [
+     "**אֲנֶרְגְּיָה סוֹלָרִית**",
+     "enérgya solárit",
+     "solar energy"
+    ],
+    [
+     "**הַתְפָּלָה**",
+     "hatpalá",
+     "desalination"
+    ],
+    [
+     "**בַּצֹּרֶת**",
+     "batsóret",
+     "drought"
+    ],
+    [
+     "**מִשְׁאָבִים**",
+     "mash'abím",
+     "resources"
+    ],
+    [
+     "**שְׁמוּרַת טֶבַע**",
+     "shmurát téva",
+     "nature reserve"
+    ],
+    [
+     "**הִתְחַמְּמוּת**",
+     "hitkhamemút",
+     "warming"
+    ],
+    [
+     "**קַיָּמוּת**",
+     "kayamút",
+     "sustainability"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Model paragraph",
+   "items": [
+    {
+     "he": "בִּזְכוּת הַהַתְפָּלָה, יִשְׂרָאֵל כִּמְעַט אֵינָהּ סוֹבֶלֶת מִמַּחְסוֹר בְּמַיִם.",
+     "en": "Thanks to desalination, Israel hardly suffers from water shortage."
+    },
+    {
+     "he": "עַל הַגַּגּוֹת יֵשׁ דּוּדֵי שֶׁמֶשׁ כְּבָר עֶשְׂרוֹת שָׁנִים.",
+     "en": "Rooftops have had solar water heaters for decades."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Desalination and drip irrigation** (**טִפְטוּף**) are Israeli specialities, and almost every flat has a **דּוּד שֶׁמֶשׁ** solar water heater on the roof, by law since the 1980s."
+  },
+  {
+   "type": "vocab",
+   "title": "The environment",
+   "tag": "theme-environment"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "theme-environment",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "theme-environment",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "סְבִיבָה",
+  "אַקְלִים",
+  "זִהוּם",
+  "מִחְזוּר",
+  "פְּסֹלֶת",
+  "אֲנֶרְגְּיָה סוֹלָרִית",
+  "הַתְפָּלָה",
+  "בַּצֹּרֶת",
+  "מִשְׁאָבִים",
+  "שְׁמוּרַת טֶבַע",
+  "הִתְחַמְּמוּת",
+  "קַיָּמוּת"
+ ]
+}

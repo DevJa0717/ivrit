@@ -1,0 +1,129 @@
+{
+ "he": "בְּרִיאוּת",
+ "title": "Health and medicine",
+ "section": "B2 · Themes",
+ "goal": "Discuss health systems, illness and well-being.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Health and medicine",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מַעֲרֶכֶת הַבְּרִיאוּת**",
+     "ma'arékhet habri'út",
+     "the health system"
+    ],
+    [
+     "**בֵּית חוֹלִים**",
+     "bet kholím",
+     "hospital"
+    ],
+    [
+     "**אִשְׁפּוּז**",
+     "ishpúz",
+     "hospitalisation"
+    ],
+    [
+     "**מַחֲלָה**",
+     "makhalá",
+     "illness"
+    ],
+    [
+     "**טִפּוּל**",
+     "tipúl",
+     "treatment, care"
+    ],
+    [
+     "**נִתּוּחַ**",
+     "nitú'akh",
+     "operation; analysis"
+    ],
+    [
+     "**חִסּוּן**",
+     "khisún",
+     "vaccination"
+    ],
+    [
+     "**מְנִיעָה**",
+     "meni'á",
+     "prevention"
+    ],
+    [
+     "**תּוֹחֶלֶת חַיִּים**",
+     "tokhélet khayím",
+     "life expectancy"
+    ],
+    [
+     "**בִּטּוּחַ**",
+     "bitú'akh",
+     "insurance"
+    ],
+    [
+     "**אָחוֹת**",
+     "akhót",
+     "nurse; sister"
+    ],
+    [
+     "**רְפוּאָה**",
+     "refu'á",
+     "medicine (field)"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Model paragraph",
+   "items": [
+    {
+     "he": "תּוֹחֶלֶת הַחַיִּים בְּיִשְׂרָאֵל הִיא מֵהַגְּבוֹהוֹת בָּעוֹלָם.",
+     "en": "Life expectancy in Israel is among the highest in the world."
+    },
+    {
+     "he": "בָּתֵּי הַחוֹלִים סוֹבְלִים מֵעֹמֶס, בְּיִחוּד בַּחֹרֶף.",
+     "en": "Hospitals suffer from overload, especially in winter."
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**אָחוֹת** is both 'sister' and 'nurse' (the male nurse is **אָח**, also 'brother'). **נִתּוּחַ** is 'surgery' in hospital and 'analysis' in an essay: **נִתּוּחַ נְתוּנִים** data analysis."
+  },
+  {
+   "type": "vocab",
+   "title": "Health and medicine",
+   "tag": "theme-health"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "theme-health",
+   "n": 10
+  },
+  {
+   "gen": "read-word",
+   "tag": "theme-health",
+   "n": 6,
+   "plain": true
+  }
+ ],
+ "vocab": [
+  "מַעֲרֶכֶת הַבְּרִיאוּת",
+  "בֵּית חוֹלִים",
+  "אִשְׁפּוּז",
+  "מַחֲלָה",
+  "טִפּוּל",
+  "נִתּוּחַ",
+  "חִסּוּן",
+  "מְנִיעָה",
+  "תּוֹחֶלֶת חַיִּים",
+  "בִּטּוּחַ",
+  "אָחוֹת",
+  "רְפוּאָה"
+ ]
+}
