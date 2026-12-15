@@ -1,0 +1,235 @@
+{
+ "he": "צָבָא וְחֶבְרָה",
+ "title": "The army and Israeli society",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "A society shaped by service",
+   "text": "Military service is compulsory for most Jewish Israelis at 18: by law, about **32 months** for men and **24** for women (the length has changed several times in recent years). Many then serve in the reserves, **מִילּוּאִים**, for years. Arab citizens are generally exempt, Druze and Circassian men are drafted, and the exemption for ultra-Orthodox yeshiva students has been a central political conflict for decades.\n\nThe army leaves its mark on the language: acronyms (**צַהַ\"ל** IDF, **ש\"ג** gate guard), slang that moves into civilian life (*לִסְגֹּר שַׁבָּת* 'to be stuck on base for Shabbat') and a network of contacts that follows people into work."
+  },
+  {
+   "type": "culture",
+   "title": "After the army",
+   "text": "Many soldiers finish with a long trip abroad, **הַטִּיּוּל הַגָּדוֹל**, often to South America or India, and only then start university, at about 22 to 24. That's why Israeli students are older than in most countries. Some do a **שְׁנַת שֵׁרוּת**, a volunteer year, before enlisting, or a **מְכִינָה**, a pre-army leadership programme."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**צַהַ\"ל**",
+     "IDF, Israel Defense Forces"
+    ],
+    [
+     "**גִּיּוּס**",
+     "enlistment, draft"
+    ],
+    [
+     "**חַיָּל / חַיֶּלֶת**",
+     "soldier (m/f)"
+    ],
+    [
+     "**שֵׁרוּת סָדִיר**",
+     "regular (compulsory) service"
+    ],
+    [
+     "**מִילּוּאִים**",
+     "reserve duty"
+    ],
+    [
+     "**שִׁחְרוּר**",
+     "discharge"
+    ],
+    [
+     "**טִירוֹנוּת**",
+     "basic training"
+    ],
+    [
+     "**פְּטוֹר**",
+     "exemption"
+    ],
+    [
+     "**מְכִינָה**",
+     "pre-army programme"
+    ],
+    [
+     "**שֵׁרוּת לְאֻמִּי**",
+     "national (civilian) service"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "What is מילואים?",
+     "answer": "Reserve duty",
+     "options": [
+      "Reserve duty",
+      "Basic training",
+      "Discharge",
+      "An exemption"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why are Israeli students older than elsewhere?",
+     "answer": "Army service and a long trip come first",
+     "options": [
+      "Army service and a long trip come first",
+      "University lasts longer",
+      "School ends at 20",
+      "They work first for ten years"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which group's exemption is a central political issue?",
+     "answer": "Ultra-Orthodox yeshiva students",
+     "options": [
+      "Ultra-Orthodox yeshiva students",
+      "Druze men",
+      "Women from Tel Aviv",
+      "New immigrants over 40"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "A pre-army leadership programme is a…",
+     "answer": "מכינה",
+     "options": [
+      "מכינה",
+      "טירונות",
+      "שחרור",
+      "פטור"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "**צַהַ\"ל** means…",
+     "answer": "IDF, Israel Defense Forces",
+     "options": [
+      "IDF, Israel Defense Forces",
+      "reserve duty",
+      "basic training",
+      "national (civilian) service"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גִּיּוּס** means…",
+     "answer": "enlistment, draft",
+     "options": [
+      "enlistment, draft",
+      "basic training",
+      "reserve duty",
+      "soldier (m/f)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חַיָּל / חַיֶּלֶת** means…",
+     "answer": "soldier (m/f)",
+     "options": [
+      "soldier (m/f)",
+      "reserve duty",
+      "exemption",
+      "discharge"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שֵׁרוּת סָדִיר** means…",
+     "answer": "regular (compulsory) service",
+     "options": [
+      "regular (compulsory) service",
+      "national (civilian) service",
+      "IDF, Israel Defense Forces",
+      "pre-army programme"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִילּוּאִים** means…",
+     "answer": "reserve duty",
+     "options": [
+      "reserve duty",
+      "soldier (m/f)",
+      "basic training",
+      "enlistment, draft"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שִׁחְרוּר** means…",
+     "answer": "discharge",
+     "options": [
+      "discharge",
+      "regular (compulsory) service",
+      "soldier (m/f)",
+      "exemption"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טִירוֹנוּת** means…",
+     "answer": "basic training",
+     "options": [
+      "basic training",
+      "exemption",
+      "IDF, Israel Defense Forces",
+      "pre-army programme"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פְּטוֹר** means…",
+     "answer": "exemption",
+     "options": [
+      "exemption",
+      "national (civilian) service",
+      "pre-army programme",
+      "discharge"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְכִינָה** means…",
+     "answer": "pre-army programme",
+     "options": [
+      "pre-army programme",
+      "regular (compulsory) service",
+      "national (civilian) service",
+      "basic training"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שֵׁרוּת לְאֻמִּי** means…",
+     "answer": "national (civilian) service",
+     "options": [
+      "national (civilian) service",
+      "basic training",
+      "discharge",
+      "enlistment, draft"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

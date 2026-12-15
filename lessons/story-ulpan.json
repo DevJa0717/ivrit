@@ -1,0 +1,193 @@
+{
+ "he": "הַיּוֹם הָרִאשׁוֹן בָּאֻלְפָּן",
+ "title": "First day at ulpan",
+ "section": "B1 · Short stories",
+ "goal": "Five new immigrants, one teacher and the hardest word in Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original short story in unpointed Hebrew, as you'd meet it in a book or a magazine. Tap any word to look it up; the harder ones have glosses. Read it once for the plot, then again for the language, then open the English only to check."
+  },
+  {
+   "type": "reading",
+   "title": "היום הראשון באלפן",
+   "text": "בכיתה ישבו חמישה אנשים שלא הכירו זה את זה: מהנדסת מקייב, סטודנט מבואנוס איירס, זוג מבוגר מפריז ורופא מאדיס אבבה. המורה, אילנה, כתבה על הלוח מילה אחת גדולה: \"סבבה\".\n\n\"זאת המילה הכי חשובה בעברית,\" אמרה. \"כשמישהו אומר לכם משהו ואתם לא מבינים, תגידו סבבה. זה עובד תמיד.\"\n\nכולם צחקו. אחר כך היא לימדה אותם להציג את עצמם: \"קוראים לי…, אני מ…, אני גר ב…\". הזוג מפריז התבלבל בין \"גר\" ו\"גרה\". הרופא שאל למה בעברית אין \"is\". המהנדסת כתבה הכול במחברת, אפילו את הבדיחות.\n\nבהפסקה הם ירדו יחד לקיוסק. המוכר שאל אותם משהו מהר מאוד, בלי לנשום. הם הסתכלו זה על זה, ואז, כולם ביחד, אמרו: \"סבבה!\"\n\nהמוכר חייך ונתן להם חמישה קפה. אף אחד מהם לא הזמין קפה. אבל זה היה הקפה הכי טוב שהם שתו בארץ.",
+   "en": "In the classroom sat five people who didn't know each other: an engineer from Kyiv, a student from Buenos Aires, an older couple from Paris and a doctor from Addis Ababa. The teacher, Ilana, wrote one big word on the board: 'Sababa'.\n\n'This is the most important word in Hebrew,' she said. 'When someone tells you something and you don't understand, say sababa. It always works.'\n\nEveryone laughed. Then she taught them to introduce themselves: 'My name is…, I'm from…, I live in…'. The couple from Paris mixed up 'gar' and 'gara'. The doctor asked why Hebrew has no 'is'. The engineer wrote everything in her notebook, even the jokes.\n\nAt the break they went down together to the kiosk. The seller asked them something very fast, without breathing. They looked at each other and then, all together, said: 'Sababa!'\n\nThe seller smiled and gave them five coffees. None of them had ordered coffee. But it was the best coffee they had drunk in the country.",
+   "questions": [
+    {
+     "prompt": "Why does Ilana call 'sababa' the most important word?",
+     "answer": "You can say it whenever you don't understand",
+     "options": [
+      "You can say it whenever you don't understand",
+      "It's the first word children learn",
+      "It's in the Bible",
+      "It means 'thank you'"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did the couple from Paris confuse?",
+     "answer": "The masculine and feminine of 'live'",
+     "options": [
+      "The masculine and feminine of 'live'",
+      "Their names",
+      "Two letters",
+      "Past and future"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happened at the kiosk?",
+     "answer": "They said 'sababa' and got coffee they hadn't ordered",
+     "options": [
+      "They said 'sababa' and got coffee they hadn't ordered",
+      "They ordered five coffees",
+      "The seller spoke French",
+      "They couldn't pay"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where was the doctor from?",
+     "answer": "Addis Ababa",
+     "options": [
+      "Addis Ababa",
+      "Kyiv",
+      "Paris",
+      "Buenos Aires"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מהנדסת": "engineer (f.)",
+    "הלוח": "the board",
+    "להציג": "to introduce",
+    "התבלבל": "got confused",
+    "הבדיחות": "the jokes",
+    "בהפסקה": "at the break",
+    "קיוסק": "kiosk",
+    "לנשום": "to breathe",
+    "חייך": "smiled",
+    "הזמין": "ordered"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מהנדסת** means…",
+     "answer": "engineer (f.)",
+     "options": [
+      "engineer (f.)",
+      "the board",
+      "to introduce",
+      "smiled"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הלוח** means…",
+     "answer": "the board",
+     "options": [
+      "the board",
+      "smiled",
+      "engineer (f.)",
+      "the jokes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**להציג** means…",
+     "answer": "to introduce",
+     "options": [
+      "to introduce",
+      "the board",
+      "the jokes",
+      "at the break"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**התבלבל** means…",
+     "answer": "got confused",
+     "options": [
+      "got confused",
+      "kiosk",
+      "the board",
+      "smiled"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הבדיחות** means…",
+     "answer": "the jokes",
+     "options": [
+      "the jokes",
+      "to introduce",
+      "kiosk",
+      "to breathe"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בהפסקה** means…",
+     "answer": "at the break",
+     "options": [
+      "at the break",
+      "kiosk",
+      "ordered",
+      "to breathe"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קיוסק** means…",
+     "answer": "kiosk",
+     "options": [
+      "kiosk",
+      "the jokes",
+      "got confused",
+      "engineer (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לנשום** means…",
+     "answer": "to breathe",
+     "options": [
+      "to breathe",
+      "to introduce",
+      "the board",
+      "kiosk"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חייך** means…",
+     "answer": "smiled",
+     "options": [
+      "smiled",
+      "to introduce",
+      "kiosk",
+      "ordered"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הזמין** means…",
+     "answer": "ordered",
+     "options": [
+      "ordered",
+      "to introduce",
+      "engineer (f.)",
+      "at the break"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

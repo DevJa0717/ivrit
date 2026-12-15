@@ -1,0 +1,235 @@
+{
+ "he": "שַׁבָּת",
+ "title": "Shabbat: how the week stops",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "The rhythm of the week",
+   "text": "The Israeli week runs **Sunday to Thursday**; Friday is a half-day and Saturday, **שַׁבָּת**, is the day of rest. Shabbat starts at sunset on Friday and ends when three stars appear on Saturday night. Newspapers and websites print **כְּנִיסַת שַׁבָּת** and **צֵאת שַׁבָּת** times for each city every week.\n\nFriday morning is the busiest time of the week: the markets fill, bakeries sell **חַלּוֹת**, and everyone wishes each other **שַׁבַּת שָׁלוֹם**. On Saturday night people say **שָׁבוּעַ טוֹב** 'a good week'."
+  },
+  {
+   "type": "culture",
+   "title": "Religious and secular Shabbat",
+   "text": "For observant Jews, Shabbat means no work, no driving, no switching on lights or phones; the day is for synagogue, family meals and rest. Most Israelis are not observant, and for them Shabbat is the weekend: the beach, a hike, a long family lunch. Public life sits between the two: in most cities, most buses and trains don't run and most government offices are closed, but in Tel Aviv many cafés and shops open. Where a city runs weekend transport, it is often free shuttle lines, and the subject is a long-running political fight."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שַׁבָּת שָׁלוֹם**",
+     "Shabbat greeting"
+    ],
+    [
+     "**שָׁבוּעַ טוֹב**",
+     "a good week (Saturday night)"
+    ],
+    [
+     "**עֶרֶב שַׁבָּת**",
+     "Friday evening"
+    ],
+    [
+     "**כְּנִיסַת שַׁבָּת**",
+     "the start of Shabbat"
+    ],
+    [
+     "**צֵאת שַׁבָּת**",
+     "the end of Shabbat"
+    ],
+    [
+     "**חַלָּה**",
+     "braided Shabbat bread"
+    ],
+    [
+     "**קִדּוּשׁ**",
+     "blessing over wine"
+    ],
+    [
+     "**שׁוֹמֵר שַׁבָּת**",
+     "Shabbat-observant"
+    ],
+    [
+     "**חִלּוֹנִי**",
+     "secular"
+    ],
+    [
+     "**מָסֹרְתִּי**",
+     "traditional (partly observant)"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Which days are the Israeli working week?",
+     "answer": "Sunday to Thursday",
+     "options": [
+      "Sunday to Thursday",
+      "Monday to Friday",
+      "Sunday to Friday, full days",
+      "Monday to Saturday"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do you say on Saturday night?",
+     "answer": "שבוע טוב",
+     "options": [
+      "שבוע טוב",
+      "שבת שלום",
+      "בוקר טוב",
+      "שנה טובה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "A Jew who keeps some traditions but not all is…",
+     "answer": "מסורתי",
+     "options": [
+      "מסורתי",
+      "חרדי",
+      "חילוני",
+      "שומר שבת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When does Shabbat end?",
+     "answer": "When three stars appear on Saturday night",
+     "options": [
+      "When three stars appear on Saturday night",
+      "At midnight on Saturday",
+      "At sunrise on Sunday",
+      "At noon on Saturday"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "**שַׁבָּת שָׁלוֹם** means…",
+     "answer": "Shabbat greeting",
+     "options": [
+      "Shabbat greeting",
+      "a good week (Saturday night)",
+      "secular",
+      "traditional (partly observant)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שָׁבוּעַ טוֹב** means…",
+     "answer": "a good week (Saturday night)",
+     "options": [
+      "a good week (Saturday night)",
+      "Shabbat-observant",
+      "the start of Shabbat",
+      "blessing over wine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עֶרֶב שַׁבָּת** means…",
+     "answer": "Friday evening",
+     "options": [
+      "Friday evening",
+      "Shabbat greeting",
+      "the start of Shabbat",
+      "traditional (partly observant)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כְּנִיסַת שַׁבָּת** means…",
+     "answer": "the start of Shabbat",
+     "options": [
+      "the start of Shabbat",
+      "traditional (partly observant)",
+      "the end of Shabbat",
+      "blessing over wine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צֵאת שַׁבָּת** means…",
+     "answer": "the end of Shabbat",
+     "options": [
+      "the end of Shabbat",
+      "Friday evening",
+      "traditional (partly observant)",
+      "blessing over wine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חַלָּה** means…",
+     "answer": "braided Shabbat bread",
+     "options": [
+      "braided Shabbat bread",
+      "Shabbat greeting",
+      "traditional (partly observant)",
+      "a good week (Saturday night)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קִדּוּשׁ** means…",
+     "answer": "blessing over wine",
+     "options": [
+      "blessing over wine",
+      "the start of Shabbat",
+      "secular",
+      "the end of Shabbat"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שׁוֹמֵר שַׁבָּת** means…",
+     "answer": "Shabbat-observant",
+     "options": [
+      "Shabbat-observant",
+      "blessing over wine",
+      "the start of Shabbat",
+      "the end of Shabbat"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חִלּוֹנִי** means…",
+     "answer": "secular",
+     "options": [
+      "secular",
+      "a good week (Saturday night)",
+      "traditional (partly observant)",
+      "Shabbat greeting"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מָסֹרְתִּי** means…",
+     "answer": "traditional (partly observant)",
+     "options": [
+      "traditional (partly observant)",
+      "blessing over wine",
+      "braided Shabbat bread",
+      "a good week (Saturday night)"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

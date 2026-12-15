@@ -1,0 +1,217 @@
+{
+ "he": "הָאוֹטוֹבּוּס הָאַחֲרוֹן",
+ "title": "The last bus",
+ "section": "B1 · Short stories",
+ "goal": "A night in Jerusalem, a missed bus and an unexpected ride.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original short story in unpointed Hebrew, as you'd meet it in a book or a magazine. Tap any word to look it up; the harder ones have glosses. Read it once for the plot, then again for the language, then open the English only to check."
+  },
+  {
+   "type": "reading",
+   "title": "האוטובוס האחרון",
+   "text": "השעה הייתה אחת־עשרה וחצי בלילה, ותמר רצה לתחנה ברחוב יפו. היא ראתה את האוטובוס האחרון לגילה מתרחק, והאורות האדומים שלו נעלמו בפינה.\n\n\"נהדר,\" אמרה לעצמה. הטלפון שלה היה על שלושה אחוזים, ובירושלים בלילה של חורף קר מאוד.\n\nליד התחנה עמד איש מבוגר עם כובע צמר. \"גם את פספסת?\" שאל.\n\"כן. ואין לי כסף למונית.\"\n\"אני גר בגילה,\" אמר האיש. \"הבן שלי בא לאסוף אותי עוד חמש דקות. רוצה טרמפ?\"\n\nתמר היססה. אמא שלה תמיד אמרה לה לא לעלות לרכב של זרים. אבל היה קר, והאיש נראה כמו סבא של מישהו.\n\nהבן הגיע ברכב ישן ורועש. כל הדרך הם דיברו: על השכונה, על הגשם, על הבת של הבן שלומדת באותו תיכון שתמר למדה בו. מתברר שהן הכירו.\n\n\"ישראל זה כפר קטן,\" צחק האיש כשתמר ירדה ליד הבית. ובאמת, בבוקר כבר חיכתה לה הודעה מהחברה הישנה: \"שמעתי שסבא שלי הציל אותך אתמול!\"",
+   "en": "It was half past eleven at night, and Tamar ran to the stop on Jaffa Street. She saw the last bus to Gilo pulling away, its red lights disappearing round the corner.\n\n'Great,' she said to herself. Her phone was on three per cent, and Jerusalem on a winter night is very cold.\n\nNear the stop stood an older man in a wool hat. 'You missed it too?' he asked.\n'Yes. And I have no money for a taxi.'\n'I live in Gilo,' the man said. 'My son's coming to pick me up in five minutes. Want a lift?'\n\nTamar hesitated. Her mother always told her not to get into strangers' cars. But it was cold, and the man looked like somebody's grandfather.\n\nThe son arrived in an old, noisy car. The whole way they talked: about the neighbourhood, the rain, the son's daughter who goes to the same high school Tamar went to. It turned out they knew each other.\n\n'Israel is a small village,' the man laughed as Tamar got out by her house. And indeed, in the morning a message from her old friend was already waiting: 'I heard my grandpa rescued you yesterday!'",
+   "questions": [
+    {
+     "prompt": "Why couldn't Tamar call anyone?",
+     "answer": "Her phone battery was almost dead",
+     "options": [
+      "Her phone battery was almost dead",
+      "She had no phone",
+      "There was no signal",
+      "It was too late"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who was going to drive them?",
+     "answer": "The old man's son",
+     "options": [
+      "The old man's son",
+      "A taxi driver",
+      "Tamar's mother",
+      "The bus driver"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why did Tamar hesitate?",
+     "answer": "Her mother told her not to ride with strangers",
+     "options": [
+      "Her mother told her not to ride with strangers",
+      "The car was old",
+      "She didn't live in Gilo",
+      "She was afraid of the rain"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did they discover on the way?",
+     "answer": "Tamar knew the man's granddaughter",
+     "options": [
+      "Tamar knew the man's granddaughter",
+      "The man was her teacher",
+      "They were neighbours",
+      "The son was her cousin"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מתרחק": "moving away",
+    "נעלמו": "disappeared",
+    "אחוזים": "per cent",
+    "פספסת": "you (f.) missed",
+    "לאסוף": "to pick up",
+    "טרמפ": "a lift, hitchhike",
+    "היססה": "hesitated",
+    "זרים": "strangers",
+    "רועש": "noisy",
+    "מתברר": "it turns out",
+    "כפר": "village",
+    "הציל": "rescued"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מתרחק** means…",
+     "answer": "moving away",
+     "options": [
+      "moving away",
+      "you (f.) missed",
+      "strangers",
+      "village"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נעלמו** means…",
+     "answer": "disappeared",
+     "options": [
+      "disappeared",
+      "rescued",
+      "a lift, hitchhike",
+      "noisy"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אחוזים** means…",
+     "answer": "per cent",
+     "options": [
+      "per cent",
+      "to pick up",
+      "noisy",
+      "it turns out"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פספסת** means…",
+     "answer": "you (f.) missed",
+     "options": [
+      "you (f.) missed",
+      "per cent",
+      "it turns out",
+      "village"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לאסוף** means…",
+     "answer": "to pick up",
+     "options": [
+      "to pick up",
+      "you (f.) missed",
+      "moving away",
+      "village"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טרמפ** means…",
+     "answer": "a lift, hitchhike",
+     "options": [
+      "a lift, hitchhike",
+      "hesitated",
+      "village",
+      "strangers"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**היססה** means…",
+     "answer": "hesitated",
+     "options": [
+      "hesitated",
+      "disappeared",
+      "per cent",
+      "you (f.) missed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**זרים** means…",
+     "answer": "strangers",
+     "options": [
+      "strangers",
+      "you (f.) missed",
+      "moving away",
+      "hesitated"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**רועש** means…",
+     "answer": "noisy",
+     "options": [
+      "noisy",
+      "hesitated",
+      "village",
+      "strangers"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מתברר** means…",
+     "answer": "it turns out",
+     "options": [
+      "it turns out",
+      "moving away",
+      "a lift, hitchhike",
+      "noisy"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כפר** means…",
+     "answer": "village",
+     "options": [
+      "village",
+      "strangers",
+      "disappeared",
+      "a lift, hitchhike"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הציל** means…",
+     "answer": "rescued",
+     "options": [
+      "rescued",
+      "moving away",
+      "per cent",
+      "disappeared"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

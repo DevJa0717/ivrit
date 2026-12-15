@@ -1,0 +1,235 @@
+{
+ "he": "תַּרְבּוּת הָאֹכֶל",
+ "title": "Food culture: hummus wars and the Israeli breakfast",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "Street food",
+   "text": "Israeli street food is mostly Middle Eastern: **חוּמוּס**, eaten as a meal, wiped up with pita (*לְנַגֵּב חוּמוּס*); **פָלָאפֶל** in pita with salads and **טְחִינָה**; **שַׁוָּארְמָה** with **עַמְבָּה**, an Iraqi-Indian mango pickle; and **סַבִּיחַ**, the Iraqi Jewish Shabbat breakfast of fried aubergine and egg in pita. Everyone has a favourite **חוּמוּסִיָּה**, and arguments over the best one are a national sport."
+  },
+  {
+   "type": "culture",
+   "title": "Breakfast and the salad",
+   "text": "The **אֲרוּחַת בֹּקֶר יִשְׂרְאֵלִית**, born on the kibbutz, is a hotel institution: eggs, cheeses, olives, bread and a finely chopped **סָלָט יְרָקוֹת** of cucumber and tomato. Friday dinner is the family meal of the week, even in secular homes. The question *מָה אוֹכְלִים בְּשִׁשִּׁי?* is serious. And **כָּשֵׁר**: many restaurants keep kosher, which means no meat with milk, so no cheeseburgers and no latte after a steak."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לְנַגֵּב**",
+     "to wipe up (hummus)"
+    ],
+    [
+     "**חוּמוּסִיָּה**",
+     "hummus restaurant"
+    ],
+    [
+     "**עַמְבָּה**",
+     "mango pickle sauce"
+    ],
+    [
+     "**סַבִּיחַ**",
+     "aubergine-and-egg pita"
+    ],
+    [
+     "**כָּשֵׁר**",
+     "kosher"
+    ],
+    [
+     "**בְּשָׂרִי**",
+     "meat (kosher category)"
+    ],
+    [
+     "**חָלָבִי**",
+     "dairy (kosher category)"
+    ],
+    [
+     "**פַּרְוֶה**",
+     "neither meat nor dairy"
+    ],
+    [
+     "**אֲרוּחַת שִׁשִּׁי**",
+     "Friday dinner"
+    ],
+    [
+     "**מָנָה**",
+     "dish, portion"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "What does לנגב mean at a hummus place?",
+     "answer": "To wipe up hummus with pita",
+     "options": [
+      "To wipe up hummus with pita",
+      "To order",
+      "To pay",
+      "To add spice"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why no cheeseburger in a kosher restaurant?",
+     "answer": "Meat and dairy are not mixed",
+     "options": [
+      "Meat and dairy are not mixed",
+      "Cheese is expensive",
+      "Beef is forbidden",
+      "Bread is forbidden"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Food that is neither meat nor dairy is…",
+     "answer": "פרווה",
+     "options": [
+      "פרווה",
+      "בשרי",
+      "חלבי",
+      "כשר למהדרין"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Sabich comes from…",
+     "answer": "Iraqi Jews",
+     "options": [
+      "Iraqi Jews",
+      "Polish Jews",
+      "Ethiopian Jews",
+      "Russian Jews"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "**לְנַגֵּב** means…",
+     "answer": "to wipe up (hummus)",
+     "options": [
+      "to wipe up (hummus)",
+      "dish, portion",
+      "kosher",
+      "dairy (kosher category)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חוּמוּסִיָּה** means…",
+     "answer": "hummus restaurant",
+     "options": [
+      "hummus restaurant",
+      "Friday dinner",
+      "meat (kosher category)",
+      "dairy (kosher category)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עַמְבָּה** means…",
+     "answer": "mango pickle sauce",
+     "options": [
+      "mango pickle sauce",
+      "Friday dinner",
+      "dairy (kosher category)",
+      "hummus restaurant"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סַבִּיחַ** means…",
+     "answer": "aubergine-and-egg pita",
+     "options": [
+      "aubergine-and-egg pita",
+      "dairy (kosher category)",
+      "hummus restaurant",
+      "meat (kosher category)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כָּשֵׁר** means…",
+     "answer": "kosher",
+     "options": [
+      "kosher",
+      "dairy (kosher category)",
+      "aubergine-and-egg pita",
+      "mango pickle sauce"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּשָׂרִי** means…",
+     "answer": "meat (kosher category)",
+     "options": [
+      "meat (kosher category)",
+      "neither meat nor dairy",
+      "mango pickle sauce",
+      "to wipe up (hummus)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חָלָבִי** means…",
+     "answer": "dairy (kosher category)",
+     "options": [
+      "dairy (kosher category)",
+      "hummus restaurant",
+      "neither meat nor dairy",
+      "dish, portion"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פַּרְוֶה** means…",
+     "answer": "neither meat nor dairy",
+     "options": [
+      "neither meat nor dairy",
+      "mango pickle sauce",
+      "aubergine-and-egg pita",
+      "Friday dinner"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲרוּחַת שִׁשִּׁי** means…",
+     "answer": "Friday dinner",
+     "options": [
+      "Friday dinner",
+      "kosher",
+      "aubergine-and-egg pita",
+      "neither meat nor dairy"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מָנָה** means…",
+     "answer": "dish, portion",
+     "options": [
+      "dish, portion",
+      "kosher",
+      "aubergine-and-egg pita",
+      "dairy (kosher category)"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

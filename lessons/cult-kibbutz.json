@@ -1,0 +1,235 @@
+{
+ "he": "קִבּוּץ וּמוֹשָׁב",
+ "title": "Kibbutz and moshav",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "The collective dream",
+   "text": "The first **קִבּוּץ**, Degania, was founded in 1910 by the Sea of Galilee. Kibbutzim were collective communities: property was shared, members ate in a common **חֲדַר אֹכֶל**, and on many kibbutzim children slept in a **בֵּית יְלָדִים** rather than with their parents. Kibbutz members were a small share of the population but a large share of the country's early leaders and officers. Today there are about 270 kibbutzim, and most have been **מְפֻרָט** 'privatised': members earn different salaries and own their homes. A minority are still fully collective (**שִׁתּוּפִי**)."
+  },
+  {
+   "type": "culture",
+   "title": "The moshav",
+   "text": "A **מוֹשָׁב** is a cooperative village where each family farms its own land but buying and selling are shared. Nahalal, founded 1921 in the Jezreel Valley, is famous for its round plan, visible from the air. Moshavim absorbed many of the immigrants of the 1950s, from Yemen, Morocco, Iraq and Kurdistan, and today many have turned into rural suburbs."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**קִבּוּץ**",
+     "kibbutz"
+    ],
+    [
+     "**קִבּוּצְנִיק**",
+     "kibbutz member"
+    ],
+    [
+     "**מוֹשָׁב**",
+     "cooperative village"
+    ],
+    [
+     "**חֲדַר אֹכֶל**",
+     "dining hall"
+    ],
+    [
+     "**לִינָה מְשֻׁתֶּפֶת**",
+     "communal sleeping of children"
+    ],
+    [
+     "**מְפֻרָט**",
+     "privatised"
+    ],
+    [
+     "**שִׁתּוּפִי**",
+     "collective, cooperative"
+    ],
+    [
+     "**מִתְנַדֵּב**",
+     "volunteer"
+    ],
+    [
+     "**חָלוּץ**",
+     "pioneer"
+    ],
+    [
+     "**גַּרְעִין**",
+     "core founding group; seed"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "The first kibbutz was…",
+     "answer": "Degania, 1910",
+     "options": [
+      "Degania, 1910",
+      "Nahalal, 1921",
+      "Tel Aviv, 1909",
+      "Ein Gedi, 1956"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Most kibbutzim today are…",
+     "answer": "Privatised",
+     "options": [
+      "Privatised",
+      "Fully collective",
+      "Abandoned",
+      "Military bases"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "On a moshav…",
+     "answer": "Each family farms its own land",
+     "options": [
+      "Each family farms its own land",
+      "All property is shared",
+      "Nobody farms",
+      "Children sleep apart from parents"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "A חלוץ is…",
+     "answer": "A pioneer",
+     "options": [
+      "A pioneer",
+      "A cook",
+      "A soldier",
+      "A dining hall"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "**קִבּוּץ** means…",
+     "answer": "kibbutz",
+     "options": [
+      "kibbutz",
+      "communal sleeping of children",
+      "cooperative village",
+      "core founding group; seed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קִבּוּצְנִיק** means…",
+     "answer": "kibbutz member",
+     "options": [
+      "kibbutz member",
+      "communal sleeping of children",
+      "collective, cooperative",
+      "core founding group; seed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מוֹשָׁב** means…",
+     "answer": "cooperative village",
+     "options": [
+      "cooperative village",
+      "volunteer",
+      "kibbutz",
+      "privatised"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֲדַר אֹכֶל** means…",
+     "answer": "dining hall",
+     "options": [
+      "dining hall",
+      "kibbutz member",
+      "privatised",
+      "kibbutz"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לִינָה מְשֻׁתֶּפֶת** means…",
+     "answer": "communal sleeping of children",
+     "options": [
+      "communal sleeping of children",
+      "kibbutz member",
+      "dining hall",
+      "core founding group; seed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְפֻרָט** means…",
+     "answer": "privatised",
+     "options": [
+      "privatised",
+      "collective, cooperative",
+      "cooperative village",
+      "core founding group; seed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שִׁתּוּפִי** means…",
+     "answer": "collective, cooperative",
+     "options": [
+      "collective, cooperative",
+      "cooperative village",
+      "pioneer",
+      "kibbutz"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִתְנַדֵּב** means…",
+     "answer": "volunteer",
+     "options": [
+      "volunteer",
+      "pioneer",
+      "communal sleeping of children",
+      "collective, cooperative"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חָלוּץ** means…",
+     "answer": "pioneer",
+     "options": [
+      "pioneer",
+      "privatised",
+      "volunteer",
+      "core founding group; seed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גַּרְעִין** means…",
+     "answer": "core founding group; seed",
+     "options": [
+      "core founding group; seed",
+      "kibbutz",
+      "kibbutz member",
+      "dining hall"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

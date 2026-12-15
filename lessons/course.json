@@ -615,6 +615,40 @@
    ]
   },
   {
+   "label": "B1 · Short stories",
+   "title": "Original stories in unpointed Hebrew",
+   "lessons": [
+    {
+     "id": "story-bus",
+     "he": "הָאוֹטוֹבּוּס הָאַחֲרוֹן",
+     "title": "The last bus",
+     "file": "story-bus.json",
+     "reading": true
+    },
+    {
+     "id": "story-grandma",
+     "he": "הַמַּתְכּוֹן שֶׁל סָבְתָא",
+     "title": "Grandma's recipe",
+     "file": "story-grandma.json",
+     "reading": true
+    },
+    {
+     "id": "story-ulpan",
+     "he": "הַיּוֹם הָרִאשׁוֹן בָּאֻלְפָּן",
+     "title": "First day at ulpan",
+     "file": "story-ulpan.json",
+     "reading": true
+    },
+    {
+     "id": "story-kibbutz",
+     "he": "הַחֹרֶף בַּקִּבּוּץ",
+     "title": "Winter on the kibbutz",
+     "file": "story-kibbutz.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "B2 · Unit 8",
    "title": "Formal grammar",
    "lessons": [
@@ -946,6 +980,48 @@
      "he": "אוֹצַר מִלִּים אֲקָדֵמִי",
      "title": "Exam vocabulary: the words of academic texts",
      "file": "c1-exam-vocab.json"
+    }
+   ]
+  },
+  {
+   "label": "Culture",
+   "title": "Notes on Israeli life",
+   "lessons": [
+    {
+     "id": "cult-shabbat",
+     "he": "שַׁבָּת",
+     "title": "Shabbat: how the week stops",
+     "file": "cult-shabbat.json"
+    },
+    {
+     "id": "cult-army",
+     "he": "צָבָא וְחֶבְרָה",
+     "title": "The army and Israeli society",
+     "file": "cult-army.json"
+    },
+    {
+     "id": "cult-dugri",
+     "he": "דּוּגְרִי",
+     "title": "Dugri: Israeli directness",
+     "file": "cult-dugri.json"
+    },
+    {
+     "id": "cult-kibbutz",
+     "he": "קִבּוּץ וּמוֹשָׁב",
+     "title": "Kibbutz and moshav",
+     "file": "cult-kibbutz.json"
+    },
+    {
+     "id": "cult-mosaic",
+     "he": "קִבּוּץ גָּלֻיּוֹת",
+     "title": "A country of immigrants",
+     "file": "cult-mosaic.json"
+    },
+    {
+     "id": "cult-food",
+     "he": "תַּרְבּוּת הָאֹכֶל",
+     "title": "Food culture: hummus wars and the Israeli breakfast",
+     "file": "cult-food.json"
     }
    ]
   },

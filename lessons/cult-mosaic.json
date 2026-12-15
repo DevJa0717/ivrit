@@ -1,0 +1,235 @@
+{
+ "he": "קִבּוּץ גָּלֻיּוֹת",
+ "title": "A country of immigrants",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "Ingathering of the exiles",
+   "text": "Israel's Declaration of Independence opens the country to **קִבּוּץ גָּלֻיּוֹת**, the ingathering of the exiles, and the Law of Return (1950) gives Jews the right to immigrate. Waves of **עֲלִיָּה** shaped the society: from Europe before and after the Holocaust; from Arab countries, Iran and Turkey in the 1950s; from Ethiopia in Operations Moses (1984) and Solomon (1991); and about a million from the former Soviet Union in the 1990s. A new immigrant is an **עוֹלֶה חָדָשׁ**, and the first stop is often an **אֻלְפָּן**."
+  },
+  {
+   "type": "culture",
+   "title": "Ashkenazi, Mizrahi and the rest",
+   "text": "**אַשְׁכְּנַזִּים** trace their families to Central and Eastern Europe; **מִזְרָחִים** to the Middle East and North Africa; **סְפָרַדִּים**, strictly, to Spain before 1492, though the word is often used for both. About a fifth of Israel's citizens are Arab, mostly Muslim, with Christian, Druze and Bedouin communities. You can taste the mosaic: **גַּ'חְנוּן** from Yemen on Shabbat morning, **קוּבֶּה** from Iraq and Kurdistan, **חְרַיְמֶה** fish from Libya and Morocco, and **גְּפִילְטֶע פִישׁ** from Eastern Europe, all now 'Israeli food'."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**עֲלִיָּה**",
+     "immigration to Israel"
+    ],
+    [
+     "**עוֹלֶה חָדָשׁ**",
+     "new immigrant"
+    ],
+    [
+     "**קְלִיטָה**",
+     "absorption, integration"
+    ],
+    [
+     "**חֹק הַשְׁבוּת**",
+     "Law of Return"
+    ],
+    [
+     "**צַבָּר**",
+     "native-born Israeli (prickly pear)"
+    ],
+    [
+     "**אַשְׁכְּנַזִּי**",
+     "of European origin"
+    ],
+    [
+     "**מִזְרָחִי**",
+     "of Middle Eastern origin"
+    ],
+    [
+     "**גּוֹלָה**",
+     "diaspora, exile"
+    ],
+    [
+     "**יְרִידָה**",
+     "emigration from Israel"
+    ],
+    [
+     "**אֻלְפָּן**",
+     "intensive Hebrew school"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "A native-born Israeli is nicknamed…",
+     "answer": "צבר",
+     "options": [
+      "צבר",
+      "עולה",
+      "חלוץ",
+      "פראייר"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "About how many immigrants came from the former USSR in the 1990s?",
+     "answer": "About a million",
+     "options": [
+      "About a million",
+      "About ten thousand",
+      "About a hundred thousand",
+      "About five million"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Jachnun on Shabbat morning comes from…",
+     "answer": "Yemen",
+     "options": [
+      "Yemen",
+      "Poland",
+      "Iraq",
+      "Morocco"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The 1950 law giving Jews the right to immigrate:",
+     "answer": "חוק השבות",
+     "options": [
+      "חוק השבות",
+      "חוק הקליטה",
+      "חוק הגיוס",
+      "חוק העלייה"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "**עֲלִיָּה** means…",
+     "answer": "immigration to Israel",
+     "options": [
+      "immigration to Israel",
+      "Law of Return",
+      "emigration from Israel",
+      "diaspora, exile"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עוֹלֶה חָדָשׁ** means…",
+     "answer": "new immigrant",
+     "options": [
+      "new immigrant",
+      "immigration to Israel",
+      "of European origin",
+      "native-born Israeli (prickly pear)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קְלִיטָה** means…",
+     "answer": "absorption, integration",
+     "options": [
+      "absorption, integration",
+      "emigration from Israel",
+      "of Middle Eastern origin",
+      "new immigrant"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֹק הַשְׁבוּת** means…",
+     "answer": "Law of Return",
+     "options": [
+      "Law of Return",
+      "immigration to Israel",
+      "new immigrant",
+      "native-born Israeli (prickly pear)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צַבָּר** means…",
+     "answer": "native-born Israeli (prickly pear)",
+     "options": [
+      "native-born Israeli (prickly pear)",
+      "of European origin",
+      "emigration from Israel",
+      "new immigrant"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אַשְׁכְּנַזִּי** means…",
+     "answer": "of European origin",
+     "options": [
+      "of European origin",
+      "immigration to Israel",
+      "absorption, integration",
+      "intensive Hebrew school"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִזְרָחִי** means…",
+     "answer": "of Middle Eastern origin",
+     "options": [
+      "of Middle Eastern origin",
+      "immigration to Israel",
+      "Law of Return",
+      "diaspora, exile"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גּוֹלָה** means…",
+     "answer": "diaspora, exile",
+     "options": [
+      "diaspora, exile",
+      "Law of Return",
+      "native-born Israeli (prickly pear)",
+      "of European origin"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יְרִידָה** means…",
+     "answer": "emigration from Israel",
+     "options": [
+      "emigration from Israel",
+      "absorption, integration",
+      "diaspora, exile",
+      "native-born Israeli (prickly pear)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֻלְפָּן** means…",
+     "answer": "intensive Hebrew school",
+     "options": [
+      "intensive Hebrew school",
+      "emigration from Israel",
+      "of Middle Eastern origin",
+      "new immigrant"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

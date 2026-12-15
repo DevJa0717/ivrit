@@ -1,0 +1,235 @@
+{
+ "he": "דּוּגְרִי",
+ "title": "Dugri: Israeli directness",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "Saying it straight",
+   "text": "**דּוּגְרִי**, from Arabic and Turkish 'straight', is the Israeli ideal of saying exactly what you think. To many visitors Israelis sound blunt: a colleague may tell you *זֶה לֹא טוֹב* about your work without softening, and a stranger may tell you your child is not dressed warmly enough. Inside the culture it reads as honesty and closeness, not rudeness. The other side of it is **חֻצְפָּה**: cheek, nerve, which can be an insult or a compliment, as in *חֻצְפָּה יִשְׂרְאֵלִית* in business."
+  },
+  {
+   "type": "culture",
+   "title": "Informality",
+   "text": "Almost everyone is on first-name terms: pupils call teachers by their first name, employees call the CEO by a nickname, and there is no polite 'you'. Hebrew has no T/V distinction, and the third-person *הָאָדוֹן רוֹצֶה…?* sounds old-fashioned or ironic. Politeness lives instead in tone and in small words: **בְּבַקָּשָׁה**, **אִם אֶפְשָׁר**, **תּוֹדָה רַבָּה**, and the softening **נוּ** or **רֶגַע**. Queues are loose, personal space is small, and people ask what you earn or what your flat cost."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**דּוּגְרִי**",
+     "straight talk, frank"
+    ],
+    [
+     "**חֻצְפָּה**",
+     "cheek, nerve"
+    ],
+    [
+     "**חָצוּף**",
+     "cheeky, rude"
+    ],
+    [
+     "**יָשָׁר**",
+     "honest, straight"
+    ],
+    [
+     "**פָּרָאיֶר**",
+     "sucker, someone who gets taken"
+    ],
+    [
+     "**פִרְגּוּן**",
+     "being generous with praise, rejoicing in others' success"
+    ],
+    [
+     "**פְּרוֹטֶקְצְיָה**",
+     "connections, string-pulling"
+    ],
+    [
+     "**לְהִתְפַּלֵּחַ**",
+     "to sneak in"
+    ],
+    [
+     "**בְּגוֹבַהּ הָעֵינַיִם**",
+     "at eye level, as equals"
+    ],
+    [
+     "**קִטֵּר**",
+     "complained, moaned"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "What does דוגרי mean?",
+     "answer": "Straight talk, saying it directly",
+     "options": [
+      "Straight talk, saying it directly",
+      "Politeness",
+      "A kind of food",
+      "Gossip"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How do pupils usually address teachers in Israel?",
+     "answer": "By first name",
+     "options": [
+      "By first name",
+      "As 'Sir/Madam'",
+      "By surname",
+      "With a special polite 'you'"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The worst thing to be in Israeli folk culture is a…",
+     "answer": "פראייר",
+     "options": [
+      "פראייר",
+      "חבר",
+      "דוגרי",
+      "חוצפן במשא ומתן"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Hebrew polite 'you' (like French vous):",
+     "answer": "There isn't one",
+     "options": [
+      "There isn't one",
+      "אתם",
+      "הוא",
+      "כבודו"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "**דּוּגְרִי** means…",
+     "answer": "straight talk, frank",
+     "options": [
+      "straight talk, frank",
+      "connections, string-pulling",
+      "sucker, someone who gets taken",
+      "at eye level, as equals"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֻצְפָּה** means…",
+     "answer": "cheek, nerve",
+     "options": [
+      "cheek, nerve",
+      "straight talk, frank",
+      "being generous with praise, rejoicing in others' success",
+      "honest, straight"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חָצוּף** means…",
+     "answer": "cheeky, rude",
+     "options": [
+      "cheeky, rude",
+      "being generous with praise, rejoicing in others' success",
+      "connections, string-pulling",
+      "complained, moaned"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יָשָׁר** means…",
+     "answer": "honest, straight",
+     "options": [
+      "honest, straight",
+      "to sneak in",
+      "at eye level, as equals",
+      "connections, string-pulling"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פָּרָאיֶר** means…",
+     "answer": "sucker, someone who gets taken",
+     "options": [
+      "sucker, someone who gets taken",
+      "connections, string-pulling",
+      "honest, straight",
+      "complained, moaned"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פִרְגּוּן** means…",
+     "answer": "being generous with praise, rejoicing in others' success",
+     "options": [
+      "being generous with praise, rejoicing in others' success",
+      "cheek, nerve",
+      "sucker, someone who gets taken",
+      "complained, moaned"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פְּרוֹטֶקְצְיָה** means…",
+     "answer": "connections, string-pulling",
+     "options": [
+      "connections, string-pulling",
+      "complained, moaned",
+      "sucker, someone who gets taken",
+      "straight talk, frank"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהִתְפַּלֵּחַ** means…",
+     "answer": "to sneak in",
+     "options": [
+      "to sneak in",
+      "cheeky, rude",
+      "honest, straight",
+      "straight talk, frank"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּגוֹבַהּ הָעֵינַיִם** means…",
+     "answer": "at eye level, as equals",
+     "options": [
+      "at eye level, as equals",
+      "being generous with praise, rejoicing in others' success",
+      "cheek, nerve",
+      "complained, moaned"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קִטֵּר** means…",
+     "answer": "complained, moaned",
+     "options": [
+      "complained, moaned",
+      "connections, string-pulling",
+      "sucker, someone who gets taken",
+      "cheeky, rude"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

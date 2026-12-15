@@ -1,0 +1,241 @@
+{
+ "he": "הַמַּתְכּוֹן שֶׁל סָבְתָא",
+ "title": "Grandma's recipe",
+ "section": "B1 · Short stories",
+ "goal": "A grandson tries to rebuild a recipe that was never written down.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original short story in unpointed Hebrew, as you'd meet it in a book or a magazine. Tap any word to look it up; the harder ones have glosses. Read it once for the plot, then again for the language, then open the English only to check."
+  },
+  {
+   "type": "reading",
+   "title": "המתכון של סבתא",
+   "text": "סבתא רחל אף פעם לא כתבה מתכונים. \"מה זה כמה גרם?\" הייתה אומרת. \"שמים כמה שצריך.\" הקובה שלה בימי שישי הייתה הדבר הכי טעים בעולם, ואף אחד במשפחה לא ידע איך להכין אותה.\n\nכשסבתא נפטרה, עידו, הנכד הצעיר, החליט לשחזר את המתכון. הוא התקשר לאמא שלו, לדודה שלו בנתניה ולשכנה הזקנה של סבתא. כל אחת זכרה משהו אחר. אמא זכרה את הלימון. הדודה זכרה שסבתא שמה הרבה סלק. השכנה אמרה: \"היא תמיד הוסיפה קצת סוכר, אבל אל תגיד לאף אחד.\"\n\nבמשך חודשיים עידו בישל כל יום שישי. בפעם הראשונה הקובה התפרקה במים. בפעם השלישית המרק היה חמוץ מדי. בפעם השביעית אמא שלו טעמה, שתקה רגע ואמרה בשקט: \"זה זה.\"\n\nעכשיו עידו מארח את כל המשפחה בימי שישי. הוא כתב את המתכון במחברת, עם כמויות מדויקות. בשורה האחרונה הוא הוסיף: \"וכמה שצריך.\"",
+   "en": "Grandma Rachel never wrote down recipes. 'What's how many grams?' she used to say. 'You put in as much as it needs.' Her kubbe on Fridays was the tastiest thing in the world, and nobody in the family knew how to make it.\n\nWhen Grandma passed away, Ido, the youngest grandson, decided to reconstruct the recipe. He called his mother, his aunt in Netanya and Grandma's old neighbour. Each remembered something different. Mum remembered the lemon. The aunt remembered that Grandma put in a lot of beetroot. The neighbour said: 'She always added a little sugar, but don't tell anyone.'\n\nFor two months Ido cooked every Friday. The first time the kubbe fell apart in the water. The third time the soup was too sour. The seventh time his mother tasted, was silent a moment and said quietly: 'That's it.'\n\nNow Ido hosts the whole family on Fridays. He wrote the recipe in a notebook, with exact quantities. On the last line he added: 'And as much as it needs.'",
+   "questions": [
+    {
+     "prompt": "Why did nobody know the recipe?",
+     "answer": "Grandma never wrote recipes down",
+     "options": [
+      "Grandma never wrote recipes down",
+      "It was a secret she refused to share",
+      "The notebook was lost",
+      "Grandma bought the kubbe"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did the neighbour remember?",
+     "answer": "A little sugar",
+     "options": [
+      "A little sugar",
+      "The lemon",
+      "A lot of beetroot",
+      "The number of grams"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How did Ido know he had succeeded?",
+     "answer": "His mother tasted it and said 'that's it'",
+     "options": [
+      "His mother tasted it and said 'that's it'",
+      "The kubbe didn't fall apart",
+      "The aunt sent a message",
+      "He found Grandma's notebook"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the joke in the last line?",
+     "answer": "He kept Grandma's 'as much as it needs'",
+     "options": [
+      "He kept Grandma's 'as much as it needs'",
+      "He forgot the sugar",
+      "He wrote it in English",
+      "He left out the lemon"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מתכונים": "recipes",
+    "גרם": "grams",
+    "קובה": "kubbe (stuffed dumplings in soup)",
+    "נפטרה": "passed away",
+    "לשחזר": "to reconstruct",
+    "סלק": "beetroot",
+    "התפרקה": "fell apart",
+    "חמוץ": "sour",
+    "טעמה": "tasted",
+    "שתקה": "was silent",
+    "מארח": "hosts",
+    "מחברת": "notebook",
+    "כמויות": "quantities",
+    "מדויקות": "exact"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מתכונים** means…",
+     "answer": "recipes",
+     "options": [
+      "recipes",
+      "kubbe (stuffed dumplings in soup)",
+      "grams",
+      "tasted"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גרם** means…",
+     "answer": "grams",
+     "options": [
+      "grams",
+      "passed away",
+      "was silent",
+      "fell apart"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קובה** means…",
+     "answer": "kubbe (stuffed dumplings in soup)",
+     "options": [
+      "kubbe (stuffed dumplings in soup)",
+      "sour",
+      "tasted",
+      "passed away"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נפטרה** means…",
+     "answer": "passed away",
+     "options": [
+      "passed away",
+      "kubbe (stuffed dumplings in soup)",
+      "notebook",
+      "recipes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לשחזר** means…",
+     "answer": "to reconstruct",
+     "options": [
+      "to reconstruct",
+      "tasted",
+      "passed away",
+      "grams"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סלק** means…",
+     "answer": "beetroot",
+     "options": [
+      "beetroot",
+      "exact",
+      "passed away",
+      "quantities"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**התפרקה** means…",
+     "answer": "fell apart",
+     "options": [
+      "fell apart",
+      "notebook",
+      "exact",
+      "hosts"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חמוץ** means…",
+     "answer": "sour",
+     "options": [
+      "sour",
+      "quantities",
+      "grams",
+      "exact"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טעמה** means…",
+     "answer": "tasted",
+     "options": [
+      "tasted",
+      "was silent",
+      "sour",
+      "exact"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שתקה** means…",
+     "answer": "was silent",
+     "options": [
+      "was silent",
+      "fell apart",
+      "passed away",
+      "beetroot"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מארח** means…",
+     "answer": "hosts",
+     "options": [
+      "hosts",
+      "kubbe (stuffed dumplings in soup)",
+      "tasted",
+      "fell apart"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מחברת** means…",
+     "answer": "notebook",
+     "options": [
+      "notebook",
+      "to reconstruct",
+      "beetroot",
+      "sour"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כמויות** means…",
+     "answer": "quantities",
+     "options": [
+      "quantities",
+      "tasted",
+      "fell apart",
+      "beetroot"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מדויקות** means…",
+     "answer": "exact",
+     "options": [
+      "exact",
+      "sour",
+      "fell apart",
+      "to reconstruct"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

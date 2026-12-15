@@ -1,0 +1,229 @@
+{
+ "he": "הַחֹרֶף בַּקִּבּוּץ",
+ "title": "Winter on the kibbutz",
+ "section": "B1 · Short stories",
+ "goal": "A city girl, a dairy barn at 4 a.m. and a calf with a name.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original short story in unpointed Hebrew, as you'd meet it in a book or a magazine. Tap any word to look it up; the harder ones have glosses. Read it once for the plot, then again for the language, then open the English only to check."
+  },
+  {
+   "type": "reading",
+   "title": "החרף בקבוץ",
+   "text": "נועה גדלה בתל אביב ומעולם לא ראתה פרה מקרוב. בשנת השירות שלה, לפני הצבא, היא הגיעה לקיבוץ קטן בגליל העליון, ושלחו אותה לעבוד ברפת.\n\nהמשמרת התחילה בארבע לפנות בוקר. בחוץ היה חושך וקר, והריח… על הריח נועה העדיפה לא לדבר. בשבוע הראשון היא רצתה לחזור הביתה כל יום.\n\nיוסי, הרפתן הוותיק, לא דיבר הרבה. הוא הראה לה פעם אחת איך מחברים את מכונת החליבה, ואמר: \"עכשיו את.\" כשהיא טעתה, הוא רק אמר: \"עוד פעם.\"\n\nבלילה אחד בפברואר נולד עגל. נועה הייתה שם. היא ראתה את העגל הקטן עומד על הרגליים הרועדות בפעם הראשונה, וגילתה שהיא בוכה.\n\n\"את נותנת לו שם,\" אמר יוסי. נועה קראה לו \"שרבי\", על שם רוח החמסין, כי הוא נולד בלילה הכי קר בשנה. יוסי חייך בפעם הראשונה מאז שהגיעה.\n\nבסוף השנה, כשנועה עזבה, שרבי כבר היה גדול ממנה. והיא כבר לא שמה לב לריח.",
+   "en": "Noa grew up in Tel Aviv and had never seen a cow up close. In her service year, before the army, she came to a small kibbutz in the Upper Galilee, and they sent her to work in the dairy barn.\n\nThe shift began at four in the morning. Outside it was dark and cold, and the smell… Noa preferred not to talk about the smell. In the first week she wanted to go home every day.\n\nYossi, the veteran dairyman, didn't talk much. He showed her once how to attach the milking machine and said: 'Now you.' When she got it wrong, he only said: 'Again.'\n\nOne night in February a calf was born. Noa was there. She saw the little calf standing on its trembling legs for the first time, and found she was crying.\n\n'You give him a name,' said Yossi. Noa called him 'Sharavi', after the hot desert wind, because he was born on the coldest night of the year. Yossi smiled for the first time since she had arrived.\n\nAt the end of the year, when Noa left, Sharavi was already bigger than her. And she no longer noticed the smell.",
+   "questions": [
+    {
+     "prompt": "Where did Noa work?",
+     "answer": "In the kibbutz dairy barn",
+     "options": [
+      "In the kibbutz dairy barn",
+      "In the kibbutz kitchen",
+      "In a Tel Aviv café",
+      "In the army"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How did Yossi teach?",
+     "answer": "He showed once and said 'again' after mistakes",
+     "options": [
+      "He showed once and said 'again' after mistakes",
+      "He gave long explanations",
+      "He wrote instructions",
+      "He shouted"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why the name Sharavi?",
+     "answer": "As a joke: a hot-wind name for the coldest night",
+     "options": [
+      "As a joke: a hot-wind name for the coldest night",
+      "It was Yossi's idea",
+      "It was the name of her dog",
+      "It means 'small'"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How had Noa changed by the end?",
+     "answer": "She no longer noticed the smell",
+     "options": [
+      "She no longer noticed the smell",
+      "She wanted to stay forever",
+      "She was afraid of cows",
+      "She moved to the Galilee"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מקרוב": "up close",
+    "שנת השירות": "service year (volunteer year before the army)",
+    "רפת": "dairy barn",
+    "המשמרת": "the shift",
+    "חושך": "darkness",
+    "העדיפה": "preferred",
+    "הוותיק": "the veteran",
+    "מחברים": "(you) attach",
+    "החליבה": "milking",
+    "טעתה": "made a mistake",
+    "עגל": "calf",
+    "הרועדות": "trembling",
+    "שרבי": "hot dry desert wind (sharav)"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מקרוב** means…",
+     "answer": "up close",
+     "options": [
+      "up close",
+      "made a mistake",
+      "trembling",
+      "darkness"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שנת השירות** means…",
+     "answer": "service year (volunteer year before the army)",
+     "options": [
+      "service year (volunteer year before the army)",
+      "(you) attach",
+      "the shift",
+      "calf"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**רפת** means…",
+     "answer": "dairy barn",
+     "options": [
+      "dairy barn",
+      "up close",
+      "the veteran",
+      "milking"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**המשמרת** means…",
+     "answer": "the shift",
+     "options": [
+      "the shift",
+      "made a mistake",
+      "(you) attach",
+      "darkness"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חושך** means…",
+     "answer": "darkness",
+     "options": [
+      "darkness",
+      "the shift",
+      "dairy barn",
+      "made a mistake"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**העדיפה** means…",
+     "answer": "preferred",
+     "options": [
+      "preferred",
+      "service year (volunteer year before the army)",
+      "milking",
+      "(you) attach"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הוותיק** means…",
+     "answer": "the veteran",
+     "options": [
+      "the veteran",
+      "hot dry desert wind (sharav)",
+      "milking",
+      "up close"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מחברים** means…",
+     "answer": "(you) attach",
+     "options": [
+      "(you) attach",
+      "darkness",
+      "up close",
+      "hot dry desert wind (sharav)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**החליבה** means…",
+     "answer": "milking",
+     "options": [
+      "milking",
+      "trembling",
+      "darkness",
+      "up close"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טעתה** means…",
+     "answer": "made a mistake",
+     "options": [
+      "made a mistake",
+      "the veteran",
+      "the shift",
+      "dairy barn"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עגל** means…",
+     "answer": "calf",
+     "options": [
+      "calf",
+      "the veteran",
+      "service year (volunteer year before the army)",
+      "preferred"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הרועדות** means…",
+     "answer": "trembling",
+     "options": [
+      "trembling",
+      "calf",
+      "dairy barn",
+      "hot dry desert wind (sharav)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שרבי** means…",
+     "answer": "hot dry desert wind (sharav)",
+     "options": [
+      "hot dry desert wind (sharav)",
+      "trembling",
+      "(you) attach",
+      "up close"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}
