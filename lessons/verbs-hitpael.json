@@ -1,0 +1,754 @@
+{
+ "he": "תַּרְגּוּל הִתְפַּעֵל",
+ "title": "Hitpa'el drill: past, present, future",
+ "section": "B1 · Verb workshop",
+ "goal": "Conjugate regular Hitpa'el verbs in every tense without stopping to think.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**Hitpa'el** is reflexive or reciprocal: doing it to yourself or to each other (*הִתְלַבֵּשׁ* dress oneself, *הִתְכַּתְּבוּ* they wrote to each other). Its mark is **ת** after the prefix: **הִתְ־ מִתְ־ יִתְ־ לְהִתְ־**, with the middle letter doubled as in pi'el. When the root starts with **ס ש צ ז**, the ת swaps places with it: *הִסְתַּדֵּר, הִשְׁתַּמֵּשׁ*. Those are left out of this drill."
+  },
+  {
+   "type": "table",
+   "title": "Model verb: הִתְלַבֵּשׁ 'get dressed'",
+   "head": [
+    "Person",
+    "Past",
+    "Future"
+   ],
+   "rows": [
+    [
+     "**אֲנִי**",
+     "הִתְלַבַּשְׁתִּי *hitlabáshti*",
+     "אֶתְלַבֵּשׁ *etlabésh*"
+    ],
+    [
+     "**אַתָּה**",
+     "הִתְלַבַּשְׁתָּ *hitlabáshta*",
+     "תִּתְלַבֵּשׁ *titlabésh*"
+    ],
+    [
+     "**אַתְּ**",
+     "הִתְלַבַּשְׁתְּ *hitlabásht*",
+     "תִּתְלַבְּשִׁי *titlabshí*"
+    ],
+    [
+     "**הוּא**",
+     "הִתְלַבֵּשׁ *hitlabésh*",
+     "יִתְלַבֵּשׁ *yitlabésh*"
+    ],
+    [
+     "**הִיא**",
+     "הִתְלַבְּשָׁה *hitlabshá*",
+     "תִּתְלַבֵּשׁ *titlabésh*"
+    ],
+    [
+     "**אֲנַחְנוּ**",
+     "הִתְלַבַּשְׁנוּ *hitlabáshnu*",
+     "נִתְלַבֵּשׁ *nitlabésh*"
+    ],
+    [
+     "**אַתֶּם**",
+     "הִתְלַבַּשְׁתֶּם *hitlabáshtem*",
+     "תִּתְלַבְּשׁוּ *titlabshú*"
+    ],
+    [
+     "**אַתֶּן**",
+     "הִתְלַבַּשְׁתֶּן *hitlabáshten*",
+     "תִּתְלַבְּשׁוּ *titlabshú*"
+    ],
+    [
+     "**הֵם / הֵן**",
+     "הִתְלַבְּשׁוּ *hitlabshú*",
+     "יִתְלַבְּשׁוּ *yitlabshú*"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Present** (by gender and number): מִתְלַבֵּשׁ · מִתְלַבֶּשֶׁת · מִתְלַבְּשִׁים · מִתְלַבְּשׁוֹת. **Infinitive:** *lehitlabésh*."
+  },
+  {
+   "type": "table",
+   "title": "Verbs in this drill",
+   "head": [
+    "Verb",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**הִתְלַבֵּשׁ**",
+     "get dressed"
+    ],
+    [
+     "**הִתְרַגֵּשׁ**",
+     "get excited, be moved"
+    ],
+    [
+     "**הִתְקַשֵּׁר**",
+     "call, get in touch"
+    ],
+    [
+     "**הִתְנַהֵג**",
+     "behave"
+    ],
+    [
+     "**הִתְרַחֵץ**",
+     "wash oneself"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": "In Practice you type each form **without points**, the way it is written in everyday Hebrew. The past and future questions mix the persons, so read the pronoun before you type."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "type",
+   "n": 24,
+   "items": [
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', past: **אני** ___",
+     "answer": "התלבשתי",
+     "why": "אני התלבשתי (Hitpa'el past)",
+     "accept": [
+      "התלבשתי"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', past: **את** ___",
+     "answer": "התלבשת",
+     "why": "את התלבשת (Hitpa'el past)",
+     "accept": [
+      "התלבשת"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', past: **היא** ___",
+     "answer": "התלבשה",
+     "why": "היא התלבשה (Hitpa'el past)",
+     "accept": [
+      "התלבשה"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', past: **אנחנו** ___",
+     "answer": "התלבשנו",
+     "why": "אנחנו התלבשנו (Hitpa'el past)",
+     "accept": [
+      "התלבשנו"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', past: **אתם** ___",
+     "answer": "התלבשתם",
+     "why": "אתם התלבשתם (Hitpa'el past)",
+     "accept": [
+      "התלבשתם"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', past: **הם / הן** ___",
+     "answer": "התלבשו",
+     "why": "הם התלבשו (Hitpa'el past)",
+     "accept": [
+      "התלבשו"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', future: **אתה** ___",
+     "answer": "תתלבש",
+     "why": "אתה תתלבש (Hitpa'el future)",
+     "accept": [
+      "תתלבש"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', future: **את** ___",
+     "answer": "תתלבשי",
+     "why": "את תתלבשי (Hitpa'el future)",
+     "accept": [
+      "תתלבשי"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', future: **היא** ___",
+     "answer": "תתלבש",
+     "why": "היא תתלבש (Hitpa'el future)",
+     "accept": [
+      "תתלבש"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', future: **אנחנו** ___",
+     "answer": "נתלבש",
+     "why": "אנחנו נתלבש (Hitpa'el future)",
+     "accept": [
+      "נתלבש"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', future: **הם / הן** ___",
+     "answer": "יתלבשו",
+     "why": "הם יתלבשו (Hitpa'el future)",
+     "accept": [
+      "יתלבשו"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', present: **אני / אתה / הוא** ___",
+     "answer": "מתלבש",
+     "why": "present: מתלבש · מתלבשת · מתלבשים · מתלבשות",
+     "accept": [
+      "מתלבש"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', present: **אני / את / היא** ___",
+     "answer": "מתלבשת",
+     "why": "present: מתלבש · מתלבשת · מתלבשים · מתלבשות",
+     "accept": [
+      "מתלבשת"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', present: **אנחנו / אתם / הם** ___",
+     "answer": "מתלבשים",
+     "why": "present: מתלבש · מתלבשת · מתלבשים · מתלבשות",
+     "accept": [
+      "מתלבשים"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed', present: **אנחנו / אתן / הן** ___",
+     "answer": "מתלבשות",
+     "why": "present: מתלבש · מתלבשת · מתלבשים · מתלבשות",
+     "accept": [
+      "מתלבשות"
+     ]
+    },
+    {
+     "prompt": "**הִתְלַבֵּשׁ** 'get dressed': the infinitive (to …)",
+     "answer": "להתלבש",
+     "why": "להתלבש",
+     "accept": [
+      "להתלבש"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', past: **אני** ___",
+     "answer": "התרגשתי",
+     "why": "אני התרגשתי (Hitpa'el past)",
+     "accept": [
+      "התרגשתי"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', past: **את** ___",
+     "answer": "התרגשת",
+     "why": "את התרגשת (Hitpa'el past)",
+     "accept": [
+      "התרגשת"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', past: **היא** ___",
+     "answer": "התרגשה",
+     "why": "היא התרגשה (Hitpa'el past)",
+     "accept": [
+      "התרגשה"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', past: **אנחנו** ___",
+     "answer": "התרגשנו",
+     "why": "אנחנו התרגשנו (Hitpa'el past)",
+     "accept": [
+      "התרגשנו"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', past: **אתם** ___",
+     "answer": "התרגשתם",
+     "why": "אתם התרגשתם (Hitpa'el past)",
+     "accept": [
+      "התרגשתם"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', past: **הם / הן** ___",
+     "answer": "התרגשו",
+     "why": "הם התרגשו (Hitpa'el past)",
+     "accept": [
+      "התרגשו"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', future: **אתה** ___",
+     "answer": "תתרגש",
+     "why": "אתה תתרגש (Hitpa'el future)",
+     "accept": [
+      "תתרגש"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', future: **את** ___",
+     "answer": "תתרגשי",
+     "why": "את תתרגשי (Hitpa'el future)",
+     "accept": [
+      "תתרגשי"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', future: **היא** ___",
+     "answer": "תתרגש",
+     "why": "היא תתרגש (Hitpa'el future)",
+     "accept": [
+      "תתרגש"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', future: **אנחנו** ___",
+     "answer": "נתרגש",
+     "why": "אנחנו נתרגש (Hitpa'el future)",
+     "accept": [
+      "נתרגש"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', future: **הם / הן** ___",
+     "answer": "יתרגשו",
+     "why": "הם יתרגשו (Hitpa'el future)",
+     "accept": [
+      "יתרגשו"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', present: **אני / אתה / הוא** ___",
+     "answer": "מתרגש",
+     "why": "present: מתרגש · מתרגשת · מתרגשים · מתרגשות",
+     "accept": [
+      "מתרגש"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', present: **אני / את / היא** ___",
+     "answer": "מתרגשת",
+     "why": "present: מתרגש · מתרגשת · מתרגשים · מתרגשות",
+     "accept": [
+      "מתרגשת"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', present: **אנחנו / אתם / הם** ___",
+     "answer": "מתרגשים",
+     "why": "present: מתרגש · מתרגשת · מתרגשים · מתרגשות",
+     "accept": [
+      "מתרגשים"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved', present: **אנחנו / אתן / הן** ___",
+     "answer": "מתרגשות",
+     "why": "present: מתרגש · מתרגשת · מתרגשים · מתרגשות",
+     "accept": [
+      "מתרגשות"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַגֵּשׁ** 'get excited, be moved': the infinitive (to …)",
+     "answer": "להתרגש",
+     "why": "להתרגש",
+     "accept": [
+      "להתרגש"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', past: **אני** ___",
+     "answer": "התקשרתי",
+     "why": "אני התקשרתי (Hitpa'el past)",
+     "accept": [
+      "התקשרתי"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', past: **את** ___",
+     "answer": "התקשרת",
+     "why": "את התקשרת (Hitpa'el past)",
+     "accept": [
+      "התקשרת"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', past: **היא** ___",
+     "answer": "התקשרה",
+     "why": "היא התקשרה (Hitpa'el past)",
+     "accept": [
+      "התקשרה"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', past: **אנחנו** ___",
+     "answer": "התקשרנו",
+     "why": "אנחנו התקשרנו (Hitpa'el past)",
+     "accept": [
+      "התקשרנו"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', past: **אתם** ___",
+     "answer": "התקשרתם",
+     "why": "אתם התקשרתם (Hitpa'el past)",
+     "accept": [
+      "התקשרתם"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', past: **הם / הן** ___",
+     "answer": "התקשרו",
+     "why": "הם התקשרו (Hitpa'el past)",
+     "accept": [
+      "התקשרו"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', future: **אתה** ___",
+     "answer": "תתקשר",
+     "why": "אתה תתקשר (Hitpa'el future)",
+     "accept": [
+      "תתקשר"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', future: **את** ___",
+     "answer": "תתקשרי",
+     "why": "את תתקשרי (Hitpa'el future)",
+     "accept": [
+      "תתקשרי"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', future: **היא** ___",
+     "answer": "תתקשר",
+     "why": "היא תתקשר (Hitpa'el future)",
+     "accept": [
+      "תתקשר"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', future: **אנחנו** ___",
+     "answer": "נתקשר",
+     "why": "אנחנו נתקשר (Hitpa'el future)",
+     "accept": [
+      "נתקשר"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', future: **הם / הן** ___",
+     "answer": "יתקשרו",
+     "why": "הם יתקשרו (Hitpa'el future)",
+     "accept": [
+      "יתקשרו"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', present: **אני / אתה / הוא** ___",
+     "answer": "מתקשר",
+     "why": "present: מתקשר · מתקשרת · מתקשרים · מתקשרות",
+     "accept": [
+      "מתקשר"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', present: **אני / את / היא** ___",
+     "answer": "מתקשרת",
+     "why": "present: מתקשר · מתקשרת · מתקשרים · מתקשרות",
+     "accept": [
+      "מתקשרת"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', present: **אנחנו / אתם / הם** ___",
+     "answer": "מתקשרים",
+     "why": "present: מתקשר · מתקשרת · מתקשרים · מתקשרות",
+     "accept": [
+      "מתקשרים"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch', present: **אנחנו / אתן / הן** ___",
+     "answer": "מתקשרות",
+     "why": "present: מתקשר · מתקשרת · מתקשרים · מתקשרות",
+     "accept": [
+      "מתקשרות"
+     ]
+    },
+    {
+     "prompt": "**הִתְקַשֵּׁר** 'call, get in touch': the infinitive (to …)",
+     "answer": "להתקשר",
+     "why": "להתקשר",
+     "accept": [
+      "להתקשר"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', past: **אני** ___",
+     "answer": "התנהגתי",
+     "why": "אני התנהגתי (Hitpa'el past)",
+     "accept": [
+      "התנהגתי"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', past: **את** ___",
+     "answer": "התנהגת",
+     "why": "את התנהגת (Hitpa'el past)",
+     "accept": [
+      "התנהגת"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', past: **היא** ___",
+     "answer": "התנהגה",
+     "why": "היא התנהגה (Hitpa'el past)",
+     "accept": [
+      "התנהגה"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', past: **אנחנו** ___",
+     "answer": "התנהגנו",
+     "why": "אנחנו התנהגנו (Hitpa'el past)",
+     "accept": [
+      "התנהגנו"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', past: **אתם** ___",
+     "answer": "התנהגתם",
+     "why": "אתם התנהגתם (Hitpa'el past)",
+     "accept": [
+      "התנהגתם"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', past: **הם / הן** ___",
+     "answer": "התנהגו",
+     "why": "הם התנהגו (Hitpa'el past)",
+     "accept": [
+      "התנהגו"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', future: **אתה** ___",
+     "answer": "תתנהג",
+     "why": "אתה תתנהג (Hitpa'el future)",
+     "accept": [
+      "תתנהג"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', future: **את** ___",
+     "answer": "תתנהגי",
+     "why": "את תתנהגי (Hitpa'el future)",
+     "accept": [
+      "תתנהגי"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', future: **היא** ___",
+     "answer": "תתנהג",
+     "why": "היא תתנהג (Hitpa'el future)",
+     "accept": [
+      "תתנהג"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', future: **אנחנו** ___",
+     "answer": "נתנהג",
+     "why": "אנחנו נתנהג (Hitpa'el future)",
+     "accept": [
+      "נתנהג"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', future: **הם / הן** ___",
+     "answer": "יתנהגו",
+     "why": "הם יתנהגו (Hitpa'el future)",
+     "accept": [
+      "יתנהגו"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', present: **אני / אתה / הוא** ___",
+     "answer": "מתנהג",
+     "why": "present: מתנהג · מתנהגת · מתנהגים · מתנהגות",
+     "accept": [
+      "מתנהג"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', present: **אני / את / היא** ___",
+     "answer": "מתנהגת",
+     "why": "present: מתנהג · מתנהגת · מתנהגים · מתנהגות",
+     "accept": [
+      "מתנהגת"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', present: **אנחנו / אתם / הם** ___",
+     "answer": "מתנהגים",
+     "why": "present: מתנהג · מתנהגת · מתנהגים · מתנהגות",
+     "accept": [
+      "מתנהגים"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave', present: **אנחנו / אתן / הן** ___",
+     "answer": "מתנהגות",
+     "why": "present: מתנהג · מתנהגת · מתנהגים · מתנהגות",
+     "accept": [
+      "מתנהגות"
+     ]
+    },
+    {
+     "prompt": "**הִתְנַהֵג** 'behave': the infinitive (to …)",
+     "answer": "להתנהג",
+     "why": "להתנהג",
+     "accept": [
+      "להתנהג"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', past: **אני** ___",
+     "answer": "התרחצתי",
+     "why": "אני התרחצתי (Hitpa'el past)",
+     "accept": [
+      "התרחצתי"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', past: **את** ___",
+     "answer": "התרחצת",
+     "why": "את התרחצת (Hitpa'el past)",
+     "accept": [
+      "התרחצת"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', past: **היא** ___",
+     "answer": "התרחצה",
+     "why": "היא התרחצה (Hitpa'el past)",
+     "accept": [
+      "התרחצה"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', past: **אנחנו** ___",
+     "answer": "התרחצנו",
+     "why": "אנחנו התרחצנו (Hitpa'el past)",
+     "accept": [
+      "התרחצנו"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', past: **אתם** ___",
+     "answer": "התרחצתם",
+     "why": "אתם התרחצתם (Hitpa'el past)",
+     "accept": [
+      "התרחצתם"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', past: **הם / הן** ___",
+     "answer": "התרחצו",
+     "why": "הם התרחצו (Hitpa'el past)",
+     "accept": [
+      "התרחצו"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', future: **אתה** ___",
+     "answer": "תתרחץ",
+     "why": "אתה תתרחץ (Hitpa'el future)",
+     "accept": [
+      "תתרחץ"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', future: **את** ___",
+     "answer": "תתרחצי",
+     "why": "את תתרחצי (Hitpa'el future)",
+     "accept": [
+      "תתרחצי"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', future: **היא** ___",
+     "answer": "תתרחץ",
+     "why": "היא תתרחץ (Hitpa'el future)",
+     "accept": [
+      "תתרחץ"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', future: **אנחנו** ___",
+     "answer": "נתרחץ",
+     "why": "אנחנו נתרחץ (Hitpa'el future)",
+     "accept": [
+      "נתרחץ"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', future: **הם / הן** ___",
+     "answer": "יתרחצו",
+     "why": "הם יתרחצו (Hitpa'el future)",
+     "accept": [
+      "יתרחצו"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', present: **אני / אתה / הוא** ___",
+     "answer": "מתרחץ",
+     "why": "present: מתרחץ · מתרחצת · מתרחצים · מתרחצות",
+     "accept": [
+      "מתרחץ"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', present: **אני / את / היא** ___",
+     "answer": "מתרחצת",
+     "why": "present: מתרחץ · מתרחצת · מתרחצים · מתרחצות",
+     "accept": [
+      "מתרחצת"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', present: **אנחנו / אתם / הם** ___",
+     "answer": "מתרחצים",
+     "why": "present: מתרחץ · מתרחצת · מתרחצים · מתרחצות",
+     "accept": [
+      "מתרחצים"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself', present: **אנחנו / אתן / הן** ___",
+     "answer": "מתרחצות",
+     "why": "present: מתרחץ · מתרחצת · מתרחצים · מתרחצות",
+     "accept": [
+      "מתרחצות"
+     ]
+    },
+    {
+     "prompt": "**הִתְרַחֵץ** 'wash oneself': the infinitive (to …)",
+     "answer": "להתרחץ",
+     "why": "להתרחץ",
+     "accept": [
+      "להתרחץ"
+     ]
+    }
+   ]
+  }
+ ]
+}

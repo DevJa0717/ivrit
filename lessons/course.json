@@ -385,6 +385,42 @@
    ]
   },
   {
+   "label": "B1 · Verb workshop",
+   "title": "Conjugation drills, binyan by binyan",
+   "lessons": [
+    {
+     "id": "verbs-paal",
+     "he": "תַּרְגּוּל פָּעַל",
+     "title": "Pa'al drill: past, present, future",
+     "file": "verbs-paal.json"
+    },
+    {
+     "id": "verbs-piel",
+     "he": "תַּרְגּוּל פִּעֵל",
+     "title": "Pi'el drill: past, present, future",
+     "file": "verbs-piel.json"
+    },
+    {
+     "id": "verbs-hifil",
+     "he": "תַּרְגּוּל הִפְעִיל",
+     "title": "Hif'il drill: past, present, future",
+     "file": "verbs-hifil.json"
+    },
+    {
+     "id": "verbs-hitpael",
+     "he": "תַּרְגּוּל הִתְפַּעֵל",
+     "title": "Hitpa'el drill: past, present, future",
+     "file": "verbs-hitpael.json"
+    },
+    {
+     "id": "verbs-speed",
+     "he": "מִבְחַן מְהִירוּת: כָּל הַבִּנְיָנִים",
+     "title": "Speed round: all four binyanim mixed",
+     "file": "verbs-speed.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Unit 7",
    "title": "Building sentences",
    "lessons": [

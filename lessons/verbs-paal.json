@@ -1,0 +1,886 @@
+{
+ "he": "תַּרְגּוּל פָּעַל",
+ "title": "Pa'al drill: past, present, future",
+ "section": "B1 · Verb workshop",
+ "goal": "Conjugate regular Pa'al verbs in every tense without stopping to think.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "**Pa'al** is the basic binyan: the plain action. Past is CaCaC + endings; present CoCeC; future yiCCoC with the prefixes **א ת י נ**. In the future, **אַתְּ** and **אַתֶּם/אַתֶּן** lose the o: *תִּכְתְּבִי, תִּכְתְּבוּ*. In speech **אַתֶּם** past is *katávtem*, the stress pulled back; the textbook form is *ktavtém*."
+  },
+  {
+   "type": "table",
+   "title": "Model verb: כָּתַב 'write'",
+   "head": [
+    "Person",
+    "Past",
+    "Future"
+   ],
+   "rows": [
+    [
+     "**אֲנִי**",
+     "כָּתַבְתִּי *katávti*",
+     "אֶכְתֹּב *ekhtóv*"
+    ],
+    [
+     "**אַתָּה**",
+     "כָּתַבְתָּ *katávta*",
+     "תִּכְתֹּב *tikhtóv*"
+    ],
+    [
+     "**אַתְּ**",
+     "כָּתַבְתְּ *katávt*",
+     "תִּכְתְּבִי *tikhteví*"
+    ],
+    [
+     "**הוּא**",
+     "כָּתַב *katáv*",
+     "יִכְתֹּב *yikhtóv*"
+    ],
+    [
+     "**הִיא**",
+     "כָּתְבָה *katvá*",
+     "תִּכְתֹּב *tikhtóv*"
+    ],
+    [
+     "**אֲנַחְנוּ**",
+     "כָּתַבְנוּ *katávnu*",
+     "נִכְתֹּב *nikhtóv*"
+    ],
+    [
+     "**אַתֶּם**",
+     "כְּתַבְתֶּם *ktavtém*",
+     "תִּכְתְּבוּ *tikhtevú*"
+    ],
+    [
+     "**אַתֶּן**",
+     "כְּתַבְתֶּן *ktavtén*",
+     "תִּכְתְּבוּ *tikhtevú*"
+    ],
+    [
+     "**הֵם / הֵן**",
+     "כָּתְבוּ *katvú*",
+     "יִכְתְּבוּ *yikhtevú*"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Present** (by gender and number): כּוֹתֵב · כּוֹתֶבֶת · כּוֹתְבִים · כּוֹתְבוֹת. **Infinitive:** *likhtóv*."
+  },
+  {
+   "type": "table",
+   "title": "Verbs in this drill",
+   "head": [
+    "Verb",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "**כָּתַב**",
+     "write"
+    ],
+    [
+     "**גָּמַר**",
+     "finish"
+    ],
+    [
+     "**סָגַר**",
+     "close"
+    ],
+    [
+     "**שָׁמַר**",
+     "guard, keep"
+    ],
+    [
+     "**זָכַר**",
+     "remember"
+    ],
+    [
+     "**פָּגַשׁ**",
+     "meet"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "text": "In Practice you type each form **without points**, the way it is written in everyday Hebrew. The past and future questions mix the persons, so read the pronoun before you type."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "type",
+   "n": 24,
+   "items": [
+    {
+     "prompt": "**כָּתַב** 'write', past: **אני** ___",
+     "answer": "כתבתי",
+     "why": "אני כתבתי (Pa'al past)",
+     "accept": [
+      "כתבתי"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', past: **את** ___",
+     "answer": "כתבת",
+     "why": "את כתבת (Pa'al past)",
+     "accept": [
+      "כתבת"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', past: **היא** ___",
+     "answer": "כתבה",
+     "why": "היא כתבה (Pa'al past)",
+     "accept": [
+      "כתבה"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', past: **אנחנו** ___",
+     "answer": "כתבנו",
+     "why": "אנחנו כתבנו (Pa'al past)",
+     "accept": [
+      "כתבנו"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', past: **אתם** ___",
+     "answer": "כתבתם",
+     "why": "אתם כתבתם (Pa'al past)",
+     "accept": [
+      "כתבתם"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', past: **הם / הן** ___",
+     "answer": "כתבו",
+     "why": "הם כתבו (Pa'al past)",
+     "accept": [
+      "כתבו"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', future: **אתה** ___",
+     "answer": "תכתוב",
+     "why": "אתה תכתוב (Pa'al future)",
+     "accept": [
+      "תכתוב"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', future: **את** ___",
+     "answer": "תכתבי",
+     "why": "את תכתבי (Pa'al future)",
+     "accept": [
+      "תכתבי"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', future: **היא** ___",
+     "answer": "תכתוב",
+     "why": "היא תכתוב (Pa'al future)",
+     "accept": [
+      "תכתוב"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', future: **אנחנו** ___",
+     "answer": "נכתוב",
+     "why": "אנחנו נכתוב (Pa'al future)",
+     "accept": [
+      "נכתוב"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', future: **הם / הן** ___",
+     "answer": "יכתבו",
+     "why": "הם יכתבו (Pa'al future)",
+     "accept": [
+      "יכתבו"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', present: **אני / אתה / הוא** ___",
+     "answer": "כותב",
+     "why": "present: כותב · כותבת · כותבים · כותבות",
+     "accept": [
+      "כותב"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', present: **אני / את / היא** ___",
+     "answer": "כותבת",
+     "why": "present: כותב · כותבת · כותבים · כותבות",
+     "accept": [
+      "כותבת"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', present: **אנחנו / אתם / הם** ___",
+     "answer": "כותבים",
+     "why": "present: כותב · כותבת · כותבים · כותבות",
+     "accept": [
+      "כותבים"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write', present: **אנחנו / אתן / הן** ___",
+     "answer": "כותבות",
+     "why": "present: כותב · כותבת · כותבים · כותבות",
+     "accept": [
+      "כותבות"
+     ]
+    },
+    {
+     "prompt": "**כָּתַב** 'write': the infinitive (to …)",
+     "answer": "לכתוב",
+     "why": "לכתוב",
+     "accept": [
+      "לכתוב"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', past: **אני** ___",
+     "answer": "גמרתי",
+     "why": "אני גמרתי (Pa'al past)",
+     "accept": [
+      "גמרתי"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', past: **את** ___",
+     "answer": "גמרת",
+     "why": "את גמרת (Pa'al past)",
+     "accept": [
+      "גמרת"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', past: **היא** ___",
+     "answer": "גמרה",
+     "why": "היא גמרה (Pa'al past)",
+     "accept": [
+      "גמרה"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', past: **אנחנו** ___",
+     "answer": "גמרנו",
+     "why": "אנחנו גמרנו (Pa'al past)",
+     "accept": [
+      "גמרנו"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', past: **אתם** ___",
+     "answer": "גמרתם",
+     "why": "אתם גמרתם (Pa'al past)",
+     "accept": [
+      "גמרתם"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', past: **הם / הן** ___",
+     "answer": "גמרו",
+     "why": "הם גמרו (Pa'al past)",
+     "accept": [
+      "גמרו"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', future: **אתה** ___",
+     "answer": "תגמור",
+     "why": "אתה תגמור (Pa'al future)",
+     "accept": [
+      "תגמור"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', future: **את** ___",
+     "answer": "תגמרי",
+     "why": "את תגמרי (Pa'al future)",
+     "accept": [
+      "תגמרי"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', future: **היא** ___",
+     "answer": "תגמור",
+     "why": "היא תגמור (Pa'al future)",
+     "accept": [
+      "תגמור"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', future: **אנחנו** ___",
+     "answer": "נגמור",
+     "why": "אנחנו נגמור (Pa'al future)",
+     "accept": [
+      "נגמור"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', future: **הם / הן** ___",
+     "answer": "יגמרו",
+     "why": "הם יגמרו (Pa'al future)",
+     "accept": [
+      "יגמרו"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', present: **אני / אתה / הוא** ___",
+     "answer": "גומר",
+     "why": "present: גומר · גומרת · גומרים · גומרות",
+     "accept": [
+      "גומר"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', present: **אני / את / היא** ___",
+     "answer": "גומרת",
+     "why": "present: גומר · גומרת · גומרים · גומרות",
+     "accept": [
+      "גומרת"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', present: **אנחנו / אתם / הם** ___",
+     "answer": "גומרים",
+     "why": "present: גומר · גומרת · גומרים · גומרות",
+     "accept": [
+      "גומרים"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish', present: **אנחנו / אתן / הן** ___",
+     "answer": "גומרות",
+     "why": "present: גומר · גומרת · גומרים · גומרות",
+     "accept": [
+      "גומרות"
+     ]
+    },
+    {
+     "prompt": "**גָּמַר** 'finish': the infinitive (to …)",
+     "answer": "לגמור",
+     "why": "לגמור",
+     "accept": [
+      "לגמור"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', past: **אני** ___",
+     "answer": "סגרתי",
+     "why": "אני סגרתי (Pa'al past)",
+     "accept": [
+      "סגרתי"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', past: **את** ___",
+     "answer": "סגרת",
+     "why": "את סגרת (Pa'al past)",
+     "accept": [
+      "סגרת"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', past: **היא** ___",
+     "answer": "סגרה",
+     "why": "היא סגרה (Pa'al past)",
+     "accept": [
+      "סגרה"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', past: **אנחנו** ___",
+     "answer": "סגרנו",
+     "why": "אנחנו סגרנו (Pa'al past)",
+     "accept": [
+      "סגרנו"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', past: **אתם** ___",
+     "answer": "סגרתם",
+     "why": "אתם סגרתם (Pa'al past)",
+     "accept": [
+      "סגרתם"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', past: **הם / הן** ___",
+     "answer": "סגרו",
+     "why": "הם סגרו (Pa'al past)",
+     "accept": [
+      "סגרו"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', future: **אתה** ___",
+     "answer": "תסגור",
+     "why": "אתה תסגור (Pa'al future)",
+     "accept": [
+      "תסגור"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', future: **את** ___",
+     "answer": "תסגרי",
+     "why": "את תסגרי (Pa'al future)",
+     "accept": [
+      "תסגרי"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', future: **היא** ___",
+     "answer": "תסגור",
+     "why": "היא תסגור (Pa'al future)",
+     "accept": [
+      "תסגור"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', future: **אנחנו** ___",
+     "answer": "נסגור",
+     "why": "אנחנו נסגור (Pa'al future)",
+     "accept": [
+      "נסגור"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', future: **הם / הן** ___",
+     "answer": "יסגרו",
+     "why": "הם יסגרו (Pa'al future)",
+     "accept": [
+      "יסגרו"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', present: **אני / אתה / הוא** ___",
+     "answer": "סוגר",
+     "why": "present: סוגר · סוגרת · סוגרים · סוגרות",
+     "accept": [
+      "סוגר"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', present: **אני / את / היא** ___",
+     "answer": "סוגרת",
+     "why": "present: סוגר · סוגרת · סוגרים · סוגרות",
+     "accept": [
+      "סוגרת"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', present: **אנחנו / אתם / הם** ___",
+     "answer": "סוגרים",
+     "why": "present: סוגר · סוגרת · סוגרים · סוגרות",
+     "accept": [
+      "סוגרים"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close', present: **אנחנו / אתן / הן** ___",
+     "answer": "סוגרות",
+     "why": "present: סוגר · סוגרת · סוגרים · סוגרות",
+     "accept": [
+      "סוגרות"
+     ]
+    },
+    {
+     "prompt": "**סָגַר** 'close': the infinitive (to …)",
+     "answer": "לסגור",
+     "why": "לסגור",
+     "accept": [
+      "לסגור"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', past: **אני** ___",
+     "answer": "שמרתי",
+     "why": "אני שמרתי (Pa'al past)",
+     "accept": [
+      "שמרתי"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', past: **את** ___",
+     "answer": "שמרת",
+     "why": "את שמרת (Pa'al past)",
+     "accept": [
+      "שמרת"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', past: **היא** ___",
+     "answer": "שמרה",
+     "why": "היא שמרה (Pa'al past)",
+     "accept": [
+      "שמרה"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', past: **אנחנו** ___",
+     "answer": "שמרנו",
+     "why": "אנחנו שמרנו (Pa'al past)",
+     "accept": [
+      "שמרנו"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', past: **אתם** ___",
+     "answer": "שמרתם",
+     "why": "אתם שמרתם (Pa'al past)",
+     "accept": [
+      "שמרתם"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', past: **הם / הן** ___",
+     "answer": "שמרו",
+     "why": "הם שמרו (Pa'al past)",
+     "accept": [
+      "שמרו"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', future: **אתה** ___",
+     "answer": "תשמור",
+     "why": "אתה תשמור (Pa'al future)",
+     "accept": [
+      "תשמור"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', future: **את** ___",
+     "answer": "תשמרי",
+     "why": "את תשמרי (Pa'al future)",
+     "accept": [
+      "תשמרי"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', future: **היא** ___",
+     "answer": "תשמור",
+     "why": "היא תשמור (Pa'al future)",
+     "accept": [
+      "תשמור"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', future: **אנחנו** ___",
+     "answer": "נשמור",
+     "why": "אנחנו נשמור (Pa'al future)",
+     "accept": [
+      "נשמור"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', future: **הם / הן** ___",
+     "answer": "ישמרו",
+     "why": "הם ישמרו (Pa'al future)",
+     "accept": [
+      "ישמרו"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', present: **אני / אתה / הוא** ___",
+     "answer": "שומר",
+     "why": "present: שומר · שומרת · שומרים · שומרות",
+     "accept": [
+      "שומר"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', present: **אני / את / היא** ___",
+     "answer": "שומרת",
+     "why": "present: שומר · שומרת · שומרים · שומרות",
+     "accept": [
+      "שומרת"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', present: **אנחנו / אתם / הם** ___",
+     "answer": "שומרים",
+     "why": "present: שומר · שומרת · שומרים · שומרות",
+     "accept": [
+      "שומרים"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep', present: **אנחנו / אתן / הן** ___",
+     "answer": "שומרות",
+     "why": "present: שומר · שומרת · שומרים · שומרות",
+     "accept": [
+      "שומרות"
+     ]
+    },
+    {
+     "prompt": "**שָׁמַר** 'guard, keep': the infinitive (to …)",
+     "answer": "לשמור",
+     "why": "לשמור",
+     "accept": [
+      "לשמור"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', past: **אני** ___",
+     "answer": "זכרתי",
+     "why": "אני זכרתי (Pa'al past)",
+     "accept": [
+      "זכרתי"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', past: **את** ___",
+     "answer": "זכרת",
+     "why": "את זכרת (Pa'al past)",
+     "accept": [
+      "זכרת"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', past: **היא** ___",
+     "answer": "זכרה",
+     "why": "היא זכרה (Pa'al past)",
+     "accept": [
+      "זכרה"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', past: **אנחנו** ___",
+     "answer": "זכרנו",
+     "why": "אנחנו זכרנו (Pa'al past)",
+     "accept": [
+      "זכרנו"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', past: **אתם** ___",
+     "answer": "זכרתם",
+     "why": "אתם זכרתם (Pa'al past)",
+     "accept": [
+      "זכרתם"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', past: **הם / הן** ___",
+     "answer": "זכרו",
+     "why": "הם זכרו (Pa'al past)",
+     "accept": [
+      "זכרו"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', future: **אתה** ___",
+     "answer": "תזכור",
+     "why": "אתה תזכור (Pa'al future)",
+     "accept": [
+      "תזכור"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', future: **את** ___",
+     "answer": "תזכרי",
+     "why": "את תזכרי (Pa'al future)",
+     "accept": [
+      "תזכרי"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', future: **היא** ___",
+     "answer": "תזכור",
+     "why": "היא תזכור (Pa'al future)",
+     "accept": [
+      "תזכור"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', future: **אנחנו** ___",
+     "answer": "נזכור",
+     "why": "אנחנו נזכור (Pa'al future)",
+     "accept": [
+      "נזכור"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', future: **הם / הן** ___",
+     "answer": "יזכרו",
+     "why": "הם יזכרו (Pa'al future)",
+     "accept": [
+      "יזכרו"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', present: **אני / אתה / הוא** ___",
+     "answer": "זוכר",
+     "why": "present: זוכר · זוכרת · זוכרים · זוכרות",
+     "accept": [
+      "זוכר"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', present: **אני / את / היא** ___",
+     "answer": "זוכרת",
+     "why": "present: זוכר · זוכרת · זוכרים · זוכרות",
+     "accept": [
+      "זוכרת"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', present: **אנחנו / אתם / הם** ___",
+     "answer": "זוכרים",
+     "why": "present: זוכר · זוכרת · זוכרים · זוכרות",
+     "accept": [
+      "זוכרים"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember', present: **אנחנו / אתן / הן** ___",
+     "answer": "זוכרות",
+     "why": "present: זוכר · זוכרת · זוכרים · זוכרות",
+     "accept": [
+      "זוכרות"
+     ]
+    },
+    {
+     "prompt": "**זָכַר** 'remember': the infinitive (to …)",
+     "answer": "לזכור",
+     "why": "לזכור",
+     "accept": [
+      "לזכור"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', past: **אני** ___",
+     "answer": "פגשתי",
+     "why": "אני פגשתי (Pa'al past)",
+     "accept": [
+      "פגשתי"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', past: **את** ___",
+     "answer": "פגשת",
+     "why": "את פגשת (Pa'al past)",
+     "accept": [
+      "פגשת"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', past: **היא** ___",
+     "answer": "פגשה",
+     "why": "היא פגשה (Pa'al past)",
+     "accept": [
+      "פגשה"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', past: **אנחנו** ___",
+     "answer": "פגשנו",
+     "why": "אנחנו פגשנו (Pa'al past)",
+     "accept": [
+      "פגשנו"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', past: **אתם** ___",
+     "answer": "פגשתם",
+     "why": "אתם פגשתם (Pa'al past)",
+     "accept": [
+      "פגשתם"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', past: **הם / הן** ___",
+     "answer": "פגשו",
+     "why": "הם פגשו (Pa'al past)",
+     "accept": [
+      "פגשו"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', future: **אתה** ___",
+     "answer": "תפגוש",
+     "why": "אתה תפגוש (Pa'al future)",
+     "accept": [
+      "תפגוש"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', future: **את** ___",
+     "answer": "תפגשי",
+     "why": "את תפגשי (Pa'al future)",
+     "accept": [
+      "תפגשי"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', future: **היא** ___",
+     "answer": "תפגוש",
+     "why": "היא תפגוש (Pa'al future)",
+     "accept": [
+      "תפגוש"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', future: **אנחנו** ___",
+     "answer": "נפגוש",
+     "why": "אנחנו נפגוש (Pa'al future)",
+     "accept": [
+      "נפגוש"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', future: **הם / הן** ___",
+     "answer": "יפגשו",
+     "why": "הם יפגשו (Pa'al future)",
+     "accept": [
+      "יפגשו"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', present: **אני / אתה / הוא** ___",
+     "answer": "פוגש",
+     "why": "present: פוגש · פוגשת · פוגשים · פוגשות",
+     "accept": [
+      "פוגש"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', present: **אני / את / היא** ___",
+     "answer": "פוגשת",
+     "why": "present: פוגש · פוגשת · פוגשים · פוגשות",
+     "accept": [
+      "פוגשת"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', present: **אנחנו / אתם / הם** ___",
+     "answer": "פוגשים",
+     "why": "present: פוגש · פוגשת · פוגשים · פוגשות",
+     "accept": [
+      "פוגשים"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet', present: **אנחנו / אתן / הן** ___",
+     "answer": "פוגשות",
+     "why": "present: פוגש · פוגשת · פוגשים · פוגשות",
+     "accept": [
+      "פוגשות"
+     ]
+    },
+    {
+     "prompt": "**פָּגַשׁ** 'meet': the infinitive (to …)",
+     "answer": "לפגוש",
+     "why": "לפגוש",
+     "accept": [
+      "לפגוש"
+     ]
+    }
+   ]
+  }
+ ]
+}
