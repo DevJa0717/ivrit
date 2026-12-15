@@ -1,0 +1,184 @@
+{
+ "he": "כֶּסֶף וּבַנְק",
+ "title": "Money and banking",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Handle money, the bank, bills and payments.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Money and banking",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בַּנְק**",
+     "bank",
+     "bank"
+    ],
+    [
+     "**חֶשְׁבּוֹן בַּנְק**",
+     "kheshbón bank",
+     "bank account"
+    ],
+    [
+     "**כַּסְפּוֹמָט**",
+     "kaspomát",
+     "cash machine, ATM"
+    ],
+    [
+     "**מַטְבֵּעַ**",
+     "matbé'a",
+     "coin; currency"
+    ],
+    [
+     "**שְׁטָר**",
+     "shtar",
+     "banknote"
+    ],
+    [
+     "**עֹדֶף**",
+     "ódef",
+     "change (money back)"
+    ],
+    [
+     "**הַלְוָאָה**",
+     "halva'á",
+     "loan"
+    ],
+    [
+     "**מַשְׁכַּנְתָּא**",
+     "mashkantá",
+     "mortgage"
+    ],
+    [
+     "**מִינוּס**",
+     "mínus",
+     "overdraft"
+    ],
+    [
+     "**חוֹב**",
+     "khov",
+     "debt"
+    ],
+    [
+     "**חִסָּכוֹן**",
+     "khisakhón",
+     "savings"
+    ],
+    [
+     "**מַס**",
+     "mas",
+     "tax"
+    ],
+    [
+     "**מַעֲ\"מ**",
+     "ma'ám",
+     "VAT"
+    ],
+    [
+     "**תַּשְׁלוּם**",
+     "tashlúm",
+     "payment; instalment"
+    ],
+    [
+     "**לְשַׁלֵּם**",
+     "leshalém",
+     "to pay"
+    ],
+    [
+     "**לַחְסֹךְ**",
+     "lakhsókh",
+     "to save (money)"
+    ],
+    [
+     "**לְהַעֲבִיר**",
+     "leha'avír",
+     "to transfer"
+    ],
+    [
+     "**לִמְשֹׁךְ**",
+     "limshókh",
+     "to withdraw; to pull"
+    ],
+    [
+     "**לִלְווֹת**",
+     "lilvót",
+     "to borrow"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Being 'in minus'** (*בְּמִינוּס*) is a national pastime: Israeli banks let current accounts run into overdraft, and many people live there. Shops often offer to split a purchase into **תַּשְׁלוּמִים** 'instalments' on a credit card, even for clothes. *בְּכַמָּה תַּשְׁלוּמִים?* 'In how many payments?' is a normal question at the till. Payment apps (**ביט**, **פייבוקס**) are how friends settle a bill."
+  },
+  {
+   "type": "vocab",
+   "title": "Money and banking",
+   "tag": "vt-money",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-money",
+   "n": 10,
+   "words": [
+    "בַּנְק",
+    "חֶשְׁבּוֹן בַּנְק",
+    "כַּסְפּוֹמָט",
+    "מַטְבֵּעַ",
+    "שְׁטָר",
+    "עֹדֶף",
+    "הַלְוָאָה",
+    "מַשְׁכַּנְתָּא",
+    "מִינוּס",
+    "חוֹב",
+    "חִסָּכוֹן",
+    "מַס",
+    "מַעֲ\"מ",
+    "תַּשְׁלוּם",
+    "לְשַׁלֵּם",
+    "לַחְסֹךְ",
+    "לְהַעֲבִיר",
+    "לִמְשֹׁךְ",
+    "לִלְווֹת"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-money",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-money",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "בַּנְק",
+  "חֶשְׁבּוֹן בַּנְק",
+  "כַּסְפּוֹמָט",
+  "מַטְבֵּעַ",
+  "שְׁטָר",
+  "עֹדֶף",
+  "הַלְוָאָה",
+  "מַשְׁכַּנְתָּא",
+  "מִינוּס",
+  "חוֹב",
+  "חִסָּכוֹן",
+  "מַס",
+  "מַעֲ\"מ",
+  "תַּשְׁלוּם",
+  "לְשַׁלֵּם",
+  "לַחְסֹךְ",
+  "לְהַעֲבִיר",
+  "לִמְשֹׁךְ",
+  "לִלְווֹת"
+ ]
+}

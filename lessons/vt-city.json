@@ -1,0 +1,184 @@
+{
+ "he": "עִיר וְתַחְבּוּרָה",
+ "title": "City and transport",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Get around a city: places, transport and directions.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "City and transport",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**עִירִיָּה**",
+     "iriyá",
+     "city hall, municipality"
+    ],
+    [
+     "**שְׁכוּנָה**",
+     "shkhuná",
+     "neighbourhood"
+    ],
+    [
+     "**כִּכָּר**",
+     "kikár",
+     "square; roundabout"
+    ],
+    [
+     "**מֶרְכָּז**",
+     "merkáz",
+     "centre"
+    ],
+    [
+     "**מִדְרָכָה**",
+     "midrakhá",
+     "pavement"
+    ],
+    [
+     "**כְּבִישׁ**",
+     "kvish",
+     "road"
+    ],
+    [
+     "**גֶּשֶׁר**",
+     "gésher",
+     "bridge"
+    ],
+    [
+     "**חֲנָיָה**",
+     "khanayá",
+     "parking; parking space"
+    ],
+    [
+     "**תַּחֲנָה מֶרְכָּזִית**",
+     "takhaná merkazít",
+     "central bus station"
+    ],
+    [
+     "**רַכֶּבֶת קַלָּה**",
+     "rakévet kalá",
+     "light rail"
+    ],
+    [
+     "**אוֹפַנַּיִם**",
+     "ofanáyim",
+     "bicycle"
+    ],
+    [
+     "**קַו**",
+     "kav",
+     "(bus) line"
+    ],
+    [
+     "**נוֹסֵעַ**",
+     "nosé'a",
+     "passenger; travelling"
+    ],
+    [
+     "**פְּקָק**",
+     "pkak",
+     "traffic jam; cork"
+    ],
+    [
+     "**לִנְסֹעַ**",
+     "linsó'a",
+     "to travel, ride, drive"
+    ],
+    [
+     "**לַחֲנוֹת**",
+     "lakhanót",
+     "to park"
+    ],
+    [
+     "**לָרֶדֶת**",
+     "larédet",
+     "to get off; to go down"
+    ],
+    [
+     "**לַעֲלוֹת**",
+     "la'alót",
+     "to get on; to go up; to cost"
+    ],
+    [
+     "**לְאַחֵר**",
+     "le'akhér",
+     "to be late"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Getting on and off is going up and down:** you **עוֹלֶה** onto a bus and **יוֹרֵד** at your stop. *אֵיפֹה אַתָּה יוֹרֵד?* 'Where are you getting off?' The same verbs carry Jewish history: **עֲלִיָּה** is immigration to Israel, **יְרִידָה** emigration from it. Public transport mostly stops on Shabbat, from Friday afternoon to Saturday night, though some cities run their own free weekend lines."
+  },
+  {
+   "type": "vocab",
+   "title": "City and transport",
+   "tag": "vt-city",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-city",
+   "n": 10,
+   "words": [
+    "עִירִיָּה",
+    "שְׁכוּנָה",
+    "כִּכָּר",
+    "מֶרְכָּז",
+    "מִדְרָכָה",
+    "כְּבִישׁ",
+    "גֶּשֶׁר",
+    "חֲנָיָה",
+    "תַּחֲנָה מֶרְכָּזִית",
+    "רַכֶּבֶת קַלָּה",
+    "אוֹפַנַּיִם",
+    "קַו",
+    "נוֹסֵעַ",
+    "פְּקָק",
+    "לִנְסֹעַ",
+    "לַחֲנוֹת",
+    "לָרֶדֶת",
+    "לַעֲלוֹת",
+    "לְאַחֵר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-city",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-city",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "עִירִיָּה",
+  "שְׁכוּנָה",
+  "כִּכָּר",
+  "מֶרְכָּז",
+  "מִדְרָכָה",
+  "כְּבִישׁ",
+  "גֶּשֶׁר",
+  "חֲנָיָה",
+  "תַּחֲנָה מֶרְכָּזִית",
+  "רַכֶּבֶת קַלָּה",
+  "אוֹפַנַּיִם",
+  "קַו",
+  "נוֹסֵעַ",
+  "פְּקָק",
+  "לִנְסֹעַ",
+  "לַחֲנוֹת",
+  "לָרֶדֶת",
+  "לַעֲלוֹת",
+  "לְאַחֵר"
+ ]
+}

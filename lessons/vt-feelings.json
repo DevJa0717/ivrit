@@ -1,0 +1,184 @@
+{
+ "he": "רְגָשׁוֹת",
+ "title": "Feelings and moods",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Say how you feel and ask about others' moods.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Feelings and moods",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שָׂמֵחַ**",
+     "saméakh",
+     "happy, glad"
+    ],
+    [
+     "**עָצוּב**",
+     "atsúv",
+     "sad"
+    ],
+    [
+     "**כּוֹעֵס**",
+     "ko'és",
+     "angry"
+    ],
+    [
+     "**עָיֵף**",
+     "ayéf",
+     "tired"
+    ],
+    [
+     "**מְפַחֵד**",
+     "mefakhéd",
+     "afraid"
+    ],
+    [
+     "**לָחוּץ**",
+     "lakhúts",
+     "stressed"
+    ],
+    [
+     "**רָגוּעַ**",
+     "ragú'a",
+     "calm"
+    ],
+    [
+     "**מֻפְתָּע**",
+     "muftá",
+     "surprised"
+    ],
+    [
+     "**מְאֻכְזָב**",
+     "me'ukhzáv",
+     "disappointed"
+    ],
+    [
+     "**גֵּאֶה**",
+     "ge'é",
+     "proud"
+    ],
+    [
+     "**מְבֻיָּשׁ**",
+     "mevuyásh",
+     "ashamed, embarrassed"
+    ],
+    [
+     "**מְשֻׁעֲמָם**",
+     "meshu'amám",
+     "bored"
+    ],
+    [
+     "**מְקַנֵּא**",
+     "mekané",
+     "jealous"
+    ],
+    [
+     "**בּוֹדֵד**",
+     "bodéd",
+     "lonely"
+    ],
+    [
+     "**אַהֲבָה**",
+     "ahavá",
+     "love"
+    ],
+    [
+     "**שִׂמְחָה**",
+     "simkhá",
+     "joy; celebration"
+    ],
+    [
+     "**פַּחַד**",
+     "pákhad",
+     "fear"
+    ],
+    [
+     "**גַּעְגּוּעִים**",
+     "ga'agu'ím",
+     "longing, missing"
+    ],
+    [
+     "**לְהִתְגַּעְגֵּעַ**",
+     "lehitga'agé'a",
+     "to miss (someone)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Missing someone is reflexive and takes ל־:** *אֲנִי מִתְגַּעְגֵּעַ אֵלֶיךָ* (formal) or, as most people say, *אֲנִי מִתְגַּעְגַּעַת לְךָ*. Adjectives of feeling agree like any adjective: *הִיא עֲצוּבָה, הֵם עֲצוּבִים*. **לָחוּץ** 'pressed' is the everyday word for stressed, and *אַל תִּלָּחֵץ* 'don't stress' is something you will hear a lot."
+  },
+  {
+   "type": "vocab",
+   "title": "Feelings and moods",
+   "tag": "vt-feelings",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-feelings",
+   "n": 10,
+   "words": [
+    "שָׂמֵחַ",
+    "עָצוּב",
+    "כּוֹעֵס",
+    "עָיֵף",
+    "מְפַחֵד",
+    "לָחוּץ",
+    "רָגוּעַ",
+    "מֻפְתָּע",
+    "מְאֻכְזָב",
+    "גֵּאֶה",
+    "מְבֻיָּשׁ",
+    "מְשֻׁעֲמָם",
+    "מְקַנֵּא",
+    "בּוֹדֵד",
+    "אַהֲבָה",
+    "שִׂמְחָה",
+    "פַּחַד",
+    "גַּעְגּוּעִים",
+    "לְהִתְגַּעְגֵּעַ"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-feelings",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-feelings",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "שָׂמֵחַ",
+  "עָצוּב",
+  "כּוֹעֵס",
+  "עָיֵף",
+  "מְפַחֵד",
+  "לָחוּץ",
+  "רָגוּעַ",
+  "מֻפְתָּע",
+  "מְאֻכְזָב",
+  "גֵּאֶה",
+  "מְבֻיָּשׁ",
+  "מְשֻׁעֲמָם",
+  "מְקַנֵּא",
+  "בּוֹדֵד",
+  "אַהֲבָה",
+  "שִׂמְחָה",
+  "פַּחַד",
+  "גַּעְגּוּעִים",
+  "לְהִתְגַּעְגֵּעַ"
+ ]
+}

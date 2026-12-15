@@ -1,0 +1,191 @@
+{
+ "he": "סְפּוֹרְט וּפְנַאי",
+ "title": "Sport and free time",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Talk about hobbies, sport and going out.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Sport and free time",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**פְּנַאי**",
+     "pnay",
+     "leisure, free time"
+    ],
+    [
+     "**תַּחְבִּיב**",
+     "takhbív",
+     "hobby"
+    ],
+    [
+     "**כַּדּוּרֶגֶל**",
+     "kadurégel",
+     "football"
+    ],
+    [
+     "**כַּדּוּרְסַל**",
+     "kadursál",
+     "basketball"
+    ],
+    [
+     "**שְׂחִיָּה**",
+     "skhiyá",
+     "swimming"
+    ],
+    [
+     "**רִיצָה**",
+     "ritsá",
+     "running"
+    ],
+    [
+     "**טִיּוּל**",
+     "tiyúl",
+     "trip, hike"
+    ],
+    [
+     "**קְבוּצָה**",
+     "kvutsá",
+     "team; group"
+    ],
+    [
+     "**מִשְׂחָק**",
+     "miskhák",
+     "game, match"
+    ],
+    [
+     "**אִמּוּן**",
+     "imún",
+     "training, workout"
+    ],
+    [
+     "**חֲדַר כֹּשֶׁר**",
+     "khadar kósher",
+     "gym"
+    ],
+    [
+     "**הוֹפָעָה**",
+     "hofa'á",
+     "concert, show"
+    ],
+    [
+     "**הַצָּגָה**",
+     "hatsagá",
+     "(theatre) play"
+    ],
+    [
+     "**סֶרֶט**",
+     "séret",
+     "film"
+    ],
+    [
+     "**לְשַׂחֵק**",
+     "lesakhék",
+     "to play"
+    ],
+    [
+     "**לִשְׂחוֹת**",
+     "liskhót",
+     "to swim"
+    ],
+    [
+     "**לְטַיֵּל**",
+     "letayél",
+     "to hike, go on a trip"
+    ],
+    [
+     "**לְהִתְאַמֵּן**",
+     "lehit'amén",
+     "to train, work out"
+    ],
+    [
+     "**לְנַצֵּחַ**",
+     "lenatsé'akh",
+     "to win, beat"
+    ],
+    [
+     "**לְהַפְסִיד**",
+     "lehafsíd",
+     "to lose (a game)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The Israeli hobby is the טִיּוּל:** a hike, a day trip or a backpacking year after the army (*הַטִּיּוּל הַגָּדוֹל*). The country is crossed end to end by **שְׁבִיל יִשְׂרָאֵל**, the Israel National Trail, about 1,000 km. Note **לְשַׂחֵק** covers playing a game, a sport and acting: *הוּא מְשַׂחֵק כַּדּוּרֶגֶל / בְּסֶרֶט*. You play an instrument with a different verb: **לְנַגֵּן**."
+  },
+  {
+   "type": "vocab",
+   "title": "Sport and free time",
+   "tag": "vt-leisure",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-leisure",
+   "n": 10,
+   "words": [
+    "פְּנַאי",
+    "תַּחְבִּיב",
+    "כַּדּוּרֶגֶל",
+    "כַּדּוּרְסַל",
+    "שְׂחִיָּה",
+    "רִיצָה",
+    "טִיּוּל",
+    "קְבוּצָה",
+    "מִשְׂחָק",
+    "אִמּוּן",
+    "חֲדַר כֹּשֶׁר",
+    "הוֹפָעָה",
+    "הַצָּגָה",
+    "סֶרֶט",
+    "לְשַׂחֵק",
+    "לִשְׂחוֹת",
+    "לְטַיֵּל",
+    "לְהִתְאַמֵּן",
+    "לְנַצֵּחַ",
+    "לְהַפְסִיד"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-leisure",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-leisure",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "פְּנַאי",
+  "תַּחְבִּיב",
+  "כַּדּוּרֶגֶל",
+  "כַּדּוּרְסַל",
+  "שְׂחִיָּה",
+  "רִיצָה",
+  "טִיּוּל",
+  "קְבוּצָה",
+  "מִשְׂחָק",
+  "אִמּוּן",
+  "חֲדַר כֹּשֶׁר",
+  "הוֹפָעָה",
+  "הַצָּגָה",
+  "סֶרֶט",
+  "לְשַׂחֵק",
+  "לִשְׂחוֹת",
+  "לְטַיֵּל",
+  "לְהִתְאַמֵּן",
+  "לְנַצֵּחַ",
+  "לְהַפְסִיד"
+ ]
+}

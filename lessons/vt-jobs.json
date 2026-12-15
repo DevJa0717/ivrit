@@ -1,0 +1,184 @@
+{
+ "he": "מִקְצוֹעוֹת",
+ "title": "Jobs and professions",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Say what people do for a living, with masculine and feminine forms.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Jobs and professions",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מִקְצוֹעַ**",
+     "miktsó'a",
+     "profession, trade; school subject"
+    ],
+    [
+     "**עוֹרֵךְ דִּין**",
+     "orekh din",
+     "lawyer"
+    ],
+    [
+     "**מְהַנְדֵּס**",
+     "mehandés",
+     "engineer"
+    ],
+    [
+     "**אָחוֹת**",
+     "akhót",
+     "nurse (f); sister"
+    ],
+    [
+     "**אָח**",
+     "akh",
+     "male nurse; brother"
+    ],
+    [
+     "**רוֹאֵה חֶשְׁבּוֹן**",
+     "ro'é kheshbón",
+     "accountant"
+    ],
+    [
+     "**שׁוֹטֵר**",
+     "shotér",
+     "police officer"
+    ],
+    [
+     "**כַּבַּאי**",
+     "kabáy",
+     "firefighter"
+    ],
+    [
+     "**טַבָּח**",
+     "tabákh",
+     "cook, chef"
+    ],
+    [
+     "**אוֹפֶה**",
+     "ofé",
+     "baker"
+    ],
+    [
+     "**נַגָּר**",
+     "nagár",
+     "carpenter"
+    ],
+    [
+     "**חַשְׁמַלַּאי**",
+     "khashmaláy",
+     "electrician"
+    ],
+    [
+     "**אִינְסְטָלָטוֹר**",
+     "instalátor",
+     "plumber"
+    ],
+    [
+     "**סַפָּר**",
+     "sapár",
+     "barber, hairdresser"
+    ],
+    [
+     "**מְתַכְנֵת**",
+     "metakhnét",
+     "programmer"
+    ],
+    [
+     "**עִתּוֹנַאי**",
+     "itonáy",
+     "journalist"
+    ],
+    [
+     "**אַדְרִיכָל**",
+     "adrikhál",
+     "architect"
+    ],
+    [
+     "**חַקְלַאי**",
+     "khakláy",
+     "farmer"
+    ],
+    [
+     "**מוֹכֵר**",
+     "mokhér",
+     "shop assistant, seller"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Feminine forms are regular:** ־ָה or ־ֶת for participles (*מְהַנְדֶּסֶת, שׁוֹטֶרֶת, מוֹכֶרֶת*), ־ִית for ־ַאי words (*עִתּוֹנָאִית, חַשְׁמַלָּאִית*), and the kaTaL pattern of trades takes ־ִית too (*סַפָּרִית*). *מָה אַתָּה עוֹשֶׂה?* is how you ask someone's job; the answer usually skips the verb: *אֲנִי מְתַכְנֶתֶת* 'I'm a programmer'."
+  },
+  {
+   "type": "vocab",
+   "title": "Jobs and professions",
+   "tag": "vt-jobs",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-jobs",
+   "n": 10,
+   "words": [
+    "מִקְצוֹעַ",
+    "עוֹרֵךְ דִּין",
+    "מְהַנְדֵּס",
+    "אָחוֹת",
+    "אָח",
+    "רוֹאֵה חֶשְׁבּוֹן",
+    "שׁוֹטֵר",
+    "כַּבַּאי",
+    "טַבָּח",
+    "אוֹפֶה",
+    "נַגָּר",
+    "חַשְׁמַלַּאי",
+    "אִינְסְטָלָטוֹר",
+    "סַפָּר",
+    "מְתַכְנֵת",
+    "עִתּוֹנַאי",
+    "אַדְרִיכָל",
+    "חַקְלַאי",
+    "מוֹכֵר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-jobs",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-jobs",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מִקְצוֹעַ",
+  "עוֹרֵךְ דִּין",
+  "מְהַנְדֵּס",
+  "אָחוֹת",
+  "אָח",
+  "רוֹאֵה חֶשְׁבּוֹן",
+  "שׁוֹטֵר",
+  "כַּבַּאי",
+  "טַבָּח",
+  "אוֹפֶה",
+  "נַגָּר",
+  "חַשְׁמַלַּאי",
+  "אִינְסְטָלָטוֹר",
+  "סַפָּר",
+  "מְתַכְנֵת",
+  "עִתּוֹנַאי",
+  "אַדְרִיכָל",
+  "חַקְלַאי",
+  "מוֹכֵר"
+ ]
+}

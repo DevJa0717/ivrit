@@ -457,6 +457,60 @@
    ]
   },
   {
+   "label": "B1 · Vocabulary themes II",
+   "title": "Clothes, city, feelings, money, jobs, holidays",
+   "lessons": [
+    {
+     "id": "vt-clothes",
+     "he": "בְּגָדִים וְאָפְנָה",
+     "title": "Clothes and fashion",
+     "file": "vt-clothes.json"
+    },
+    {
+     "id": "vt-city",
+     "he": "עִיר וְתַחְבּוּרָה",
+     "title": "City and transport",
+     "file": "vt-city.json"
+    },
+    {
+     "id": "vt-feelings",
+     "he": "רְגָשׁוֹת",
+     "title": "Feelings and moods",
+     "file": "vt-feelings.json"
+    },
+    {
+     "id": "vt-leisure",
+     "he": "סְפּוֹרְט וּפְנַאי",
+     "title": "Sport and free time",
+     "file": "vt-leisure.json"
+    },
+    {
+     "id": "vt-money",
+     "he": "כֶּסֶף וּבַנְק",
+     "title": "Money and banking",
+     "file": "vt-money.json"
+    },
+    {
+     "id": "vt-animals",
+     "he": "בַּעֲלֵי חַיִּים",
+     "title": "Animals",
+     "file": "vt-animals.json"
+    },
+    {
+     "id": "vt-jobs",
+     "he": "מִקְצוֹעוֹת",
+     "title": "Jobs and professions",
+     "file": "vt-jobs.json"
+    },
+    {
+     "id": "vt-holidays",
+     "he": "חַגִּים וּמוֹעֲדִים",
+     "title": "Holidays and the calendar",
+     "file": "vt-holidays.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Dialogues",
    "title": "Complain, apply, deal, celebrate",
    "lessons": [

@@ -1,0 +1,184 @@
+{
+ "he": "בַּעֲלֵי חַיִּים",
+ "title": "Animals",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Name common animals, farm animals and wildlife of Israel.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Animals",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בַּעַל חַיִּים**",
+     "ba'al kháyim",
+     "animal"
+    ],
+    [
+     "**צִפּוֹר**",
+     "tsipór",
+     "bird"
+    ],
+    [
+     "**סוּס**",
+     "sus",
+     "horse"
+    ],
+    [
+     "**פָּרָה**",
+     "pará",
+     "cow"
+    ],
+    [
+     "**כֶּבֶשׂ**",
+     "kéves",
+     "sheep, lamb"
+    ],
+    [
+     "**עֵז**",
+     "ez",
+     "goat"
+    ],
+    [
+     "**תַּרְנְגֹלֶת**",
+     "tarnególet",
+     "hen, chicken"
+    ],
+    [
+     "**חֲמוֹר**",
+     "khamór",
+     "donkey"
+    ],
+    [
+     "**גָּמָל**",
+     "gamál",
+     "camel"
+    ],
+    [
+     "**נָחָשׁ**",
+     "nakhásh",
+     "snake"
+    ],
+    [
+     "**עַכְבָּר**",
+     "akhbár",
+     "mouse"
+    ],
+    [
+     "**דְּבוֹרָה**",
+     "dvorá",
+     "bee"
+    ],
+    [
+     "**יַתּוּשׁ**",
+     "yatúsh",
+     "mosquito"
+    ],
+    [
+     "**זְבוּב**",
+     "zvuv",
+     "fly"
+    ],
+    [
+     "**אַרְיֵה**",
+     "aryé",
+     "lion"
+    ],
+    [
+     "**צְבִי**",
+     "tsvi",
+     "gazelle, deer"
+    ],
+    [
+     "**יָעֵל**",
+     "ya'él",
+     "ibex"
+    ],
+    [
+     "**שׁוּעָל**",
+     "shu'ál",
+     "fox"
+    ],
+    [
+     "**חֲסִידָה**",
+     "khasidá",
+     "stork"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Many Hebrew first names are animals:** **דְּבוֹרָה** 'bee', **יָעֵל** 'ibex', **צְבִי** 'gazelle', **אַרְיֵה** 'lion', **זְאֵב** 'wolf', **יוֹנָה** 'dove', **רָחֵל** 'ewe'. In the Ein Gedi oasis by the Dead Sea you can watch ibex walk past the visitors. Israel lies on one of the world's great bird-migration routes: hundreds of millions of birds, storks among them, pass over it every spring and autumn."
+  },
+  {
+   "type": "vocab",
+   "title": "Animals",
+   "tag": "vt-animals",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-animals",
+   "n": 10,
+   "words": [
+    "בַּעַל חַיִּים",
+    "צִפּוֹר",
+    "סוּס",
+    "פָּרָה",
+    "כֶּבֶשׂ",
+    "עֵז",
+    "תַּרְנְגֹלֶת",
+    "חֲמוֹר",
+    "גָּמָל",
+    "נָחָשׁ",
+    "עַכְבָּר",
+    "דְּבוֹרָה",
+    "יַתּוּשׁ",
+    "זְבוּב",
+    "אַרְיֵה",
+    "צְבִי",
+    "יָעֵל",
+    "שׁוּעָל",
+    "חֲסִידָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-animals",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-animals",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "בַּעַל חַיִּים",
+  "צִפּוֹר",
+  "סוּס",
+  "פָּרָה",
+  "כֶּבֶשׂ",
+  "עֵז",
+  "תַּרְנְגֹלֶת",
+  "חֲמוֹר",
+  "גָּמָל",
+  "נָחָשׁ",
+  "עַכְבָּר",
+  "דְּבוֹרָה",
+  "יַתּוּשׁ",
+  "זְבוּב",
+  "אַרְיֵה",
+  "צְבִי",
+  "יָעֵל",
+  "שׁוּעָל",
+  "חֲסִידָה"
+ ]
+}

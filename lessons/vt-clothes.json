@@ -1,0 +1,191 @@
+{
+ "he": "בְּגָדִים וְאָפְנָה",
+ "title": "Clothes and fashion",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Name clothes, describe what someone is wearing, and shop for them.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Clothes and fashion",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בֶּגֶד**",
+     "béged",
+     "item of clothing"
+    ],
+    [
+     "**חֻלְצָה**",
+     "khultsá",
+     "shirt, top"
+    ],
+    [
+     "**מִכְנָסַיִם**",
+     "mikhnasáyim",
+     "trousers"
+    ],
+    [
+     "**מִכְנָסַיִם קְצָרִים**",
+     "mikhnasáyim ktsarím",
+     "shorts"
+    ],
+    [
+     "**שִׂמְלָה**",
+     "simlá",
+     "dress"
+    ],
+    [
+     "**חֲצָאִית**",
+     "khatsa'ít",
+     "skirt"
+    ],
+    [
+     "**מְעִיל**",
+     "me'íl",
+     "coat"
+    ],
+    [
+     "**סְוֶדֶר**",
+     "svéder",
+     "sweater"
+    ],
+    [
+     "**גֶּרֶב**",
+     "gérev",
+     "sock"
+    ],
+    [
+     "**נַעֲלַיִם**",
+     "na'aláyim",
+     "shoes"
+    ],
+    [
+     "**סַנְדָּלִים**",
+     "sandalím",
+     "sandals"
+    ],
+    [
+     "**כּוֹבַע**",
+     "kóva",
+     "hat"
+    ],
+    [
+     "**חֲגוֹרָה**",
+     "khagorá",
+     "belt"
+    ],
+    [
+     "**תִּיק**",
+     "tik",
+     "bag"
+    ],
+    [
+     "**בֶּגֶד יָם**",
+     "béged yam",
+     "swimsuit"
+    ],
+    [
+     "**פִּיגָ'מָה**",
+     "pijáma",
+     "pyjamas"
+    ],
+    [
+     "**לִלְבֹּשׁ**",
+     "lilbósh",
+     "to wear, put on"
+    ],
+    [
+     "**לִמְדֹּד**",
+     "limdód",
+     "to try on; to measure"
+    ],
+    [
+     "**צָמוּד**",
+     "tsamúd",
+     "tight"
+    ],
+    [
+     "**רָחָב**",
+     "rakháv",
+     "wide, loose"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Wearing is a verb you choose by body part, in careful Hebrew:** **לָבַשׁ** for clothes, **נָעַל** for shoes (*נָעַלְתִּי נַעֲלַיִם*), **חָבַשׁ** for a hat. In speech **לָבַשׁ** covers almost everything. To try something on in a shop: *אֶפְשָׁר לִמְדֹּד?* 'Can I try it on?' Israelis dress down: sandals (*סַנְדָּלִים*) at work, and shorts in the office are normal in summer."
+  },
+  {
+   "type": "vocab",
+   "title": "Clothes and fashion",
+   "tag": "vt-clothes",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-clothes",
+   "n": 10,
+   "words": [
+    "בֶּגֶד",
+    "חֻלְצָה",
+    "מִכְנָסַיִם",
+    "מִכְנָסַיִם קְצָרִים",
+    "שִׂמְלָה",
+    "חֲצָאִית",
+    "מְעִיל",
+    "סְוֶדֶר",
+    "גֶּרֶב",
+    "נַעֲלַיִם",
+    "סַנְדָּלִים",
+    "כּוֹבַע",
+    "חֲגוֹרָה",
+    "תִּיק",
+    "בֶּגֶד יָם",
+    "פִּיגָ'מָה",
+    "לִלְבֹּשׁ",
+    "לִמְדֹּד",
+    "צָמוּד",
+    "רָחָב"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-clothes",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-clothes",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "בֶּגֶד",
+  "חֻלְצָה",
+  "מִכְנָסַיִם",
+  "מִכְנָסַיִם קְצָרִים",
+  "שִׂמְלָה",
+  "חֲצָאִית",
+  "מְעִיל",
+  "סְוֶדֶר",
+  "גֶּרֶב",
+  "נַעֲלַיִם",
+  "סַנְדָּלִים",
+  "כּוֹבַע",
+  "חֲגוֹרָה",
+  "תִּיק",
+  "בֶּגֶד יָם",
+  "פִּיגָ'מָה",
+  "לִלְבֹּשׁ",
+  "לִמְדֹּד",
+  "צָמוּד",
+  "רָחָב"
+ ]
+}

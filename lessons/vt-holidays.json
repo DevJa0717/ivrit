@@ -1,0 +1,177 @@
+{
+ "he": "חַגִּים וּמוֹעֲדִים",
+ "title": "Holidays and the calendar",
+ "section": "B1 · Vocabulary themes II",
+ "goal": "Name the holidays and greet people on them.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Holidays and the calendar",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**חַג**",
+     "khag",
+     "holiday, festival"
+    ],
+    [
+     "**חַג שָׂמֵחַ**",
+     "khag saméakh",
+     "happy holiday"
+    ],
+    [
+     "**רֹאשׁ הַשָּׁנָה**",
+     "rosh hashaná",
+     "Jewish New Year"
+    ],
+    [
+     "**שָׁנָה טוֹבָה**",
+     "shaná tová",
+     "happy new year"
+    ],
+    [
+     "**יוֹם כִּפּוּר**",
+     "yom kipúr",
+     "Day of Atonement"
+    ],
+    [
+     "**סֻכּוֹת**",
+     "sukót",
+     "Sukkot, Feast of Tabernacles"
+    ],
+    [
+     "**סֻכָּה**",
+     "suká",
+     "sukkah, booth"
+    ],
+    [
+     "**חֲנֻכָּה**",
+     "khanuká",
+     "Hanukkah"
+    ],
+    [
+     "**סֻפְגָּנִיָּה**",
+     "sufganiyá",
+     "doughnut (Hanukkah)"
+    ],
+    [
+     "**פּוּרִים**",
+     "púrim",
+     "Purim"
+    ],
+    [
+     "**תַּחְפֹּשֶׂת**",
+     "takhpóset",
+     "costume"
+    ],
+    [
+     "**פֶּסַח**",
+     "pésakh",
+     "Passover"
+    ],
+    [
+     "**מַצָּה**",
+     "matsá",
+     "matzah"
+    ],
+    [
+     "**סֵדֶר**",
+     "séder",
+     "Passover meal; order"
+    ],
+    [
+     "**יוֹם הָעַצְמָאוּת**",
+     "yom ha'atsma'út",
+     "Independence Day"
+    ],
+    [
+     "**יוֹם הַזִּכָּרוֹן**",
+     "yom hazikarón",
+     "Memorial Day"
+    ],
+    [
+     "**שָׁבוּעוֹת**",
+     "shavu'ót",
+     "Shavuot, Feast of Weeks"
+    ],
+    [
+     "**לוּחַ שָׁנָה**",
+     "lú'akh shaná",
+     "calendar"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The Hebrew calendar is lunar with leap months,** so holidays move against the Gregorian one but always fall in the same season. Israelis date the year by them: *אַחֲרֵי הַחַגִּים* 'after the holidays' means after the autumn run of Rosh Hashana, Yom Kippur and Sukkot, and it is when everything postponed finally happens. On Yom Kippur the country stops completely: no cars on the roads, and children ride bikes down the empty highways."
+  },
+  {
+   "type": "vocab",
+   "title": "Holidays and the calendar",
+   "tag": "vt-holidays",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-holidays",
+   "n": 10,
+   "words": [
+    "חַג",
+    "חַג שָׂמֵחַ",
+    "רֹאשׁ הַשָּׁנָה",
+    "שָׁנָה טוֹבָה",
+    "יוֹם כִּפּוּר",
+    "סֻכּוֹת",
+    "סֻכָּה",
+    "חֲנֻכָּה",
+    "סֻפְגָּנִיָּה",
+    "פּוּרִים",
+    "תַּחְפֹּשֶׂת",
+    "פֶּסַח",
+    "מַצָּה",
+    "סֵדֶר",
+    "יוֹם הָעַצְמָאוּת",
+    "יוֹם הַזִּכָּרוֹן",
+    "שָׁבוּעוֹת",
+    "לוּחַ שָׁנָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-holidays",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-holidays",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "חַג",
+  "חַג שָׂמֵחַ",
+  "רֹאשׁ הַשָּׁנָה",
+  "שָׁנָה טוֹבָה",
+  "יוֹם כִּפּוּר",
+  "סֻכּוֹת",
+  "סֻכָּה",
+  "חֲנֻכָּה",
+  "סֻפְגָּנִיָּה",
+  "פּוּרִים",
+  "תַּחְפֹּשֶׂת",
+  "פֶּסַח",
+  "מַצָּה",
+  "סֵדֶר",
+  "יוֹם הָעַצְמָאוּת",
+  "יוֹם הַזִּכָּרוֹן",
+  "שָׁבוּעוֹת",
+  "לוּחַ שָׁנָה"
+ ]
+}
