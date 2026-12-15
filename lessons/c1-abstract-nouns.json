@@ -1,0 +1,261 @@
+{
+ "he": "שְׁמוֹת עֶצֶם מֻפְשָׁטִים",
+ "title": "Abstract nouns for argument",
+ "section": "C1 · Vocabulary themes",
+ "goal": "Thirty words that carry formal argument.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Abstract nouns for argument",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**גִּישָׁה**",
+     "gishá",
+     "approach; access"
+    ],
+    [
+     "**עִקָּרוֹן**",
+     "ikarón",
+     "principle"
+    ],
+    [
+     "**הַנָּחָה**",
+     "hanakhá",
+     "assumption; discount"
+    ],
+    [
+     "**טַעֲנָה**",
+     "ta'aná",
+     "claim, argument"
+    ],
+    [
+     "**הוֹכָחָה**",
+     "hokhakhá",
+     "proof"
+    ],
+    [
+     "**סְתִירָה**",
+     "stirá",
+     "contradiction"
+    ],
+    [
+     "**הַשְׁלָכָה**",
+     "hashlakhá",
+     "implication, consequence"
+    ],
+    [
+     "**יַחַס**",
+     "yákhas",
+     "relation, attitude; ratio"
+    ],
+    [
+     "**הֶקְשֵׁר**",
+     "hekshér",
+     "context"
+    ],
+    [
+     "**מַשְׁמָעוּת**",
+     "mashma'út",
+     "meaning, significance"
+    ],
+    [
+     "**עֶמְדָּה**",
+     "emdá",
+     "position, stance"
+    ],
+    [
+     "**הַשְׁקָפָה**",
+     "hashkafá",
+     "outlook, worldview"
+    ],
+    [
+     "**מְחֻיָּבוּת**",
+     "mekhuyavút",
+     "commitment"
+    ],
+    [
+     "**אַחְרָיוּת**",
+     "akhrayút",
+     "responsibility"
+    ],
+    [
+     "**חֵרוּת**",
+     "kherút",
+     "liberty"
+    ],
+    [
+     "**צֶדֶק**",
+     "tsédek",
+     "justice"
+    ],
+    [
+     "**שְׁקִיפוּת**",
+     "shkifút",
+     "transparency"
+    ],
+    [
+     "**יְעִילוּת**",
+     "ye'ilút",
+     "efficiency"
+    ],
+    [
+     "**אֲמִינוּת**",
+     "aminút",
+     "reliability, credibility"
+    ],
+    [
+     "**לְגִיטִימִיּוּת**",
+     "legitímiyut",
+     "legitimacy"
+    ],
+    [
+     "**סַמְכוּת**",
+     "samkhút",
+     "authority"
+    ],
+    [
+     "**אִזּוּן**",
+     "izún",
+     "balance"
+    ],
+    [
+     "**פְּשָׁרָה**",
+     "pshará",
+     "compromise"
+    ],
+    [
+     "**הַסְכָּמָה**",
+     "haskamá",
+     "consent, agreement"
+    ],
+    [
+     "**מַחְלֹקֶת**",
+     "makhlóket",
+     "dispute, controversy"
+    ],
+    [
+     "**תְּפִיסָה**",
+     "tfisá",
+     "perception, conception"
+    ],
+    [
+     "**מְגַבְּלָה**",
+     "megabalá",
+     "limitation, restriction"
+    ],
+    [
+     "**יִתְרוֹן**",
+     "yitrón",
+     "advantage"
+    ],
+    [
+     "**חִסָּרוֹן**",
+     "khisarón",
+     "disadvantage"
+    ],
+    [
+     "**מְטָרָה**",
+     "matará",
+     "aim, goal"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Abstract nouns are built on patterns,** so they come in families: ־וּת for qualities (*שְׁקִיפוּת, יְעִילוּת, אֲמִינוּת*), הַקְטָלָה for hif'il actions (*הַנָּחָה, הַשְׁלָכָה, הַשְׁקָפָה*), and קְטִילָה for pa'al actions (*גִּישָׁה, סְתִירָה, תְּפִיסָה*). **הַנָּחָה** is both an assumption and a shop discount: context decides."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "c1-abstract-nouns",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "גִּישָׁה",
+    "עִקָּרוֹן",
+    "הַנָּחָה",
+    "טַעֲנָה",
+    "הוֹכָחָה",
+    "סְתִירָה",
+    "הַשְׁלָכָה",
+    "יַחַס",
+    "הֶקְשֵׁר",
+    "מַשְׁמָעוּת",
+    "עֶמְדָּה",
+    "הַשְׁקָפָה",
+    "מְחֻיָּבוּת",
+    "אַחְרָיוּת",
+    "חֵרוּת",
+    "צֶדֶק",
+    "שְׁקִיפוּת",
+    "יְעִילוּת",
+    "אֲמִינוּת",
+    "לְגִיטִימִיּוּת",
+    "סַמְכוּת",
+    "אִזּוּן",
+    "פְּשָׁרָה",
+    "הַסְכָּמָה",
+    "מַחְלֹקֶת",
+    "תְּפִיסָה",
+    "מְגַבְּלָה",
+    "יִתְרוֹן",
+    "חִסָּרוֹן",
+    "מְטָרָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "c1-abstract-nouns",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "c1-abstract-nouns",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "גִּישָׁה",
+  "עִקָּרוֹן",
+  "הַנָּחָה",
+  "טַעֲנָה",
+  "הוֹכָחָה",
+  "סְתִירָה",
+  "הַשְׁלָכָה",
+  "יַחַס",
+  "הֶקְשֵׁר",
+  "מַשְׁמָעוּת",
+  "עֶמְדָּה",
+  "הַשְׁקָפָה",
+  "מְחֻיָּבוּת",
+  "אַחְרָיוּת",
+  "חֵרוּת",
+  "צֶדֶק",
+  "שְׁקִיפוּת",
+  "יְעִילוּת",
+  "אֲמִינוּת",
+  "לְגִיטִימִיּוּת",
+  "סַמְכוּת",
+  "אִזּוּן",
+  "פְּשָׁרָה",
+  "הַסְכָּמָה",
+  "מַחְלֹקֶת",
+  "תְּפִיסָה",
+  "מְגַבְּלָה",
+  "יִתְרוֹן",
+  "חִסָּרוֹן",
+  "מְטָרָה"
+ ]
+}

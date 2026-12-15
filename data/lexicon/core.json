@@ -9348,7 +9348,8 @@
    "rank": 763,
    "tags": [
     "c1",
-    "c1-exam"
+    "c1-exam",
+    "c1-formal-verbs"
    ]
   },
   {
@@ -20462,6 +20463,744 @@
    "tags": [
     "b2",
     "vt-communication"
+   ]
+  },
+  {
+   "lemma": "גִּישָׁה",
+   "plain": "גישה",
+   "translit": "gishá",
+   "gloss": "approach; access",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1645,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "עִקָּרוֹן",
+   "plain": "עיקרון",
+   "translit": "ikarón",
+   "gloss": "principle",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1646,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "הַנָּחָה",
+   "plain": "הנחה",
+   "translit": "hanakhá",
+   "gloss": "assumption; discount",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1647,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "טַעֲנָה",
+   "plain": "טענה",
+   "translit": "ta'aná",
+   "gloss": "claim, argument",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1648,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "הוֹכָחָה",
+   "plain": "הוכחה",
+   "translit": "hokhakhá",
+   "gloss": "proof",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1649,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "סְתִירָה",
+   "plain": "סתירה",
+   "translit": "stirá",
+   "gloss": "contradiction",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1650,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "הַשְׁלָכָה",
+   "plain": "השלכה",
+   "translit": "hashlakhá",
+   "gloss": "implication, consequence",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1651,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "יַחַס",
+   "plain": "יחס",
+   "translit": "yákhas",
+   "gloss": "relation, attitude; ratio",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1652,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "הֶקְשֵׁר",
+   "plain": "הקשר",
+   "translit": "hekshér",
+   "gloss": "context",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1653,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "מַשְׁמָעוּת",
+   "plain": "משמעות",
+   "translit": "mashma'út",
+   "gloss": "meaning, significance",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1654,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "עֶמְדָּה",
+   "plain": "עמדה",
+   "translit": "emdá",
+   "gloss": "position, stance",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1655,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "הַשְׁקָפָה",
+   "plain": "השקפה",
+   "translit": "hashkafá",
+   "gloss": "outlook, worldview",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1656,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "מְחֻיָּבוּת",
+   "plain": "מחויבות",
+   "translit": "mekhuyavút",
+   "gloss": "commitment",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1657,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "אַחְרָיוּת",
+   "plain": "אחריות",
+   "translit": "akhrayút",
+   "gloss": "responsibility",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1658,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "חֵרוּת",
+   "plain": "חירות",
+   "translit": "kherút",
+   "gloss": "liberty",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1659,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "צֶדֶק",
+   "plain": "צדק",
+   "translit": "tsédek",
+   "gloss": "justice",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1660,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "שְׁקִיפוּת",
+   "plain": "שקיפות",
+   "translit": "shkifút",
+   "gloss": "transparency",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1661,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "יְעִילוּת",
+   "plain": "יעילות",
+   "translit": "ye'ilút",
+   "gloss": "efficiency",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1662,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "אֲמִינוּת",
+   "plain": "אמינות",
+   "translit": "aminút",
+   "gloss": "reliability, credibility",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1663,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "לְגִיטִימִיּוּת",
+   "plain": "לגיטימיות",
+   "translit": "legitímiyut",
+   "gloss": "legitimacy",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1664,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "סַמְכוּת",
+   "plain": "סמכות",
+   "translit": "samkhút",
+   "gloss": "authority",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1665,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "אִזּוּן",
+   "plain": "איזון",
+   "translit": "izún",
+   "gloss": "balance",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1666,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "פְּשָׁרָה",
+   "plain": "פשרה",
+   "translit": "pshará",
+   "gloss": "compromise",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1667,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "הַסְכָּמָה",
+   "plain": "הסכמה",
+   "translit": "haskamá",
+   "gloss": "consent, agreement",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1668,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "מַחְלֹקֶת",
+   "plain": "מחלוקת",
+   "translit": "makhlóket",
+   "gloss": "dispute, controversy",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1669,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "תְּפִיסָה",
+   "plain": "תפיסה",
+   "translit": "tfisá",
+   "gloss": "perception, conception",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1670,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "מְגַבְּלָה",
+   "plain": "מגבלה",
+   "translit": "megabalá",
+   "gloss": "limitation, restriction",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1671,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "יִתְרוֹן",
+   "plain": "יתרון",
+   "translit": "yitrón",
+   "gloss": "advantage",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1672,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "חִסָּרוֹן",
+   "plain": "חיסרון",
+   "translit": "khisarón",
+   "gloss": "disadvantage",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1673,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "מְטָרָה",
+   "plain": "מטרה",
+   "translit": "matará",
+   "gloss": "aim, goal",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1674,
+   "tags": [
+    "c1",
+    "c1-abstract-nouns"
+   ]
+  },
+  {
+   "lemma": "לְהַדְגִּישׁ",
+   "plain": "להדגיש",
+   "translit": "lehadgísh",
+   "gloss": "to emphasise",
+   "pos": "verb",
+   "rank": 1675,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְצַיֵּן",
+   "plain": "לציין",
+   "translit": "letsayén",
+   "gloss": "to note, mention",
+   "pos": "verb",
+   "rank": 1676,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַבְחִין",
+   "plain": "להבחין",
+   "translit": "lehavkhín",
+   "gloss": "to distinguish; to notice",
+   "pos": "verb",
+   "rank": 1677,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לִטְעֹן",
+   "plain": "לטעון",
+   "translit": "lit'ón",
+   "gloss": "to claim, argue",
+   "pos": "verb",
+   "rank": 1678,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְאַשֵּׁשׁ",
+   "plain": "לאשש",
+   "translit": "le'ashésh",
+   "gloss": "to corroborate",
+   "pos": "verb",
+   "rank": 1679,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַמְחִישׁ",
+   "plain": "להמחיש",
+   "translit": "lehamkhísh",
+   "gloss": "to illustrate",
+   "pos": "verb",
+   "rank": 1680,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְנַסֵּחַ",
+   "plain": "לנסח",
+   "translit": "lenasé'akh",
+   "gloss": "to formulate, phrase",
+   "pos": "verb",
+   "rank": 1681,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהִתְמַקֵּד",
+   "plain": "להתמקד",
+   "translit": "lehitmakéd",
+   "gloss": "to focus",
+   "pos": "verb",
+   "rank": 1682,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהִתְבַּסֵּס עַל",
+   "plain": "להתבסס על",
+   "translit": "lehitbasés al",
+   "gloss": "to be based on",
+   "pos": "verb",
+   "rank": 1683,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַצְדִּיק",
+   "plain": "להצדיק",
+   "translit": "lehatsdík",
+   "gloss": "to justify",
+   "pos": "verb",
+   "rank": 1684,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְיַשֵּׂם",
+   "plain": "ליישם",
+   "translit": "leyasém",
+   "gloss": "to implement, apply",
+   "pos": "verb",
+   "rank": 1685,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַעֲרִיךְ",
+   "plain": "להעריך",
+   "translit": "leha'aríkh",
+   "gloss": "to estimate; to appreciate",
+   "pos": "verb",
+   "rank": 1686,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְשַׁקֵּף",
+   "plain": "לשקף",
+   "translit": "leshakéf",
+   "gloss": "to reflect",
+   "pos": "verb",
+   "rank": 1687,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַשְׁלִים",
+   "plain": "להשלים",
+   "translit": "lehashlím",
+   "gloss": "to complete; to come to terms",
+   "pos": "verb",
+   "rank": 1688,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהִסְתַּפֵּק",
+   "plain": "להסתפק",
+   "translit": "lehistapék",
+   "gloss": "to make do (with)",
+   "pos": "verb",
+   "rank": 1689,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהִימָנַע",
+   "plain": "להימנע",
+   "translit": "lehimaná",
+   "gloss": "to avoid, abstain",
+   "pos": "verb",
+   "rank": 1690,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְעוֹדֵד",
+   "plain": "לעודד",
+   "translit": "le'odéd",
+   "gloss": "to encourage",
+   "pos": "verb",
+   "rank": 1691,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַגְבִּיל",
+   "plain": "להגביל",
+   "translit": "lehagbíl",
+   "gloss": "to limit",
+   "pos": "verb",
+   "rank": 1692,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַרְחִיב",
+   "plain": "להרחיב",
+   "translit": "leharkhív",
+   "gloss": "to expand",
+   "pos": "verb",
+   "rank": 1693,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְצַמְצֵם",
+   "plain": "לצמצם",
+   "translit": "letsamtsém",
+   "gloss": "to reduce",
+   "pos": "verb",
+   "rank": 1694,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לִמְנֹעַ",
+   "plain": "למנוע",
+   "translit": "limnó'a",
+   "gloss": "to prevent",
+   "pos": "verb",
+   "rank": 1695,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לִגְרֹם",
+   "plain": "לגרום",
+   "translit": "ligróm",
+   "gloss": "to cause",
+   "pos": "verb",
+   "rank": 1696,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהוֹבִיל",
+   "plain": "להוביל",
+   "translit": "lehovíl",
+   "gloss": "to lead",
+   "pos": "verb",
+   "rank": 1697,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהִתְיַחֵס לְ־",
+   "plain": "להתייחס ל־",
+   "translit": "lehityakhés le-",
+   "gloss": "to refer to, address",
+   "pos": "verb",
+   "rank": 1698,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַשְׁווֹת",
+   "plain": "להשוות",
+   "translit": "lehashvót",
+   "gloss": "to compare",
+   "pos": "verb",
+   "rank": 1699,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַסִּיק",
+   "plain": "להסיק",
+   "translit": "lehasík",
+   "gloss": "to infer, conclude",
+   "pos": "verb",
+   "rank": 1700,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְהַנִּיחַ",
+   "plain": "להניח",
+   "translit": "lehaní'akh",
+   "gloss": "to assume; to place",
+   "pos": "verb",
+   "rank": 1701,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְשַׁלֵּב",
+   "plain": "לשלב",
+   "translit": "leshalév",
+   "gloss": "to combine, integrate",
+   "pos": "verb",
+   "rank": 1702,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "לְקַדֵּם",
+   "plain": "לקדם",
+   "translit": "lekadém",
+   "gloss": "to promote, advance",
+   "pos": "verb",
+   "rank": 1703,
+   "tags": [
+    "c1",
+    "c1-formal-verbs"
    ]
   }
  ]

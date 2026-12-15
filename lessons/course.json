@@ -1334,6 +1334,18 @@
      "he": "זֶהוּת וְחֶבְרָה",
      "title": "Identity and society",
      "file": "vt-identity.json"
+    },
+    {
+     "id": "c1-abstract-nouns",
+     "he": "שְׁמוֹת עֶצֶם מֻפְשָׁטִים",
+     "title": "Abstract nouns for argument",
+     "file": "c1-abstract-nouns.json"
+    },
+    {
+     "id": "c1-formal-verbs",
+     "he": "פְּעָלִים בְּמִשְׁלָב גָּבוֹהַ",
+     "title": "Formal verbs for writing",
+     "file": "c1-formal-verbs.json"
     }
    ]
   },
