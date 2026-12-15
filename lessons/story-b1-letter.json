@@ -1,0 +1,133 @@
+{
+ "he": "הַמִּכְתָּב",
+ "title": "The letter",
+ "section": "B1 · Stories",
+ "goal": "A story about finding an old letter, with past perfect meanings and reported speech.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַמִּכְתָּב",
+   "text": "כְּשֶׁפִּנִּינוּ אֶת הַדִּירָה שֶׁל סַבְתָּא אַחֲרֵי שֶׁעָבְרָה לְבֵית אָבוֹת, מָצָאתִי בְּמְגֵרָה קֻפְסַת פַּח יְשָׁנָה. בְּתוֹכָהּ הָיָה מִכְתָּב בִּכְתַב יָד, בְּעִבְרִית מְלֵאָה טָעֻיּוֹת. הוּא נִכְתַּב בִּשְׁנַת 1949 עַל יְדֵי בָּחוּר בְּשֵׁם אַבְרָהָם, שֶׁכָּתַב שֶׁהוּא לוֹמֵד עִבְרִית בָּאֻלְפָּן וְשֶׁהוּא מְקַוֶּה לִפְגֹּשׁ אוֹתָהּ שׁוּב בַּשַּׁבָּת הַבָּאָה. לֹא הִכַּרְתִּי שׁוּם אַבְרָהָם בַּמִּשְׁפָּחָה; סַבָּא שֶׁלִּי קְרָאוּ לוֹ יַעֲקֹב. נָסַעְתִּי לְבֵית הָאָבוֹת וְהֶרְאֵיתִי לָהּ אֶת הַמִּכְתָּב. הִיא קָרְאָה, חִיְּכָה, וְאָמְרָה שֶׁאַבְרָהָם הָיָה הָאַהֲבָה הָרִאשׁוֹנָה שֶׁלָּהּ, שֶׁהוּא נִפְצַע בַּמִּלְחָמָה וְעָבַר לְקִבּוּץ בַּצָּפוֹן, וְשֶׁהֵם לֹא נִפְגְּשׁוּ יוֹתֵר. \"אֲבָל לָמָּה שָׁמַרְתְּ אֶת זֶה שִׁבְעִים שָׁנָה?\" שָׁאַלְתִּי. \"כִּי הוּא הָיָה הָרִאשׁוֹן שֶׁכָּתַב לִי בְּעִבְרִית,\" הִיא עָנְתָה, \"וְאַף אֶחָד לֹא תִּקֵּן לוֹ אֶת הַטָּעֻיּוֹת.\"",
+   "en": "When we cleared out Grandma's flat after she moved to an old people's home, I found a tin box in a drawer. Inside was a handwritten letter, in Hebrew full of mistakes. It had been written in 1949 by a young man called Avraham, who wrote that he was learning Hebrew at the ulpan and that he hoped to meet her again the following Shabbat. I didn't know any Avraham in the family; my grandpa was called Yaakov. I went to the home and showed her the letter. She read it, smiled, and said that Avraham had been her first love, that he had been wounded in the war and moved to a kibbutz in the north, and that they never met again. 'But why did you keep this for seventy years?' I asked. 'Because he was the first who wrote to me in Hebrew,' she answered, 'and nobody corrected his mistakes.'",
+   "questions": [
+    {
+     "prompt": "Where was the letter?",
+     "answer": "in a tin box in a drawer",
+     "options": [
+      "in a tin box in a drawer",
+      "in a book",
+      "under the bed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who was Avraham?",
+     "answer": "Grandma's first love",
+     "options": [
+      "Grandma's first love",
+      "Grandpa",
+      "her brother"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why did she keep the letter?",
+     "answer": "he was the first to write to her in Hebrew",
+     "options": [
+      "he was the first to write to her in Hebrew",
+      "it was valuable",
+      "she forgot about it"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "פִּנִּינוּ": "we cleared out",
+    "בֵּית אָבוֹת": "old people's home",
+    "מְגֵרָה": "drawer",
+    "קֻפְסַת פַּח": "tin box",
+    "בִּכְתַב יָד": "handwritten",
+    "טָעֻיּוֹת": "mistakes",
+    "עַל יְדֵי": "by",
+    "מְקַוֶּה": "hopes",
+    "לִפְגֹּשׁ": "to meet",
+    "חִיְּכָה": "smiled (she)",
+    "נִפְצַע": "was wounded",
+    "שָׁמַרְתְּ": "you (f.) kept",
+    "תִּקֵּן": "corrected"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "Hebrew has no pluperfect: 'had been written' is plain past **נִכְתַּב**, and 'that he was learning' keeps the present **לוֹמֵד** in reported speech."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בִּכְתַב יָד** means…",
+     "answer": "handwritten",
+     "options": [
+      "handwritten",
+      "tin box",
+      "you (f.) kept"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תִּקֵּן** means…",
+     "answer": "corrected",
+     "options": [
+      "corrected",
+      "you (f.) kept",
+      "drawer"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נִפְצַע** means…",
+     "answer": "was wounded",
+     "options": [
+      "was wounded",
+      "drawer",
+      "old people's home"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְגֵרָה** means…",
+     "answer": "drawer",
+     "options": [
+      "drawer",
+      "smiled (she)",
+      "handwritten"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קֻפְסַת פַּח** means…",
+     "answer": "tin box",
+     "options": [
+      "tin box",
+      "corrected",
+      "mistakes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חִיְּכָה** means…",
+     "answer": "smiled (she)",
+     "options": [
+      "smiled (she)",
+      "we cleared out",
+      "by"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

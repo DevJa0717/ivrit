@@ -1,0 +1,131 @@
+{
+ "he": "טְרֶמְפּ",
+ "title": "The hitchhike",
+ "section": "B1 · Stories",
+ "goal": "A road story with dialogue, conditionals and slang.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "טְרֶמְפּ",
+   "text": "בַּצָּבָא כֻּלָּם עָשׂוּ טְרֶמְפִּים, אֲבָל זֶה הָיָה הַטְּרֶמְפּ שֶׁאִיתַי לֹא יִשְׁכַּח. הוּא עָמַד בַּטְּרֶמְפִּיאָדָה בְּצֹמֶת גּוֹלָנִי, רָטֹב מִגֶּשֶׁם, כְּשֶׁמְּכוֹנִית יְשָׁנָה עָצְרָה לְיָדוֹ. הַנֶּהָג, אִישׁ מְבֻגָּר עִם כִּפָּה סְרוּגָה, שָׁאַל לְאָן הוּא צָרִיךְ. \"לִירוּשָׁלַיִם, אֲבָל גַּם עַד עַפּוּלָה זֶה אַחְלָה.\" \"תַּעֲלֶה, אֲנִי בְּדִיּוּק נוֹסֵעַ לִירוּשָׁלַיִם.\" כָּל הַדֶּרֶךְ הֵם דִּבְּרוּ: עַל פּוֹלִיטִיקָה, עַל כַּדּוּרֶגֶל, עַל הַבַּת שֶׁל הַנֶּהָג שֶׁגַּם הִיא בַּצָּבָא. הֵם לֹא הִסְכִּימוּ כִּמְעַט עַל שׁוּם דָּבָר, וְצָחֲקוּ הַרְבֵּה. כְּשֶׁהִגִּיעוּ לַתַּחֲנָה הַמֶּרְכָּזִית, אִיתַי שָׁאַל: \"אַתָּה גָּר כָּאן?\" \"לֹא,\" עָנָה הָאִישׁ, \"אֲנִי גָּר בִּטְבֶרְיָה. אֲבָל אִם הַבַּת שֶׁלִּי הָיְתָה עוֹמֶדֶת בַּגֶּשֶׁם, הָיִיתִי רוֹצֶה שֶׁמִּישֶׁהוּ יַסִּיעַ אוֹתָהּ עַד הַבַּיִת.\"",
+   "en": "In the army everyone hitchhiked, but this was the ride Itai would never forget. He was standing at the hitchhiking stop at Golani Junction, wet from the rain, when an old car stopped beside him. The driver, an older man with a knitted kippah, asked where he needed to go. 'Jerusalem, but even as far as Afula would be great.' 'Get in, I'm going to Jerusalem anyway.' The whole way they talked: about politics, about football, about the driver's daughter who was also in the army. They agreed on almost nothing, and laughed a lot. When they reached the central bus station, Itai asked: 'Do you live here?' 'No,' the man answered, 'I live in Tiberias. But if my daughter were standing in the rain, I'd want someone to drive her all the way home.'",
+   "questions": [
+    {
+     "prompt": "Where was Itai waiting?",
+     "answer": "at Golani Junction",
+     "options": [
+      "at Golani Junction",
+      "in Afula",
+      "in Tiberias"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did they talk about?",
+     "answer": "politics, football, the driver's daughter",
+     "options": [
+      "politics, football, the driver's daughter",
+      "only the weather",
+      "nothing"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why did the man drive to Jerusalem?",
+     "answer": "he'd want the same for his daughter",
+     "options": [
+      "he'd want the same for his daughter",
+      "he lived there",
+      "he had work there"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "טְרֶמְפּ": "a lift, hitchhike",
+    "טְרֶמְפִּיאָדָה": "hitchhiking stop",
+    "צֹמֶת": "junction",
+    "רָטֹב": "wet",
+    "עָצְרָה": "stopped (f.)",
+    "מְבֻגָּר": "older, adult",
+    "כִּפָּה סְרוּגָה": "knitted kippah",
+    "תַּעֲלֶה": "get in (lit. go up)",
+    "לֹא הִסְכִּימוּ": "didn't agree",
+    "צָחֲקוּ": "laughed",
+    "יַסִּיעַ": "would drive (someone)"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "A **כִּפָּה סְרוּגָה** (knitted kippah) usually marks the national-religious community. The **טְרֶמְפִּיאָדָה**, a bus-stop-like shelter for hitchhikers, is an Israeli institution, especially for soldiers."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**תַּעֲלֶה** means…",
+     "answer": "get in (lit. go up)",
+     "options": [
+      "get in (lit. go up)",
+      "wet",
+      "junction"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לֹא הִסְכִּימוּ** means…",
+     "answer": "didn't agree",
+     "options": [
+      "didn't agree",
+      "laughed",
+      "get in (lit. go up)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יַסִּיעַ** means…",
+     "answer": "would drive (someone)",
+     "options": [
+      "would drive (someone)",
+      "laughed",
+      "junction"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צָחֲקוּ** means…",
+     "answer": "laughed",
+     "options": [
+      "laughed",
+      "hitchhiking stop",
+      "get in (lit. go up)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עָצְרָה** means…",
+     "answer": "stopped (f.)",
+     "options": [
+      "stopped (f.)",
+      "older, adult",
+      "junction"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כִּפָּה סְרוּגָה** means…",
+     "answer": "knitted kippah",
+     "options": [
+      "knitted kippah",
+      "hitchhiking stop",
+      "laughed"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,131 @@
+{
+ "he": "הַשָּׁעוֹן שֶׁל סַבָּא",
+ "title": "Grandpa's watch",
+ "section": "A2 · Stories",
+ "goal": "A gentle family story mixing past and present.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַשָּׁעוֹן שֶׁל סַבָּא",
+   "text": "לְסַבָּא שֶׁלִּי הָיָה שָׁעוֹן יָשָׁן מִמָּרוֹקוֹ. הוּא קִבֵּל אוֹתוֹ מֵאַבָּא שֶׁלּוֹ בַּיּוֹם שֶׁעָלָה לָאָרֶץ, בִּשְׁנַת 1956. הַשָּׁעוֹן תָּמִיד אִחֵר בְּעֶשֶׂר דַּקּוֹת, אֲבָל סַבָּא לֹא רָצָה לְתַקֵּן אוֹתוֹ. \"עֶשֶׂר דַּקּוֹת זֶה לֹא כְּלוּם,\" הוּא אָמַר. \"מִי שֶׁמְּמַהֵר, מְאַחֵר.\" כְּשֶׁהָיִיתִי בַּת שְׁתֵּים עֶשְׂרֵה, סַבָּא נָתַן לִי אֶת הַשָּׁעוֹן. הַיּוֹם אֲנִי עוֹבֶדֶת בְּהַיְטֶק, וְהַכֹּל אֶצְלִי מָהִיר. אֲבָל אֲנִי עוֹד עוֹנֶדֶת אֶת הַשָּׁעוֹן שֶׁל סַבָּא, וְהוּא עוֹד מְאַחֵר בְּעֶשֶׂר דַּקּוֹת. וְכָל פַּעַם שֶׁאֲנִי מִסְתַּכֶּלֶת עָלָיו, אֲנִי נוֹשֶׁמֶת וּמַאֲטָה.",
+   "en": "My grandpa had an old watch from Morocco. He got it from his father on the day he immigrated to Israel, in 1956. The watch was always ten minutes slow, but Grandpa didn't want to fix it. 'Ten minutes is nothing,' he said. 'He who hurries is late.' When I was twelve, Grandpa gave me the watch. Today I work in high-tech, and everything in my life is fast. But I still wear Grandpa's watch, and it is still ten minutes slow. And every time I look at it, I breathe and slow down.",
+   "questions": [
+    {
+     "prompt": "Where was the watch from?",
+     "answer": "Morocco",
+     "options": [
+      "Morocco",
+      "Poland",
+      "Israel"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why didn't Grandpa fix it?",
+     "answer": "ten minutes didn't matter to him",
+     "options": [
+      "ten minutes didn't matter to him",
+      "it was too expensive",
+      "he didn't notice"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does the narrator do when she looks at it?",
+     "answer": "breathes and slows down",
+     "options": [
+      "breathes and slows down",
+      "fixes it",
+      "calls Grandpa"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "שָׁעוֹן": "watch, clock",
+    "קִבֵּל": "received",
+    "אִחֵר": "was late, slow",
+    "לְתַקֵּן": "to fix",
+    "מִי שֶׁמְּמַהֵר": "whoever hurries",
+    "מְאַחֵר": "is late",
+    "בַּת שְׁתֵּים עֶשְׂרֵה": "twelve years old (f.)",
+    "נָתַן": "gave",
+    "עוֹנֶדֶת": "wear (watch, jewellery; f.)",
+    "נוֹשֶׁמֶת": "breathe (f.)",
+    "מַאֲטָה": "slow down (f.)"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**עוֹנֵד** is the verb for wearing a watch or jewellery; for clothes it's **לוֹבֵשׁ**, for shoes **נוֹעֵל**, for a hat **חוֹבֵשׁ**. Hebrew is precise about 'wearing'."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**נָתַן** means…",
+     "answer": "gave",
+     "options": [
+      "gave",
+      "to fix",
+      "was late, slow"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עוֹנֶדֶת** means…",
+     "answer": "wear (watch, jewellery; f.)",
+     "options": [
+      "wear (watch, jewellery; f.)",
+      "breathe (f.)",
+      "gave"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַאֲטָה** means…",
+     "answer": "slow down (f.)",
+     "options": [
+      "slow down (f.)",
+      "breathe (f.)",
+      "was late, slow"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נוֹשֶׁמֶת** means…",
+     "answer": "breathe (f.)",
+     "options": [
+      "breathe (f.)",
+      "received",
+      "gave"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִי שֶׁמְּמַהֵר** means…",
+     "answer": "whoever hurries",
+     "options": [
+      "whoever hurries",
+      "is late",
+      "was late, slow"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בַּת שְׁתֵּים עֶשְׂרֵה** means…",
+     "answer": "twelve years old (f.)",
+     "options": [
+      "twelve years old (f.)",
+      "received",
+      "breathe (f.)"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

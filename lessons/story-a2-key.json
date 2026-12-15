@@ -1,0 +1,134 @@
+{
+ "he": "הַמַּפְתֵּחַ",
+ "title": "The key",
+ "section": "A2 · Stories",
+ "goal": "A short comic story in the past tense.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַמַּפְתֵּחַ",
+   "text": "יוֹנָתָן חָזַר הַבַּיְתָה מְאֻחָר בַּלַּיְלָה. הוּא הָיָה עָיֵף מְאוֹד. הוּא חִפֵּשׂ אֶת הַמַּפְתֵּחַ בַּכִּיס, אֲבָל הַמַּפְתֵּחַ לֹא הָיָה שָׁם. הוּא חִפֵּשׂ בַּתִּיק, וְגַם שָׁם לֹא הָיָה מַפְתֵּחַ. \"מָה עוֹשִׂים עַכְשָׁו?\" הוּא שָׁאַל אֶת עַצְמוֹ. הוּא לֹא רָצָה לְהָעִיר אֶת הַשְּׁכֵנִים. הוּא יָשַׁב עַל הַמַּדְרֵגוֹת וְהִתְקַשֵּׁר לְאָחִיו. \"אֲנִי בָּא עִם מַפְתֵּחַ,\" אָמַר הָאָח. אַחֲרֵי חֲצִי שָׁעָה הָאָח הִגִּיעַ, צָחַק, וְהֶרְאָה לְיוֹנָתָן אֶת הַדֶּלֶת: הַמַּפְתֵּחַ הָיָה בַּמַּנְעוּל כָּל הַזְּמַן.",
+   "en": "Yonatan came home late at night. He was very tired. He looked for the key in his pocket, but the key wasn't there. He looked in his bag, and there was no key there either. 'What do I do now?' he asked himself. He didn't want to wake the neighbours. He sat on the stairs and called his brother. 'I'm coming with a key,' said his brother. Half an hour later his brother arrived, laughed, and showed Yonatan the door: the key had been in the lock the whole time.",
+   "questions": [
+    {
+     "prompt": "Where did Yonatan look first?",
+     "answer": "in his pocket",
+     "options": [
+      "in his pocket",
+      "in his bag",
+      "under the mat"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Whom did he call?",
+     "answer": "his brother",
+     "options": [
+      "his brother",
+      "the neighbours",
+      "a locksmith"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where was the key?",
+     "answer": "in the lock",
+     "options": [
+      "in the lock",
+      "in the bag",
+      "at his brother's"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "חָזַר": "returned",
+    "הַבַּיְתָה": "home(wards)",
+    "מְאֻחָר": "late",
+    "עָיֵף": "tired",
+    "חִפֵּשׂ": "looked for",
+    "הַכִּיס": "the pocket",
+    "הַתִּיק": "the bag",
+    "לְהָעִיר": "to wake",
+    "הַמַּדְרֵגוֹת": "the stairs",
+    "לְאָחִיו": "to his brother",
+    "צָחַק": "laughed",
+    "הֶרְאָה": "showed",
+    "בַּמַּנְעוּל": "in the lock",
+    "כָּל הַזְּמַן": "the whole time"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**הַבַּיְתָה** has the old ending **־ָה** 'towards': **הַבַּיְתָה** home(wards), **יָמִינָה** to the right, **צָפוֹנָה** northwards."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַבַּיְתָה** means…",
+     "answer": "home(wards)",
+     "options": [
+      "home(wards)",
+      "the pocket",
+      "in the lock"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְאָחִיו** means…",
+     "answer": "to his brother",
+     "options": [
+      "to his brother",
+      "looked for",
+      "the whole time"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הֶרְאָה** means…",
+     "answer": "showed",
+     "options": [
+      "showed",
+      "in the lock",
+      "home(wards)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צָחַק** means…",
+     "answer": "laughed",
+     "options": [
+      "laughed",
+      "showed",
+      "to wake"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמַּדְרֵגוֹת** means…",
+     "answer": "the stairs",
+     "options": [
+      "the stairs",
+      "looked for",
+      "to wake"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עָיֵף** means…",
+     "answer": "tired",
+     "options": [
+      "tired",
+      "showed",
+      "to wake"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

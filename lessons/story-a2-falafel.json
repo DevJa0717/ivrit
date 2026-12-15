@@ -1,0 +1,128 @@
+{
+ "he": "הַפָלָאפֶל הֲכִי טוֹב",
+ "title": "The best falafel",
+ "section": "A2 · Stories",
+ "goal": "A light story about a disagreement between friends.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַפָלָאפֶל הֲכִי טוֹב",
+   "text": "דָּנִי וְעוֹמֶר הֵם חֲבֵרִים טוֹבִים, אֲבָל יֵשׁ דָּבָר אֶחָד שֶׁהֵם לֹא מַסְכִּימִים עָלָיו: אֵיפֹה הַפָלָאפֶל הֲכִי טוֹב בָּעִיר. דָּנִי אוֹמֵר שֶׁהַדּוּכָן לְיַד הַשּׁוּק הוּא הֲכִי טוֹב, כִּי הַכַּדּוּרִים יְרֻקִּים וּפְרִיכִים. עוֹמֶר אוֹמֵר שֶׁהַמָּקוֹם לְיַד הַתַּחֲנָה יוֹתֵר טוֹב, כִּי שָׁם יֵשׁ חֲמִשָּׁה סוּגִים שֶׁל סָלָט. יוֹם אֶחָד הֵם הֶחְלִיטוּ לַעֲשׂוֹת מִבְחָן. הֵם קָנוּ מָנָה בְּכָל מָקוֹם, וְנָתְנוּ לַחֲבֵרָה שֶׁלָּהֶם, נוֹגָה, לִטְעֹם בְּלִי לָדַעַת מָה מֵאֵיפֹה. נוֹגָה טָעֲמָה, חָשְׁבָה הַרְבֵּה, וּבַסּוֹף אָמְרָה: \"שְׁנֵיהֶם טְעִימִים. אֲבָל הַחוּמוּס שֶׁל אִמָּא שֶׁלִּי יוֹתֵר טוֹב מִשְּׁנֵיהֶם.\"",
+   "en": "Dani and Omer are good friends, but there is one thing they don't agree on: where the best falafel in town is. Dani says the stand by the market is the best, because the balls are green and crispy. Omer says the place by the station is better, because they have five kinds of salad there. One day they decided to do a test. They bought a portion at each place and gave them to their friend Noga to taste without knowing which was from where. Noga tasted, thought for a long time, and finally said: 'They're both tasty. But my mother's hummus is better than both.'",
+   "questions": [
+    {
+     "prompt": "What do Dani and Omer disagree about?",
+     "answer": "where the best falafel is",
+     "options": [
+      "where the best falafel is",
+      "which football team is best",
+      "where to live"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why does Omer prefer his place?",
+     "answer": "it has five kinds of salad",
+     "options": [
+      "it has five kinds of salad",
+      "the balls are green",
+      "it's cheaper"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did Noga say in the end?",
+     "answer": "her mother's hummus is better",
+     "options": [
+      "her mother's hummus is better",
+      "Dani is right",
+      "Omer is right"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מַסְכִּימִים": "agree",
+    "הַדּוּכָן": "the stand",
+    "הַכַּדּוּרִים": "the balls",
+    "יְרֻקִּים": "green (pl.)",
+    "פְּרִיכִים": "crispy",
+    "סוּגִים": "kinds",
+    "הֶחְלִיטוּ": "decided",
+    "מִבְחָן": "test",
+    "מָנָה": "portion",
+    "לִטְעֹם": "to taste",
+    "טָעֲמָה": "tasted (she)",
+    "שְׁנֵיהֶם": "both of them"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מִבְחָן** means…",
+     "answer": "test",
+     "options": [
+      "test",
+      "agree",
+      "kinds"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פְּרִיכִים** means…",
+     "answer": "crispy",
+     "options": [
+      "crispy",
+      "portion",
+      "kinds"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מָנָה** means…",
+     "answer": "portion",
+     "options": [
+      "portion",
+      "both of them",
+      "test"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סוּגִים** means…",
+     "answer": "kinds",
+     "options": [
+      "kinds",
+      "tasted (she)",
+      "green (pl.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַכַּדּוּרִים** means…",
+     "answer": "the balls",
+     "options": [
+      "the balls",
+      "to taste",
+      "agree"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יְרֻקִּים** means…",
+     "answer": "green (pl.)",
+     "options": [
+      "green (pl.)",
+      "both of them",
+      "tasted (she)"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

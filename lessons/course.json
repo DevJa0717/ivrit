@@ -343,6 +343,33 @@
    ]
   },
   {
+   "label": "A2 · Short stories",
+   "title": "Short stories",
+   "lessons": [
+    {
+     "id": "story-a2-key",
+     "he": "הַמַּפְתֵּחַ",
+     "title": "The key",
+     "file": "story-a2-key.json",
+     "reading": true
+    },
+    {
+     "id": "story-a2-grandpa",
+     "he": "הַשָּׁעוֹן שֶׁל סַבָּא",
+     "title": "Grandpa's watch",
+     "file": "story-a2-grandpa.json",
+     "reading": true
+    },
+    {
+     "id": "story-a2-falafel",
+     "he": "הַפָלָאפֶל הֲכִי טוֹב",
+     "title": "The best falafel",
+     "file": "story-a2-falafel.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "A2 · Core vocabulary",
    "title": "The most useful verbs, adjectives and adverbs",
    "lessons": [
@@ -866,6 +893,27 @@
      "he": "הַחֹרֶף בַּקִּבּוּץ",
      "title": "Winter on the kibbutz",
      "file": "story-kibbutz.json",
+     "reading": true
+    },
+    {
+     "id": "story-b1-letter",
+     "he": "הַמִּכְתָּב",
+     "title": "The letter",
+     "file": "story-b1-letter.json",
+     "reading": true
+    },
+    {
+     "id": "story-b1-hitchhike",
+     "he": "טְרֶמְפּ",
+     "title": "The hitchhike",
+     "file": "story-b1-hitchhike.json",
+     "reading": true
+    },
+    {
+     "id": "story-b1-shabbat-elevator",
+     "he": "מַעֲלִית שַׁבָּת",
+     "title": "The Shabbat lift",
+     "file": "story-b1-shabbat-elevator.json",
      "reading": true
     }
    ]

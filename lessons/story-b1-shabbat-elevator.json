@@ -1,0 +1,134 @@
+{
+ "he": "מַעֲלִית שַׁבָּת",
+ "title": "The Shabbat lift",
+ "section": "B1 · Stories",
+ "goal": "A comic story set in a Jerusalem hospital.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "מַעֲלִית שַׁבָּת",
+   "text": "כָּל מִי שֶׁבִּקֵּר בְּבֵית חוֹלִים בִּירוּשָׁלַיִם בְּשַׁבָּת מַכִּיר אוֹתָהּ: מַעֲלִית הַשַּׁבָּת, שֶׁעוֹצֶרֶת בְּכָל קוֹמָה לְבַד, כְּדֵי שֶׁאַף אֶחָד לֹא יִצְטָרֵךְ לִלְחֹץ עַל כַּפְתּוֹר. לִיאוֹר, שֶׁבָּא לְבַקֵּר אֶת אִשְׁתּוֹ שֶׁיָּלְדָה, לֹא יָדַע אֶת זֶה. הוּא נִכְנַס לַמַּעֲלִית בַּקּוֹמָה הַתַּחְתּוֹנָה עִם זֵר פְּרָחִים עֲנָקִי, וְחִכָּה. הַמַּעֲלִית עָצְרָה בַּקּוֹמָה הָרִאשׁוֹנָה. אַחַר כָּךְ בַּשְּׁנִיָּה. בַּשְּׁלִישִׁית נִכְנְסָה מִשְׁפָּחָה עִם שְׁלוֹשָׁה יְלָדִים. בָּרְבִיעִית נִכְנַס רַב זָקֵן. כְּשֶׁהִגִּיעוּ לַקּוֹמָה הָעֲשִׂירִית, הַיְּלָדִים כְּבָר שָׁרוּ שִׁירֵי שַׁבָּת, הָרַב סִפֵּר בְּדִיחוֹת, וְהַפְּרָחִים חֻלְּקוּ לְכֻלָּם. לִיאוֹר הִגִּיעַ לְאִשְׁתּוֹ עִם פֶּרַח אֶחָד בִּלְבַד. \"מָה קָרָה לַזֵּר?\" הִיא שָׁאֲלָה. \"מַעֲלִית שַׁבָּת,\" הוּא עָנָה, \"אֲנִי אַסְבִּיר לָךְ אַחַר כָּךְ. מַזָּל טוֹב!\"",
+   "en": "Anyone who has visited a hospital in Jerusalem on Shabbat knows it: the Shabbat lift, which stops at every floor by itself, so that nobody has to press a button. Lior, who had come to visit his wife who had just given birth, didn't know this. He got into the lift on the bottom floor with a huge bouquet of flowers, and waited. The lift stopped on the first floor. Then on the second. On the third a family with three children got in. On the fourth an old rabbi got in. By the time they reached the tenth floor, the children were singing Shabbat songs, the rabbi was telling jokes, and the flowers had been handed out to everyone. Lior reached his wife with just one flower. 'What happened to the bouquet?' she asked. 'Shabbat lift,' he answered, 'I'll explain later. Mazal tov!'",
+   "questions": [
+    {
+     "prompt": "Why does the Shabbat lift stop at every floor?",
+     "answer": "so nobody has to press a button",
+     "options": [
+      "so nobody has to press a button",
+      "it's broken",
+      "to save electricity"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why was Lior at the hospital?",
+     "answer": "his wife had given birth",
+     "options": [
+      "his wife had given birth",
+      "he was ill",
+      "to visit the rabbi"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happened to the flowers?",
+     "answer": "they were handed out in the lift",
+     "options": [
+      "they were handed out in the lift",
+      "he dropped them",
+      "the rabbi took them"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "מַעֲלִית": "lift, elevator",
+    "לְבַד": "by itself",
+    "יִצְטָרֵךְ": "will need",
+    "לִלְחֹץ": "to press",
+    "כַּפְתּוֹר": "button",
+    "יָלְדָה": "gave birth",
+    "הַתַּחְתּוֹנָה": "the bottom",
+    "זֵר פְּרָחִים": "bouquet",
+    "עֲנָקִי": "huge",
+    "רַב": "rabbi",
+    "בְּדִיחוֹת": "jokes",
+    "חֻלְּקוּ": "were handed out",
+    "בִּלְבַד": "only",
+    "מַזָּל טוֹב": "congratulations"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "Observant Jews avoid operating electrical devices on Shabbat, so hospitals and many buildings have a **מַעֲלִית שַׁבָּת** that runs automatically. **מַזָּל טוֹב** is for births, weddings and birthdays; for a happy occasion in general, **בְּשָׁעָה טוֹבָה**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**לְבַד** means…",
+     "answer": "by itself",
+     "options": [
+      "by itself",
+      "gave birth",
+      "only"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**רַב** means…",
+     "answer": "rabbi",
+     "options": [
+      "rabbi",
+      "button",
+      "congratulations"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֻלְּקוּ** means…",
+     "answer": "were handed out",
+     "options": [
+      "were handed out",
+      "only",
+      "by itself"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּדִיחוֹת** means…",
+     "answer": "jokes",
+     "options": [
+      "jokes",
+      "were handed out",
+      "bouquet"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עֲנָקִי** means…",
+     "answer": "huge",
+     "options": [
+      "huge",
+      "button",
+      "bouquet"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לִלְחֹץ** means…",
+     "answer": "to press",
+     "options": [
+      "to press",
+      "were handed out",
+      "bouquet"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
