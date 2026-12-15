@@ -1367,6 +1367,12 @@
      "he": "וָואטְסְאַפּ",
      "title": "WhatsApp Hebrew",
      "file": "slang-texting.json"
+    },
+    {
+     "id": "slang-bank",
+     "he": "סְלֶנְג עַכְשָׁוִי",
+     "title": "Slang bank: לִזְרֹם, לַחְפֹּר, בַּקְּטַנָּה, לַעֲשׂוֹת חַיִּים",
+     "file": "slang-bank.json"
     }
    ],
    "colloquial": true

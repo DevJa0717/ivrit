@@ -1,0 +1,606 @@
+{
+ "he": "סְלֶנְג עַכְשָׁוִי",
+ "title": "Slang bank: לִזְרֹם, לַחְפֹּר, בַּקְּטַנָּה, לַעֲשׂוֹת חַיִּים",
+ "section": "Colloquial · Unit 1",
+ "goal": "Understand and use twenty everyday slang words.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Twenty more slang words you'll hear from anyone under fifty: at work, on the bus, in every WhatsApp group. Several come from Arabic (*חַרְטָא*), Yiddish (*מְעַפָּן*) or English (*לְהַבְרִיז* from 'breeze'). Read the table, then let Practice test meaning, completion and use."
+  },
+  {
+   "type": "table",
+   "title": "20 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**לִזְרֹם**",
+     "to go with the flow, be up for it",
+     "to flow",
+     "*אני זורם, מה שתחליטו.* I'm easy, whatever you decide."
+    ],
+    [
+     "**מַגְנִיב**",
+     "cool",
+     "magnetising",
+     "*איזה מגניב, איפה קנית את זה?* How cool, where did you buy it?"
+    ],
+    [
+     "**חַרְטָא**",
+     "nonsense, rubbish",
+     "(Arabic) rubbish",
+     "*מה שהוא אומר זה חרטא.* What he's saying is rubbish."
+    ],
+    [
+     "**לַחְפֹּר**",
+     "to go on and on, bore someone",
+     "to dig",
+     "*די לחפור, הבנו!* Stop going on, we get it!"
+    ],
+    [
+     "**חוֹפֵר**",
+     "someone who talks too much",
+     "digger",
+     "*הוא חופר ברמות.* He goes on and on."
+    ],
+    [
+     "**פְּצָצָה**",
+     "great, a knockout",
+     "bomb",
+     "*המסיבה הייתה פצצה.* The party was amazing."
+    ],
+    [
+     "**טֵרוּף**",
+     "insane (in a good way)",
+     "madness",
+     "*ההופעה הייתה טירוף!* The gig was insane!"
+    ],
+    [
+     "**לְגַמְרֵי**",
+     "totally, absolutely (agreeing)",
+     "completely",
+     "*בא לך פיצה? – לגמרי.* Fancy pizza? – Totally."
+    ],
+    [
+     "**בַּקְּטַנָּה**",
+     "no big deal, chill",
+     "in the small one",
+     "*אל תדאג, בקטנה.* Don't worry, no big deal."
+    ],
+    [
+     "**בְּכֵיף**",
+     "gladly, with pleasure",
+     "with fun",
+     "*תודה! – בכיף.* Thanks! – My pleasure."
+    ],
+    [
+     "**לַעֲשׂוֹת חַיִּים**",
+     "to have a great time",
+     "to make life",
+     "*עשינו חיים באילת.* We had a blast in Eilat."
+    ],
+    [
+     "**שָׁוֶה**",
+     "worth it; hot, good-looking",
+     "worth",
+     "*הסרט שווה.* The film's worth seeing."
+    ],
+    [
+     "**מְעַפָּן**",
+     "crappy, rubbish",
+     "(Yiddish) lousy",
+     "*איזה מזג אוויר מעפן.* What crappy weather."
+    ],
+    [
+     "**חְנוּן**",
+     "nerd, geek",
+     "nerd",
+     "*הוא חנון של מחשבים.* He's a computer geek."
+    ],
+    [
+     "**לְהִתְבָּאֵס**",
+     "to be bummed out",
+     "to get bummed",
+     "*התבאסתי שלא באת.* I was bummed you didn't come."
+    ],
+    [
+     "**מַשֶּׁהוּ מַשֶּׁהוּ**",
+     "really something, fantastic",
+     "something something",
+     "*האוכל פה משהו משהו.* The food here is really something."
+    ],
+    [
+     "**פִּיצוּץ**",
+     "terrific, a blast",
+     "explosion",
+     "*יום פיצוץ!* A terrific day!"
+    ],
+    [
+     "**לְהַבְרִיז**",
+     "to skip, bunk off; stand someone up",
+     "to bunk (from 'breeze')",
+     "*הוא הבריז לי מהפגישה.* He stood me up."
+    ],
+    [
+     "**לְהִתְקַטְנֵן**",
+     "to nitpick, be petty",
+     "to make oneself small",
+     "*אל תתקטנן על עשרה שקלים.* Don't be petty over ten shekels."
+    ],
+    [
+     "**סְגוּרִים**",
+     "agreed, we're set",
+     "closed (pl.)",
+     "*אז סגורים על שמונה?* So we're set for eight?"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**לִזְרֹם** means…",
+     "answer": "to go with the flow, be up for it",
+     "options": [
+      "to go with the flow, be up for it",
+      "no big deal, chill",
+      "to nitpick, be petty",
+      "great, a knockout"
+     ],
+     "why": "Literally 'to flow'. אני זורם, מה שתחליטו. *I'm easy, whatever you decide.*"
+    },
+    {
+     "prompt": "**מַגְנִיב** means…",
+     "answer": "cool",
+     "options": [
+      "cool",
+      "crappy, rubbish",
+      "terrific, a blast",
+      "to go on and on, bore someone"
+     ],
+     "why": "Literally 'magnetising'. איזה מגניב, איפה קנית את זה? *How cool, where did you buy it?*"
+    },
+    {
+     "prompt": "**חַרְטָא** means…",
+     "answer": "nonsense, rubbish",
+     "options": [
+      "nonsense, rubbish",
+      "to go with the flow, be up for it",
+      "terrific, a blast",
+      "gladly, with pleasure"
+     ],
+     "why": "Literally '(Arabic) rubbish'. מה שהוא אומר זה חרטא. *What he's saying is rubbish.*"
+    },
+    {
+     "prompt": "**לַחְפֹּר** means…",
+     "answer": "to go on and on, bore someone",
+     "options": [
+      "to go on and on, bore someone",
+      "to nitpick, be petty",
+      "no big deal, chill",
+      "totally, absolutely (agreeing)"
+     ],
+     "why": "Literally 'to dig'. די לחפור, הבנו! *Stop going on, we get it!*"
+    },
+    {
+     "prompt": "**חוֹפֵר** means…",
+     "answer": "someone who talks too much",
+     "options": [
+      "someone who talks too much",
+      "terrific, a blast",
+      "to nitpick, be petty",
+      "agreed, we're set"
+     ],
+     "why": "Literally 'digger'. הוא חופר ברמות. *He goes on and on.*"
+    },
+    {
+     "prompt": "**פְּצָצָה** means…",
+     "answer": "great, a knockout",
+     "options": [
+      "great, a knockout",
+      "nerd, geek",
+      "someone who talks too much",
+      "no big deal, chill"
+     ],
+     "why": "Literally 'bomb'. המסיבה הייתה פצצה. *The party was amazing.*"
+    },
+    {
+     "prompt": "**טֵרוּף** means…",
+     "answer": "insane (in a good way)",
+     "options": [
+      "insane (in a good way)",
+      "someone who talks too much",
+      "to skip, bunk off; stand someone up",
+      "nerd, geek"
+     ],
+     "why": "Literally 'madness'. ההופעה הייתה טירוף! *The gig was insane!*"
+    },
+    {
+     "prompt": "**לְגַמְרֵי** means…",
+     "answer": "totally, absolutely (agreeing)",
+     "options": [
+      "totally, absolutely (agreeing)",
+      "to go with the flow, be up for it",
+      "nonsense, rubbish",
+      "great, a knockout"
+     ],
+     "why": "Literally 'completely'. בא לך פיצה? – לגמרי. *Fancy pizza? – Totally.*"
+    },
+    {
+     "prompt": "**בַּקְּטַנָּה** means…",
+     "answer": "no big deal, chill",
+     "options": [
+      "no big deal, chill",
+      "agreed, we're set",
+      "cool",
+      "to have a great time"
+     ],
+     "why": "Literally 'in the small one'. אל תדאג, בקטנה. *Don't worry, no big deal.*"
+    },
+    {
+     "prompt": "**בְּכֵיף** means…",
+     "answer": "gladly, with pleasure",
+     "options": [
+      "gladly, with pleasure",
+      "to go with the flow, be up for it",
+      "no big deal, chill",
+      "terrific, a blast"
+     ],
+     "why": "Literally 'with fun'. תודה! – בכיף. *Thanks! – My pleasure.*"
+    },
+    {
+     "prompt": "**לַעֲשׂוֹת חַיִּים** means…",
+     "answer": "to have a great time",
+     "options": [
+      "to have a great time",
+      "nerd, geek",
+      "to be bummed out",
+      "agreed, we're set"
+     ],
+     "why": "Literally 'to make life'. עשינו חיים באילת. *We had a blast in Eilat.*"
+    },
+    {
+     "prompt": "**שָׁוֶה** means…",
+     "answer": "worth it; hot, good-looking",
+     "options": [
+      "worth it; hot, good-looking",
+      "agreed, we're set",
+      "really something, fantastic",
+      "someone who talks too much"
+     ],
+     "why": "Literally 'worth'. הסרט שווה. *The film's worth seeing.*"
+    },
+    {
+     "prompt": "**מְעַפָּן** means…",
+     "answer": "crappy, rubbish",
+     "options": [
+      "crappy, rubbish",
+      "worth it; hot, good-looking",
+      "to go on and on, bore someone",
+      "cool"
+     ],
+     "why": "Literally '(Yiddish) lousy'. איזה מזג אוויר מעפן. *What crappy weather.*"
+    },
+    {
+     "prompt": "**חְנוּן** means…",
+     "answer": "nerd, geek",
+     "options": [
+      "nerd, geek",
+      "someone who talks too much",
+      "terrific, a blast",
+      "insane (in a good way)"
+     ],
+     "why": "Literally 'nerd'. הוא חנון של מחשבים. *He's a computer geek.*"
+    },
+    {
+     "prompt": "**לְהִתְבָּאֵס** means…",
+     "answer": "to be bummed out",
+     "options": [
+      "to be bummed out",
+      "no big deal, chill",
+      "nerd, geek",
+      "gladly, with pleasure"
+     ],
+     "why": "Literally 'to get bummed'. התבאסתי שלא באת. *I was bummed you didn't come.*"
+    },
+    {
+     "prompt": "**מַשֶּׁהוּ מַשֶּׁהוּ** means…",
+     "answer": "really something, fantastic",
+     "options": [
+      "really something, fantastic",
+      "nerd, geek",
+      "to skip, bunk off; stand someone up",
+      "crappy, rubbish"
+     ],
+     "why": "Literally 'something something'. האוכל פה משהו משהו. *The food here is really something.*"
+    },
+    {
+     "prompt": "**פִּיצוּץ** means…",
+     "answer": "terrific, a blast",
+     "options": [
+      "terrific, a blast",
+      "agreed, we're set",
+      "worth it; hot, good-looking",
+      "nerd, geek"
+     ],
+     "why": "Literally 'explosion'. יום פיצוץ! *A terrific day!*"
+    },
+    {
+     "prompt": "**לְהַבְרִיז** means…",
+     "answer": "to skip, bunk off; stand someone up",
+     "options": [
+      "to skip, bunk off; stand someone up",
+      "agreed, we're set",
+      "totally, absolutely (agreeing)",
+      "to have a great time"
+     ],
+     "why": "Literally 'to bunk (from 'breeze')'. הוא הבריז לי מהפגישה. *He stood me up.*"
+    },
+    {
+     "prompt": "**לְהִתְקַטְנֵן** means…",
+     "answer": "to nitpick, be petty",
+     "options": [
+      "to nitpick, be petty",
+      "to go with the flow, be up for it",
+      "no big deal, chill",
+      "great, a knockout"
+     ],
+     "why": "Literally 'to make oneself small'. אל תתקטנן על עשרה שקלים. *Don't be petty over ten shekels.*"
+    },
+    {
+     "prompt": "**סְגוּרִים** means…",
+     "answer": "agreed, we're set",
+     "options": [
+      "agreed, we're set",
+      "to have a great time",
+      "to skip, bunk off; stand someone up",
+      "to go on and on, bore someone"
+     ],
+     "why": "Literally 'closed (pl.)'. אז סגורים על שמונה? *So we're set for eight?*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **לַעֲשׂוֹת ___** (to have a great time)",
+     "answer": "חַיִּים",
+     "options": [
+      "חַיִּים",
+      "טֵרוּף",
+      "בַּקְּטַנָּה",
+      "בְּכֵיף"
+     ],
+     "why": "לַעֲשׂוֹת חַיִּים"
+    },
+    {
+     "prompt": "Complete: **___ מַשֶּׁהוּ** (really something, fantastic)",
+     "answer": "מַשֶּׁהוּ",
+     "options": [
+      "מַשֶּׁהוּ",
+      "לַחְפֹּר",
+      "חַרְטָא",
+      "פִּיצוּץ"
+     ],
+     "why": "מַשֶּׁהוּ מַשֶּׁהוּ"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *I'm easy, whatever you decide.*",
+     "answer": "לִזְרֹם",
+     "options": [
+      "לִזְרֹם",
+      "פִּיצוּץ",
+      "לַחְפֹּר"
+     ],
+     "why": "אני זורם, מה שתחליטו."
+    },
+    {
+     "prompt": "Which fits? *How cool, where did you buy it?*",
+     "answer": "מַגְנִיב",
+     "options": [
+      "מַגְנִיב",
+      "מְעַפָּן",
+      "לַחְפֹּר"
+     ],
+     "why": "איזה מגניב, איפה קנית את זה?"
+    },
+    {
+     "prompt": "Which fits? *What he's saying is rubbish.*",
+     "answer": "חַרְטָא",
+     "options": [
+      "חַרְטָא",
+      "לְהִתְבָּאֵס",
+      "פְּצָצָה"
+     ],
+     "why": "מה שהוא אומר זה חרטא."
+    },
+    {
+     "prompt": "Which fits? *Stop going on, we get it!*",
+     "answer": "לַחְפֹּר",
+     "options": [
+      "לַחְפֹּר",
+      "לִזְרֹם",
+      "לַעֲשׂוֹת חַיִּים"
+     ],
+     "why": "די לחפור, הבנו!"
+    },
+    {
+     "prompt": "Which fits? *He goes on and on.*",
+     "answer": "חוֹפֵר",
+     "options": [
+      "חוֹפֵר",
+      "לְהִתְבָּאֵס",
+      "סְגוּרִים"
+     ],
+     "why": "הוא חופר ברמות."
+    },
+    {
+     "prompt": "Which fits? *The party was amazing.*",
+     "answer": "פְּצָצָה",
+     "options": [
+      "פְּצָצָה",
+      "לַחְפֹּר",
+      "מַגְנִיב"
+     ],
+     "why": "המסיבה הייתה פצצה."
+    },
+    {
+     "prompt": "Which fits? *The gig was insane!*",
+     "answer": "טֵרוּף",
+     "options": [
+      "טֵרוּף",
+      "מַגְנִיב",
+      "חְנוּן"
+     ],
+     "why": "ההופעה הייתה טירוף!"
+    },
+    {
+     "prompt": "Which fits? *Fancy pizza? – Totally.*",
+     "answer": "לְגַמְרֵי",
+     "options": [
+      "לְגַמְרֵי",
+      "סְגוּרִים",
+      "שָׁוֶה"
+     ],
+     "why": "בא לך פיצה? – לגמרי."
+    },
+    {
+     "prompt": "Which fits? *Don't worry, no big deal.*",
+     "answer": "בַּקְּטַנָּה",
+     "options": [
+      "בַּקְּטַנָּה",
+      "לְהִתְקַטְנֵן",
+      "בְּכֵיף"
+     ],
+     "why": "אל תדאג, בקטנה."
+    },
+    {
+     "prompt": "Which fits? *Thanks! – My pleasure.*",
+     "answer": "בְּכֵיף",
+     "options": [
+      "בְּכֵיף",
+      "לְהַבְרִיז",
+      "לְגַמְרֵי"
+     ],
+     "why": "תודה! – בכיף."
+    },
+    {
+     "prompt": "Which fits? *We had a blast in Eilat.*",
+     "answer": "לַעֲשׂוֹת חַיִּים",
+     "options": [
+      "לַעֲשׂוֹת חַיִּים",
+      "מַגְנִיב",
+      "בְּכֵיף"
+     ],
+     "why": "עשינו חיים באילת."
+    },
+    {
+     "prompt": "Which fits? *The film's worth seeing.*",
+     "answer": "שָׁוֶה",
+     "options": [
+      "שָׁוֶה",
+      "לִזְרֹם",
+      "חַרְטָא"
+     ],
+     "why": "הסרט שווה."
+    },
+    {
+     "prompt": "Which fits? *What crappy weather.*",
+     "answer": "מְעַפָּן",
+     "options": [
+      "מְעַפָּן",
+      "לַחְפֹּר",
+      "לְהִתְקַטְנֵן"
+     ],
+     "why": "איזה מזג אוויר מעפן."
+    },
+    {
+     "prompt": "Which fits? *He's a computer geek.*",
+     "answer": "חְנוּן",
+     "options": [
+      "חְנוּן",
+      "מַגְנִיב",
+      "טֵרוּף"
+     ],
+     "why": "הוא חנון של מחשבים."
+    },
+    {
+     "prompt": "Which fits? *I was bummed you didn't come.*",
+     "answer": "לְהִתְבָּאֵס",
+     "options": [
+      "לְהִתְבָּאֵס",
+      "חְנוּן",
+      "בְּכֵיף"
+     ],
+     "why": "התבאסתי שלא באת."
+    },
+    {
+     "prompt": "Which fits? *The food here is really something.*",
+     "answer": "מַשֶּׁהוּ מַשֶּׁהוּ",
+     "options": [
+      "מַשֶּׁהוּ מַשֶּׁהוּ",
+      "בַּקְּטַנָּה",
+      "חוֹפֵר"
+     ],
+     "why": "האוכל פה משהו משהו."
+    },
+    {
+     "prompt": "Which fits? *A terrific day!*",
+     "answer": "פִּיצוּץ",
+     "options": [
+      "פִּיצוּץ",
+      "מַגְנִיב",
+      "לַעֲשׂוֹת חַיִּים"
+     ],
+     "why": "יום פיצוץ!"
+    },
+    {
+     "prompt": "Which fits? *He stood me up.*",
+     "answer": "לְהַבְרִיז",
+     "options": [
+      "לְהַבְרִיז",
+      "לַעֲשׂוֹת חַיִּים",
+      "שָׁוֶה"
+     ],
+     "why": "הוא הבריז לי מהפגישה."
+    },
+    {
+     "prompt": "Which fits? *Don't be petty over ten shekels.*",
+     "answer": "לְהִתְקַטְנֵן",
+     "options": [
+      "לְהִתְקַטְנֵן",
+      "חוֹפֵר",
+      "מְעַפָּן"
+     ],
+     "why": "אל תתקטנן על עשרה שקלים."
+    },
+    {
+     "prompt": "Which fits? *So we're set for eight?*",
+     "answer": "סְגוּרִים",
+     "options": [
+      "סְגוּרִים",
+      "מְעַפָּן",
+      "לְהִתְבָּאֵס"
+     ],
+     "why": "אז סגורים על שמונה?"
+    }
+   ]
+  }
+ ]
+}
