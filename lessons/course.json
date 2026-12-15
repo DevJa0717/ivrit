@@ -491,6 +491,24 @@
      "file": "verbs-hitpael.json"
     },
     {
+     "id": "verbs-weak-lh",
+     "he": "פְּעָלִים בְּסוֹף ה",
+     "title": "Weak verbs 1: ending in ה (קָנָה, רָאָה, עָשָׂה)",
+     "file": "verbs-weak-lh.json"
+    },
+    {
+     "id": "verbs-weak-av",
+     "he": "פְּעָלִים עִם ו בָּאֶמְצַע",
+     "title": "Weak verbs 2: hollow verbs (קָם, גָּר, בָּא)",
+     "file": "verbs-weak-av.json"
+    },
+    {
+     "id": "verbs-weak-py",
+     "he": "פְּעָלִים בִּתְחִלַּת י וְנ",
+     "title": "Weak verbs 3: losing the first letter (יָשַׁב, יָצָא, נָסַע)",
+     "file": "verbs-weak-py.json"
+    },
+    {
      "id": "verbs-speed",
      "he": "מִבְחַן מְהִירוּת: כָּל הַבִּנְיָנִים",
      "title": "Speed round: all four binyanim mixed",
