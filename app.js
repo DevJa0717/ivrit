@@ -20,7 +20,7 @@
   const uniq = (a) => [...new Set(a)];
 
   // Minimal inline markup for lesson prose: **bold**, *italic*, and paragraphs.
-  const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  const md = (s) => esc(s).replace(/\[([^\]]+)\]\(((?:https?:\/\/|#|pdf\/)[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
   const paras = (s) => String(s).split(/\n\n+/).map((p) => `<p>${md(p)}</p>`).join("");
 
   /* ---------- storage (per-device progress) ---------- */
@@ -712,7 +712,7 @@
         <div class="hero-in"><span class="hero-el" lang="he" dir="rtl">עִבְרִית</span><h1>${esc(course.title)}</h1>
         <div class="meander" aria-hidden="true"></div>
         <div class="hero-stats"><span><b>${vocabCounts().known}</b> words known</span><span><b>${done}</b>/${all.length} lessons</span></div>
-        <div class="hero-acts"><a class="btn small" href="#daily-words">Word recall</a><a class="btn small" href="#a1-alefbet">Alef-bet</a><a class="btn small" href="#videos">Videos</a><a class="btn small" href="pdf/ivrit-study-pack.pdf" target="_blank" rel="noopener">Study pack (PDF)</a></div></div>
+        <div class="hero-acts"><a class="btn small" href="#daily-words">Word recall</a><a class="btn small" href="#a1-alefbet">Alef-bet</a><a class="btn small" href="#videos">Videos</a><a class="btn small" href="pdf/ivrit-study-pack.pdf" target="_blank" rel="noopener">Study pack (PDF)</a><a class="btn small" href="#resources">Resources</a></div></div>
       </section>
       ${tracker()}
       <div class="unit-tabs" role="tablist" aria-label="Units">${course.units.map((u, i) => `<button data-i="${i}">${esc(u.label.replace(" · ", " "))}</button>`).join("")}</div>
@@ -735,7 +735,7 @@
         </section>`).join("")}</div>
         ${pagerNav()}
       </div>
-      <p class="src"><a href="#videos">Videos</a> · <a href="#credits">Credits</a> · <button class="linkish" id="calm-tg" aria-pressed="${calm()}">Reduce motion: ${calm() ? "on" : "off"}</button></p>`;
+      <p class="src"><a href="#videos">Videos</a> · <a href="#resources">Resources</a> · <a href="#credits">Credits</a> · <button class="linkish" id="calm-tg" aria-pressed="${calm()}">Reduce motion: ${calm() ? "on" : "off"}</button></p>`;
     $("#calm-tg").onclick = (e) => {
       try { localStorage.setItem(CALM_KEY, calm() ? "0" : "1"); } catch (err) { /* storage unavailable */ }
       document.documentElement.classList.toggle("calm", calm());
@@ -1003,6 +1003,12 @@
     ss.cancel(); const u = new SpeechSynthesisUtterance(t.dataset.say); u.lang = "he-IL"; u.voice = v[0]; u.rate = 0.85; ss.speak(u);
   });
 
+  async function renderResources() {
+    const r = await getJSON("data/resources.json");
+    view.innerHTML = `<p class="crumbs"><a href="#">← Back to the course</a></p><h2>Resources</h2><p class="sub">${md(r.intro || "")}</p>` +
+      r.sections.map((sec) => `<section class="block"><h3>${esc(sec.title)}</h3><ul class="res-list">${sec.items.map((it) => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a><br><span class="sub">${md(it.note || "")}</span></li>`).join("")}</ul></section>`).join("");
+    document.title = "Resources · עברית"; window.scrollTo(0, 0);
+  }
   function renderCredits() {
     view.innerHTML = `<h2>Credits</h2>
       <p class="sub">The course engine and design come from the Ελληνικά course. Hebrew grammar follows Glinert, <em>Modern Hebrew: An Essential Grammar</em> (Routledge) and Coffin &amp; Bolozky, <em>A Reference Grammar of Modern Hebrew</em> (Cambridge). Letter names, vowel names and transliteration follow the Academy of the Hebrew Language's usage where it is standard, simplified for learners: stress is marked with an acute accent (shalóm), ח and כ without dagesh are both written kh. Progress is saved on this device.</p>
@@ -1029,6 +1035,7 @@
     const h = location.hash.replace(/^#/, "");
     if (!h) return renderHome();
     if (h === "credits") return renderCredits();
+    if (h === "resources") return renderResources();
     if (h === "videos" || h.startsWith("videos.")) return renderVideos(h.split(".")[1]);
     const [id, tab] = h.split(".");
     const addon = (window.IvritAddons || {})[id];
