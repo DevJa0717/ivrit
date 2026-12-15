@@ -1,0 +1,191 @@
+{
+ "he": "דָּת וּמָסֹרֶת",
+ "title": "Religion and tradition",
+ "section": "C1 · Vocabulary themes",
+ "goal": "Understand the vocabulary of Jewish practice and religious life in Israel.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Religion and tradition",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**דָּת**",
+     "dat",
+     "religion"
+    ],
+    [
+     "**אֱמוּנָה**",
+     "emuná",
+     "faith, belief"
+    ],
+    [
+     "**תְּפִלָּה**",
+     "tfilá",
+     "prayer"
+    ],
+    [
+     "**מִצְוָה**",
+     "mitsvá",
+     "commandment; good deed"
+    ],
+    [
+     "**הֲלָכָה**",
+     "halakhá",
+     "Jewish law"
+    ],
+    [
+     "**רַב**",
+     "rav",
+     "rabbi"
+    ],
+    [
+     "**יְשִׁיבָה**",
+     "yeshivá",
+     "yeshiva; meeting"
+    ],
+    [
+     "**תּוֹרָה**",
+     "torá",
+     "Torah; teaching"
+    ],
+    [
+     "**גְּמָרָא**",
+     "gemára",
+     "Talmud (Gemara)"
+    ],
+    [
+     "**כִּפָּה**",
+     "kipá",
+     "kippah, skullcap"
+    ],
+    [
+     "**טַלִּית**",
+     "talít",
+     "prayer shawl"
+    ],
+    [
+     "**קַדִּישׁ**",
+     "kadísh",
+     "Kaddish (mourner's prayer)"
+    ],
+    [
+     "**שִׁבְעָה**",
+     "shiv'á",
+     "seven days of mourning"
+    ],
+    [
+     "**בַּר מִצְוָה**",
+     "bar mitsvá",
+     "bar mitzvah"
+    ],
+    [
+     "**חֻפָּה**",
+     "khupá",
+     "wedding canopy"
+    ],
+    [
+     "**גִּיּוּר**",
+     "giyúr",
+     "conversion (to Judaism)"
+    ],
+    [
+     "**חוֹזֵר בִּתְשׁוּבָה**",
+     "khozér bitshuvá",
+     "newly religious person"
+    ],
+    [
+     "**יוֹצֵא בִּשְׁאֵלָה**",
+     "yotsé bish'elá",
+     "person who left religious life"
+    ],
+    [
+     "**מְסֹרָה**",
+     "masorá",
+     "tradition"
+    ],
+    [
+     "**קָדוֹשׁ**",
+     "kadósh",
+     "holy"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Two phrases describe the two directions of religious change:** a **חוֹזֵר בִּתְשׁוּבָה** 'returns in repentance' (becomes observant), a **יוֹצֵא בִּשְׁאֵלָה** 'goes out with a question' (leaves). Both are common enough to be TV-drama topics. At a house of mourning during the **שִׁבְעָה** you say **הַמָּקוֹם יְנַחֵם אֶתְכֶם** 'may the Place (God) comfort you'. **יְשִׁיבָה** also simply means a meeting: *יְשִׁיבַת צֶוֶת* 'staff meeting'."
+  },
+  {
+   "type": "vocab",
+   "title": "Religion and tradition",
+   "tag": "vt-religion",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-religion",
+   "n": 10,
+   "words": [
+    "דָּת",
+    "אֱמוּנָה",
+    "תְּפִלָּה",
+    "מִצְוָה",
+    "הֲלָכָה",
+    "רַב",
+    "יְשִׁיבָה",
+    "תּוֹרָה",
+    "גְּמָרָא",
+    "כִּפָּה",
+    "טַלִּית",
+    "קַדִּישׁ",
+    "שִׁבְעָה",
+    "בַּר מִצְוָה",
+    "חֻפָּה",
+    "גִּיּוּר",
+    "חוֹזֵר בִּתְשׁוּבָה",
+    "יוֹצֵא בִּשְׁאֵלָה",
+    "מְסֹרָה",
+    "קָדוֹשׁ"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-religion",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-religion",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "דָּת",
+  "אֱמוּנָה",
+  "תְּפִלָּה",
+  "מִצְוָה",
+  "הֲלָכָה",
+  "רַב",
+  "יְשִׁיבָה",
+  "תּוֹרָה",
+  "גְּמָרָא",
+  "כִּפָּה",
+  "טַלִּית",
+  "קַדִּישׁ",
+  "שִׁבְעָה",
+  "בַּר מִצְוָה",
+  "חֻפָּה",
+  "גִּיּוּר",
+  "חוֹזֵר בִּתְשׁוּבָה",
+  "יוֹצֵא בִּשְׁאֵלָה",
+  "מְסֹרָה",
+  "קָדוֹשׁ"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "he": "זֶהוּת וְחֶבְרָה",
+ "title": "Identity and society",
+ "section": "C1 · Vocabulary themes",
+ "goal": "Discuss identity, diversity and belonging.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Identity and society",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**זֶהוּת**",
+     "zehút",
+     "identity"
+    ],
+    [
+     "**שַׁיָּכוּת**",
+     "shayakhút",
+     "belonging"
+    ],
+    [
+     "**מוֹצָא**",
+     "motsá",
+     "origin, descent"
+    ],
+    [
+     "**עֵדָה**",
+     "edá",
+     "community, ethnic group"
+    ],
+    [
+     "**מִגְזָר**",
+     "migzár",
+     "sector (of society)"
+    ],
+    [
+     "**אֶזְרָח**",
+     "ezrákh",
+     "citizen"
+    ],
+    [
+     "**אֶזְרָחוּת**",
+     "ezrakhút",
+     "citizenship; civics"
+    ],
+    [
+     "**מִעוּט**",
+     "mi'út",
+     "minority"
+    ],
+    [
+     "**גִּזְעָנוּת**",
+     "giz'anút",
+     "racism"
+    ],
+    [
+     "**אַפְלָיָה**",
+     "aflayá",
+     "discrimination"
+    ],
+    [
+     "**דֵּעָה קְדוּמָה**",
+     "de'á kdumá",
+     "prejudice"
+    ],
+    [
+     "**סוֹבְלָנִי**",
+     "sovlaní",
+     "tolerant"
+    ],
+    [
+     "**רַב־תַּרְבּוּתִי**",
+     "rav-tarbutí",
+     "multicultural"
+    ],
+    [
+     "**שִׁלּוּב**",
+     "shilúv",
+     "integration, inclusion"
+    ],
+    [
+     "**וָתִיק**",
+     "vatík",
+     "veteran, long-established"
+    ],
+    [
+     "**לְהַשְׁתַּיֵּךְ**",
+     "lehishtayékh",
+     "to belong (to a group)"
+    ],
+    [
+     "**לְהַפְלוֹת**",
+     "lehaflót",
+     "to discriminate"
+    ],
+    [
+     "**לְהִשְׁתַּלֵּב**",
+     "lehishtalév",
+     "to integrate, fit in"
+    ],
+    [
+     "**גַּאֲוָה**",
+     "ga'avá",
+     "pride"
+    ],
+    [
+     "**קְהִילָּה גָּאָה**",
+     "kehilá ge'á",
+     "the LGBT community"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Israeli public talk divides society into מִגְזָרִים,** sectors: the Arab sector, the Haredi sector, the settler sector, the kibbutz sector. The word is neutral in bureaucracy and loaded in politics. **הַקְּהִילָּה הַגָּאָה** 'the proud community' is the standard Hebrew for the LGBT community, and Tel Aviv's **מִצְעַד הַגַּאֲוָה** Pride parade is among the largest in the region."
+  },
+  {
+   "type": "vocab",
+   "title": "Identity and society",
+   "tag": "vt-identity",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-identity",
+   "n": 10,
+   "words": [
+    "זֶהוּת",
+    "שַׁיָּכוּת",
+    "מוֹצָא",
+    "עֵדָה",
+    "מִגְזָר",
+    "אֶזְרָח",
+    "אֶזְרָחוּת",
+    "מִעוּט",
+    "גִּזְעָנוּת",
+    "אַפְלָיָה",
+    "דֵּעָה קְדוּמָה",
+    "סוֹבְלָנִי",
+    "רַב־תַּרְבּוּתִי",
+    "שִׁלּוּב",
+    "וָתִיק",
+    "לְהַשְׁתַּיֵּךְ",
+    "לְהַפְלוֹת",
+    "לְהִשְׁתַּלֵּב",
+    "גַּאֲוָה",
+    "קְהִילָּה גָּאָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-identity",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-identity",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "זֶהוּת",
+  "שַׁיָּכוּת",
+  "מוֹצָא",
+  "עֵדָה",
+  "מִגְזָר",
+  "אֶזְרָח",
+  "אֶזְרָחוּת",
+  "מִעוּט",
+  "גִּזְעָנוּת",
+  "אַפְלָיָה",
+  "דֵּעָה קְדוּמָה",
+  "סוֹבְלָנִי",
+  "רַב־תַּרְבּוּתִי",
+  "שִׁלּוּב",
+  "וָתִיק",
+  "לְהַשְׁתַּיֵּךְ",
+  "לְהַפְלוֹת",
+  "לְהִשְׁתַּלֵּב",
+  "גַּאֲוָה",
+  "קְהִילָּה גָּאָה"
+ ]
+}

@@ -5865,7 +5865,9 @@
    "gender": "m",
    "tags": [
     "b2",
-    "theme-society"
+    "theme-society",
+    "c1",
+    "vt-identity"
    ]
   },
   {
@@ -17009,6 +17011,1276 @@
    "tags": [
     "b1",
     "core-adjectives-2"
+   ]
+  },
+  {
+   "lemma": "דָּת",
+   "plain": "דת",
+   "translit": "dat",
+   "gloss": "religion",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1377,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "אֱמוּנָה",
+   "plain": "אמונה",
+   "translit": "emuná",
+   "gloss": "faith, belief",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1378,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "תְּפִלָּה",
+   "plain": "תפילה",
+   "translit": "tfilá",
+   "gloss": "prayer",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1379,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "מִצְוָה",
+   "plain": "מצווה",
+   "translit": "mitsvá",
+   "gloss": "commandment; good deed",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1380,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "הֲלָכָה",
+   "plain": "הלכה",
+   "translit": "halakhá",
+   "gloss": "Jewish law",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1381,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "רַב",
+   "plain": "רב",
+   "translit": "rav",
+   "gloss": "rabbi",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1382,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "יְשִׁיבָה",
+   "plain": "ישיבה",
+   "translit": "yeshivá",
+   "gloss": "yeshiva; meeting",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1383,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "תּוֹרָה",
+   "plain": "תורה",
+   "translit": "torá",
+   "gloss": "Torah; teaching",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1384,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "גְּמָרָא",
+   "plain": "גמרא",
+   "translit": "gemára",
+   "gloss": "Talmud (Gemara)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1385,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "כִּפָּה",
+   "plain": "כיפה",
+   "translit": "kipá",
+   "gloss": "kippah, skullcap",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1386,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "טַלִּית",
+   "plain": "טלית",
+   "translit": "talít",
+   "gloss": "prayer shawl",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1387,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "קַדִּישׁ",
+   "plain": "קדיש",
+   "translit": "kadísh",
+   "gloss": "Kaddish (mourner's prayer)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1388,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "שִׁבְעָה",
+   "plain": "שבעה",
+   "translit": "shiv'á",
+   "gloss": "seven days of mourning",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1389,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "בַּר מִצְוָה",
+   "plain": "בר מצווה",
+   "translit": "bar mitsvá",
+   "gloss": "bar mitzvah",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1390,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "חֻפָּה",
+   "plain": "חופה",
+   "translit": "khupá",
+   "gloss": "wedding canopy",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1391,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "גִּיּוּר",
+   "plain": "גיור",
+   "translit": "giyúr",
+   "gloss": "conversion (to Judaism)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1392,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "חוֹזֵר בִּתְשׁוּבָה",
+   "plain": "חוזר בתשובה",
+   "translit": "khozér bitshuvá",
+   "gloss": "newly religious person",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1393,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "יוֹצֵא בִּשְׁאֵלָה",
+   "plain": "יוצא בשאלה",
+   "translit": "yotsé bish'elá",
+   "gloss": "person who left religious life",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1394,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "מְסֹרָה",
+   "plain": "מסורה",
+   "translit": "masorá",
+   "gloss": "tradition",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1395,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "קָדוֹשׁ",
+   "plain": "קדוש",
+   "translit": "kadósh",
+   "gloss": "holy",
+   "pos": "adjective",
+   "rank": 1396,
+   "tags": [
+    "c1",
+    "vt-religion"
+   ]
+  },
+  {
+   "lemma": "בִּטָּחוֹן",
+   "plain": "ביטחון",
+   "translit": "bitakhón",
+   "gloss": "security; confidence",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1397,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "אַזְעָקָה",
+   "plain": "אזעקה",
+   "translit": "az'aká",
+   "gloss": "siren, alert",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1398,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "מִקְלָט",
+   "plain": "מקלט",
+   "translit": "miklát",
+   "gloss": "shelter",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1399,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "מָמָ\"ד",
+   "plain": "ממ\"ד",
+   "translit": "mamád",
+   "gloss": "safe room (in a flat)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1400,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "רָקֵטָה",
+   "plain": "רקטה",
+   "translit": "rakéta",
+   "gloss": "rocket",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1401,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "יֵרוּט",
+   "plain": "יירוט",
+   "translit": "yerút",
+   "gloss": "interception",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1402,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "כִּפַּת בַּרְזֶל",
+   "plain": "כיפת ברזל",
+   "translit": "kipát barzél",
+   "gloss": "Iron Dome",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1403,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "פִּגּוּעַ",
+   "plain": "פיגוע",
+   "translit": "pigú'a",
+   "gloss": "terror attack",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1404,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "הַפְסָקַת אֵשׁ",
+   "plain": "הפסקת אש",
+   "translit": "hafsakát esh",
+   "gloss": "ceasefire",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1405,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "מַשָּׂא וּמַתָּן",
+   "plain": "משא ומתן",
+   "translit": "masá umatán",
+   "gloss": "negotiations",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1406,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "הֶסְכֵּם שָׁלוֹם",
+   "plain": "הסכם שלום",
+   "translit": "heském shalóm",
+   "gloss": "peace agreement",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1407,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "חָטוּף",
+   "plain": "חטוף",
+   "translit": "khatúf",
+   "gloss": "hostage, abductee",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1408,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "פְּצוּעַ",
+   "plain": "פצוע",
+   "translit": "patsú'a",
+   "gloss": "wounded",
+   "pos": "adjective",
+   "rank": 1409,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "הָרוּג",
+   "plain": "הרוג",
+   "translit": "harúg",
+   "gloss": "killed (person)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1410,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "גְּבוּל",
+   "plain": "גבול",
+   "translit": "gvul",
+   "gloss": "border",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1411,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "הִתְנַחֲלוּת",
+   "plain": "התנחלות",
+   "translit": "hitnakhalút",
+   "gloss": "settlement",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1412,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "פְּלִיט",
+   "plain": "פליט",
+   "translit": "plit",
+   "gloss": "refugee",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1413,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "חֹסֶן",
+   "plain": "חוסן",
+   "translit": "khósen",
+   "gloss": "resilience",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1414,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "לְפַנּוֹת",
+   "plain": "לפנות",
+   "translit": "lefanót",
+   "gloss": "to evacuate; to clear",
+   "pos": "verb",
+   "rank": 1415,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "לְהִתְגּוֹנֵן",
+   "plain": "להתגונן",
+   "translit": "lehitgonén",
+   "gloss": "to defend oneself; take cover",
+   "pos": "verb",
+   "rank": 1416,
+   "tags": [
+    "c1",
+    "vt-security"
+   ]
+  },
+  {
+   "lemma": "נֶפֶשׁ",
+   "plain": "נפש",
+   "translit": "néfesh",
+   "gloss": "soul, psyche",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1417,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "בְּרִיאוּת הַנֶּפֶשׁ",
+   "plain": "בריאות הנפש",
+   "translit": "bri'út hanéfesh",
+   "gloss": "mental health",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1418,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "מְטַפֵּל",
+   "plain": "מטפל",
+   "translit": "metapél",
+   "gloss": "therapist",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1419,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "פְּסִיכוֹלוֹג",
+   "plain": "פסיכולוג",
+   "translit": "psikhológ",
+   "gloss": "psychologist",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1420,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "דִּכָּאוֹן",
+   "plain": "דיכאון",
+   "translit": "dika'ón",
+   "gloss": "depression",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1421,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "חֲרָדָה",
+   "plain": "חרדה",
+   "translit": "kharadá",
+   "gloss": "anxiety",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1422,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "טְרַאוּמָה",
+   "plain": "טראומה",
+   "translit": "tra'úma",
+   "gloss": "trauma",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1423,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "פּוֹסְט־טְרַאוּמָה",
+   "plain": "פוסט־טראומה",
+   "translit": "post-tra'úma",
+   "gloss": "PTSD",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1424,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "לַחַץ",
+   "plain": "לחץ",
+   "translit": "lákhats",
+   "gloss": "pressure, stress",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1425,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "שְׁחִיקָה",
+   "plain": "שחיקה",
+   "translit": "shkhiká",
+   "gloss": "burnout",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1426,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "בִּטָּחוֹן עַצְמִי",
+   "plain": "ביטחון עצמי",
+   "translit": "bitakhón atsmí",
+   "gloss": "self-confidence",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1427,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "אִישִׁיּוּת",
+   "plain": "אישיות",
+   "translit": "ishiyút",
+   "gloss": "personality",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1428,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "רֶגֶשׁ",
+   "plain": "רגש",
+   "translit": "régesh",
+   "gloss": "emotion",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1429,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "תְּחוּשָׁה",
+   "plain": "תחושה",
+   "translit": "tkhushá",
+   "gloss": "feeling, sensation",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1430,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "מוֹדָעוּת",
+   "plain": "מודעות",
+   "translit": "moda'út",
+   "gloss": "awareness",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1431,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "הִתְמַכְּרוּת",
+   "plain": "התמכרות",
+   "translit": "hitmakrút",
+   "gloss": "addiction",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1432,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "בְּדִידוּת",
+   "plain": "בדידות",
+   "translit": "bdidút",
+   "gloss": "loneliness",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1433,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "לְהִתְמַכֵּר",
+   "plain": "להתמכר",
+   "translit": "lehitmakér",
+   "gloss": "to become addicted",
+   "pos": "verb",
+   "rank": 1434,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "לְהִשָּׁחֵק",
+   "plain": "להישחק",
+   "translit": "lehishakhék",
+   "gloss": "to burn out, wear out",
+   "pos": "verb",
+   "rank": 1435,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "לִפְרֹק",
+   "plain": "לפרוק",
+   "translit": "lifrók",
+   "gloss": "to unload; to vent",
+   "pos": "verb",
+   "rank": 1436,
+   "tags": [
+    "c1",
+    "vt-psych"
+   ]
+  },
+  {
+   "lemma": "טֹפֶס",
+   "plain": "טופס",
+   "translit": "tófes",
+   "gloss": "form",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1437,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "בַּקָּשָׁה",
+   "plain": "בקשה",
+   "translit": "bakashá",
+   "gloss": "request; application",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1438,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "אִשּׁוּר",
+   "plain": "אישור",
+   "translit": "ishúr",
+   "gloss": "approval; certificate",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1439,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "מִסְמָךְ",
+   "plain": "מסמך",
+   "translit": "mismákh",
+   "gloss": "document",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1440,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "חוֹתֶמֶת",
+   "plain": "חותמת",
+   "translit": "khotémet",
+   "gloss": "stamp",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1441,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "חֲתִימָה",
+   "plain": "חתימה",
+   "translit": "khatimá",
+   "gloss": "signature",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1442,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "פְּקִיד",
+   "plain": "פקיד",
+   "translit": "pakíd",
+   "gloss": "clerk, official",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1443,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "תּוֹר",
+   "plain": "תור",
+   "translit": "tor",
+   "gloss": "queue; appointment",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1444,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "מִשְׂרַד הַפְּנִים",
+   "plain": "משרד הפנים",
+   "translit": "misrád hapním",
+   "gloss": "Interior Ministry (population office)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1445,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "בִּטּוּחַ לְאֻמִּי",
+   "plain": "ביטוח לאומי",
+   "translit": "bitú'akh le'umí",
+   "gloss": "National Insurance",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1446,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "מַס הַכְנָסָה",
+   "plain": "מס הכנסה",
+   "translit": "mas hakhnasá",
+   "gloss": "income tax",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1447,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "אַרְנוֹנָה",
+   "plain": "ארנונה",
+   "translit": "arnoná",
+   "gloss": "municipal property tax",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1448,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "הַחְזֵר",
+   "plain": "החזר",
+   "translit": "hekhzér",
+   "gloss": "refund",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1449,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "עַרְעוּר",
+   "plain": "ערעור",
+   "translit": "ir'úr",
+   "gloss": "appeal",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1450,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "מוֹעֵד אַחֲרוֹן",
+   "plain": "מועד אחרון",
+   "translit": "mo'éd akharón",
+   "gloss": "deadline",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1451,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "צִלּוּם",
+   "plain": "צילום",
+   "translit": "tsilúm",
+   "gloss": "photocopy; photo",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1452,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "לְמַלֵּא",
+   "plain": "למלא",
+   "translit": "lemalé",
+   "gloss": "to fill in; to fill",
+   "pos": "verb",
+   "rank": 1453,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "לַחְתֹּם",
+   "plain": "לחתום",
+   "translit": "lakhtóm",
+   "gloss": "to sign",
+   "pos": "verb",
+   "rank": 1454,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "לְאַשֵּׁר",
+   "plain": "לאשר",
+   "translit": "le'ashér",
+   "gloss": "to approve, confirm",
+   "pos": "verb",
+   "rank": 1455,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "לִקְבֹּעַ תּוֹר",
+   "plain": "לקבוע תור",
+   "translit": "likbó'a tor",
+   "gloss": "to make an appointment",
+   "pos": "verb",
+   "rank": 1456,
+   "tags": [
+    "c1",
+    "vt-admin"
+   ]
+  },
+  {
+   "lemma": "זֶהוּת",
+   "plain": "זהות",
+   "translit": "zehút",
+   "gloss": "identity",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1457,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "שַׁיָּכוּת",
+   "plain": "שייכות",
+   "translit": "shayakhút",
+   "gloss": "belonging",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1458,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "מוֹצָא",
+   "plain": "מוצא",
+   "translit": "motsá",
+   "gloss": "origin, descent",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1459,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "עֵדָה",
+   "plain": "עדה",
+   "translit": "edá",
+   "gloss": "community, ethnic group",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1460,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "מִגְזָר",
+   "plain": "מגזר",
+   "translit": "migzár",
+   "gloss": "sector (of society)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1461,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "אֶזְרָח",
+   "plain": "אזרח",
+   "translit": "ezrákh",
+   "gloss": "citizen",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1462,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "אֶזְרָחוּת",
+   "plain": "אזרחות",
+   "translit": "ezrakhút",
+   "gloss": "citizenship; civics",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1463,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "גִּזְעָנוּת",
+   "plain": "גזענות",
+   "translit": "giz'anút",
+   "gloss": "racism",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1464,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "אַפְלָיָה",
+   "plain": "אפליה",
+   "translit": "aflayá",
+   "gloss": "discrimination",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1465,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "דֵּעָה קְדוּמָה",
+   "plain": "דעה קדומה",
+   "translit": "de'á kdumá",
+   "gloss": "prejudice",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1466,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "סוֹבְלָנִי",
+   "plain": "סובלני",
+   "translit": "sovlaní",
+   "gloss": "tolerant",
+   "pos": "adjective",
+   "rank": 1467,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "רַב־תַּרְבּוּתִי",
+   "plain": "רב־תרבותי",
+   "translit": "rav-tarbutí",
+   "gloss": "multicultural",
+   "pos": "adjective",
+   "rank": 1468,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "שִׁלּוּב",
+   "plain": "שילוב",
+   "translit": "shilúv",
+   "gloss": "integration, inclusion",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1469,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "וָתִיק",
+   "plain": "ותיק",
+   "translit": "vatík",
+   "gloss": "veteran, long-established",
+   "pos": "adjective",
+   "rank": 1470,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "לְהַשְׁתַּיֵּךְ",
+   "plain": "להשתייך",
+   "translit": "lehishtayékh",
+   "gloss": "to belong (to a group)",
+   "pos": "verb",
+   "rank": 1471,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "לְהַפְלוֹת",
+   "plain": "להפלות",
+   "translit": "lehaflót",
+   "gloss": "to discriminate",
+   "pos": "verb",
+   "rank": 1472,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "לְהִשְׁתַּלֵּב",
+   "plain": "להשתלב",
+   "translit": "lehishtalév",
+   "gloss": "to integrate, fit in",
+   "pos": "verb",
+   "rank": 1473,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "גַּאֲוָה",
+   "plain": "גאווה",
+   "translit": "ga'avá",
+   "gloss": "pride",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1474,
+   "tags": [
+    "c1",
+    "vt-identity"
+   ]
+  },
+  {
+   "lemma": "קְהִילָּה גָּאָה",
+   "plain": "קהילה גאה",
+   "translit": "kehilá ge'á",
+   "gloss": "the LGBT community",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1475,
+   "tags": [
+    "c1",
+    "vt-identity"
    ]
   }
  ]

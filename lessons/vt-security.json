@@ -1,0 +1,191 @@
+{
+ "he": "בִּטָּחוֹן",
+ "title": "Security and conflict",
+ "section": "C1 · Vocabulary themes",
+ "goal": "Follow security news: alerts, shelters, negotiations.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Security and conflict",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בִּטָּחוֹן**",
+     "bitakhón",
+     "security; confidence"
+    ],
+    [
+     "**אַזְעָקָה**",
+     "az'aká",
+     "siren, alert"
+    ],
+    [
+     "**מִקְלָט**",
+     "miklát",
+     "shelter"
+    ],
+    [
+     "**מָמָ\"ד**",
+     "mamád",
+     "safe room (in a flat)"
+    ],
+    [
+     "**רָקֵטָה**",
+     "rakéta",
+     "rocket"
+    ],
+    [
+     "**יֵרוּט**",
+     "yerút",
+     "interception"
+    ],
+    [
+     "**כִּפַּת בַּרְזֶל**",
+     "kipát barzél",
+     "Iron Dome"
+    ],
+    [
+     "**פִּגּוּעַ**",
+     "pigú'a",
+     "terror attack"
+    ],
+    [
+     "**הַפְסָקַת אֵשׁ**",
+     "hafsakát esh",
+     "ceasefire"
+    ],
+    [
+     "**מַשָּׂא וּמַתָּן**",
+     "masá umatán",
+     "negotiations"
+    ],
+    [
+     "**הֶסְכֵּם שָׁלוֹם**",
+     "heském shalóm",
+     "peace agreement"
+    ],
+    [
+     "**חָטוּף**",
+     "khatúf",
+     "hostage, abductee"
+    ],
+    [
+     "**פְּצוּעַ**",
+     "patsú'a",
+     "wounded"
+    ],
+    [
+     "**הָרוּג**",
+     "harúg",
+     "killed (person)"
+    ],
+    [
+     "**גְּבוּל**",
+     "gvul",
+     "border"
+    ],
+    [
+     "**הִתְנַחֲלוּת**",
+     "hitnakhalút",
+     "settlement"
+    ],
+    [
+     "**פְּלִיט**",
+     "plit",
+     "refugee"
+    ],
+    [
+     "**חֹסֶן**",
+     "khósen",
+     "resilience"
+    ],
+    [
+     "**לְפַנּוֹת**",
+     "lefanót",
+     "to evacuate; to clear"
+    ],
+    [
+     "**לְהִתְגּוֹנֵן**",
+     "lehitgonén",
+     "to defend oneself; take cover"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Security vocabulary is everyday vocabulary in Israel.** Children learn **מָמָ\"ד** (*merkhav mugan dirati*, the reinforced room in every new flat) before they learn the planets, and the Home Front Command's phone app announces every **אַזְעָקָה**. **בִּטָּחוֹן** also means self-confidence: *בִּטָּחוֹן עַצְמִי*. Read the news in both directions: much of this vocabulary appears in reports on Palestinian casualties and refugees as well."
+  },
+  {
+   "type": "vocab",
+   "title": "Security and conflict",
+   "tag": "vt-security",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-security",
+   "n": 10,
+   "words": [
+    "בִּטָּחוֹן",
+    "אַזְעָקָה",
+    "מִקְלָט",
+    "מָמָ\"ד",
+    "רָקֵטָה",
+    "יֵרוּט",
+    "כִּפַּת בַּרְזֶל",
+    "פִּגּוּעַ",
+    "הַפְסָקַת אֵשׁ",
+    "מַשָּׂא וּמַתָּן",
+    "הֶסְכֵּם שָׁלוֹם",
+    "חָטוּף",
+    "פְּצוּעַ",
+    "הָרוּג",
+    "גְּבוּל",
+    "הִתְנַחֲלוּת",
+    "פְּלִיט",
+    "חֹסֶן",
+    "לְפַנּוֹת",
+    "לְהִתְגּוֹנֵן"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-security",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-security",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "בִּטָּחוֹן",
+  "אַזְעָקָה",
+  "מִקְלָט",
+  "מָמָ\"ד",
+  "רָקֵטָה",
+  "יֵרוּט",
+  "כִּפַּת בַּרְזֶל",
+  "פִּגּוּעַ",
+  "הַפְסָקַת אֵשׁ",
+  "מַשָּׂא וּמַתָּן",
+  "הֶסְכֵּם שָׁלוֹם",
+  "חָטוּף",
+  "פְּצוּעַ",
+  "הָרוּג",
+  "גְּבוּל",
+  "הִתְנַחֲלוּת",
+  "פְּלִיט",
+  "חֹסֶן",
+  "לְפַנּוֹת",
+  "לְהִתְגּוֹנֵן"
+ ]
+}

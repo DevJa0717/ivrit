@@ -1,0 +1,191 @@
+{
+ "he": "נֶפֶשׁ וּפְסִיכוֹלוֹגְיָה",
+ "title": "Mind and psychology",
+ "section": "C1 · Vocabulary themes",
+ "goal": "Talk about mental health, therapy and inner life.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Mind and psychology",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**נֶפֶשׁ**",
+     "néfesh",
+     "soul, psyche"
+    ],
+    [
+     "**בְּרִיאוּת הַנֶּפֶשׁ**",
+     "bri'út hanéfesh",
+     "mental health"
+    ],
+    [
+     "**מְטַפֵּל**",
+     "metapél",
+     "therapist"
+    ],
+    [
+     "**פְּסִיכוֹלוֹג**",
+     "psikhológ",
+     "psychologist"
+    ],
+    [
+     "**דִּכָּאוֹן**",
+     "dika'ón",
+     "depression"
+    ],
+    [
+     "**חֲרָדָה**",
+     "kharadá",
+     "anxiety"
+    ],
+    [
+     "**טְרַאוּמָה**",
+     "tra'úma",
+     "trauma"
+    ],
+    [
+     "**פּוֹסְט־טְרַאוּמָה**",
+     "post-tra'úma",
+     "PTSD"
+    ],
+    [
+     "**לַחַץ**",
+     "lákhats",
+     "pressure, stress"
+    ],
+    [
+     "**שְׁחִיקָה**",
+     "shkhiká",
+     "burnout"
+    ],
+    [
+     "**בִּטָּחוֹן עַצְמִי**",
+     "bitakhón atsmí",
+     "self-confidence"
+    ],
+    [
+     "**אִישִׁיּוּת**",
+     "ishiyút",
+     "personality"
+    ],
+    [
+     "**רֶגֶשׁ**",
+     "régesh",
+     "emotion"
+    ],
+    [
+     "**תְּחוּשָׁה**",
+     "tkhushá",
+     "feeling, sensation"
+    ],
+    [
+     "**מוֹדָעוּת**",
+     "moda'út",
+     "awareness"
+    ],
+    [
+     "**הִתְמַכְּרוּת**",
+     "hitmakrút",
+     "addiction"
+    ],
+    [
+     "**בְּדִידוּת**",
+     "bdidút",
+     "loneliness"
+    ],
+    [
+     "**לְהִתְמַכֵּר**",
+     "lehitmakér",
+     "to become addicted"
+    ],
+    [
+     "**לְהִשָּׁחֵק**",
+     "lehishakhék",
+     "to burn out, wear out"
+    ],
+    [
+     "**לִפְרֹק**",
+     "lifrók",
+     "to unload; to vent"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**נֶפֶשׁ is an old word for the whole person:** in the Bible it is life itself, in modern Hebrew the psyche, and in **נֶפֶשׁ טוֹבָה** 'a good soul' a kind person. **שְׁחִיקָה** 'burnout' comes from ש־ח־ק 'to wear down' (the same root gives *שָׁחוּק* 'worn out'). **לִפְרֹק** 'to unload' a truck is also to vent: *הָיִיתִי צָרִיךְ לִפְרֹק*."
+  },
+  {
+   "type": "vocab",
+   "title": "Mind and psychology",
+   "tag": "vt-psych",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-psych",
+   "n": 10,
+   "words": [
+    "נֶפֶשׁ",
+    "בְּרִיאוּת הַנֶּפֶשׁ",
+    "מְטַפֵּל",
+    "פְּסִיכוֹלוֹג",
+    "דִּכָּאוֹן",
+    "חֲרָדָה",
+    "טְרַאוּמָה",
+    "פּוֹסְט־טְרַאוּמָה",
+    "לַחַץ",
+    "שְׁחִיקָה",
+    "בִּטָּחוֹן עַצְמִי",
+    "אִישִׁיּוּת",
+    "רֶגֶשׁ",
+    "תְּחוּשָׁה",
+    "מוֹדָעוּת",
+    "הִתְמַכְּרוּת",
+    "בְּדִידוּת",
+    "לְהִתְמַכֵּר",
+    "לְהִשָּׁחֵק",
+    "לִפְרֹק"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-psych",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-psych",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "נֶפֶשׁ",
+  "בְּרִיאוּת הַנֶּפֶשׁ",
+  "מְטַפֵּל",
+  "פְּסִיכוֹלוֹג",
+  "דִּכָּאוֹן",
+  "חֲרָדָה",
+  "טְרַאוּמָה",
+  "פּוֹסְט־טְרַאוּמָה",
+  "לַחַץ",
+  "שְׁחִיקָה",
+  "בִּטָּחוֹן עַצְמִי",
+  "אִישִׁיּוּת",
+  "רֶגֶשׁ",
+  "תְּחוּשָׁה",
+  "מוֹדָעוּת",
+  "הִתְמַכְּרוּת",
+  "בְּדִידוּת",
+  "לְהִתְמַכֵּר",
+  "לְהִשָּׁחֵק",
+  "לִפְרֹק"
+ ]
+}

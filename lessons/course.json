@@ -1191,6 +1191,42 @@
    ]
   },
   {
+   "label": "C1 · Vocabulary themes",
+   "title": "Religion, security, mind, bureaucracy, identity",
+   "lessons": [
+    {
+     "id": "vt-religion",
+     "he": "דָּת וּמָסֹרֶת",
+     "title": "Religion and tradition",
+     "file": "vt-religion.json"
+    },
+    {
+     "id": "vt-security",
+     "he": "בִּטָּחוֹן",
+     "title": "Security and conflict",
+     "file": "vt-security.json"
+    },
+    {
+     "id": "vt-psych",
+     "he": "נֶפֶשׁ וּפְסִיכוֹלוֹגְיָה",
+     "title": "Mind and psychology",
+     "file": "vt-psych.json"
+    },
+    {
+     "id": "vt-admin",
+     "he": "בִּירוֹקְרַטְיָה",
+     "title": "Bureaucracy and paperwork",
+     "file": "vt-admin.json"
+    },
+    {
+     "id": "vt-identity",
+     "he": "זֶהוּת וְחֶבְרָה",
+     "title": "Identity and society",
+     "file": "vt-identity.json"
+    }
+   ]
+  },
+  {
    "label": "C1 · Unit 15",
    "title": "Phrase bank",
    "lessons": [

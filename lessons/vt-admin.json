@@ -1,0 +1,191 @@
+{
+ "he": "בִּירוֹקְרַטְיָה",
+ "title": "Bureaucracy and paperwork",
+ "section": "C1 · Vocabulary themes",
+ "goal": "Deal with offices, forms and official procedures.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Bureaucracy and paperwork",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**טֹפֶס**",
+     "tófes",
+     "form"
+    ],
+    [
+     "**בַּקָּשָׁה**",
+     "bakashá",
+     "request; application"
+    ],
+    [
+     "**אִשּׁוּר**",
+     "ishúr",
+     "approval; certificate"
+    ],
+    [
+     "**מִסְמָךְ**",
+     "mismákh",
+     "document"
+    ],
+    [
+     "**חוֹתֶמֶת**",
+     "khotémet",
+     "stamp"
+    ],
+    [
+     "**חֲתִימָה**",
+     "khatimá",
+     "signature"
+    ],
+    [
+     "**פְּקִיד**",
+     "pakíd",
+     "clerk, official"
+    ],
+    [
+     "**תּוֹר**",
+     "tor",
+     "queue; appointment"
+    ],
+    [
+     "**מִשְׂרַד הַפְּנִים**",
+     "misrád hapním",
+     "Interior Ministry (population office)"
+    ],
+    [
+     "**בִּטּוּחַ לְאֻמִּי**",
+     "bitú'akh le'umí",
+     "National Insurance"
+    ],
+    [
+     "**מַס הַכְנָסָה**",
+     "mas hakhnasá",
+     "income tax"
+    ],
+    [
+     "**אַרְנוֹנָה**",
+     "arnoná",
+     "municipal property tax"
+    ],
+    [
+     "**הַחְזֵר**",
+     "hekhzér",
+     "refund"
+    ],
+    [
+     "**עַרְעוּר**",
+     "ir'úr",
+     "appeal"
+    ],
+    [
+     "**מוֹעֵד אַחֲרוֹן**",
+     "mo'éd akharón",
+     "deadline"
+    ],
+    [
+     "**צִלּוּם**",
+     "tsilúm",
+     "photocopy; photo"
+    ],
+    [
+     "**לְמַלֵּא**",
+     "lemalé",
+     "to fill in; to fill"
+    ],
+    [
+     "**לַחְתֹּם**",
+     "lakhtóm",
+     "to sign"
+    ],
+    [
+     "**לְאַשֵּׁר**",
+     "le'ashér",
+     "to approve, confirm"
+    ],
+    [
+     "**לִקְבֹּעַ תּוֹר**",
+     "likbó'a tor",
+     "to make an appointment"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Israeli bureaucracy has two words for its own maze:** **סַחֶבֶת** 'foot-dragging, red tape' and **טִרְטוּר** 'the runaround', as in *שָׁלְחוּ אוֹתִי מִפְּקִיד לִפְקִיד*. Almost everything now needs a **תּוֹר** booked online in advance, even at the Interior Ministry. Keep a **צִלּוּם** of every form and ask for an **אִשּׁוּר** in writing: *אֶפְשָׁר לְקַבֵּל אִשּׁוּר עַל זֶה?*"
+  },
+  {
+   "type": "vocab",
+   "title": "Bureaucracy and paperwork",
+   "tag": "vt-admin",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-admin",
+   "n": 10,
+   "words": [
+    "טֹפֶס",
+    "בַּקָּשָׁה",
+    "אִשּׁוּר",
+    "מִסְמָךְ",
+    "חוֹתֶמֶת",
+    "חֲתִימָה",
+    "פְּקִיד",
+    "תּוֹר",
+    "מִשְׂרַד הַפְּנִים",
+    "בִּטּוּחַ לְאֻמִּי",
+    "מַס הַכְנָסָה",
+    "אַרְנוֹנָה",
+    "הַחְזֵר",
+    "עַרְעוּר",
+    "מוֹעֵד אַחֲרוֹן",
+    "צִלּוּם",
+    "לְמַלֵּא",
+    "לַחְתֹּם",
+    "לְאַשֵּׁר",
+    "לִקְבֹּעַ תּוֹר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-admin",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-admin",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "טֹפֶס",
+  "בַּקָּשָׁה",
+  "אִשּׁוּר",
+  "מִסְמָךְ",
+  "חוֹתֶמֶת",
+  "חֲתִימָה",
+  "פְּקִיד",
+  "תּוֹר",
+  "מִשְׂרַד הַפְּנִים",
+  "בִּטּוּחַ לְאֻמִּי",
+  "מַס הַכְנָסָה",
+  "אַרְנוֹנָה",
+  "הַחְזֵר",
+  "עַרְעוּר",
+  "מוֹעֵד אַחֲרוֹן",
+  "צִלּוּם",
+  "לְמַלֵּא",
+  "לַחְתֹּם",
+  "לְאַשֵּׁר",
+  "לִקְבֹּעַ תּוֹר"
+ ]
+}
