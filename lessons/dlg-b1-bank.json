@@ -1,0 +1,238 @@
+{
+ "he": "בַּבַּנְק",
+ "title": "At the bank: a blocked card",
+ "section": "B1 · Dialogues II",
+ "goal": "Sort out a banking problem on the phone.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "הַכַּרְטִיס נֶחְסַם",
+   "setting": "Lior calls the bank's service line.",
+   "lines": [
+    {
+     "who": "נְצִיגָה",
+     "voice": "f",
+     "he": "שָׁלוֹם, מְדַבֶּרֶת שִׁירָן, בַּמֶּה אֶפְשָׁר לַעֲזֹר?",
+     "en": "Hello, Shiran speaking, how can I help?"
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "שָׁלוֹם. נִסִּיתִי לְשַׁלֵּם בַּסּוּפֶּר וְהַכַּרְטִיס לֹא עָבַר. כָּתוּב שֶׁהוּא חָסוּם.",
+     "en": "Hello. I tried to pay at the supermarket and the card didn't go through. It says it's blocked."
+    },
+    {
+     "who": "נְצִיגָה",
+     "voice": "f",
+     "he": "אֲנִי בּוֹדֶקֶת. אֶפְשָׁר מִסְפַּר תְּעוּדַת זֶהוּת, בְּבַקָּשָׁה?",
+     "en": "I'm checking. Could I have your ID number, please?"
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "כֵּן, שְׁנִיָּה… שְׁלוֹשׁ, אַרְבַּע, אֶפֶס, שֶׁבַע…",
+     "en": "Yes, a sec… three, four, zero, seven…"
+    },
+    {
+     "who": "נְצִיגָה",
+     "voice": "f",
+     "he": "תּוֹדָה. אֲנִי רוֹאָה שֶׁהָיְתָה פְּעֻלָּה חֲשׁוּדָה מֵחוּ\"ל אֶתְמוֹל בַּלַּיְלָה, וְהַמַּעֲרֶכֶת חָסְמָה אֶת הַכַּרְטִיס.",
+     "en": "Thanks. I see there was a suspicious transaction from abroad last night, and the system blocked the card."
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "מֵחוּ\"ל? לֹא הָיִיתִי בְּחוּ\"ל. זֶה לֹא אֲנִי.",
+     "en": "From abroad? I wasn't abroad. That's not me."
+    },
+    {
+     "who": "נְצִיגָה",
+     "voice": "f",
+     "he": "אָז טוֹב שֶׁנֶּחְסַם. נְבַטֵּל אֶת הַפְּעֻלָּה וְנִשְׁלַח לְךָ כַּרְטִיס חָדָשׁ תּוֹךְ חֲמִשָּׁה יְמֵי עֲסָקִים.",
+     "en": "Then it's good it was blocked. We'll cancel the transaction and send you a new card within five business days."
+    },
+    {
+     "who": "לִיאוֹר",
+     "voice": "m",
+     "he": "וּבֵינְתַיִם? אֲנִי צָרִיךְ לְשַׁלֵּם שְׂכַר דִּירָה.",
+     "en": "And in the meantime? I need to pay rent."
+    },
+    {
+     "who": "נְצִיגָה",
+     "voice": "f",
+     "he": "אֶפְשָׁר לְהַעֲבִיר בָּאַפְּלִיקַצְיָה אוֹ לִמְשֹׁךְ מְזֻמָּן בַּסְּנִיף עִם תְּעוּדַת זֶהוּת.",
+     "en": "You can transfer in the app or withdraw cash at the branch with your ID."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why was the card blocked?",
+     "answer": "A suspicious transaction from abroad",
+     "options": [
+      "A suspicious transaction from abroad",
+      "He forgot his PIN",
+      "He was in overdraft",
+      "It expired"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When will the new card arrive?",
+     "answer": "Within five business days",
+     "options": [
+      "Within five business days",
+      "Tomorrow",
+      "In a month",
+      "Today at the branch"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How can he pay rent meanwhile?",
+     "answer": "Transfer in the app or withdraw cash at the branch",
+     "options": [
+      "Transfer in the app or withdraw cash at the branch",
+      "Borrow from the representative",
+      "Use the blocked card",
+      "Pay next month"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "שְׁנִיָּה": "a second, a sec",
+    "חָסוּם": "blocked",
+    "תְּעוּדַת זֶהוּת": "ID card",
+    "פְּעֻלָּה": "transaction; action",
+    "חֲשׁוּדָה": "suspicious",
+    "מֵחוּ\"ל": "from abroad",
+    "נְבַטֵּל": "we'll cancel",
+    "יְמֵי עֲסָקִים": "business days",
+    "וּבֵינְתַיִם": "and in the meantime",
+    "בַּסְּנִיף": "at the branch"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**חוּ\"ל** (*khul*), short for **חוּץ לָאָרֶץ** 'outside the Land', is how Israelis say 'abroad': *נָסַעְתִּי לְחוּ\"ל, הוּא גָּר בְּחוּ\"ל*. The **תְּעוּדַת זֶהוּת** (ID card), or just its nine-digit number, is asked for at every turn: banks, clinics, phone companies, even when you order online."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**שְׁנִיָּה** means…",
+     "answer": "a second, a sec",
+     "options": [
+      "a second, a sec",
+      "blocked",
+      "ID card",
+      "business days"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חָסוּם** means…",
+     "answer": "blocked",
+     "options": [
+      "blocked",
+      "a second, a sec",
+      "business days",
+      "and in the meantime"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תְּעוּדַת זֶהוּת** means…",
+     "answer": "ID card",
+     "options": [
+      "ID card",
+      "from abroad",
+      "suspicious",
+      "a second, a sec"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פְּעֻלָּה** means…",
+     "answer": "transaction; action",
+     "options": [
+      "transaction; action",
+      "we'll cancel",
+      "and in the meantime",
+      "blocked"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֲשׁוּדָה** means…",
+     "answer": "suspicious",
+     "options": [
+      "suspicious",
+      "at the branch",
+      "a second, a sec",
+      "and in the meantime"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מֵחוּ\"ל** means…",
+     "answer": "from abroad",
+     "options": [
+      "from abroad",
+      "blocked",
+      "ID card",
+      "we'll cancel"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נְבַטֵּל** means…",
+     "answer": "we'll cancel",
+     "options": [
+      "we'll cancel",
+      "ID card",
+      "a second, a sec",
+      "at the branch"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יְמֵי עֲסָקִים** means…",
+     "answer": "business days",
+     "options": [
+      "business days",
+      "from abroad",
+      "transaction; action",
+      "suspicious"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**וּבֵינְתַיִם** means…",
+     "answer": "and in the meantime",
+     "options": [
+      "and in the meantime",
+      "a second, a sec",
+      "ID card",
+      "transaction; action"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בַּסְּנִיף** means…",
+     "answer": "at the branch",
+     "options": [
+      "at the branch",
+      "a second, a sec",
+      "suspicious",
+      "transaction; action"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

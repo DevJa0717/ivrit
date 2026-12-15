@@ -1,0 +1,208 @@
+{
+ "he": "בַּמּוּסָךְ",
+ "title": "At the garage: a strange noise",
+ "section": "B1 · Dialogues II",
+ "goal": "Describe a car problem and agree a price.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "הָרַעַשׁ הַמּוּזָר",
+   "setting": "Dani brings his car to the garage in an industrial zone.",
+   "lines": [
+    {
+     "who": "דָּנִי",
+     "voice": "m",
+     "he": "בֹּקֶר טוֹב. יֵשׁ לִי רַעַשׁ מוּזָר בָּאוֹטוֹ כְּשֶׁאֲנִי בּוֹלֵם.",
+     "en": "Good morning. I've got a strange noise in the car when I brake."
+    },
+    {
+     "who": "מוֹטִי",
+     "voice": "m",
+     "he": "אֵיזֶה רַעַשׁ? כְּמוֹ חֲרִיקָה אוֹ כְּמוֹ דְּפִיקָה?",
+     "en": "What kind of noise? Like a squeal or like a knock?"
+    },
+    {
+     "who": "דָּנִי",
+     "voice": "m",
+     "he": "חֲרִיקָה. וְזֶה מַתְחִיל רַק אַחֲרֵי שֶׁהָאוֹטוֹ מִתְחַמֵּם.",
+     "en": "A squeal. And it only starts after the car warms up."
+    },
+    {
+     "who": "מוֹטִי",
+     "voice": "m",
+     "he": "נִשְׁמָע כְּמוֹ רְפִידוֹת. תַּשְׁאִיר לִי אֶת הַמַּפְתֵּחַ, אֲנִי אֶבְדֹּק וְאֶתְקַשֵּׁר.",
+     "en": "Sounds like brake pads. Leave me the key, I'll check and call."
+    },
+    {
+     "who": "דָּנִי",
+     "voice": "m",
+     "he": "בְּעֵרֶךְ כַּמָּה זֶה יַעֲלֶה?",
+     "en": "Roughly how much will it cost?"
+    },
+    {
+     "who": "מוֹטִי",
+     "voice": "m",
+     "he": "אִם זֶה רַק רְפִידוֹת, אַרְבַּע מֵאוֹת, חֲמֵשׁ מֵאוֹת שֶׁקֶל. אִם צָרִיךְ גַּם דִּסְקִיּוֹת, יוֹתֵר.",
+     "en": "If it's just the pads, four, five hundred shekels. If it needs discs too, more."
+    },
+    {
+     "who": "דָּנִי",
+     "voice": "m",
+     "he": "בְּסֵדֶר, אֲבָל אַל תַּחְלִיף כְּלוּם בְּלִי לְהִתְקַשֵּׁר אֵלַי קֹדֶם.",
+     "en": "OK, but don't replace anything without calling me first."
+    },
+    {
+     "who": "מוֹטִי",
+     "voice": "m",
+     "he": "בָּרוּר, אָחִי. עַד אַרְבַּע זֶה מוּכָן.",
+     "en": "Sure, bro. It'll be ready by four."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "When does the noise happen?",
+     "answer": "When he brakes, after the car warms up",
+     "options": [
+      "When he brakes, after the car warms up",
+      "When he starts the car",
+      "On the motorway",
+      "When it rains"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Moti suspect?",
+     "answer": "The brake pads",
+     "options": [
+      "The brake pads",
+      "The engine",
+      "The tyres",
+      "The battery"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Dani insist on?",
+     "answer": "A call before anything is replaced",
+     "options": [
+      "A call before anything is replaced",
+      "A written quote",
+      "A discount",
+      "Getting the car by noon"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "בּוֹלֵם": "brake (pres.)",
+    "חֲרִיקָה": "squeal, creak",
+    "דְּפִיקָה": "knock",
+    "מִתְחַמֵּם": "warms up",
+    "רְפִידוֹת": "brake pads",
+    "הַמַּפְתֵּחַ": "the key",
+    "דִּסְקִיּוֹת": "brake discs",
+    "תַּחְלִיף": "replace (don't)"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**The garage is a מוּסָךְ,** usually in an **אֵזוֹר תַּעֲשִׂיָּה** (industrial zone) on the edge of town. **אָחִי** 'bro' between strangers is normal in this world; it signals friendliness, not familiarity. Always ask for **הַצָּעַת מְחִיר** (a quote) and say *בְּלִי לְהִתְקַשֵּׁר אֵלַי קֹדֶם* if you want control over the bill."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בּוֹלֵם** means…",
+     "answer": "brake (pres.)",
+     "options": [
+      "brake (pres.)",
+      "brake pads",
+      "warms up",
+      "knock"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֲרִיקָה** means…",
+     "answer": "squeal, creak",
+     "options": [
+      "squeal, creak",
+      "knock",
+      "brake pads",
+      "the key"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דְּפִיקָה** means…",
+     "answer": "knock",
+     "options": [
+      "knock",
+      "brake discs",
+      "warms up",
+      "the key"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִתְחַמֵּם** means…",
+     "answer": "warms up",
+     "options": [
+      "warms up",
+      "knock",
+      "brake pads",
+      "the key"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**רְפִידוֹת** means…",
+     "answer": "brake pads",
+     "options": [
+      "brake pads",
+      "brake (pres.)",
+      "squeal, creak",
+      "replace (don't)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמַּפְתֵּחַ** means…",
+     "answer": "the key",
+     "options": [
+      "the key",
+      "warms up",
+      "squeal, creak",
+      "brake discs"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דִּסְקִיּוֹת** means…",
+     "answer": "brake discs",
+     "options": [
+      "brake discs",
+      "the key",
+      "knock",
+      "squeal, creak"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תַּחְלִיף** means…",
+     "answer": "replace (don't)",
+     "options": [
+      "replace (don't)",
+      "knock",
+      "the key",
+      "brake pads"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,250 @@
+{
+ "he": "תּוֹצָאוֹת בְּדִיקָה",
+ "title": "At the clinic: test results",
+ "section": "B1 · Dialogues II",
+ "goal": "Understand a doctor's explanation and ask the right questions.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "הַבְּדִיקוֹת שֶׁלָּךְ",
+   "setting": "Yael is back at her family doctor with blood-test results.",
+   "lines": [
+    {
+     "who": "רוֹפֵא",
+     "voice": "m",
+     "he": "קִבַּלְתִּי אֶת תּוֹצְאוֹת בְּדִיקוֹת הַדָּם שֶׁלָּךְ. רֹב הַדְּבָרִים תַּקִּינִים.",
+     "en": "I've got your blood-test results. Most things are normal."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "רֹב? מָה לֹא תַּקִּין?",
+     "en": "Most? What's not normal?"
+    },
+    {
+     "who": "רוֹפֵא",
+     "voice": "m",
+     "he": "הַבַּרְזֶל שֶׁלָּךְ נָמוּךְ. זֶה יָכוֹל לְהַסְבִּיר אֶת הָעֲיֵפוּת שֶׁסִּפַּרְתְּ עָלֶיהָ.",
+     "en": "Your iron is low. That could explain the tiredness you told me about."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "זֶה מְסֻכָּן?",
+     "en": "Is it dangerous?"
+    },
+    {
+     "who": "רוֹפֵא",
+     "voice": "m",
+     "he": "לֹא, זֶה נָפוֹץ מְאוֹד. אֲנִי רוֹשֵׁם לָךְ כַּדּוּרֵי בַּרְזֶל, פַּעַם בַּיּוֹם, עִם מִיץ תַּפּוּזִים, לֹא עִם קָפֶה אוֹ תֵּה.",
+     "en": "No, it's very common. I'm prescribing you iron tablets, once a day, with orange juice, not with coffee or tea."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "לְכַמָּה זְמַן?",
+     "en": "For how long?"
+    },
+    {
+     "who": "רוֹפֵא",
+     "voice": "m",
+     "he": "שְׁלוֹשָׁה חֳדָשִׁים, וְאָז נַעֲשֶׂה בְּדִיקָה חוֹזֶרֶת. אִם יֵשׁ תּוֹפָעוֹת לְוַאי, כְּמוֹ כְּאֵבֵי בֶּטֶן, תִּפְנִי אֵלַי.",
+     "en": "Three months, and then we'll do a repeat test. If there are side effects, like stomach aches, come back to me."
+    },
+    {
+     "who": "יָעֵל",
+     "voice": "f",
+     "he": "תּוֹדָה, דּוֹקְטוֹר. אֶפְשָׁר לְקַבֵּל אֶת הַמִּרְשָׁם גַּם בָּאַפְּלִיקַצְיָה?",
+     "en": "Thanks, doctor. Can I get the prescription in the app too?"
+    },
+    {
+     "who": "רוֹפֵא",
+     "voice": "m",
+     "he": "הוּא כְּבָר שָׁם. אַתְּ יְכוֹלָה לְהָרִים אוֹתוֹ בְּכָל בֵּית מִרְקַחַת.",
+     "en": "It's already there. You can pick it up at any pharmacy."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What is wrong?",
+     "answer": "Her iron is low",
+     "options": [
+      "Her iron is low",
+      "Her blood pressure is high",
+      "She has an infection",
+      "Nothing"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How should she take the tablets?",
+     "answer": "Once a day with orange juice",
+     "options": [
+      "Once a day with orange juice",
+      "Twice a day with coffee",
+      "Before sleep with tea",
+      "With milk"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When is the repeat test?",
+     "answer": "In three months",
+     "options": [
+      "In three months",
+      "Next week",
+      "In a year",
+      "There isn't one"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "תּוֹצְאוֹת": "results",
+    "תַּקִּינִים": "normal, in order",
+    "הַבַּרְזֶל": "the iron",
+    "הָעֲיֵפוּת": "the tiredness",
+    "מְסֻכָּן": "dangerous",
+    "נָפוֹץ": "common",
+    "רוֹשֵׁם": "prescribe, write down",
+    "כַּדּוּרֵי": "tablets of",
+    "חוֹזֶרֶת": "repeat",
+    "תּוֹפָעוֹת לְוַאי": "side effects",
+    "הַמִּרְשָׁם": "the prescription"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**Israeli healthcare runs through the קֻפַּת חוֹלִים**, the health fund every resident belongs to (Clalit, Maccabi, Meuhedet or Leumit). Prescriptions, referrals and results are in its app; **לְהָרִים מִרְשָׁם** 'to pick up a prescription' is the everyday phrase. **תַּקִּין** 'in order, within the norm' is the word you want to hear about any test."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**תּוֹצְאוֹת** means…",
+     "answer": "results",
+     "options": [
+      "results",
+      "the tiredness",
+      "the iron",
+      "side effects"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תַּקִּינִים** means…",
+     "answer": "normal, in order",
+     "options": [
+      "normal, in order",
+      "tablets of",
+      "results",
+      "repeat"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַבַּרְזֶל** means…",
+     "answer": "the iron",
+     "options": [
+      "the iron",
+      "tablets of",
+      "dangerous",
+      "results"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָעֲיֵפוּת** means…",
+     "answer": "the tiredness",
+     "options": [
+      "the tiredness",
+      "normal, in order",
+      "the iron",
+      "the prescription"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְסֻכָּן** means…",
+     "answer": "dangerous",
+     "options": [
+      "dangerous",
+      "repeat",
+      "tablets of",
+      "side effects"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נָפוֹץ** means…",
+     "answer": "common",
+     "options": [
+      "common",
+      "side effects",
+      "dangerous",
+      "results"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**רוֹשֵׁם** means…",
+     "answer": "prescribe, write down",
+     "options": [
+      "prescribe, write down",
+      "results",
+      "repeat",
+      "common"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כַּדּוּרֵי** means…",
+     "answer": "tablets of",
+     "options": [
+      "tablets of",
+      "the iron",
+      "the prescription",
+      "normal, in order"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חוֹזֶרֶת** means…",
+     "answer": "repeat",
+     "options": [
+      "repeat",
+      "results",
+      "normal, in order",
+      "the iron"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תּוֹפָעוֹת לְוַאי** means…",
+     "answer": "side effects",
+     "options": [
+      "side effects",
+      "prescribe, write down",
+      "normal, in order",
+      "the prescription"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמִּרְשָׁם** means…",
+     "answer": "the prescription",
+     "options": [
+      "the prescription",
+      "side effects",
+      "normal, in order",
+      "the tiredness"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

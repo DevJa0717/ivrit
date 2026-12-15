@@ -611,6 +611,36 @@
    ]
   },
   {
+   "label": "B1 · Dialogues II",
+   "title": "Garage, bank, clinic, friends",
+   "lessons": [
+    {
+     "id": "dlg-b1-garage",
+     "he": "בַּמּוּסָךְ",
+     "title": "At the garage: a strange noise",
+     "file": "dlg-b1-garage.json"
+    },
+    {
+     "id": "dlg-b1-bank",
+     "he": "בַּבַּנְק",
+     "title": "At the bank: a blocked card",
+     "file": "dlg-b1-bank.json"
+    },
+    {
+     "id": "dlg-b1-results",
+     "he": "תּוֹצָאוֹת בְּדִיקָה",
+     "title": "At the clinic: test results",
+     "file": "dlg-b1-results.json"
+    },
+    {
+     "id": "dlg-b1-friends",
+     "he": "רִיב וּפִיּוּס",
+     "title": "Friends: a row and making up",
+     "file": "dlg-b1-friends.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Graded readings",
    "title": "News, history, nature, work",
    "lessons": [

@@ -1,0 +1,226 @@
+{
+ "he": "רִיב וּפִיּוּס",
+ "title": "Friends: a row and making up",
+ "section": "B1 · Dialogues II",
+ "goal": "Apologise, explain and make up with a friend.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "אֲנִי מִצְטַעֶרֶת",
+   "setting": "Maya and Hila haven't spoken since Maya missed Hila's birthday.",
+   "lines": [
+    {
+     "who": "מָאיָה",
+     "voice": "f",
+     "he": "הִילָה, אֶפְשָׁר רֶגַע? אֲנִי יוֹדַעַת שֶׁאַתְּ כּוֹעֶסֶת עָלַי.",
+     "en": "Hila, got a moment? I know you're angry with me."
+    },
+    {
+     "who": "הִילָה",
+     "voice": "f",
+     "he": "כּוֹעֶסֶת? לֹא בָּאת לַיּוֹם הֻלֶּדֶת שֶׁלִּי וְאַפִלּוּ לֹא שָׁלַחְתְּ הוֹדָעָה.",
+     "en": "Angry? You didn't come to my birthday and didn't even send a message."
+    },
+    {
+     "who": "מָאיָה",
+     "voice": "f",
+     "he": "אַתְּ צוֹדֶקֶת. אֵין לִי תֵּרוּץ. הָיָה לִי יוֹם נוֹרָא בָּעֲבוֹדָה, וְשָׁכַחְתִּי לְגַמְרֵי.",
+     "en": "You're right. I have no excuse. I had a terrible day at work and I completely forgot."
+    },
+    {
+     "who": "הִילָה",
+     "voice": "f",
+     "he": "שָׁכַחְתְּ? אֲנַחְנוּ חֲבֵרוֹת מִכִּתָּה א'.",
+     "en": "Forgot? We've been friends since first grade."
+    },
+    {
+     "who": "מָאיָה",
+     "voice": "f",
+     "he": "אֲנִי יוֹדַעַת, וְזֶה מָה שֶׁהֲכִי מַרְגִּיז אוֹתִי בְּעַצְמִי. אֲנִי מִצְטַעֶרֶת, בֶּאֱמֶת.",
+     "en": "I know, and that's what annoys me most about myself. I'm sorry, really."
+    },
+    {
+     "who": "הִילָה",
+     "voice": "f",
+     "he": "טוֹב… זֶה פָּגַע בִּי. אֲבָל אֲנִי מַעֲרִיכָה שֶׁבָּאת לְדַבֵּר.",
+     "en": "Well… it hurt me. But I appreciate that you came to talk."
+    },
+    {
+     "who": "מָאיָה",
+     "voice": "f",
+     "he": "תְּנִי לִי לְפַצּוֹת אוֹתָךְ. אֲרוּחַת עֶרֶב בַּמִּסְעָדָה שֶׁאַתְּ אוֹהֶבֶת, עָלַי.",
+     "en": "Let me make it up to you. Dinner at the restaurant you love, on me."
+    },
+    {
+     "who": "הִילָה",
+     "voice": "f",
+     "he": "עִם קִנּוּחַ?",
+     "en": "With dessert?"
+    },
+    {
+     "who": "מָאיָה",
+     "voice": "f",
+     "he": "עִם שְׁנֵי קִנּוּחִים.",
+     "en": "With two desserts."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "Why is Hila angry?",
+     "answer": "Maya missed her birthday without a message",
+     "options": [
+      "Maya missed her birthday without a message",
+      "Maya forgot to return money",
+      "Maya was rude at work",
+      "Maya told a secret"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Maya offer?",
+     "answer": "Dinner at Hila's favourite restaurant, on her",
+     "options": [
+      "Dinner at Hila's favourite restaurant, on her",
+      "A present",
+      "To help at work",
+      "A trip abroad"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How long have they been friends?",
+     "answer": "Since first grade",
+     "options": [
+      "Since first grade",
+      "Since the army",
+      "Since university",
+      "For a year"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "כּוֹעֶסֶת": "angry (f.)",
+    "תֵּרוּץ": "excuse",
+    "לְגַמְרֵי": "completely",
+    "מַרְגִּיז": "annoys",
+    "פָּגַע": "hurt",
+    "מַעֲרִיכָה": "appreciate (f.)",
+    "לְפַצּוֹת": "to compensate, make up to",
+    "עָלַי": "on me (I'm paying)",
+    "קִנּוּחַ": "dessert"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**עָלַי** 'on me' settles who pays: *הַקָּפֶה עָלַי* 'coffee's on me'. To apologise properly Israelis skip the long preamble and go straight to **אַתָּה צוֹדֵק / אַתְּ צוֹדֶקֶת**, 'you're right', plus **אֵין לִי תֵּרוּץ** 'I have no excuse'. Note **כִּתָּה א'**, first grade, read *kitá alef*: school years are counted with letters."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**כּוֹעֶסֶת** means…",
+     "answer": "angry (f.)",
+     "options": [
+      "angry (f.)",
+      "hurt",
+      "dessert",
+      "annoys"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תֵּרוּץ** means…",
+     "answer": "excuse",
+     "options": [
+      "excuse",
+      "dessert",
+      "to compensate, make up to",
+      "on me (I'm paying)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְגַמְרֵי** means…",
+     "answer": "completely",
+     "options": [
+      "completely",
+      "on me (I'm paying)",
+      "dessert",
+      "hurt"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַרְגִּיז** means…",
+     "answer": "annoys",
+     "options": [
+      "annoys",
+      "excuse",
+      "to compensate, make up to",
+      "completely"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פָּגַע** means…",
+     "answer": "hurt",
+     "options": [
+      "hurt",
+      "annoys",
+      "to compensate, make up to",
+      "excuse"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַעֲרִיכָה** means…",
+     "answer": "appreciate (f.)",
+     "options": [
+      "appreciate (f.)",
+      "hurt",
+      "annoys",
+      "to compensate, make up to"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְפַצּוֹת** means…",
+     "answer": "to compensate, make up to",
+     "options": [
+      "to compensate, make up to",
+      "appreciate (f.)",
+      "on me (I'm paying)",
+      "hurt"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עָלַי** means…",
+     "answer": "on me (I'm paying)",
+     "options": [
+      "on me (I'm paying)",
+      "to compensate, make up to",
+      "dessert",
+      "completely"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**קִנּוּחַ** means…",
+     "answer": "dessert",
+     "options": [
+      "dessert",
+      "on me (I'm paying)",
+      "appreciate (f.)",
+      "angry (f.)"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
