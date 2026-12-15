@@ -696,13 +696,13 @@
     },
     {
      "id": "vt-family2",
-     "he": "מִשְׁפָּחָה וּזְוּגִיּוּת",
+     "he": "מִשְׁפָּחָה וְזוּגִיּוּת",
      "title": "Family and relationships",
      "file": "vt-family2.json"
     },
     {
      "id": "vt-landscape",
-     "he": "נוֹף וְצְמָחִים",
+     "he": "נוֹף וּצְמָחִים",
      "title": "Landscape and plants",
      "file": "vt-landscape.json"
     },
