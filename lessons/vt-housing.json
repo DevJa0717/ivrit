@@ -1,0 +1,191 @@
+{
+ "he": "דִּיּוּר",
+ "title": "Housing and the property market",
+ "section": "B2 · Vocabulary themes II",
+ "goal": "Rent, buy and talk about the housing crisis.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Housing and the property market",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**דִּיּוּר**",
+     "diyúr",
+     "housing"
+    ],
+    [
+     "**שׂוֹכֵר**",
+     "sokhér",
+     "tenant"
+    ],
+    [
+     "**מַשְׂכִּיר**",
+     "maskír",
+     "landlord"
+    ],
+    [
+     "**חוֹזֶה שְׂכִירוּת**",
+     "khozé skhirút",
+     "lease"
+    ],
+    [
+     "**פִּקָּדוֹן**",
+     "pikadón",
+     "deposit"
+    ],
+    [
+     "**עֲרֵבוּת**",
+     "arevút",
+     "guarantee"
+    ],
+    [
+     "**מְתַוֵּךְ**",
+     "metavékh",
+     "estate agent"
+    ],
+    [
+     "**דְּמֵי תִּוּוּךְ**",
+     "dmey tivúkh",
+     "agent's fee"
+    ],
+    [
+     "**וַעַד בַּיִת**",
+     "va'ad báyit",
+     "residents' committee (fee)"
+    ],
+    [
+     "**דִּירַת גַּן**",
+     "dirát gan",
+     "garden flat"
+    ],
+    [
+     "**דִּירַת גַּג**",
+     "dirát gag",
+     "penthouse"
+    ],
+    [
+     "**חֲדַר יְחִידָה**",
+     "khadár yekhidá",
+     "studio flat"
+    ],
+    [
+     "**מְשֻׁפֶּצֶת**",
+     "meshupétset",
+     "renovated (f.)"
+    ],
+    [
+     "**מְרֻהֶטֶת**",
+     "merohétet",
+     "furnished (f.)"
+    ],
+    [
+     "**שִׁפּוּץ**",
+     "shipúts",
+     "renovation"
+    ],
+    [
+     "**קַבְּלָן**",
+     "kablán",
+     "building contractor"
+    ],
+    [
+     "**מְחִירֵי הַדִּיּוּר**",
+     "mekhirey hadiyúr",
+     "housing prices"
+    ],
+    [
+     "**לִשְׂכֹּר**",
+     "liskór",
+     "to rent (as tenant)"
+    ],
+    [
+     "**לְהַשְׂכִּיר**",
+     "lehaskír",
+     "to let (as landlord)"
+    ],
+    [
+     "**לְשַׁפֵּץ**",
+     "leshapéts",
+     "to renovate"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**One root, two directions:** **לִשְׂכֹּר** (pa'al) is to rent as a tenant, **לְהַשְׂכִּיר** (hif'il, causative) is to let to someone. Rental ads use abbreviations: *3 חד'* is three rooms (counting the living room, so two bedrooms), *מְשֻׁפֶּצֶת* renovated, *ממ\"ד* a safe room. Housing prices are the national obsession, and *לִקְנוֹת דִּירָה* is the life goal every survey reports."
+  },
+  {
+   "type": "vocab",
+   "title": "Housing and the property market",
+   "tag": "vt-housing",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-housing",
+   "n": 10,
+   "words": [
+    "דִּיּוּר",
+    "שׂוֹכֵר",
+    "מַשְׂכִּיר",
+    "חוֹזֶה שְׂכִירוּת",
+    "פִּקָּדוֹן",
+    "עֲרֵבוּת",
+    "מְתַוֵּךְ",
+    "דְּמֵי תִּוּוּךְ",
+    "וַעַד בַּיִת",
+    "דִּירַת גַּן",
+    "דִּירַת גַּג",
+    "חֲדַר יְחִידָה",
+    "מְשֻׁפֶּצֶת",
+    "מְרֻהֶטֶת",
+    "שִׁפּוּץ",
+    "קַבְּלָן",
+    "מְחִירֵי הַדִּיּוּר",
+    "לִשְׂכֹּר",
+    "לְהַשְׂכִּיר",
+    "לְשַׁפֵּץ"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-housing",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-housing",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "דִּיּוּר",
+  "שׂוֹכֵר",
+  "מַשְׂכִּיר",
+  "חוֹזֶה שְׂכִירוּת",
+  "פִּקָּדוֹן",
+  "עֲרֵבוּת",
+  "מְתַוֵּךְ",
+  "דְּמֵי תִּוּוּךְ",
+  "וַעַד בַּיִת",
+  "דִּירַת גַּן",
+  "דִּירַת גַּג",
+  "חֲדַר יְחִידָה",
+  "מְשֻׁפֶּצֶת",
+  "מְרֻהֶטֶת",
+  "שִׁפּוּץ",
+  "קַבְּלָן",
+  "מְחִירֵי הַדִּיּוּר",
+  "לִשְׂכֹּר",
+  "לְהַשְׂכִּיר",
+  "לְשַׁפֵּץ"
+ ]
+}

@@ -1680,7 +1680,9 @@
    "rank": 143,
    "gender": "f",
    "tags": [
-    "cafe"
+    "cafe",
+    "b2",
+    "vt-cooking"
    ]
   },
   {
@@ -10174,7 +10176,9 @@
    "rank": 832,
    "tags": [
     "a2",
-    "core-adjectives"
+    "core-adjectives",
+    "b2",
+    "vt-body2"
    ]
   },
   {
@@ -12411,7 +12415,9 @@
    "rank": 1010,
    "tags": [
     "a2",
-    "core-nouns-things"
+    "core-nouns-things",
+    "b2",
+    "vt-cooking"
    ]
   },
   {
@@ -17822,7 +17828,9 @@
    "rank": 1438,
    "tags": [
     "c1",
-    "vt-admin"
+    "vt-admin",
+    "b2",
+    "vt-communication"
    ]
   },
   {
@@ -19234,6 +19242,1226 @@
    "tags": [
     "b1",
     "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "רֶכֶב",
+   "plain": "רכב",
+   "translit": "rékhev",
+   "gloss": "vehicle, car",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1549,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "רִשְׁיוֹן נְהִיגָה",
+   "plain": "רישיון נהיגה",
+   "translit": "rishyón nehigá",
+   "gloss": "driving licence",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1550,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "טֶסְט",
+   "plain": "טסט",
+   "translit": "test",
+   "gloss": "driving test; annual car inspection",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1551,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "הֶגֶה",
+   "plain": "הגה",
+   "translit": "hegé",
+   "gloss": "steering wheel",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1552,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "בְּלָמִים",
+   "plain": "בלמים",
+   "translit": "blamím",
+   "gloss": "brakes",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1553,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "צְמִיג",
+   "plain": "צמיג",
+   "translit": "tsmig",
+   "gloss": "tyre",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1554,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "פַּנְצֶ'ר",
+   "plain": "פנצ'ר",
+   "translit": "páncher",
+   "gloss": "puncture",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1555,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "דֶּלֶק",
+   "plain": "דלק",
+   "translit": "délek",
+   "gloss": "fuel",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1556,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "מְנוֹעַ",
+   "plain": "מנוע",
+   "translit": "manó'a",
+   "gloss": "engine",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1557,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "תָּא מִטְעָן",
+   "plain": "תא מטען",
+   "translit": "ta mit'án",
+   "gloss": "boot, trunk",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1558,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "חֲגוֹרַת בְּטִיחוּת",
+   "plain": "חגורת בטיחות",
+   "translit": "khagorát betikhút",
+   "gloss": "seat belt",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1559,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "מְהִירוּת",
+   "plain": "מהירות",
+   "translit": "mehirút",
+   "gloss": "speed",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1560,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "דּוּ\"חַ",
+   "plain": "דו\"ח",
+   "translit": "dú'akh",
+   "gloss": "(traffic) ticket",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1561,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "כְּבִישׁ מָהִיר",
+   "plain": "כביש מהיר",
+   "translit": "kvish mahír",
+   "gloss": "motorway",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1562,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "צֹמֶת",
+   "plain": "צומת",
+   "translit": "tsómet",
+   "gloss": "junction, intersection",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1563,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "מַעֲבַר חֲצִיָּה",
+   "plain": "מעבר חצייה",
+   "translit": "ma'avár khatsiyá",
+   "gloss": "pedestrian crossing",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1564,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "לִנְהֹג",
+   "plain": "לנהוג",
+   "translit": "linhóg",
+   "gloss": "to drive",
+   "pos": "verb",
+   "rank": 1565,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "לַעֲקֹף",
+   "plain": "לעקוף",
+   "translit": "la'akóf",
+   "gloss": "to overtake",
+   "pos": "verb",
+   "rank": 1566,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "לְתַדְלֵק",
+   "plain": "לתדלק",
+   "translit": "letadlék",
+   "gloss": "to refuel",
+   "pos": "verb",
+   "rank": 1567,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "לִבְלֹם",
+   "plain": "לבלום",
+   "translit": "livlóm",
+   "gloss": "to brake",
+   "pos": "verb",
+   "rank": 1568,
+   "tags": [
+    "b2",
+    "vt-car"
+   ]
+  },
+  {
+   "lemma": "דִּיּוּר",
+   "plain": "דיור",
+   "translit": "diyúr",
+   "gloss": "housing",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1569,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "שׂוֹכֵר",
+   "plain": "שוכר",
+   "translit": "sokhér",
+   "gloss": "tenant",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1570,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "מַשְׂכִּיר",
+   "plain": "משכיר",
+   "translit": "maskír",
+   "gloss": "landlord",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1571,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "חוֹזֶה שְׂכִירוּת",
+   "plain": "חוזה שכירות",
+   "translit": "khozé skhirút",
+   "gloss": "lease",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1572,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "פִּקָּדוֹן",
+   "plain": "פיקדון",
+   "translit": "pikadón",
+   "gloss": "deposit",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1573,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "עֲרֵבוּת",
+   "plain": "ערבות",
+   "translit": "arevút",
+   "gloss": "guarantee",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1574,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "מְתַוֵּךְ",
+   "plain": "מתווך",
+   "translit": "metavékh",
+   "gloss": "estate agent",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1575,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "דְּמֵי תִּוּוּךְ",
+   "plain": "דמי תיווך",
+   "translit": "dmey tivúkh",
+   "gloss": "agent's fee",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1576,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "וַעַד בַּיִת",
+   "plain": "ועד בית",
+   "translit": "va'ad báyit",
+   "gloss": "residents' committee (fee)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1577,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "דִּירַת גַּן",
+   "plain": "דירת גן",
+   "translit": "dirát gan",
+   "gloss": "garden flat",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1578,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "דִּירַת גַּג",
+   "plain": "דירת גג",
+   "translit": "dirát gag",
+   "gloss": "penthouse",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1579,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "חֲדַר יְחִידָה",
+   "plain": "חדר יחידה",
+   "translit": "khadár yekhidá",
+   "gloss": "studio flat",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1580,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "מְשֻׁפֶּצֶת",
+   "plain": "משופצת",
+   "translit": "meshupétset",
+   "gloss": "renovated (f.)",
+   "pos": "adjective",
+   "rank": 1581,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "מְרֻהֶטֶת",
+   "plain": "מרוהטת",
+   "translit": "merohétet",
+   "gloss": "furnished (f.)",
+   "pos": "adjective",
+   "rank": 1582,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "שִׁפּוּץ",
+   "plain": "שיפוץ",
+   "translit": "shipúts",
+   "gloss": "renovation",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1583,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "קַבְּלָן",
+   "plain": "קבלן",
+   "translit": "kablán",
+   "gloss": "building contractor",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1584,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "מְחִירֵי הַדִּיּוּר",
+   "plain": "מחירי הדיור",
+   "translit": "mekhirey hadiyúr",
+   "gloss": "housing prices",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1585,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "לִשְׂכֹּר",
+   "plain": "לשכור",
+   "translit": "liskór",
+   "gloss": "to rent (as tenant)",
+   "pos": "verb",
+   "rank": 1586,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "לְהַשְׂכִּיר",
+   "plain": "להשכיר",
+   "translit": "lehaskír",
+   "gloss": "to let (as landlord)",
+   "pos": "verb",
+   "rank": 1587,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "לְשַׁפֵּץ",
+   "plain": "לשפץ",
+   "translit": "leshapéts",
+   "gloss": "to renovate",
+   "pos": "verb",
+   "rank": 1588,
+   "tags": [
+    "b2",
+    "vt-housing"
+   ]
+  },
+  {
+   "lemma": "עוֹר",
+   "plain": "עור",
+   "translit": "or",
+   "gloss": "skin; leather",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1589,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "עֶצֶם",
+   "plain": "עצם",
+   "translit": "étsem",
+   "gloss": "bone",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1590,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "שְׁרִיר",
+   "plain": "שריר",
+   "translit": "shrir",
+   "gloss": "muscle",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1591,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "דָּם",
+   "plain": "דם",
+   "translit": "dam",
+   "gloss": "blood",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1592,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "מֹחַ",
+   "plain": "מוח",
+   "translit": "mó'akh",
+   "gloss": "brain",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1593,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "רֵאָה",
+   "plain": "ריאה",
+   "translit": "re'á",
+   "gloss": "lung",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1594,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "כִּלְיָה",
+   "plain": "כליה",
+   "translit": "kilyá",
+   "gloss": "kidney",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1595,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "קֵבָה",
+   "plain": "קיבה",
+   "translit": "kevá",
+   "gloss": "stomach",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1596,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "גָּרוֹן",
+   "plain": "גרון",
+   "translit": "garón",
+   "gloss": "throat",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1597,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "לָשׁוֹן",
+   "plain": "לשון",
+   "translit": "lashón",
+   "gloss": "tongue; language",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1598,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "שְׂפָתַיִם",
+   "plain": "שפתיים",
+   "translit": "sfatáyim",
+   "gloss": "lips",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1599,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "לֶחִי",
+   "plain": "לחי",
+   "translit": "lékhi",
+   "gloss": "cheek",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1600,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "סַנְטֵר",
+   "plain": "סנטר",
+   "translit": "santér",
+   "gloss": "chin",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1601,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "מֵצַח",
+   "plain": "מצח",
+   "translit": "métsakh",
+   "gloss": "forehead",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1602,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "מַרְפֵּק",
+   "plain": "מרפק",
+   "translit": "marpék",
+   "gloss": "elbow",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1603,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "כַּף יָד",
+   "plain": "כף יד",
+   "translit": "kaf yad",
+   "gloss": "palm",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1604,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "כַּף רֶגֶל",
+   "plain": "כף רגל",
+   "translit": "kaf régel",
+   "gloss": "sole, foot",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1605,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "קַרְסֹל",
+   "plain": "קרסול",
+   "translit": "karsól",
+   "gloss": "ankle",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1606,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "גֻּלְגֹּלֶת",
+   "plain": "גולגולת",
+   "translit": "gulgólet",
+   "gloss": "skull",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1607,
+   "tags": [
+    "b2",
+    "vt-body2"
+   ]
+  },
+  {
+   "lemma": "מַתְכּוֹן",
+   "plain": "מתכון",
+   "translit": "matkón",
+   "gloss": "recipe",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1608,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "מִצְרָכִים",
+   "plain": "מצרכים",
+   "translit": "mitsrakhím",
+   "gloss": "ingredients",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1609,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "קְעָרָה",
+   "plain": "קערה",
+   "translit": "ke'ará",
+   "gloss": "bowl",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1610,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "תַּבְנִית",
+   "plain": "תבנית",
+   "translit": "tavnít",
+   "gloss": "baking tin; template",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1611,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "בָּצֵק",
+   "plain": "בצק",
+   "translit": "batsék",
+   "gloss": "dough",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1612,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "שְׁמָרִים",
+   "plain": "שמרים",
+   "translit": "shmarím",
+   "gloss": "yeast",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1613,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "תַּבְלִינִים",
+   "plain": "תבלינים",
+   "translit": "tavliním",
+   "gloss": "spices",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1614,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "פִּלְפֵּל שָׁחֹר",
+   "plain": "פלפל שחור",
+   "translit": "pilpél shakhór",
+   "gloss": "black pepper",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1615,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לֶאֱפוֹת",
+   "plain": "לאפות",
+   "translit": "le'efót",
+   "gloss": "to bake",
+   "pos": "verb",
+   "rank": 1616,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְעַרְבֵּב",
+   "plain": "לערבב",
+   "translit": "le'arbév",
+   "gloss": "to mix, stir",
+   "pos": "verb",
+   "rank": 1617,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְקַלֵּף",
+   "plain": "לקלף",
+   "translit": "lekaléf",
+   "gloss": "to peel",
+   "pos": "verb",
+   "rank": 1618,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְהַרְתִּיחַ",
+   "plain": "להרתיח",
+   "translit": "lehartí'akh",
+   "gloss": "to boil (something)",
+   "pos": "verb",
+   "rank": 1619,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְחַמֵּם",
+   "plain": "לחמם",
+   "translit": "lekhamém",
+   "gloss": "to heat",
+   "pos": "verb",
+   "rank": 1620,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְקָרֵר",
+   "plain": "לקרר",
+   "translit": "lekarér",
+   "gloss": "to cool, chill",
+   "pos": "verb",
+   "rank": 1621,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְתַבֵּל",
+   "plain": "לתבל",
+   "translit": "letavél",
+   "gloss": "to season",
+   "pos": "verb",
+   "rank": 1622,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לִצְלוֹת",
+   "plain": "לצלות",
+   "translit": "litslót",
+   "gloss": "to grill, roast",
+   "pos": "verb",
+   "rank": 1623,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לִקְצֹץ",
+   "plain": "לקצוץ",
+   "translit": "liktsóts",
+   "gloss": "to chop",
+   "pos": "verb",
+   "rank": 1624,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "לְגָרֵד",
+   "plain": "לגרד",
+   "translit": "legaréd",
+   "gloss": "to grate; to scratch",
+   "pos": "verb",
+   "rank": 1625,
+   "tags": [
+    "b2",
+    "vt-cooking"
+   ]
+  },
+  {
+   "lemma": "שִׂיחָה",
+   "plain": "שיחה",
+   "translit": "sikhá",
+   "gloss": "conversation; call",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1626,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "וִכּוּחַ",
+   "plain": "ויכוח",
+   "translit": "vikú'akh",
+   "gloss": "argument",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1627,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "דִּיּוּן",
+   "plain": "דיון",
+   "translit": "diyún",
+   "gloss": "discussion",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1628,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "הֶעָרָה",
+   "plain": "הערה",
+   "translit": "he'ará",
+   "gloss": "remark, comment",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1629,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "הַזְמָנָה",
+   "plain": "הזמנה",
+   "translit": "hazmaná",
+   "gloss": "invitation; order",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1630,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "בְּדִיחָה",
+   "plain": "בדיחה",
+   "translit": "bdikhá",
+   "gloss": "joke",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1631,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "סוֹד",
+   "plain": "סוד",
+   "translit": "sod",
+   "gloss": "secret",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1632,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "רְכִילוּת",
+   "plain": "רכילות",
+   "translit": "rekhilút",
+   "gloss": "gossip",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1633,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "מַחְמָאָה",
+   "plain": "מחמאה",
+   "translit": "makhma'á",
+   "gloss": "compliment",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1634,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "עֵצָה",
+   "plain": "עצה",
+   "translit": "etsá",
+   "gloss": "advice",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1635,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לִצְעֹק",
+   "plain": "לצעוק",
+   "translit": "litsók",
+   "gloss": "to shout",
+   "pos": "verb",
+   "rank": 1636,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לִלְחֹשׁ",
+   "plain": "ללחוש",
+   "translit": "lilkhósh",
+   "gloss": "to whisper",
+   "pos": "verb",
+   "rank": 1637,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְהַבְהִיר",
+   "plain": "להבהיר",
+   "translit": "lehavhír",
+   "gloss": "to clarify",
+   "pos": "verb",
+   "rank": 1638,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְהַזְהִיר",
+   "plain": "להזהיר",
+   "translit": "lehazhír",
+   "gloss": "to warn",
+   "pos": "verb",
+   "rank": 1639,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְהִתְלוֹנֵן",
+   "plain": "להתלונן",
+   "translit": "lehitlonén",
+   "gloss": "to complain",
+   "pos": "verb",
+   "rank": 1640,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְרַכֵּל",
+   "plain": "לרכל",
+   "translit": "lerakhél",
+   "gloss": "to gossip",
+   "pos": "verb",
+   "rank": 1641,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְהָעִיר",
+   "plain": "להעיר",
+   "translit": "leha'ír",
+   "gloss": "to remark; to wake (someone)",
+   "pos": "verb",
+   "rank": 1642,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְהַפְסִיק",
+   "plain": "להפסיק",
+   "translit": "lehafsík",
+   "gloss": "to stop; to interrupt",
+   "pos": "verb",
+   "rank": 1643,
+   "tags": [
+    "b2",
+    "vt-communication"
+   ]
+  },
+  {
+   "lemma": "לְהִתְבַּטֵּא",
+   "plain": "להתבטא",
+   "translit": "lehitbaté",
+   "gloss": "to express oneself",
+   "pos": "verb",
+   "rank": 1644,
+   "tags": [
+    "b2",
+    "vt-communication"
    ]
   }
  ]

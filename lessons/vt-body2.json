@@ -1,0 +1,191 @@
+{
+ "he": "אֵיבְרֵי הַגּוּף",
+ "title": "The body inside and out",
+ "section": "B2 · Vocabulary themes II",
+ "goal": "Name organs, bones and more parts of the body.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The body inside and out",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**עוֹר**",
+     "or",
+     "skin; leather"
+    ],
+    [
+     "**עֶצֶם**",
+     "étsem",
+     "bone"
+    ],
+    [
+     "**שְׁרִיר**",
+     "shrir",
+     "muscle"
+    ],
+    [
+     "**דָּם**",
+     "dam",
+     "blood"
+    ],
+    [
+     "**מֹחַ**",
+     "mó'akh",
+     "brain"
+    ],
+    [
+     "**רֵאָה**",
+     "re'á",
+     "lung"
+    ],
+    [
+     "**כָּבֵד**",
+     "kavéd",
+     "liver"
+    ],
+    [
+     "**כִּלְיָה**",
+     "kilyá",
+     "kidney"
+    ],
+    [
+     "**קֵבָה**",
+     "kevá",
+     "stomach"
+    ],
+    [
+     "**גָּרוֹן**",
+     "garón",
+     "throat"
+    ],
+    [
+     "**לָשׁוֹן**",
+     "lashón",
+     "tongue; language"
+    ],
+    [
+     "**שְׂפָתַיִם**",
+     "sfatáyim",
+     "lips"
+    ],
+    [
+     "**לֶחִי**",
+     "lékhi",
+     "cheek"
+    ],
+    [
+     "**סַנְטֵר**",
+     "santér",
+     "chin"
+    ],
+    [
+     "**מֵצַח**",
+     "métsakh",
+     "forehead"
+    ],
+    [
+     "**מַרְפֵּק**",
+     "marpék",
+     "elbow"
+    ],
+    [
+     "**כַּף יָד**",
+     "kaf yad",
+     "palm"
+    ],
+    [
+     "**כַּף רֶגֶל**",
+     "kaf régel",
+     "sole, foot"
+    ],
+    [
+     "**קַרְסֹל**",
+     "karsól",
+     "ankle"
+    ],
+    [
+     "**גֻּלְגֹּלֶת**",
+     "gulgólet",
+     "skull"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Body words carry a lot of Hebrew:** **לָשׁוֹן** is tongue and language (*לְשׁוֹן הַקֹּדֶשׁ* 'the holy tongue'), **כָּבֵד** is liver and also 'heavy', and the body's **עֶצֶם** 'bone' gives *עַצְמִי* 'myself' and *בְּעֶצֶם* 'actually'. Paired parts take the dual ending ־ַיִם: *שְׂפָתַיִם, עֵינַיִם, אָזְנַיִם, בִּרְכַּיִם*."
+  },
+  {
+   "type": "vocab",
+   "title": "The body inside and out",
+   "tag": "vt-body2",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-body2",
+   "n": 10,
+   "words": [
+    "עוֹר",
+    "עֶצֶם",
+    "שְׁרִיר",
+    "דָּם",
+    "מֹחַ",
+    "רֵאָה",
+    "כָּבֵד",
+    "כִּלְיָה",
+    "קֵבָה",
+    "גָּרוֹן",
+    "לָשׁוֹן",
+    "שְׂפָתַיִם",
+    "לֶחִי",
+    "סַנְטֵר",
+    "מֵצַח",
+    "מַרְפֵּק",
+    "כַּף יָד",
+    "כַּף רֶגֶל",
+    "קַרְסֹל",
+    "גֻּלְגֹּלֶת"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-body2",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-body2",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "עוֹר",
+  "עֶצֶם",
+  "שְׁרִיר",
+  "דָּם",
+  "מֹחַ",
+  "רֵאָה",
+  "כָּבֵד",
+  "כִּלְיָה",
+  "קֵבָה",
+  "גָּרוֹן",
+  "לָשׁוֹן",
+  "שְׂפָתַיִם",
+  "לֶחִי",
+  "סַנְטֵר",
+  "מֵצַח",
+  "מַרְפֵּק",
+  "כַּף יָד",
+  "כַּף רֶגֶל",
+  "קַרְסֹל",
+  "גֻּלְגֹּלֶת"
+ ]
+}

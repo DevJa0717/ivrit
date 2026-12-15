@@ -1,0 +1,191 @@
+{
+ "he": "רֶכֶב וּנְהִיגָה",
+ "title": "Car and driving",
+ "section": "B2 · Vocabulary themes II",
+ "goal": "Drive, park, refuel and talk about the road.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Car and driving",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**רֶכֶב**",
+     "rékhev",
+     "vehicle, car"
+    ],
+    [
+     "**רִשְׁיוֹן נְהִיגָה**",
+     "rishyón nehigá",
+     "driving licence"
+    ],
+    [
+     "**טֶסְט**",
+     "test",
+     "driving test; annual car inspection"
+    ],
+    [
+     "**הֶגֶה**",
+     "hegé",
+     "steering wheel"
+    ],
+    [
+     "**בְּלָמִים**",
+     "blamím",
+     "brakes"
+    ],
+    [
+     "**צְמִיג**",
+     "tsmig",
+     "tyre"
+    ],
+    [
+     "**פַּנְצֶ'ר**",
+     "páncher",
+     "puncture"
+    ],
+    [
+     "**דֶּלֶק**",
+     "délek",
+     "fuel"
+    ],
+    [
+     "**מְנוֹעַ**",
+     "manó'a",
+     "engine"
+    ],
+    [
+     "**תָּא מִטְעָן**",
+     "ta mit'án",
+     "boot, trunk"
+    ],
+    [
+     "**חֲגוֹרַת בְּטִיחוּת**",
+     "khagorát betikhút",
+     "seat belt"
+    ],
+    [
+     "**מְהִירוּת**",
+     "mehirút",
+     "speed"
+    ],
+    [
+     "**דּוּ\"חַ**",
+     "dú'akh",
+     "(traffic) ticket"
+    ],
+    [
+     "**כְּבִישׁ מָהִיר**",
+     "kvish mahír",
+     "motorway"
+    ],
+    [
+     "**צֹמֶת**",
+     "tsómet",
+     "junction, intersection"
+    ],
+    [
+     "**מַעֲבַר חֲצִיָּה**",
+     "ma'avár khatsiyá",
+     "pedestrian crossing"
+    ],
+    [
+     "**לִנְהֹג**",
+     "linhóg",
+     "to drive"
+    ],
+    [
+     "**לַעֲקֹף**",
+     "la'akóf",
+     "to overtake"
+    ],
+    [
+     "**לְתַדְלֵק**",
+     "letadlék",
+     "to refuel"
+    ],
+    [
+     "**לִבְלֹם**",
+     "livlóm",
+     "to brake"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Two words of Israeli road life:** the annual roadworthiness check is just **הַטֶּסְט**, the same word as the driving test, and a traffic ticket is a **דּוּ\"חַ** (short for *דִּין וְחֶשְׁבּוֹן* 'report'). **לַעֲקֹף** 'to overtake' also means to bypass a rule or a queue: *הוּא עָקַף אֶת הַתּוֹר*. On Route 6, the toll motorway, cameras read your number plate and the bill comes by post."
+  },
+  {
+   "type": "vocab",
+   "title": "Car and driving",
+   "tag": "vt-car",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-car",
+   "n": 10,
+   "words": [
+    "רֶכֶב",
+    "רִשְׁיוֹן נְהִיגָה",
+    "טֶסְט",
+    "הֶגֶה",
+    "בְּלָמִים",
+    "צְמִיג",
+    "פַּנְצֶ'ר",
+    "דֶּלֶק",
+    "מְנוֹעַ",
+    "תָּא מִטְעָן",
+    "חֲגוֹרַת בְּטִיחוּת",
+    "מְהִירוּת",
+    "דּוּ\"חַ",
+    "כְּבִישׁ מָהִיר",
+    "צֹמֶת",
+    "מַעֲבַר חֲצִיָּה",
+    "לִנְהֹג",
+    "לַעֲקֹף",
+    "לְתַדְלֵק",
+    "לִבְלֹם"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-car",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-car",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "רֶכֶב",
+  "רִשְׁיוֹן נְהִיגָה",
+  "טֶסְט",
+  "הֶגֶה",
+  "בְּלָמִים",
+  "צְמִיג",
+  "פַּנְצֶ'ר",
+  "דֶּלֶק",
+  "מְנוֹעַ",
+  "תָּא מִטְעָן",
+  "חֲגוֹרַת בְּטִיחוּת",
+  "מְהִירוּת",
+  "דּוּ\"חַ",
+  "כְּבִישׁ מָהִיר",
+  "צֹמֶת",
+  "מַעֲבַר חֲצִיָּה",
+  "לִנְהֹג",
+  "לַעֲקֹף",
+  "לְתַדְלֵק",
+  "לִבְלֹם"
+ ]
+}

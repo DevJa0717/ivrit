@@ -1015,6 +1015,42 @@
    ]
   },
   {
+   "label": "B2 · Vocabulary themes II",
+   "title": "Car, housing, the body, cooking, communication",
+   "lessons": [
+    {
+     "id": "vt-car",
+     "he": "רֶכֶב וּנְהִיגָה",
+     "title": "Car and driving",
+     "file": "vt-car.json"
+    },
+    {
+     "id": "vt-housing",
+     "he": "דִּיּוּר",
+     "title": "Housing and the property market",
+     "file": "vt-housing.json"
+    },
+    {
+     "id": "vt-body2",
+     "he": "אֵיבְרֵי הַגּוּף",
+     "title": "The body inside and out",
+     "file": "vt-body2.json"
+    },
+    {
+     "id": "vt-cooking",
+     "he": "בִּשּׁוּל וְאָפִיָּה",
+     "title": "Cooking and baking",
+     "file": "vt-cooking.json"
+    },
+    {
+     "id": "vt-communication",
+     "he": "תִּקְשֹׁרֶת בֵּין אֲנָשִׁים",
+     "title": "Talking and communicating",
+     "file": "vt-communication.json"
+    }
+   ]
+  },
+  {
    "label": "B2 · Writing and speaking",
    "title": "Messages, formal letters, essays and the oral exam",
    "lessons": [

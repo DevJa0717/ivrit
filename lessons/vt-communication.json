@@ -1,0 +1,191 @@
+{
+ "he": "תִּקְשֹׁרֶת בֵּין אֲנָשִׁים",
+ "title": "Talking and communicating",
+ "section": "B2 · Vocabulary themes II",
+ "goal": "Verbs and nouns for conversation, discussion and messages.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Talking and communicating",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שִׂיחָה**",
+     "sikhá",
+     "conversation; call"
+    ],
+    [
+     "**וִכּוּחַ**",
+     "vikú'akh",
+     "argument"
+    ],
+    [
+     "**דִּיּוּן**",
+     "diyún",
+     "discussion"
+    ],
+    [
+     "**הֶעָרָה**",
+     "he'ará",
+     "remark, comment"
+    ],
+    [
+     "**בַּקָּשָׁה**",
+     "bakashá",
+     "request"
+    ],
+    [
+     "**הַזְמָנָה**",
+     "hazmaná",
+     "invitation; order"
+    ],
+    [
+     "**בְּדִיחָה**",
+     "bdikhá",
+     "joke"
+    ],
+    [
+     "**סוֹד**",
+     "sod",
+     "secret"
+    ],
+    [
+     "**רְכִילוּת**",
+     "rekhilút",
+     "gossip"
+    ],
+    [
+     "**מַחְמָאָה**",
+     "makhma'á",
+     "compliment"
+    ],
+    [
+     "**עֵצָה**",
+     "etsá",
+     "advice"
+    ],
+    [
+     "**לִצְעֹק**",
+     "litsók",
+     "to shout"
+    ],
+    [
+     "**לִלְחֹשׁ**",
+     "lilkhósh",
+     "to whisper"
+    ],
+    [
+     "**לְהַבְהִיר**",
+     "lehavhír",
+     "to clarify"
+    ],
+    [
+     "**לְהַזְהִיר**",
+     "lehazhír",
+     "to warn"
+    ],
+    [
+     "**לְהִתְלוֹנֵן**",
+     "lehitlonén",
+     "to complain"
+    ],
+    [
+     "**לְרַכֵּל**",
+     "lerakhél",
+     "to gossip"
+    ],
+    [
+     "**לְהָעִיר**",
+     "leha'ír",
+     "to remark; to wake (someone)"
+    ],
+    [
+     "**לְהַפְסִיק**",
+     "lehafsík",
+     "to stop; to interrupt"
+    ],
+    [
+     "**לְהִתְבַּטֵּא**",
+     "lehitbaté",
+     "to express oneself"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**לְהָעִיר has two lives:** to make a remark, and to wake someone up, both from ע־ו־ר 'awake'. A **הֶעָרָה** is a comment, and teachers write it in the margin. Israeli conversation overlaps: interrupting is normal, and *תֵּן לִי לִגְמֹר!* 'let me finish!' is a standard move, not an insult."
+  },
+  {
+   "type": "vocab",
+   "title": "Talking and communicating",
+   "tag": "vt-communication",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-communication",
+   "n": 10,
+   "words": [
+    "שִׂיחָה",
+    "וִכּוּחַ",
+    "דִּיּוּן",
+    "הֶעָרָה",
+    "בַּקָּשָׁה",
+    "הַזְמָנָה",
+    "בְּדִיחָה",
+    "סוֹד",
+    "רְכִילוּת",
+    "מַחְמָאָה",
+    "עֵצָה",
+    "לִצְעֹק",
+    "לִלְחֹשׁ",
+    "לְהַבְהִיר",
+    "לְהַזְהִיר",
+    "לְהִתְלוֹנֵן",
+    "לְרַכֵּל",
+    "לְהָעִיר",
+    "לְהַפְסִיק",
+    "לְהִתְבַּטֵּא"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-communication",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-communication",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "שִׂיחָה",
+  "וִכּוּחַ",
+  "דִּיּוּן",
+  "הֶעָרָה",
+  "בַּקָּשָׁה",
+  "הַזְמָנָה",
+  "בְּדִיחָה",
+  "סוֹד",
+  "רְכִילוּת",
+  "מַחְמָאָה",
+  "עֵצָה",
+  "לִצְעֹק",
+  "לִלְחֹשׁ",
+  "לְהַבְהִיר",
+  "לְהַזְהִיר",
+  "לְהִתְלוֹנֵן",
+  "לְרַכֵּל",
+  "לְהָעִיר",
+  "לְהַפְסִיק",
+  "לְהִתְבַּטֵּא"
+ ]
+}

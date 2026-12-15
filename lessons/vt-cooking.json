@@ -1,0 +1,191 @@
+{
+ "he": "בִּשּׁוּל וְאָפִיָּה",
+ "title": "Cooking and baking",
+ "section": "B2 · Vocabulary themes II",
+ "goal": "Follow a recipe: verbs, quantities and utensils.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Cooking and baking",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מַתְכּוֹן**",
+     "matkón",
+     "recipe"
+    ],
+    [
+     "**מִצְרָכִים**",
+     "mitsrakhím",
+     "ingredients"
+    ],
+    [
+     "**כּוֹס**",
+     "kos",
+     "cup (measure); glass"
+    ],
+    [
+     "**כַּף**",
+     "kaf",
+     "tablespoon"
+    ],
+    [
+     "**קְעָרָה**",
+     "ke'ará",
+     "bowl"
+    ],
+    [
+     "**תַּבְנִית**",
+     "tavnít",
+     "baking tin; template"
+    ],
+    [
+     "**בָּצֵק**",
+     "batsék",
+     "dough"
+    ],
+    [
+     "**שְׁמָרִים**",
+     "shmarím",
+     "yeast"
+    ],
+    [
+     "**תַּבְלִינִים**",
+     "tavliním",
+     "spices"
+    ],
+    [
+     "**פִּלְפֵּל שָׁחֹר**",
+     "pilpél shakhór",
+     "black pepper"
+    ],
+    [
+     "**לֶאֱפוֹת**",
+     "le'efót",
+     "to bake"
+    ],
+    [
+     "**לְעַרְבֵּב**",
+     "le'arbév",
+     "to mix, stir"
+    ],
+    [
+     "**לְקַלֵּף**",
+     "lekaléf",
+     "to peel"
+    ],
+    [
+     "**לְהַרְתִּיחַ**",
+     "lehartí'akh",
+     "to boil (something)"
+    ],
+    [
+     "**לְחַמֵּם**",
+     "lekhamém",
+     "to heat"
+    ],
+    [
+     "**לְקָרֵר**",
+     "lekarér",
+     "to cool, chill"
+    ],
+    [
+     "**לְתַבֵּל**",
+     "letavél",
+     "to season"
+    ],
+    [
+     "**לִצְלוֹת**",
+     "litslót",
+     "to grill, roast"
+    ],
+    [
+     "**לִקְצֹץ**",
+     "liktsóts",
+     "to chop"
+    ],
+    [
+     "**לְגָרֵד**",
+     "legaréd",
+     "to grate; to scratch"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Recipes are written in the infinitive or the plural imperative-future:** *לְעַרְבֵּב הֵיטֵב* or *מְעַרְבְּבִים הֵיטֵב* 'mix well'. Measures are by the **כּוֹס** (a 240 ml cup) and the **כַּף**. Friday is baking day for **חַלָּה**: *בָּצֵק, שְׁמָרִים, לָתוּשׁ* 'to knead', and an hour for the dough to rise (*לִתְפֹּחַ*)."
+  },
+  {
+   "type": "vocab",
+   "title": "Cooking and baking",
+   "tag": "vt-cooking",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-cooking",
+   "n": 10,
+   "words": [
+    "מַתְכּוֹן",
+    "מִצְרָכִים",
+    "כּוֹס",
+    "כַּף",
+    "קְעָרָה",
+    "תַּבְנִית",
+    "בָּצֵק",
+    "שְׁמָרִים",
+    "תַּבְלִינִים",
+    "פִּלְפֵּל שָׁחֹר",
+    "לֶאֱפוֹת",
+    "לְעַרְבֵּב",
+    "לְקַלֵּף",
+    "לְהַרְתִּיחַ",
+    "לְחַמֵּם",
+    "לְקָרֵר",
+    "לְתַבֵּל",
+    "לִצְלוֹת",
+    "לִקְצֹץ",
+    "לְגָרֵד"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-cooking",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-cooking",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מַתְכּוֹן",
+  "מִצְרָכִים",
+  "כּוֹס",
+  "כַּף",
+  "קְעָרָה",
+  "תַּבְנִית",
+  "בָּצֵק",
+  "שְׁמָרִים",
+  "תַּבְלִינִים",
+  "פִּלְפֵּל שָׁחֹר",
+  "לֶאֱפוֹת",
+  "לְעַרְבֵּב",
+  "לְקַלֵּף",
+  "לְהַרְתִּיחַ",
+  "לְחַמֵּם",
+  "לְקָרֵר",
+  "לְתַבֵּל",
+  "לִצְלוֹת",
+  "לִקְצֹץ",
+  "לְגָרֵד"
+ ]
+}
