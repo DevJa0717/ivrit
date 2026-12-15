@@ -1,0 +1,232 @@
+{
+ "he": "מַשָּׂא וּמַתָּן עַל שָׂכָר",
+ "title": "Negotiating a salary",
+ "section": "B2 · Dialogues II",
+ "goal": "Negotiate a job offer politely but firmly.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "הַהַצָּעָה",
+   "setting": "Noam has been offered a job and meets the HR manager to discuss terms.",
+   "lines": [
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "אָז כְּמוֹ שֶׁאָמַרְנוּ בַּטֶּלֶפוֹן, אֲנַחְנוּ מְאוֹד רוֹצִים שֶׁתִּצְטָרֵף. הַהַצָּעָה הִיא שְׁלוֹשִׁים אֶלֶף בְּרֻטּוֹ.",
+     "en": "So as we said on the phone, we'd very much like you to join. The offer is thirty thousand gross."
+    },
+    {
+     "who": "נֹעַם",
+     "voice": "m",
+     "he": "תּוֹדָה, אֲנִי שָׂמֵחַ לִשְׁמֹעַ. אֲנִי מְאוֹד רוֹצֶה אֶת הַתַּפְקִיד, אֲבָל צִפִּיתִי לְסָכוּם קְצָת אַחֵר.",
+     "en": "Thanks, I'm glad to hear it. I really want the job, but I expected a somewhat different figure."
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "לְמָה חָשַׁבְתָּ?",
+     "en": "What did you have in mind?"
+    },
+    {
+     "who": "נֹעַם",
+     "voice": "m",
+     "he": "לְפִי הַנִּסָּיוֹן שֶׁלִּי וּלְפִי מָה שֶׁמְּקֻבָּל בַּשּׁוּק, חָשַׁבְתִּי עַל שְׁלוֹשִׁים וְחָמֵשׁ.",
+     "en": "Given my experience and what's standard in the market, I was thinking thirty-five."
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "זֶה מֵעַל הַתַּקְצִיב שֶׁלָּנוּ לַתַּפְקִיד. אֲנִי יְכוֹלָה לְהַגִּיעַ לִשְׁלוֹשִׁים וּשְׁתַּיִם, וְאַחֲרֵי חֲצִי שָׁנָה נַעֲשֶׂה שִׂיחַת שָׂכָר.",
+     "en": "That's above our budget for the role. I can go to thirty-two, and after six months we'll have a salary review."
+    },
+    {
+     "who": "נֹעַם",
+     "voice": "m",
+     "he": "אִם כָּךְ, אֲנִי מְבַקֵּשׁ שֶׁזֶּה יִהְיֶה כָּתוּב בַּחוֹזֶה. וְגַם יוֹם עֲבוֹדָה מֵהַבַּיִת בְּשָׁבוּעַ.",
+     "en": "In that case, I'd ask for that to be written into the contract. And one day a week working from home."
+    },
+    {
+     "who": "מִיכַל",
+     "voice": "f",
+     "he": "אֶת יוֹם הָעֲבוֹדָה מֵהַבַּיִת אֲנִי יְכוֹלָה לְאַשֵּׁר מִיָּד. אֶת הַסָּעִיף עַל שִׂיחַת הַשָּׂכָר אֶבְדֹּק עִם הַמְּנַכָּ\"ל.",
+     "en": "The day from home I can approve right away. The clause about the salary review I'll check with the CEO."
+    },
+    {
+     "who": "נֹעַם",
+     "voice": "m",
+     "he": "מְצֻיָּן. אִם זֶה מִסְתַּדֵּר, מִבְּחִינָתִי סָגַרְנוּ.",
+     "en": "Excellent. If that works out, as far as I'm concerned we have a deal."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What was the first offer?",
+     "answer": "30,000 gross",
+     "options": [
+      "30,000 gross",
+      "35,000 gross",
+      "32,000 net",
+      "30,000 net"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did they settle on?",
+     "answer": "32,000 with a review after six months, if the CEO agrees",
+     "options": [
+      "32,000 with a review after six months, if the CEO agrees",
+      "35,000 immediately",
+      "30,000 and a car",
+      "No agreement"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did Michal approve at once?",
+     "answer": "One day a week from home",
+     "options": [
+      "One day a week from home",
+      "The salary review clause",
+      "A bonus",
+      "Extra holiday"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "בְּרֻטּוֹ": "gross (salary)",
+    "הַתַּפְקִיד": "the position, role",
+    "צִפִּיתִי": "I expected",
+    "הַנִּסָּיוֹן": "the experience",
+    "שֶׁמְּקֻבָּל": "that is standard, customary",
+    "הַתַּקְצִיב": "the budget",
+    "בַּחוֹזֶה": "in the contract",
+    "הַסָּעִיף": "the clause",
+    "מִבְּחִינָתִי": "as far as I'm concerned",
+    "סָגַרְנוּ": "we're agreed, it's a deal"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**Salaries in Israel are quoted monthly and gross,** *בְּרֻטּוֹ*; take-home pay is *נֶטוֹ*. Israelis negotiate openly and expect you to as well; **מָה שֶׁמְּקֻבָּל בַּשּׁוּק** 'what's standard in the market' is the polite way to anchor a number. **סָגַרְנוּ** 'we closed' seals any deal, from a job to a used car."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בְּרֻטּוֹ** means…",
+     "answer": "gross (salary)",
+     "options": [
+      "gross (salary)",
+      "as far as I'm concerned",
+      "the experience",
+      "the budget"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַתַּפְקִיד** means…",
+     "answer": "the position, role",
+     "options": [
+      "the position, role",
+      "that is standard, customary",
+      "in the contract",
+      "the experience"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צִפִּיתִי** means…",
+     "answer": "I expected",
+     "options": [
+      "I expected",
+      "in the contract",
+      "gross (salary)",
+      "that is standard, customary"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַנִּסָּיוֹן** means…",
+     "answer": "the experience",
+     "options": [
+      "the experience",
+      "in the contract",
+      "we're agreed, it's a deal",
+      "gross (salary)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שֶׁמְּקֻבָּל** means…",
+     "answer": "that is standard, customary",
+     "options": [
+      "that is standard, customary",
+      "the clause",
+      "as far as I'm concerned",
+      "I expected"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַתַּקְצִיב** means…",
+     "answer": "the budget",
+     "options": [
+      "the budget",
+      "I expected",
+      "in the contract",
+      "as far as I'm concerned"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בַּחוֹזֶה** means…",
+     "answer": "in the contract",
+     "options": [
+      "in the contract",
+      "gross (salary)",
+      "the position, role",
+      "the budget"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַסָּעִיף** means…",
+     "answer": "the clause",
+     "options": [
+      "the clause",
+      "I expected",
+      "the budget",
+      "gross (salary)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִבְּחִינָתִי** means…",
+     "answer": "as far as I'm concerned",
+     "options": [
+      "as far as I'm concerned",
+      "in the contract",
+      "I expected",
+      "the position, role"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סָגַרְנוּ** means…",
+     "answer": "we're agreed, it's a deal",
+     "options": [
+      "we're agreed, it's a deal",
+      "in the contract",
+      "that is standard, customary",
+      "I expected"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

@@ -1072,6 +1072,30 @@
    ]
   },
   {
+   "label": "B2 · Dialogues II",
+   "title": "Salary, residents' meeting, insurance",
+   "lessons": [
+    {
+     "id": "dlg-b2-salary",
+     "he": "מַשָּׂא וּמַתָּן עַל שָׂכָר",
+     "title": "Negotiating a salary",
+     "file": "dlg-b2-salary.json"
+    },
+    {
+     "id": "dlg-b2-vaad",
+     "he": "יְשִׁיבַת וַעַד בַּיִת",
+     "title": "The residents' meeting",
+     "file": "dlg-b2-vaad.json"
+    },
+    {
+     "id": "dlg-b2-insurance",
+     "he": "תְּבִיעָה לְחֶבְרַת הַבִּטּוּחַ",
+     "title": "Calling the insurance company",
+     "file": "dlg-b2-insurance.json"
+    }
+   ]
+  },
+  {
    "label": "B2 · Graded readings",
    "title": "Society, science, literature, economy",
    "lessons": [

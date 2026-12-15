@@ -1,0 +1,232 @@
+{
+ "he": "יְשִׁיבַת וַעַד בַּיִת",
+ "title": "The residents' meeting",
+ "section": "B2 · Dialogues II",
+ "goal": "Take part in a meeting: propose, object, vote.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "תָּמָ\"א 38",
+   "setting": "The residents of an old building in Haifa meet in the lobby about a developer's offer.",
+   "lines": [
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "עֶרֶב טוֹב לְכֻלָּם. אַתֶּם יוֹדְעִים לָמָּה הִתְכַּנַּסְנוּ: הַיַּזָּם רוֹצֶה לְחַזֵּק אֶת הַבִּנְיָן וּלְהוֹסִיף שְׁתֵּי קוֹמוֹת.",
+     "en": "Good evening, everyone. You know why we've gathered: the developer wants to reinforce the building and add two floors."
+    },
+    {
+     "who": "אַבְרָהָם",
+     "voice": "m",
+     "he": "וּמָה יוֹצֵא לָנוּ מִזֶּה, חוּץ מִשְּׁנָתַיִם שֶׁל רַעַשׁ וְאָבָק?",
+     "en": "And what do we get out of it, apart from two years of noise and dust?"
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "כָּל דִּירָה מְקַבֶּלֶת מָמָ\"ד, מִרְפֶּסֶת וּמַעֲלִית. וּלְפִי הַשַּׁמַּאי, הָעֵרֶךְ שֶׁל הַדִּירוֹת יַעֲלֶה בְּעֶשְׂרִים אָחוּז לְפָחוֹת.",
+     "en": "Every flat gets a safe room, a balcony and a lift. And according to the appraiser, the flats' value will rise by at least twenty per cent."
+    },
+    {
+     "who": "אַבְרָהָם",
+     "voice": "m",
+     "he": "אֲנִי בֶּן שְׁמוֹנִים וּשְׁתַּיִם. אֲנִי לֹא צָרִיךְ עֵרֶךְ, אֲנִי צָרִיךְ שֶׁקֶט.",
+     "en": "I'm eighty-two. I don't need value, I need quiet."
+    },
+    {
+     "who": "דָּנָה",
+     "voice": "f",
+     "he": "אַבְרָהָם, אֲנִי מְבִינָה אוֹתְךָ. אֲבָל בַּמִּלְחָמָה הָאַחֲרוֹנָה יָרַדְנוּ לַמִּקְלָט שֶׁל הַבִּנְיָן הַשָּׁכֵן. עִם יְלָדִים קְטַנִּים זֶה לֹא אֶפְשָׁרִי.",
+     "en": "Avraham, I understand you. But in the last war we went down to the next building's shelter. With small children that's impossible."
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "אֲנִי מַצִּיעָה שֶׁנִּדְרֹשׁ מֵהַיַּזָּם דִּירָה חֲלוּפִית לְמִי שֶׁצָּרִיךְ בִּזְמַן הָעֲבוֹדוֹת, עַל חֶשְׁבּוֹנוֹ.",
+     "en": "I propose we demand from the developer a temporary flat for anyone who needs it during the works, at his expense."
+    },
+    {
+     "who": "אַבְרָהָם",
+     "voice": "m",
+     "he": "נוּ, זֶה כְּבָר נִשְׁמָע אַחֶרֶת. אִם יֵשׁ דִּירָה חֲלוּפִית, אֲנִי לֹא אֶתְנַגֵּד.",
+     "en": "Well, that already sounds different. If there's a temporary flat, I won't object."
+    },
+    {
+     "who": "רוּתִי",
+     "voice": "f",
+     "he": "אָז נַצְבִּיעַ: מִי בְּעַד לְהַמְשִׁיךְ לְמַשָּׂא וּמַתָּן בַּתְּנָאִים הָאֵלֶּה? … פֶּה אֶחָד. תּוֹדָה רַבָּה.",
+     "en": "So let's vote: who's in favour of continuing negotiations on these terms? … Unanimous. Thank you very much."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What does the developer offer each flat?",
+     "answer": "A safe room, balcony and lift",
+     "options": [
+      "A safe room, balcony and lift",
+      "Cash",
+      "A new flat elsewhere",
+      "Free parking"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why does Dana support the plan?",
+     "answer": "She needs a safe room for her children",
+     "options": [
+      "She needs a safe room for her children",
+      "She wants to sell",
+      "She's the developer's friend",
+      "She wants a lift"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What changes Avraham's mind?",
+     "answer": "A temporary flat during the works",
+     "options": [
+      "A temporary flat during the works",
+      "The higher value",
+      "A bigger balcony",
+      "Dana's children"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "הִתְכַּנַּסְנוּ": "we've gathered",
+    "הַיַּזָּם": "the developer",
+    "לְחַזֵּק": "to reinforce, strengthen",
+    "הַשַּׁמַּאי": "the appraiser",
+    "הָעֵרֶךְ": "the value",
+    "חֲלוּפִית": "temporary, alternative",
+    "עַל חֶשְׁבּוֹנוֹ": "at his expense",
+    "אֶתְנַגֵּד": "I'll object",
+    "בְּעַד": "in favour of",
+    "פֶּה אֶחָד": "unanimously"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**תָּמָ\"א 38** is the national plan that lets developers reinforce old buildings against earthquakes in exchange for adding floors, and it gives residents safe rooms, balconies and lifts. Every building has a **וַעַד בַּיִת** (residents' committee) that collects a monthly fee and runs meetings like this one. **פֶּה אֶחָד** 'one mouth' is unanimous."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הִתְכַּנַּסְנוּ** means…",
+     "answer": "we've gathered",
+     "options": [
+      "we've gathered",
+      "at his expense",
+      "in favour of",
+      "the appraiser"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַיַּזָּם** means…",
+     "answer": "the developer",
+     "options": [
+      "the developer",
+      "at his expense",
+      "the appraiser",
+      "I'll object"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְחַזֵּק** means…",
+     "answer": "to reinforce, strengthen",
+     "options": [
+      "to reinforce, strengthen",
+      "temporary, alternative",
+      "I'll object",
+      "the value"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַשַּׁמַּאי** means…",
+     "answer": "the appraiser",
+     "options": [
+      "the appraiser",
+      "the value",
+      "to reinforce, strengthen",
+      "the developer"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָעֵרֶךְ** means…",
+     "answer": "the value",
+     "options": [
+      "the value",
+      "we've gathered",
+      "at his expense",
+      "the appraiser"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֲלוּפִית** means…",
+     "answer": "temporary, alternative",
+     "options": [
+      "temporary, alternative",
+      "we've gathered",
+      "I'll object",
+      "unanimously"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עַל חֶשְׁבּוֹנוֹ** means…",
+     "answer": "at his expense",
+     "options": [
+      "at his expense",
+      "the value",
+      "we've gathered",
+      "the appraiser"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֶתְנַגֵּד** means…",
+     "answer": "I'll object",
+     "options": [
+      "I'll object",
+      "to reinforce, strengthen",
+      "the developer",
+      "the appraiser"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּעַד** means…",
+     "answer": "in favour of",
+     "options": [
+      "in favour of",
+      "temporary, alternative",
+      "the developer",
+      "the appraiser"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פֶּה אֶחָד** means…",
+     "answer": "unanimously",
+     "options": [
+      "unanimously",
+      "the appraiser",
+      "the developer",
+      "the value"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

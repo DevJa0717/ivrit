@@ -1,0 +1,262 @@
+{
+ "he": "תְּבִיעָה לְחֶבְרַת הַבִּטּוּחַ",
+ "title": "Calling the insurance company",
+ "section": "B2 · Dialogues II",
+ "goal": "Report an accident, give details and push back on a decision.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "הַתְּאוּנָה",
+   "setting": "After a minor accident, Sigal calls her car insurer.",
+   "lines": [
+    {
+     "who": "נָצִיג",
+     "voice": "m",
+     "he": "חֶבְרַת הַבִּטּוּחַ, שָׁלוֹם, מְדַבֵּר אֵלִי. אֵיךְ אֶפְשָׁר לַעֲזֹר?",
+     "en": "Insurance company, hello, Eli speaking. How can I help?"
+    },
+    {
+     "who": "סִיגָל",
+     "voice": "f",
+     "he": "שָׁלוֹם, אֲנִי רוֹצָה לְדַוֵּחַ עַל תְּאוּנָה. מִישֶׁהוּ נִכְנַס בִּי מֵאָחוֹר בָּרַמְזוֹר.",
+     "en": "Hello, I'd like to report an accident. Someone drove into me from behind at the lights."
+    },
+    {
+     "who": "נָצִיג",
+     "voice": "m",
+     "he": "קֹדֶם כֹּל, מִישֶׁהוּ נִפְגַּע?",
+     "en": "First of all, was anyone hurt?"
+    },
+    {
+     "who": "סִיגָל",
+     "voice": "f",
+     "he": "לֹא, תּוֹדָה לָאֵל. רַק הַפָּגוֹשׁ הָאֲחוֹרִי מְעֻקָּם. הֶחְלַפְנוּ פְּרָטִים, וְיֵשׁ לִי תְּמוּנוֹת.",
+     "en": "No, thank God. Just the rear bumper is dented. We exchanged details, and I have photos."
+    },
+    {
+     "who": "נָצִיג",
+     "voice": "m",
+     "he": "מְצֻיָּן. מִכֵּיוָן שֶׁהָאַשְׁמָה הִיא שֶׁל הַנֶּהָג הַשֵּׁנִי, אַתְּ יְכוֹלָה לִתְבֹּעַ אֶת הַבִּטּוּחַ שֶׁלּוֹ. אֲבָל אִם אַתְּ מַעֲדִיפָה, נְתַקֵּן אֶצְלֵנוּ, וְתִשְׁלְמִי הִשְׁתַּתְּפוּת עַצְמִית.",
+     "en": "Excellent. Since the fault is the other driver's, you can claim from his insurance. But if you prefer, we'll repair it with us and you'll pay the excess."
+    },
+    {
+     "who": "סִיגָל",
+     "voice": "f",
+     "he": "רֶגַע, לָמָּה אֲנִי צְרִיכָה לְשַׁלֵּם הִשְׁתַּתְּפוּת עַצְמִית עַל תְּאוּנָה שֶׁלֹּא אֲנִי גָּרַמְתִּי?",
+     "en": "Wait, why should I pay an excess for an accident I didn't cause?"
+    },
+    {
+     "who": "נָצִיג",
+     "voice": "m",
+     "he": "זֹאת הַפּוֹלִיסָה. אֲבָל אַחֲרֵי שֶׁנְּקַבֵּל אֶת הַכֶּסֶף מֵהַבִּטּוּחַ שֶׁלּוֹ, נַחְזִיר לָךְ אֶת הַסְּכוּם בִּמְלוֹאוֹ.",
+     "en": "That's the policy. But after we receive the money from his insurance, we'll refund you the amount in full."
+    },
+    {
+     "who": "סִיגָל",
+     "voice": "f",
+     "he": "אֶפְשָׁר לְקַבֵּל אֶת זֶה בִּכְתָב? וּמָה מִסְפַּר הַתְּבִיעָה?",
+     "en": "Can I get that in writing? And what's the claim number?"
+    },
+    {
+     "who": "נָצִיג",
+     "voice": "m",
+     "he": "בְּוַדַּאי. אֲנִי שׁוֹלֵחַ לָךְ עַכְשָׁו SMS עִם הַמִּסְפָּר וְקִישׁוּר לְהַעֲלָאַת הַתְּמוּנוֹת.",
+     "en": "Certainly. I'm sending you an SMS now with the number and a link to upload the photos."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What happened?",
+     "answer": "Someone hit her car from behind at the lights",
+     "options": [
+      "Someone hit her car from behind at the lights",
+      "She hit a parked car",
+      "Her car was stolen",
+      "She hit a pedestrian"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is Sigal unhappy about?",
+     "answer": "Paying an excess for an accident she didn't cause",
+     "options": [
+      "Paying an excess for an accident she didn't cause",
+      "The repair garage",
+      "The photos",
+      "The other driver's attitude"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Eli promise?",
+     "answer": "To refund the excess after the other insurer pays",
+     "options": [
+      "To refund the excess after the other insurer pays",
+      "To waive the excess",
+      "A new car",
+      "To call the police"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "לְדַוֵּחַ": "to report",
+    "תְּאוּנָה": "accident",
+    "נִפְגַּע": "was hurt",
+    "הַפָּגוֹשׁ": "the bumper",
+    "מְעֻקָּם": "bent, dented",
+    "הָאַשְׁמָה": "the blame, fault",
+    "לִתְבֹּעַ": "to claim; to sue",
+    "הִשְׁתַּתְּפוּת עַצְמִית": "insurance excess",
+    "גָּרַמְתִּי": "I caused",
+    "הַפּוֹלִיסָה": "the policy",
+    "בִּמְלוֹאוֹ": "in full",
+    "הַתְּבִיעָה": "the claim"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**הִשְׁתַּתְּפוּת עַצְמִית** 'self-participation' is the insurance excess, and every Israeli driver knows the phrase. **נִכְנַס בִּי** 'went into me' is the everyday way to say someone crashed into you. Ask for everything **בִּכְתָב** 'in writing' and note the **מִסְפַּר תְּבִיעָה**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**לְדַוֵּחַ** means…",
+     "answer": "to report",
+     "options": [
+      "to report",
+      "to claim; to sue",
+      "in full",
+      "the claim"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תְּאוּנָה** means…",
+     "answer": "accident",
+     "options": [
+      "accident",
+      "to report",
+      "I caused",
+      "the blame, fault"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נִפְגַּע** means…",
+     "answer": "was hurt",
+     "options": [
+      "was hurt",
+      "insurance excess",
+      "the claim",
+      "bent, dented"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַפָּגוֹשׁ** means…",
+     "answer": "the bumper",
+     "options": [
+      "the bumper",
+      "was hurt",
+      "accident",
+      "insurance excess"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְעֻקָּם** means…",
+     "answer": "bent, dented",
+     "options": [
+      "bent, dented",
+      "I caused",
+      "accident",
+      "the blame, fault"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הָאַשְׁמָה** means…",
+     "answer": "the blame, fault",
+     "options": [
+      "the blame, fault",
+      "the claim",
+      "I caused",
+      "insurance excess"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לִתְבֹּעַ** means…",
+     "answer": "to claim; to sue",
+     "options": [
+      "to claim; to sue",
+      "to report",
+      "the blame, fault",
+      "the bumper"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הִשְׁתַּתְּפוּת עַצְמִית** means…",
+     "answer": "insurance excess",
+     "options": [
+      "insurance excess",
+      "the blame, fault",
+      "was hurt",
+      "the policy"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גָּרַמְתִּי** means…",
+     "answer": "I caused",
+     "options": [
+      "I caused",
+      "insurance excess",
+      "the claim",
+      "accident"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַפּוֹלִיסָה** means…",
+     "answer": "the policy",
+     "options": [
+      "the policy",
+      "accident",
+      "the bumper",
+      "was hurt"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בִּמְלוֹאוֹ** means…",
+     "answer": "in full",
+     "options": [
+      "in full",
+      "accident",
+      "the policy",
+      "to report"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַתְּבִיעָה** means…",
+     "answer": "the claim",
+     "options": [
+      "the claim",
+      "to claim; to sue",
+      "the bumper",
+      "the policy"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
