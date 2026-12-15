@@ -1,0 +1,131 @@
+{
+ "he": "הַכֶּלֶב שֶׁל דָּנָה",
+ "title": "Dana's dog",
+ "section": "A1 · Stories",
+ "goal": "A very short story in the present tense.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַכֶּלֶב שֶׁל דָּנָה",
+   "text": "לְדָנָה יֵשׁ כֶּלֶב. הַשֵּׁם שֶׁלּוֹ בִּיסְלִי. בִּיסְלִי קָטָן וְחוּם. כָּל בֹּקֶר דָּנָה וּבִיסְלִי הוֹלְכִים לַפַּארְק. בַּפַּארְק יֵשׁ הַרְבֵּה כְּלָבִים. בִּיסְלִי אוֹהֵב לָרוּץ, אֲבָל הוּא לֹא אוֹהֵב חֲתוּלִים. כְּשֶׁהוּא רוֹאֶה חָתוּל, הוּא רָץ הַבַּיְתָה מַהֵר מְאוֹד. דָּנָה צוֹחֶקֶת: \"בִּיסְלִי, אַתָּה כֶּלֶב אוֹ עַכְבָּר?\"",
+   "en": "Dana has a dog. His name is Bisli. Bisli is small and brown. Every morning Dana and Bisli go to the park. In the park there are lots of dogs. Bisli likes to run, but he doesn't like cats. When he sees a cat, he runs home very fast. Dana laughs: 'Bisli, are you a dog or a mouse?'",
+   "questions": [
+    {
+     "prompt": "What colour is Bisli?",
+     "answer": "brown",
+     "options": [
+      "brown",
+      "white",
+      "black"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where do they go every morning?",
+     "answer": "to the park",
+     "options": [
+      "to the park",
+      "to the beach",
+      "to the shop"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does Bisli do when he sees a cat?",
+     "answer": "runs home",
+     "options": [
+      "runs home",
+      "barks",
+      "plays with it"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "כֶּלֶב": "dog",
+    "הַשֵּׁם שֶׁלּוֹ": "his name",
+    "חוּם": "brown",
+    "כָּל בֹּקֶר": "every morning",
+    "לַפַּארְק": "to the park",
+    "לָרוּץ": "to run",
+    "חֲתוּלִים": "cats",
+    "רוֹאֶה": "sees",
+    "מַהֵר": "quickly",
+    "צוֹחֶקֶת": "laughs (f.)",
+    "עַכְבָּר": "mouse"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**בִּיסְלִי** is a popular Israeli snack, and a popular name for small brown dogs. **לְדָנָה יֵשׁ** 'Dana has' is the **יֵשׁ לְ־** construction from A1 Unit 3."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**רוֹאֶה** means…",
+     "answer": "sees",
+     "options": [
+      "sees",
+      "every morning",
+      "brown"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַהֵר** means…",
+     "answer": "quickly",
+     "options": [
+      "quickly",
+      "laughs (f.)",
+      "sees"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**עַכְבָּר** means…",
+     "answer": "mouse",
+     "options": [
+      "mouse",
+      "laughs (f.)",
+      "brown"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צוֹחֶקֶת** means…",
+     "answer": "laughs (f.)",
+     "options": [
+      "laughs (f.)",
+      "his name",
+      "sees"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לַפַּארְק** means…",
+     "answer": "to the park",
+     "options": [
+      "to the park",
+      "to run",
+      "brown"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֲתוּלִים** means…",
+     "answer": "cats",
+     "options": [
+      "cats",
+      "his name",
+      "laughs (f.)"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

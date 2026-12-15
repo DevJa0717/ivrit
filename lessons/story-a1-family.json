@@ -1,0 +1,129 @@
+{
+ "he": "הַמִּשְׁפָּחָה שֶׁל יוֹסִי",
+ "title": "Yossi's family",
+ "section": "A1 · Stories",
+ "goal": "A short description of a family.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "הַמִּשְׁפָּחָה שֶׁל יוֹסִי",
+   "text": "שָׁלוֹם, קוֹרְאִים לִי יוֹסִי. אֲנִי בֶּן תֵּשַׁע. אֲנִי גָּר בִּבְאֵר שֶׁבַע עִם אַבָּא, אִמָּא וּשְׁתֵּי אֲחָיוֹת. אַבָּא שֶׁלִּי נֶהָג אוֹטוֹבּוּס, וְאִמָּא שֶׁלִּי מוֹרָה. הָאָחוֹת הַגְּדוֹלָה שֶׁלִּי, שִׁירָה, בַּצָּבָא. הָאָחוֹת הַקְּטַנָּה, נוֹעָה, בַּגַּן. בְּיוֹם שִׁשִּׁי כֻּלָּנוּ נוֹסְעִים לְסַבָּא וְסַבְתָּא בְּאַשְׁדּוֹד. סַבְתָּא מְבַשֶּׁלֶת אֹכֶל טָעִים, וְסַבָּא מְסַפֵּר סִפּוּרִים מַצְחִיקִים. אֲנִי אוֹהֵב אֶת יוֹם שִׁשִּׁי!",
+   "en": "Hello, my name is Yossi. I'm nine. I live in Be'er Sheva with Dad, Mum and two sisters. My dad is a bus driver, and my mum is a teacher. My big sister, Shira, is in the army. My little sister, Noa, is at kindergarten. On Friday we all go to Grandpa and Grandma in Ashdod. Grandma cooks tasty food, and Grandpa tells funny stories. I love Friday!",
+   "questions": [
+    {
+     "prompt": "How old is Yossi?",
+     "answer": "nine",
+     "options": [
+      "nine",
+      "nineteen",
+      "six"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does his mother do?",
+     "answer": "she's a teacher",
+     "options": [
+      "she's a teacher",
+      "she's a driver",
+      "she's in the army"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where do his grandparents live?",
+     "answer": "Ashdod",
+     "options": [
+      "Ashdod",
+      "Be'er Sheva",
+      "Eilat"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "קוֹרְאִים לִי": "my name is",
+    "בֶּן תֵּשַׁע": "nine years old",
+    "אֲחָיוֹת": "sisters",
+    "נֶהָג": "driver",
+    "מוֹרָה": "teacher (f.)",
+    "הַגְּדוֹלָה": "the big (f.)",
+    "בַּצָּבָא": "in the army",
+    "הַקְּטַנָּה": "the little (f.)",
+    "בַּגַּן": "at kindergarten",
+    "כֻּלָּנוּ": "all of us",
+    "מְבַשֶּׁלֶת": "cooks (f.)",
+    "מְסַפֵּר": "tells (m.)",
+    "מַצְחִיקִים": "funny (pl.)"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מוֹרָה** means…",
+     "answer": "teacher (f.)",
+     "options": [
+      "teacher (f.)",
+      "driver",
+      "tells (m.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַצְחִיקִים** means…",
+     "answer": "funny (pl.)",
+     "options": [
+      "funny (pl.)",
+      "tells (m.)",
+      "sisters"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְבַשֶּׁלֶת** means…",
+     "answer": "cooks (f.)",
+     "options": [
+      "cooks (f.)",
+      "sisters",
+      "nine years old"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אֲחָיוֹת** means…",
+     "answer": "sisters",
+     "options": [
+      "sisters",
+      "all of us",
+      "teacher (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נֶהָג** means…",
+     "answer": "driver",
+     "options": [
+      "driver",
+      "funny (pl.)",
+      "the big (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כֻּלָּנוּ** means…",
+     "answer": "all of us",
+     "options": [
+      "all of us",
+      "my name is",
+      "in the army"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

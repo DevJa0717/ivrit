@@ -173,6 +173,33 @@
    ]
   },
   {
+   "label": "A1 · Stories",
+   "title": "First stories",
+   "lessons": [
+    {
+     "id": "story-a1-dog",
+     "he": "הַכֶּלֶב שֶׁל דָּנָה",
+     "title": "Dana's dog",
+     "file": "story-a1-dog.json",
+     "reading": true
+    },
+    {
+     "id": "story-a1-cafe",
+     "he": "בְּבֵית הַקָּפֶה",
+     "title": "At the café",
+     "file": "story-a1-cafe.json",
+     "reading": true
+    },
+    {
+     "id": "story-a1-family",
+     "he": "הַמִּשְׁפָּחָה שֶׁל יוֹסִי",
+     "title": "Yossi's family",
+     "file": "story-a1-family.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "A1 · Listening",
    "title": "Dictation and listening",
    "lessons": [

@@ -1,0 +1,132 @@
+{
+ "he": "בְּבֵית הַקָּפֶה",
+ "title": "At the café",
+ "section": "A1 · Stories",
+ "goal": "A short scene in the present tense with numbers and food.",
+ "blocks": [
+  {
+   "type": "reading",
+   "title": "בְּבֵית הַקָּפֶה",
+   "text": "זֶה בֵּית קָפֶה קָטָן בִּירוּשָׁלַיִם. יֵשׁ בּוֹ חָמֵשׁ שֻׁלְחָנוֹת. לְיַד הַחַלּוֹן יוֹשֶׁבֶת אִשָּׁה עִם סֵפֶר. הִיא שׁוֹתָה תֵּה עִם נָעְנָע. בַּשֻּׁלְחָן הַשֵּׁנִי יוֹשְׁבִים שְׁנֵי סְטוּדֶנְטִים. הֵם אוֹכְלִים עוּגָה וּמְדַבְּרִים בְּשֶׁקֶט. הַמֶּלְצַר, אָבִי, עוֹבֵד פֹּה עֶשֶׂר שָׁנִים. הוּא מַכִּיר אֶת כָּל הָאֲנָשִׁים. \"מָה שְׁלוֹמֵךְ הַיּוֹם, רוּתִי?\" הוּא שׁוֹאֵל אֶת הָאִשָּׁה. \"טוֹב, תּוֹדָה, וְהַתֵּה מְצֻיָּן כְּמוֹ תָּמִיד.\"",
+   "en": "This is a small café in Jerusalem. It has five tables. By the window sits a woman with a book. She is drinking tea with mint. At the second table sit two students. They are eating cake and talking quietly. The waiter, Avi, has worked here for ten years. He knows all the people. 'How are you today, Ruti?' he asks the woman. 'Good, thanks, and the tea is excellent as always.'",
+   "questions": [
+    {
+     "prompt": "Where is the café?",
+     "answer": "Jerusalem",
+     "options": [
+      "Jerusalem",
+      "Tel Aviv",
+      "Haifa"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the woman drinking?",
+     "answer": "tea with mint",
+     "options": [
+      "tea with mint",
+      "coffee",
+      "water"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How long has Avi worked there?",
+     "answer": "ten years",
+     "options": [
+      "ten years",
+      "five years",
+      "two years"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "בֵּית קָפֶה": "café",
+    "שֻׁלְחָנוֹת": "tables",
+    "לְיַד": "next to",
+    "הַחַלּוֹן": "the window",
+    "יוֹשֶׁבֶת": "sits (f.)",
+    "נָעְנָע": "mint",
+    "עוּגָה": "cake",
+    "בְּשֶׁקֶט": "quietly",
+    "הַמֶּלְצַר": "the waiter",
+    "מַכִּיר": "knows (a person)",
+    "מְצֻיָּן": "excellent",
+    "תָּמִיד": "always"
+   }
+  },
+  {
+   "type": "callout",
+   "text": "**עוֹבֵד פֹּה עֶשֶׂר שָׁנִים** uses the **present** for 'has worked for ten years', because he still works there. English needs the perfect; Hebrew doesn't have one."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בְּשֶׁקֶט** means…",
+     "answer": "quietly",
+     "options": [
+      "quietly",
+      "café",
+      "mint"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יוֹשֶׁבֶת** means…",
+     "answer": "sits (f.)",
+     "options": [
+      "sits (f.)",
+      "the waiter",
+      "mint"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַמֶּלְצַר** means…",
+     "answer": "the waiter",
+     "options": [
+      "the waiter",
+      "always",
+      "quietly"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נָעְנָע** means…",
+     "answer": "mint",
+     "options": [
+      "mint",
+      "excellent",
+      "the window"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְיַד** means…",
+     "answer": "next to",
+     "options": [
+      "next to",
+      "knows (a person)",
+      "café"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַחַלּוֹן** means…",
+     "answer": "the window",
+     "options": [
+      "the window",
+      "always",
+      "excellent"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
