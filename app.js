@@ -696,7 +696,7 @@
         <div class="hero-in"><span class="hero-el" lang="he" dir="rtl">עִבְרִית</span><h1>${esc(course.title)}</h1>
         <div class="meander" aria-hidden="true"></div>
         <div class="hero-stats"><span><b>${vocabCounts().known}</b> words known</span><span><b>${done}</b>/${all.length} lessons</span></div>
-        <div class="hero-acts"><a class="btn small" href="#daily-words">Word recall</a><a class="btn small" href="#a1-alefbet">Alef-bet</a><a class="btn small" href="#videos">Videos</a></div></div>
+        <div class="hero-acts"><a class="btn small" href="#daily-words">Word recall</a><a class="btn small" href="#a1-alefbet">Alef-bet</a><a class="btn small" href="#videos">Videos</a><a class="btn small" href="pdf/ivrit-study-pack.pdf" target="_blank" rel="noopener">Study pack (PDF)</a></div></div>
       </section>
       ${tracker()}
       <div class="unit-tabs" role="tablist" aria-label="Units">${course.units.map((u, i) => `<button data-i="${i}">${esc(u.label.replace(" · ", " "))}</button>`).join("")}</div>
