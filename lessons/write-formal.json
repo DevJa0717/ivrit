@@ -1,0 +1,210 @@
+{
+ "he": "מִכְתָּב רִשְׁמִי",
+ "title": "Writing 2: formal emails, requests and complaints",
+ "section": "B2 · Writing and speaking",
+ "goal": "Write a formal email or letter: request, complaint, application.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Formal Hebrew has a fixed frame, and getting it right does most of the work. Israelis are relatively informal even at work, so a first-name email to a colleague is fine; this register is for institutions: the municipality, the tax office, a landlord's lawyer, a university.\n\nThe system: (1) a heading **לִכְבוֹד** + name and role; (2) a subject line **הַנִּדּוֹן:** (*re:*), often underlined; (3) a greeting **שָׁלוֹם רַב,**; (4) one paragraph for the background, one for the request; (5) a closing formula and your full name. Formal style prefers nouns to verbs, the passive, and set formulas."
+  },
+  {
+   "type": "table",
+   "title": "Formulas",
+   "head": [
+    "Hebrew",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**לִכְבוֹד מַר / גְּבֶרֶת …**",
+     "To Mr / Ms … (heading)"
+    ],
+    [
+     "**הַנִּדּוֹן: בַּקָּשָׁה לְהַחְזָר כַּסְפִּי**",
+     "Re: request for a refund"
+    ],
+    [
+     "**שָׁלוֹם רַב,**",
+     "Dear Sir or Madam, (standard formal greeting)"
+    ],
+    [
+     "**הֲרֵינִי לְהָבִיא לִידִיעַתְכֶם כִּי…**",
+     "I hereby inform you that… (very formal)"
+    ],
+    [
+     "**אֲנִי פּוֹנֶה אֲלֵיכֶם בְּעִנְיַן…**",
+     "I am writing to you regarding…"
+    ],
+    [
+     "**בְּהֶמְשֵׁךְ לְשִׂיחָתֵנוּ מִיּוֹם…**",
+     "further to our conversation of…"
+    ],
+    [
+     "**לְצַעֲרִי, …**",
+     "I regret that…"
+    ],
+    [
+     "**אֲבַקֵּשׁ לְקַבֵּל…**",
+     "I would like to receive…"
+    ],
+    [
+     "**אֶשְׂמַח לְקַבֵּל תְּשׁוּבַתְכֶם בְּהֶקְדֵּם.**",
+     "I'd appreciate a prompt reply."
+    ],
+    [
+     "**מְצֹרָף בָּזֶה…**",
+     "attached please find…"
+    ],
+    [
+     "**תּוֹדָה מֵרֹאשׁ,**",
+     "thanking you in advance,"
+    ],
+    [
+     "**בְּבִרְכָה, / בְּכָבוֹד רַב,**",
+     "regards, / yours faithfully,"
+    ]
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "הנדון: תלונה על חיוב כפול",
+   "text": "לכבוד\nשירות הלקוחות, חברת הסלולר\n\nהנדון: תלונה על חיוב כפול בחשבון מס' 4521873\n\nשלום רב,\n\nאני פונה אליכם בעניין החשבונית לחודש נובמבר. בבדיקת החשבון גיליתי כי חויבתי פעמיים עבור אותה חבילת גלישה, בסכום כולל של 118 ש\"ח.\n\nבהמשך לשיחתי עם נציג השירות ביום 2.12, הובטח לי כי הטעות תתוקן תוך שבעה ימים. לצערי, עד היום לא קיבלתי זיכוי.\n\nאבקש לקבל את הזיכוי המלא בחשבון הבא, וכן אישור בכתב על התיקון. מצורף בזה צילום החשבונית.\n\nאשמח לקבל את תשובתכם בהקדם.\n\nבברכה,\nאבי לוי",
+   "en": "To: Customer Service, the mobile phone company\n\nRe: complaint about a double charge on account no. 4521873\n\nDear Sir or Madam,\n\nI am writing regarding the November invoice. On checking the bill I found that I was charged twice for the same data package, a total of 118 shekels.\n\nFurther to my conversation with a service representative on 2 December, I was promised the error would be corrected within seven days. Unfortunately, to date I have received no credit.\n\nI request the full credit on the next bill, and written confirmation of the correction. Attached please find a copy of the invoice.\n\nI would appreciate a prompt reply.\n\nRegards,\nAvi Levi",
+   "questions": [
+    {
+     "prompt": "What is the complaint about?",
+     "answer": "Being charged twice for the same package",
+     "options": [
+      "Being charged twice for the same package",
+      "A broken phone",
+      "Slow internet",
+      "A rude representative"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happened on 2 December?",
+     "answer": "A representative promised to fix it",
+     "options": [
+      "A representative promised to fix it",
+      "He paid the bill",
+      "He cancelled the contract",
+      "He received a credit"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does he attach?",
+     "answer": "A copy of the invoice",
+     "options": [
+      "A copy of the invoice",
+      "His ID card",
+      "A bank statement",
+      "Nothing"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Passive and impersonal forms do the formal work:** *חֻיַּבְתִּי* 'I was charged', *הֻבְטַח לִי* 'I was promised', *יְתֻקַּן* 'will be corrected'. Compare the spoken *חִיְּבוּ אוֹתִי פַּעֲמַיִם* 'they charged me twice', which is fine on the phone and too casual on paper."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Subject line of a formal letter:",
+     "answer": "הנדון:",
+     "options": [
+      "הנדון:",
+      "נושא חשוב:",
+      "שלום,",
+      "בקיצור:"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Formal greeting:",
+     "answer": "שלום רב,",
+     "options": [
+      "שלום רב,",
+      "היי,",
+      "מה נשמע,",
+      "אהלן,"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I am writing to you regarding…'",
+     "answer": "אני פונה אליכם בעניין…",
+     "options": [
+      "אני פונה אליכם בעניין…",
+      "אני מדבר אליכם על…",
+      "אני שולח לכם בגלל…",
+      "בא לי לכתוב לכם על…"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Attached please find…'",
+     "answer": "מצורף בזה…",
+     "options": [
+      "מצורף בזה…",
+      "שמתי פה…",
+      "הנה לכם…",
+      "קחו…"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The most formal version:",
+     "answer": "הובטח לי כי הטעות תתוקן.",
+     "options": [
+      "הובטח לי כי הטעות תתוקן.",
+      "אמרו לי שיתקנו.",
+      "הבטיחו שזה יסתדר.",
+      "הם יתקנו את זה, נכון?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Closing for a formal letter:",
+     "answer": "בכבוד רב,",
+     "options": [
+      "בכבוד רב,",
+      "נשיקות,",
+      "יאללה ביי,",
+      "שלך תמיד,"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'further to our conversation of 5 May'",
+     "answer": "בהמשך לשיחתנו מיום 5.5",
+     "options": [
+      "בהמשך לשיחתנו מיום 5.5",
+      "אחרי שדיברנו ב־5.5",
+      "כמו שאמרנו ב־5.5",
+      "בגלל השיחה ב־5.5"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I'd appreciate a prompt reply.'",
+     "answer": "אשמח לקבל תשובתכם בהקדם.",
+     "options": [
+      "אשמח לקבל תשובתכם בהקדם.",
+      "תענו מהר.",
+      "אני מחכה, נו.",
+      "אשמח לקבל תשובתכם באיחור."
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

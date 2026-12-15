@@ -1,0 +1,180 @@
+{
+ "he": "הוֹדָעָה לְחָבֵר",
+ "title": "Writing 1: messages and emails to friends",
+ "section": "B2 · Writing and speaking",
+ "goal": "Write a warm, natural message to a friend: invite, thank, apologise, catch up.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Informal written Hebrew is close to speech: short sentences, **אַתָּה/אַתְּ**, and plenty of set phrases. What makes it sound native is the frame: a greeting that fits the relationship, a reason for writing, one or two questions back, and a sign-off. Spelling is unpointed (ktiv male), and in chat people drop punctuation, but in an email to a friend keep full sentences."
+  },
+  {
+   "type": "table",
+   "title": "The frame",
+   "head": [
+    "Hebrew",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**הַיּוֹשׁ! / הֵי, מָה קוֹרֶה?**",
+     "hi! / hey, what's up? (chat)"
+    ],
+    [
+     "**שָׁלוֹם דָּנָה הַיְּקָרָה,**",
+     "dear Dana, (warm email)"
+    ],
+    [
+     "**מָה שְׁלוֹמֵךְ? מִזְּמַן לֹא דִּבַּרְנוּ.**",
+     "how are you? we haven't talked for ages."
+    ],
+    [
+     "**רָצִיתִי לְסַפֵּר לָךְ שֶׁ…**",
+     "I wanted to tell you that…"
+    ],
+    [
+     "**תּוֹדָה עַנְקִית עַל…**",
+     "huge thanks for…"
+    ],
+    [
+     "**סְלִיחָה שֶׁלֹּא עָנִיתִי קֹדֶם.**",
+     "sorry I didn't answer sooner."
+    ],
+    [
+     "**בָּא לָךְ לְהִפָּגֵשׁ בְּ…?**",
+     "fancy meeting on…?"
+    ],
+    [
+     "**תַּגִּידִי לִי מָה מַתְאִים לָךְ.**",
+     "tell me what suits you."
+    ],
+    [
+     "**מְחַכָּה לִשְׁמֹעַ מִמֵּךְ**",
+     "looking forward to hearing from you"
+    ],
+    [
+     "**נְשִׁיקוֹת / חִבּוּקִים / שֶׁלְּךָ,**",
+     "kisses / hugs / yours,"
+    ]
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "מייל לנועה",
+   "text": "היי נועה,\n\nמה שלומך? מזמן לא דיברנו! סליחה שלא עניתי להודעה שלך, היה לי שבוע מטורף בעבודה.\n\nרציתי לספר לך שעברתי סוף סוף לדירה החדשה בחיפה. היא קטנה, אבל יש מרפסת עם נוף לים, ואני כבר מתה עליה.\n\nבא לך לבוא לבקר בשבת הבאה? אני אכין שקשוקה ונשב במרפסת. תגידי לי מה מתאים לך.\n\nמחכה לשמוע ממך,\nחיבוקים,\nמיכל",
+   "en": "Hi Noa,\n\nHow are you? We haven't talked for ages! Sorry I didn't answer your message, I had a crazy week at work.\n\nI wanted to tell you I've finally moved into the new flat in Haifa. It's small, but there's a balcony with a sea view, and I already love it.\n\nFancy coming to visit next Saturday? I'll make shakshuka and we'll sit on the balcony. Tell me what suits you.\n\nLooking forward to hearing from you,\nHugs,\nMichal",
+   "questions": [
+    {
+     "prompt": "Why didn't Michal answer earlier?",
+     "answer": "She had a very busy week at work",
+     "options": [
+      "She had a very busy week at work",
+      "She was on holiday",
+      "She lost her phone",
+      "She was ill"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does she like about the flat?",
+     "answer": "The balcony with a sea view",
+     "options": [
+      "The balcony with a sea view",
+      "Its size",
+      "The kitchen",
+      "The low rent"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does she invite Noa to do?",
+     "answer": "Come over next Saturday",
+     "options": [
+      "Come over next Saturday",
+      "Help her move",
+      "Go to the beach",
+      "Meet in Tel Aviv"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Gender shows everywhere,** so a message to a woman and to a man differ in every second word: *מָה שְׁלוֹמֵךְ / מָה שְׁלוֹמְךָ, בָּא לָךְ / בָּא לְךָ, תַּגִּידִי / תַּגִּיד*. Check each one before you send. Writing to a group, use the plural (*בָּא לָכֶם?*)."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Best opening for a WhatsApp to an old friend:",
+     "answer": "היי, מה קורה? מזמן לא דיברנו!",
+     "options": [
+      "היי, מה קורה? מזמן לא דיברנו!",
+      "אדוני הנכבד,",
+      "לכבוד מר כהן,",
+      "בברכה,"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "To a woman: 'Fancy coming?'",
+     "answer": "בא לך לבוא?",
+     "options": [
+      "בא לך לבוא?",
+      "בא לך לבואי?",
+      "באה לך לבוא?",
+      "בא לכם לבוא?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Sorry I didn't answer sooner.'",
+     "answer": "סליחה שלא עניתי קודם.",
+     "options": [
+      "סליחה שלא עניתי קודם.",
+      "סליחה שלא עניתי אחר כך.",
+      "תודה שלא עניתי קודם.",
+      "סליחה שעניתי קודם."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which sign-off is informal?",
+     "answer": "חיבוקים,",
+     "options": [
+      "חיבוקים,",
+      "בכבוד רב,",
+      "בברכה,",
+      "בתודה מראש,"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Tell me what suits you' (to a man):",
+     "answer": "תגיד לי מה מתאים לך.",
+     "options": [
+      "תגיד לי מה מתאים לך.",
+      "תגידי לי מה מתאים לך.",
+      "תגיד לי מה מתאימה לך.",
+      "תגידו לי מה מתאים לו."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Huge thanks for the present.'",
+     "answer": "תודה ענקית על המתנה.",
+     "options": [
+      "תודה ענקית על המתנה.",
+      "תודה ענקית בשביל המתנה.",
+      "תודה ענקית למתנה.",
+      "תודה ענקית מהמתנה."
+     ],
+     "why": "תודה על, not תודה בשביל, is the standard construction."
+    }
+   ]
+  }
+ ]
+}

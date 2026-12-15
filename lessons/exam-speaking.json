@@ -1,0 +1,224 @@
+{
+ "he": "בְּחִינָה בְּעַל פֶּה",
+ "title": "Exam speaking: describe, compare, give your view",
+ "section": "B2 · Writing and speaking",
+ "goal": "Survive an oral exam or interview: describe a picture, compare, give an opinion, buy time.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Ulpan level tests and university oral exams follow the same pattern: a few personal questions, then a picture or a topic to describe, then a question of opinion. What examiners reward is **fluency**: keeping going, linking ideas and recovering from mistakes. The phrases below are your scaffolding. Learn them as whole chunks."
+  },
+  {
+   "type": "table",
+   "title": "Describing a picture",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בַּתְּמוּנָה אֲנִי רוֹאֶה…**",
+     "in the picture I can see…"
+    ],
+    [
+     "**בְּצַד יָמִין / שְׂמֹאל…**",
+     "on the right / left…"
+    ],
+    [
+     "**בָּרֶקַע / בַּחֲזִית…**",
+     "in the background / foreground…"
+    ],
+    [
+     "**נִרְאֶה שֶׁ…**",
+     "it looks as if…"
+    ],
+    [
+     "**כַּנִּרְאֶה זֶה…**",
+     "it's probably…"
+    ],
+    [
+     "**הָאֲוִירָה נִרְאֵית…**",
+     "the atmosphere looks…"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Opinion and comparison",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לְדַעְתִּי / לְפִי דַּעְתִּי…**",
+     "in my opinion…"
+    ],
+    [
+     "**אֲנִי מַסְכִּים עִם זֶה בְּחֶלְקוֹ.**",
+     "I partly agree with that."
+    ],
+    [
+     "**מִצַּד אֶחָד…, מִצַּד שֵׁנִי…**",
+     "on the one hand…, on the other…"
+    ],
+    [
+     "**בְּהַשְׁוָאָה לְ…**",
+     "compared to…"
+    ],
+    [
+     "**הַיִּתְרוֹן הוּא שֶׁ…, הַחִסָּרוֹן הוּא שֶׁ…**",
+     "the advantage is…, the disadvantage is…"
+    ],
+    [
+     "**בְּאֶרֶץ שֶׁלִּי זֶה אַחֶרֶת: …**",
+     "in my country it's different: …"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Buying time and repairing",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שְׁאֵלָה טוֹבָה. רֶגַע, אֲנִי חוֹשֵׁב…**",
+     "good question. Let me think…"
+    ],
+    [
+     "**אֵיךְ אוֹמְרִים… ?**",
+     "how do you say…?"
+    ],
+    [
+     "**אֲנִי לֹא בָּטוּחַ אֵיךְ לוֹמַר אֶת זֶה, אֲבָל…**",
+     "I'm not sure how to say it, but…"
+    ],
+    [
+     "**סְלִיחָה, הִתְכַּוַּנְתִּי לְ…**",
+     "sorry, I meant…"
+    ],
+    [
+     "**אֶפְשָׁר לַחֲזֹר עַל הַשְּׁאֵלָה?**",
+     "could you repeat the question?"
+    ],
+    [
+     "**בְּמִלִּים אֲחֵרוֹת…**",
+     "in other words…"
+    ]
+   ]
+  },
+  {
+   "type": "dialogue",
+   "title": "בחינה בעל פה",
+   "setting": "An oral exam at the end of ulpan level ג׳.",
+   "lines": [
+    {
+     "who": "בוחנת",
+     "he": "ספרי לי קצת על עצמך. למה את לומדת עברית?",
+     "en": "Tell me a bit about yourself. Why are you learning Hebrew?"
+    },
+    {
+     "who": "תלמידה",
+     "he": "שאלה טובה. עליתי לפני שנה, ואני רוצה לעבוד כאחות בבית חולים.",
+     "en": "Good question. I immigrated a year ago, and I want to work as a nurse in a hospital."
+    },
+    {
+     "who": "בוחנת",
+     "he": "יפה. תסתכלי על התמונה. מה את רואה?",
+     "en": "Nice. Look at the picture. What do you see?"
+    },
+    {
+     "who": "תלמידה",
+     "he": "בתמונה אני רואה שוק. בצד ימין יש דוכן עם פירות, וברקע יש הרבה אנשים. נראה שזה יום שישי.",
+     "en": "In the picture I see a market. On the right there's a fruit stall, and in the background lots of people. It looks like Friday."
+    },
+    {
+     "who": "בוחנת",
+     "he": "את מעדיפה לקנות בשוק או בסופר?",
+     "en": "Do you prefer shopping at the market or at the supermarket?"
+    },
+    {
+     "who": "תלמידה",
+     "he": "מצד אחד בשוק זול יותר והפירות טריים, מצד שני בסופר יותר נוח. לדעתי, בשביל ירקות השוק עדיף.",
+     "en": "On the one hand the market is cheaper and the fruit fresh; on the other the supermarket is more convenient. In my opinion, for vegetables the market is better."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'In the background there are many people.'",
+     "answer": "ברקע יש הרבה אנשים.",
+     "options": [
+      "ברקע יש הרבה אנשים.",
+      "בחזית יש הרבה אנשים.",
+      "בצד יש הרבה אנשים.",
+      "בתמונה אין אנשים."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "You need a moment to think:",
+     "answer": "שאלה טובה. רגע, אני חושב…",
+     "options": [
+      "שאלה טובה. רגע, אני חושב…",
+      "לא יודע.",
+      "אין לי מושג.",
+      "סליחה, אני הולך."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'I partly agree.'",
+     "answer": "אני מסכים עם זה בחלקו.",
+     "options": [
+      "אני מסכים עם זה בחלקו.",
+      "אני מסכים עם זה לגמרי.",
+      "אני לא מסכים בכלל.",
+      "אני מסכים חלק."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Could you repeat the question?'",
+     "answer": "אפשר לחזור על השאלה?",
+     "options": [
+      "אפשר לחזור על השאלה?",
+      "אפשר לשאול שאלה?",
+      "אפשר לענות על השאלה?",
+      "אפשר להחזיר את השאלה?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'compared to Tel Aviv'",
+     "answer": "בהשוואה לתל אביב",
+     "options": [
+      "בהשוואה לתל אביב",
+      "בהשוואה עם תל אביב",
+      "כמו תל אביב",
+      "לפני תל אביב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'It looks as if it's Friday.'",
+     "answer": "נראה שזה יום שישי.",
+     "options": [
+      "נראה שזה יום שישי.",
+      "רואים יום שישי.",
+      "זה נראה יום שישי שלי.",
+      "אני רואה יום שישי."
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

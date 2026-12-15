@@ -1,0 +1,186 @@
+{
+ "he": "חִבּוּר טִעוּנִי",
+ "title": "Writing 3: the opinion essay",
+ "section": "B2 · Writing and speaking",
+ "goal": "Plan and write a 250-word argumentative essay.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The argumentative essay (*חִבּוּר טִעוּנִי*) is the core writing task of Israeli matriculation (*בַּגְרוּת*) and of advanced ulpan levels. Its shape is fixed: an **introduction** that states the topic and your position (*עֶמְדָּה*), two or three **arguments** (*טִעוּנִים*), each in its own paragraph with an example, a **counter-argument** you rebut, and a **conclusion** that restates the position without repeating the wording.\n\nWrite in the impersonal register: *יֵשׁ הַטּוֹעֲנִים כִּי…* 'some argue that…', *לְדַעְתִּי* only once or twice, and connectors at the start of each paragraph."
+  },
+  {
+   "type": "table",
+   "title": "Essay toolkit",
+   "head": [
+    "Part",
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "Intro",
+     "**בַּשָּׁנִים הָאַחֲרוֹנוֹת מִתְנַהֵל וִכּוּחַ סְבִיב…**",
+     "in recent years there has been a debate about…"
+    ],
+    [
+     "Position",
+     "**בְּחִבּוּרִי זֶה אֶטְעַן כִּי…**",
+     "in this essay I shall argue that…"
+    ],
+    [
+     "Argument 1",
+     "**רֹאשִׁית, …**",
+     "first, …"
+    ],
+    [
+     "Argument 2",
+     "**שֵׁנִית, …**",
+     "secondly, …"
+    ],
+    [
+     "Example",
+     "**כָּךְ, לְמָשָׁל, …**",
+     "thus, for example, …"
+    ],
+    [
+     "Addition",
+     "**יֶתֶר עַל כֵּן, …**",
+     "moreover, …"
+    ],
+    [
+     "Counter",
+     "**אָמְנָם יֵשׁ הַטּוֹעֲנִים כִּי…, אַךְ…**",
+     "admittedly some claim that…, but…"
+    ],
+    [
+     "Rebuttal",
+     "**טַעֲנָה זוֹ אֵינָהּ עוֹמֶדֶת בַּמִּבְחָן, שֶׁכֵּן…**",
+     "this claim does not stand up, since…"
+    ],
+    [
+     "Conclusion",
+     "**לְסִכּוּם, …** / **לְאוֹר הַדְּבָרִים הָאֵלֶּה…**",
+     "to sum up, … / in light of the above…"
+    ]
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "האם יש לבטל את שיעורי הבית?",
+   "text": "בשנים האחרונות מתנהל ויכוח סביב שיעורי הבית בבתי הספר היסודיים. בחיבורי זה אטען כי יש לצמצם אותם באופן משמעותי, אך לא לבטלם.\n\nראשית, מחקרים רבים מראים כי בגיל צעיר תרומתם של שיעורי הבית להישגים קטנה. ילדים לומדים יותר ממשחק, מקריאה חופשית ומשיחה עם הוריהם.\n\nשנית, שיעורי הבית מגדילים את הפערים: ילד שהוריו פנויים לעזור לו נהנה מיתרון על פני ילד שהוריו עובדים עד שעה מאוחרת.\n\nאמנם יש הטוענים כי שיעורי הבית מלמדים אחריות והרגלי עבודה. טענה זו נכונה בחלקה, שכן משימה קצרה וקבועה יכולה ללמד אחריות לא פחות מדף עבודה ארוך.\n\nלאור הדברים האלה, נראה כי הפתרון הוא משימה יומית קצרה, של רבע שעה לכל היותר, ולא ביטול מוחלט.",
+   "en": "In recent years there has been a debate about homework in primary schools. In this essay I shall argue that it should be cut back substantially, but not abolished.\n\nFirst, much research shows that at a young age homework contributes little to achievement. Children learn more from play, free reading and talking with their parents.\n\nSecondly, homework widens gaps: a child whose parents are free to help has an advantage over a child whose parents work until late.\n\nAdmittedly, some claim that homework teaches responsibility and work habits. This claim is partly true, since a short, regular task can teach responsibility no less than a long worksheet.\n\nIn light of the above, the solution seems to be a short daily task, of a quarter of an hour at most, rather than abolition.",
+   "questions": [
+    {
+     "prompt": "What is the writer's position?",
+     "answer": "Cut homework back, but don't abolish it",
+     "options": [
+      "Cut homework back, but don't abolish it",
+      "Abolish homework completely",
+      "Give more homework",
+      "Let parents decide"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which argument is about inequality?",
+     "answer": "Parents who are free to help give their child an advantage",
+     "options": [
+      "Parents who are free to help give their child an advantage",
+      "Children learn more from play",
+      "Homework teaches responsibility",
+      "A quarter of an hour is enough"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How does the writer treat the counter-argument?",
+     "answer": "Accepts it in part and answers it",
+     "options": [
+      "Accepts it in part and answers it",
+      "Ignores it",
+      "Accepts it completely",
+      "Calls it a lie"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Avoid the three classic errors:** starting every sentence with *אֲנִי חוֹשֵׁב*; using spoken connectors (*אָז, כְּאִלּוּ, בְּקִיצּוּר*); and a conclusion that adds a new argument. Count your paragraphs before you write: five is the classic shape."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "To state your position formally:",
+     "answer": "בחיבורי זה אטען כי…",
+     "options": [
+      "בחיבורי זה אטען כי…",
+      "אני חושב ש…",
+      "כאילו, נראה לי ש…",
+      "בקיצור…"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "To introduce a counter-argument:",
+     "answer": "אמנם יש הטוענים כי…, אך…",
+     "options": [
+      "אמנם יש הטוענים כי…, אך…",
+      "אבל מה פתאום…",
+      "לסיכום…",
+      "שנית…"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which connector belongs in an essay?",
+     "answer": "יתר על כן",
+     "options": [
+      "יתר על כן",
+      "אז",
+      "כאילו",
+      "בקיצור"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'This claim doesn't stand up, since…'",
+     "answer": "טענה זו אינה עומדת במבחן, שכן…",
+     "options": [
+      "טענה זו אינה עומדת במבחן, שכן…",
+      "זה לא נכון כי…",
+      "זה שטויות…",
+      "טענה זו עומדת במבחן, שכן…"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'in light of the above'",
+     "answer": "לאור הדברים האלה",
+     "options": [
+      "לאור הדברים האלה",
+      "בגלל כל זה",
+      "לפני הדברים האלה",
+      "למרות הדברים האלה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What should a conclusion NOT do?",
+     "answer": "Add a new argument",
+     "options": [
+      "Add a new argument",
+      "Restate the position",
+      "Use לסיכום",
+      "Answer the question in the title"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

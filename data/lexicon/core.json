@@ -9154,6 +9154,246 @@
     "b1",
     "vt-holidays"
    ]
+  },
+  {
+   "lemma": "מֶחְקָר",
+   "plain": "מחקר",
+   "translit": "mekhkár",
+   "gloss": "research, study",
+   "pos": "noun",
+   "rank": 750,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "מִמְצָא",
+   "plain": "ממצא",
+   "translit": "mimtsá",
+   "gloss": "finding",
+   "pos": "noun",
+   "rank": 751,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "נְתוּנִים",
+   "plain": "נתונים",
+   "translit": "netuním",
+   "gloss": "data",
+   "pos": "noun",
+   "rank": 752,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "הַשְׁעָרָה",
+   "plain": "השערה",
+   "translit": "hash'ará",
+   "gloss": "hypothesis",
+   "pos": "noun",
+   "rank": 753,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "מַסְקָנָה",
+   "plain": "מסקנה",
+   "translit": "maskaná",
+   "gloss": "conclusion",
+   "pos": "noun",
+   "rank": 754,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "גּוֹרֵם",
+   "plain": "גורם",
+   "translit": "gorém",
+   "gloss": "factor",
+   "pos": "noun",
+   "rank": 755,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "הַשְׁפָּעָה",
+   "plain": "השפעה",
+   "translit": "hashpa'á",
+   "gloss": "influence, effect",
+   "pos": "noun",
+   "rank": 756,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "מְגַמָּה",
+   "plain": "מגמה",
+   "translit": "megamá",
+   "gloss": "trend",
+   "pos": "noun",
+   "rank": 757,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "תּוֹפָעָה",
+   "plain": "תופעה",
+   "translit": "tofa'á",
+   "gloss": "phenomenon",
+   "pos": "noun",
+   "rank": 758,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "הֶבְדֵּל",
+   "plain": "הבדל",
+   "translit": "hevdél",
+   "gloss": "difference",
+   "pos": "noun",
+   "rank": 759,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "לְהַצְבִּיעַ עַל",
+   "plain": "להצביע על",
+   "translit": "lehatsbí'a al",
+   "gloss": "to point to, indicate",
+   "pos": "verb",
+   "rank": 760,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "לִבְחֹן",
+   "plain": "לבחון",
+   "translit": "livkhón",
+   "gloss": "to examine",
+   "pos": "verb",
+   "rank": 761,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "לְהוֹכִיחַ",
+   "plain": "להוכיח",
+   "translit": "lehokhí'akh",
+   "gloss": "to prove",
+   "pos": "verb",
+   "rank": 762,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "לְהַפְרִיךְ",
+   "plain": "להפריך",
+   "translit": "lehafríkh",
+   "gloss": "to refute",
+   "pos": "verb",
+   "rank": 763,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "לְהַגְדִּיר",
+   "plain": "להגדיר",
+   "translit": "lehagdír",
+   "gloss": "to define",
+   "pos": "verb",
+   "rank": 764,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "בְּהַתְאָם לְ־",
+   "plain": "בהתאם ל־",
+   "translit": "behet'ém le-",
+   "gloss": "in accordance with",
+   "pos": "preposition",
+   "rank": 765,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "בְּעִקְבוֹת",
+   "plain": "בעקבות",
+   "translit": "be'ikvót",
+   "gloss": "following, as a result of",
+   "pos": "preposition",
+   "rank": 766,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "בְּנִגּוּד לְ־",
+   "plain": "בניגוד ל־",
+   "translit": "benigúd le-",
+   "gloss": "contrary to",
+   "pos": "preposition",
+   "rank": 767,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "בְּמִדָּה רַבָּה",
+   "plain": "במידה רבה",
+   "translit": "bemidá rabá",
+   "gloss": "to a large extent",
+   "pos": "adverb",
+   "rank": 768,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
+  },
+  {
+   "lemma": "טֶרֶם",
+   "plain": "טרם",
+   "translit": "térem",
+   "gloss": "not yet",
+   "pos": "adverb",
+   "rank": 769,
+   "tags": [
+    "c1",
+    "c1-exam"
+   ]
   }
  ]
 }

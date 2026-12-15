@@ -717,6 +717,36 @@
    ]
   },
   {
+   "label": "B2 · Writing and speaking",
+   "title": "Messages, formal letters, essays and the oral exam",
+   "lessons": [
+    {
+     "id": "write-informal",
+     "he": "הוֹדָעָה לְחָבֵר",
+     "title": "Writing 1: messages and emails to friends",
+     "file": "write-informal.json"
+    },
+    {
+     "id": "write-formal",
+     "he": "מִכְתָּב רִשְׁמִי",
+     "title": "Writing 2: formal emails, requests and complaints",
+     "file": "write-formal.json"
+    },
+    {
+     "id": "write-essay",
+     "he": "חִבּוּר טִעוּנִי",
+     "title": "Writing 3: the opinion essay",
+     "file": "write-essay.json"
+    },
+    {
+     "id": "exam-speaking",
+     "he": "בְּחִינָה בְּעַל פֶּה",
+     "title": "Exam speaking: describe, compare, give your view",
+     "file": "exam-speaking.json"
+    }
+   ]
+  },
+  {
    "label": "B2 · Dialogues",
    "title": "Argue, interview, decide",
    "lessons": [
@@ -898,6 +928,24 @@
      "he": "מִלּוֹת קִשּׁוּר",
      "title": "Connector bank: יֶתֶר עַל כֵּן, לְעֻמַּת זֹאת, אַף עַל פִּי כֵן",
      "file": "c1-bank-connectors.json"
+    }
+   ]
+  },
+  {
+   "label": "C1 · Exam practice",
+   "title": "Proficiency-exam tasks and vocabulary",
+   "lessons": [
+    {
+     "id": "c1-exam-yael",
+     "he": "תִּרְגּוּל לִקְרַאת בְּחִינָה",
+     "title": "Exam practice: sentence completion, restatement, reading",
+     "file": "c1-exam-yael.json"
+    },
+    {
+     "id": "c1-exam-vocab",
+     "he": "אוֹצַר מִלִּים אֲקָדֵמִי",
+     "title": "Exam vocabulary: the words of academic texts",
+     "file": "c1-exam-vocab.json"
     }
    ]
   },

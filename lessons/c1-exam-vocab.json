@@ -1,0 +1,351 @@
+{
+ "he": "אוֹצַר מִלִּים אֲקָדֵמִי",
+ "title": "Exam vocabulary: the words of academic texts",
+ "section": "C1 · Exam practice",
+ "goal": "Know the twenty words that carry the argument of any academic or press text.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Exam reading passages are short popular-science or opinion texts. The same small set of words carries their argument: who found what, what it points to, and what remains unproven. Know these cold and the questions get much easier."
+  },
+  {
+   "type": "table",
+   "title": "Twenty key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מֶחְקָר**",
+     "research, study"
+    ],
+    [
+     "**מִמְצָא**",
+     "finding"
+    ],
+    [
+     "**נְתוּנִים**",
+     "data"
+    ],
+    [
+     "**הַשְׁעָרָה**",
+     "hypothesis"
+    ],
+    [
+     "**מַסְקָנָה**",
+     "conclusion"
+    ],
+    [
+     "**גּוֹרֵם**",
+     "factor"
+    ],
+    [
+     "**הַשְׁפָּעָה**",
+     "influence, effect"
+    ],
+    [
+     "**מְגַמָּה**",
+     "trend"
+    ],
+    [
+     "**תּוֹפָעָה**",
+     "phenomenon"
+    ],
+    [
+     "**הֶבְדֵּל**",
+     "difference"
+    ],
+    [
+     "**לְהַצְבִּיעַ עַל**",
+     "to point to, indicate"
+    ],
+    [
+     "**לִבְחֹן**",
+     "to examine"
+    ],
+    [
+     "**לְהוֹכִיחַ**",
+     "to prove"
+    ],
+    [
+     "**לְהַפְרִיךְ**",
+     "to refute"
+    ],
+    [
+     "**לְהַגְדִּיר**",
+     "to define"
+    ],
+    [
+     "**בְּהַתְאָם לְ־**",
+     "in accordance with"
+    ],
+    [
+     "**בְּעִקְבוֹת**",
+     "following, as a result of"
+    ],
+    [
+     "**בְּנִגּוּד לְ־**",
+     "contrary to"
+    ],
+    [
+     "**בְּמִדָּה רַבָּה**",
+     "to a large extent"
+    ],
+    [
+     "**טֶרֶם**",
+     "not yet"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "In context",
+   "items": [
+    {
+     "he": "הַמִּמְצָאִים מַצְבִּיעִים עַל מְגַמָּה שֶׁל עֲלִיָּה.",
+     "en": "The findings point to an upward trend."
+    },
+    {
+     "he": "הַמֶּחְקָר בָּחַן אֶת הַשְׁפָּעַת הַשֵּׁנָה עַל הַזִּכָּרוֹן.",
+     "en": "The study examined the effect of sleep on memory."
+    },
+    {
+     "he": "בְּנִגּוּד לַהַשְׁעָרָה, לֹא נִמְצָא הֶבְדֵּל בֵּין הַקְּבוּצוֹת.",
+     "en": "Contrary to the hypothesis, no difference was found between the groups."
+    },
+    {
+     "he": "טֶרֶם הוּכַח כִּי זֶהוּ הַגּוֹרֵם הַיָּחִיד.",
+     "en": "It has not yet been proven that this is the only factor."
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**מֶחְקָר** means…",
+     "answer": "research, study",
+     "options": [
+      "research, study",
+      "difference",
+      "to prove",
+      "contrary to"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִמְצָא** means…",
+     "answer": "finding",
+     "options": [
+      "finding",
+      "research, study",
+      "in accordance with",
+      "phenomenon"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נְתוּנִים** means…",
+     "answer": "data",
+     "options": [
+      "data",
+      "finding",
+      "influence, effect",
+      "conclusion"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַשְׁעָרָה** means…",
+     "answer": "hypothesis",
+     "options": [
+      "hypothesis",
+      "to prove",
+      "following, as a result of",
+      "phenomenon"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מַסְקָנָה** means…",
+     "answer": "conclusion",
+     "options": [
+      "conclusion",
+      "to refute",
+      "to a large extent",
+      "hypothesis"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גּוֹרֵם** means…",
+     "answer": "factor",
+     "options": [
+      "factor",
+      "not yet",
+      "phenomenon",
+      "research, study"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הַשְׁפָּעָה** means…",
+     "answer": "influence, effect",
+     "options": [
+      "influence, effect",
+      "trend",
+      "to define",
+      "difference"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מְגַמָּה** means…",
+     "answer": "trend",
+     "options": [
+      "trend",
+      "factor",
+      "to refute",
+      "not yet"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תּוֹפָעָה** means…",
+     "answer": "phenomenon",
+     "options": [
+      "phenomenon",
+      "data",
+      "conclusion",
+      "in accordance with"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הֶבְדֵּל** means…",
+     "answer": "difference",
+     "options": [
+      "difference",
+      "conclusion",
+      "not yet",
+      "research, study"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהַצְבִּיעַ עַל** means…",
+     "answer": "to point to, indicate",
+     "options": [
+      "to point to, indicate",
+      "research, study",
+      "influence, effect",
+      "to a large extent"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לִבְחֹן** means…",
+     "answer": "to examine",
+     "options": [
+      "to examine",
+      "factor",
+      "not yet",
+      "difference"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהוֹכִיחַ** means…",
+     "answer": "to prove",
+     "options": [
+      "to prove",
+      "to point to, indicate",
+      "influence, effect",
+      "to a large extent"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהַפְרִיךְ** means…",
+     "answer": "to refute",
+     "options": [
+      "to refute",
+      "factor",
+      "influence, effect",
+      "to prove"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְהַגְדִּיר** means…",
+     "answer": "to define",
+     "options": [
+      "to define",
+      "difference",
+      "research, study",
+      "to examine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּהַתְאָם לְ־** means…",
+     "answer": "in accordance with",
+     "options": [
+      "in accordance with",
+      "to refute",
+      "factor",
+      "conclusion"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּעִקְבוֹת** means…",
+     "answer": "following, as a result of",
+     "options": [
+      "following, as a result of",
+      "phenomenon",
+      "data",
+      "to point to, indicate"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּנִגּוּד לְ־** means…",
+     "answer": "contrary to",
+     "options": [
+      "contrary to",
+      "difference",
+      "research, study",
+      "to point to, indicate"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּמִדָּה רַבָּה** means…",
+     "answer": "to a large extent",
+     "options": [
+      "to a large extent",
+      "data",
+      "difference",
+      "to examine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טֶרֶם** means…",
+     "answer": "not yet",
+     "options": [
+      "not yet",
+      "difference",
+      "in accordance with",
+      "to point to, indicate"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

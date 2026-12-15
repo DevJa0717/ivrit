@@ -1,0 +1,331 @@
+{
+ "he": "תִּרְגּוּל לִקְרַאת בְּחִינָה",
+ "title": "Exam practice: sentence completion, restatement, reading",
+ "section": "C1 · Exam practice",
+ "goal": "Work through the three classic task types of Israeli Hebrew proficiency exams.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Israeli universities test Hebrew for admission with **יָעֵ\"ל** (the Hebrew proficiency test of the National Institute for Testing and Evaluation, NITE), and its tasks are the same three that ulpan exams and the Hebrew section of the psychometric test use: **sentence completion** (*הַשְׁלָמַת מִשְׁפָּטִים*), **restatement** (*נִסּוּחַ מֵחָדָשׁ*: which sentence means the same?) and **reading comprehension** (*הֲבָנַת הַנִּקְרָא*). The questions here are written in the same style. They are practice, not official items."
+  },
+  {
+   "type": "table",
+   "title": "Strategy",
+   "head": [
+    "Task",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Sentence completion",
+     "Read the whole sentence first and find the **signal word**: *לַמְרוֹת* (contrast), *בִּגְלַל / לָכֵן* (cause, result), *כָּל כָּךְ… שֶׁ־* (degree). Then check the grammar: after a preposition you need a noun, after *כְּדֵי* an infinitive."
+    ],
+    [
+     "Restatement",
+     "Watch the **small words** that flip the meaning: *טֶרֶם* 'not yet', *לוּלֵא* 'were it not for', *אַף* 'not one', *לֹא רַק… אֶלָּא גַּם*. A double negative (*לֹא הִתְנַגֵּד*) is weaker than a yes."
+    ],
+    [
+     "Reading",
+     "Read the questions first, then the text. Answers to detail questions follow the text's order. For a word question, replace the word with each option and reread the sentence."
+    ]
+   ]
+  },
+  {
+   "type": "reading",
+   "title": "הבנת הנקרא: השינה של בני הנוער",
+   "text": "בעשור האחרון גוברת ההכרה בכך שבני נוער אינם ישנים מספיק. לפי ההמלצות הרפואיות, מתבגרים זקוקים לשמונה עד עשר שעות שינה בלילה, אולם סקרים בישראל ובעולם מראים כי רובם ישנים פחות משבע.\n\nהסיבה אינה רק המסכים. בגיל ההתבגרות משתנה השעון הביולוגי, והגוף מפריש את הורמון השינה מלטונין מאוחר יותר. מתבגר שהולך לישון באחת־עשרה בלילה אינו \"עצלן\" כשהוא מתקשה לקום בשש וחצי: גופו עדיין נמצא, מבחינה ביולוגית, באמצע הלילה.\n\nבעקבות ממצאים אלה, מחוזות חינוך אחדים בארצות הברית דחו את תחילת יום הלימודים בתיכון לשמונה וחצי. התוצאות היו מעודדות: פחות איחורים, שיפור קל בציונים וירידה בתאונות דרכים של נהגים צעירים. מתנגדי הצעד טוענים כי הוא מסבך את ההסעות ואת לוח הזמנים של ההורים העובדים.\n\nבישראל, שבה הלימודים מתחילים לרוב בשמונה בבוקר, הנושא עלה לדיון כמה פעמים, אך טרם התקבלה החלטה.",
+   "en": "Over the last decade there has been growing recognition that teenagers don't sleep enough. According to medical recommendations, adolescents need eight to ten hours of sleep a night, yet surveys in Israel and worldwide show most sleep less than seven.\n\nThe reason isn't only screens. In adolescence the biological clock shifts, and the body secretes the sleep hormone melatonin later. A teenager who goes to bed at eleven is not 'lazy' when he struggles to get up at half past six: his body is still, biologically, in the middle of the night.\n\nFollowing these findings, some school districts in the United States pushed the start of the high-school day to 8:30. The results were encouraging: fewer late arrivals, a slight improvement in grades and a fall in road accidents among young drivers. Opponents say it complicates transport and working parents' schedules.\n\nIn Israel, where school usually starts at eight, the issue has come up for discussion several times, but no decision has yet been made.",
+   "questions": [
+    {
+     "prompt": "What is the main idea of paragraph 2?",
+     "answer": "Teenagers' body clock makes early rising hard",
+     "options": [
+      "Teenagers' body clock makes early rising hard",
+      "Screens are the only cause",
+      "Teenagers are lazy",
+      "Melatonin is harmful"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The word 'מפריש' in paragraph 2 means…",
+     "answer": "secretes, produces",
+     "options": [
+      "secretes, produces",
+      "separates",
+      "prevents",
+      "measures"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which was NOT a result of the later start?",
+     "answer": "A large rise in grades",
+     "options": [
+      "A large rise in grades",
+      "Fewer late arrivals",
+      "Fewer road accidents",
+      "A slight improvement in grades"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do opponents argue?",
+     "answer": "It complicates transport and parents' schedules",
+     "options": [
+      "It complicates transport and parents' schedules",
+      "It harms grades",
+      "Teenagers will sleep even later",
+      "It is too expensive for schools"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the situation in Israel?",
+     "answer": "It has been discussed but not decided",
+     "options": [
+      "It has been discussed but not decided",
+      "School already starts at 8:30",
+      "The idea was rejected",
+      "It is being tried in some cities"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "השלם: בגלל הגשם הכבד, המשחק ___ לשבוע הבא.",
+     "answer": "נדחה",
+     "options": [
+      "נדחה",
+      "נדחף",
+      "נדלק",
+      "נגמר"
+     ],
+     "why": "נִדְחָה 'was postponed' (nif'al of ד־ח־ה)."
+    },
+    {
+     "prompt": "השלם: הממשלה החליטה ___ את המס על דלק כדי להוריד את המחירים.",
+     "answer": "להפחית",
+     "options": [
+      "להפחית",
+      "להגדיל",
+      "להכפיל",
+      "להוסיף"
+     ],
+     "why": "להוריד מחירים → להפחית 'reduce'."
+    },
+    {
+     "prompt": "השלם: למרות ___ הרב, הוא סיים את המרתון.",
+     "answer": "המאמץ",
+     "options": [
+      "המאמץ",
+      "המנוחה",
+      "השעמום",
+      "הוויתור"
+     ],
+     "why": "למרות signals contrast: despite the great effort."
+    },
+    {
+     "prompt": "השלם: החוקרים ___ כי התרופה יעילה רק אצל חלק מהחולים.",
+     "answer": "מצאו",
+     "options": [
+      "מצאו",
+      "שכחו",
+      "הסתירו",
+      "הזמינו"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "השלם: הסופר זכה בפרס ___ על ספרו הראשון.",
+     "answer": "יוקרתי",
+     "options": [
+      "יוקרתי",
+      "זול",
+      "מיותר",
+      "חולני"
+     ],
+     "why": "יוקרתי 'prestigious'."
+    },
+    {
+     "prompt": "השלם: לא כדאי לקבל החלטות חשובות ___ , כשאתה עייף וכועס.",
+     "answer": "בחיפזון",
+     "options": [
+      "בחיפזון",
+      "בזהירות",
+      "בשקט",
+      "ביחד"
+     ],
+     "why": "בְּחִפָּזוֹן 'in haste'."
+    },
+    {
+     "prompt": "השלם: המפעל נסגר, ומאות עובדים ___ .",
+     "answer": "פוטרו",
+     "options": [
+      "פוטרו",
+      "קודמו",
+      "הוזמנו",
+      "התחתנו"
+     ],
+     "why": "פֻּטְּרוּ 'were fired' (pu'al)."
+    },
+    {
+     "prompt": "השלם: השכנים ___ על הרעש מהמסיבה, והמשטרה הגיעה.",
+     "answer": "התלוננו",
+     "options": [
+      "התלוננו",
+      "התלבשו",
+      "התנצלו",
+      "התחבאו"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "השלם: הנתונים מצביעים על ___ חדה במספר התיירים השנה.",
+     "answer": "ירידה",
+     "options": [
+      "ירידה",
+      "ירידות",
+      "יורד",
+      "לרדת"
+     ],
+     "why": "על + noun: ירידה 'a fall'."
+    },
+    {
+     "prompt": "השלם: בניגוד ___ , הקיץ השנה היה קריר.",
+     "answer": "לציפיות",
+     "options": [
+      "לציפיות",
+      "בציפיות",
+      "מהציפיות",
+      "עם הציפיות"
+     ],
+     "why": "בניגוד ל־ 'contrary to'."
+    },
+    {
+     "prompt": "השלם: ההרצאה הייתה כל כך ___ , שחצי מהקהל נרדם.",
+     "answer": "משעממת",
+     "options": [
+      "משעממת",
+      "מרתקת",
+      "מצחיקה",
+      "קצרה"
+     ],
+     "why": "Result clause: half the audience fell asleep."
+    },
+    {
+     "prompt": "השלם: כדי ___ את המבחן, עליך לענות נכון על 60% מהשאלות.",
+     "answer": "לעבור",
+     "options": [
+      "לעבור",
+      "לעבוד",
+      "לעבר",
+      "לעבורה"
+     ],
+     "why": "לַעֲבֹר מִבְחָן 'to pass an exam'."
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "משפט: \"אף אחד מהתלמידים לא הגיע בזמן.\" Which sentence means the same?",
+     "answer": "כל התלמידים איחרו.",
+     "options": [
+      "כל התלמידים איחרו.",
+      "חלק מהתלמידים איחרו.",
+      "אף תלמיד לא איחר.",
+      "רק תלמיד אחד הגיע בזמן."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "משפט: \"לולא עזרתך, לא הייתי מצליח.\" Which sentence means the same?",
+     "answer": "הצלחתי בזכות עזרתך.",
+     "options": [
+      "הצלחתי בזכות עזרתך.",
+      "הצלחתי למרות עזרתך.",
+      "לא הצלחתי, אף שעזרת לי.",
+      "לא עזרת לי, ולכן לא הצלחתי."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "משפט: \"ככל שמזג האוויר חם יותר, צריכת החשמל עולה.\" Which sentence means the same?",
+     "answer": "בחום צורכים יותר חשמל.",
+     "options": [
+      "בחום צורכים יותר חשמל.",
+      "בחום צורכים פחות חשמל.",
+      "מזג האוויר אינו קשור לחשמל.",
+      "החשמל מחמם את מזג האוויר."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "משפט: \"הדירה אמנם קטנה, אך מיקומה מצוין.\" Which sentence means the same?",
+     "answer": "לדירה יש חיסרון ויתרון.",
+     "options": [
+      "לדירה יש חיסרון ויתרון.",
+      "הדירה גדולה וממוקמת היטב.",
+      "לדירה שני חסרונות.",
+      "הדירה קטנה ולכן מיקומה מצוין."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "משפט: \"טרם התקבלה החלטה בנושא.\" Which sentence means the same?",
+     "answer": "עדיין לא החליטו.",
+     "options": [
+      "עדיין לא החליטו.",
+      "כבר החליטו.",
+      "החליטו לפני זמן רב.",
+      "לעולם לא יחליטו."
+     ],
+     "why": "טֶרֶם = 'not yet'."
+    },
+    {
+     "prompt": "משפט: \"המנהל לא התנגד להצעה.\" Which sentence means the same?",
+     "answer": "המנהל הסכים להצעה, או לפחות לא דחה אותה.",
+     "options": [
+      "המנהל הסכים להצעה, או לפחות לא דחה אותה.",
+      "המנהל דחה את ההצעה.",
+      "המנהל לא שמע על ההצעה.",
+      "המנהל הציע הצעה אחרת."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "משפט: \"מספר המשתתפים השנה הוכפל.\" Which sentence means the same?",
+     "answer": "השנה השתתפו פי שניים.",
+     "options": [
+      "השנה השתתפו פי שניים.",
+      "השנה השתתפו חצי.",
+      "מספר המשתתפים לא השתנה.",
+      "השתתפו שניים בלבד."
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "משפט: \"הוא לא רק כתב את השיר, אלא גם הלחין אותו.\" Which sentence means the same?",
+     "answer": "הוא כתב את המילים וגם את המנגינה.",
+     "options": [
+      "הוא כתב את המילים וגם את המנגינה.",
+      "הוא רק כתב את המילים.",
+      "הוא רק הלחין.",
+      "הוא לא כתב ולא הלחין."
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}
