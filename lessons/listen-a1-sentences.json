@@ -1,0 +1,97 @@
+{
+ "he": "מַקְשִׁיבִים: מִשְׁפָּטִים",
+ "title": "Listening: short sentences",
+ "section": "A1 · Listening",
+ "goal": "Write down short everyday sentences from dictation.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Each question is read aloud by your device's Hebrew voice. Press **▶ Listen** (or **Slower**) as often as you like, then type what you hear **without points**. Everyday spelling (ktiv male, with extra ו and י) is expected. If your device has no Hebrew voice, install one in its speech settings (on iPhone: Settings › Accessibility › Spoken Content › Voices › Hebrew; on Android: Google speech services › Hebrew), or use the button that shows the text."
+  },
+  {
+   "type": "callout",
+   "text": "Listen for the little prefixes that join onto words: **ב** (in), **ל** (to), **ה** (the), **ו** (and), **ש** (that). **בְּתֵל אָבִיב** is written as one word with ב: בתל אביב."
+  },
+  {
+   "type": "examples",
+   "title": "Hear these first",
+   "items": [
+    {
+     "he": "שָׁלוֹם, מָה שְׁלוֹמְךָ?",
+     "en": "Hello, how are you?"
+    },
+    {
+     "he": "אֲנִי גָּר בְּתֵל אָבִיב",
+     "en": "I live in Tel Aviv"
+    },
+    {
+     "he": "יֵשׁ לִי שְׁנֵי אַחִים",
+     "en": "I have two brothers"
+    },
+    {
+     "he": "אֵיפֹה הַתַּחֲנָה?",
+     "en": "Where is the station?"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "dictation",
+   "items": [
+    {
+     "he": "שָׁלוֹם, מָה שְׁלוֹמְךָ?",
+     "plain": "שלום, מה שלומך?",
+     "en": "Hello, how are you?"
+    },
+    {
+     "he": "אֲנִי גָּר בְּתֵל אָבִיב",
+     "plain": "אני גר בתל אביב",
+     "en": "I live in Tel Aviv"
+    },
+    {
+     "he": "יֵשׁ לִי שְׁנֵי אַחִים",
+     "plain": "יש לי שני אחים",
+     "en": "I have two brothers"
+    },
+    {
+     "he": "אֵיפֹה הַתַּחֲנָה?",
+     "plain": "איפה התחנה?",
+     "en": "Where is the station?"
+    },
+    {
+     "he": "אֲנִי רוֹצָה קָפֶה הָפוּךְ",
+     "plain": "אני רוצה קפה הפוך",
+     "en": "I'd like a latte"
+    },
+    {
+     "he": "הַשָּׁעָה שָׁלוֹשׁ",
+     "plain": "השעה שלוש",
+     "en": "It's three o'clock"
+    },
+    {
+     "he": "כַּמָּה זֶה עוֹלֶה?",
+     "plain": "כמה זה עולה?",
+     "en": "How much does it cost?"
+    },
+    {
+     "he": "תּוֹדָה רַבָּה",
+     "plain": "תודה רבה",
+     "en": "Thank you very much"
+    },
+    {
+     "he": "הוּא לוֹמֵד עִבְרִית",
+     "plain": "הוא לומד עברית",
+     "en": "He studies Hebrew"
+    },
+    {
+     "he": "אֵין לִי זְמַן",
+     "plain": "אין לי זמן",
+     "en": "I don't have time"
+    }
+   ],
+   "n": 8
+  }
+ ],
+ "vocab": []
+}

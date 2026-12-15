@@ -1,0 +1,72 @@
+{
+ "he": "מַקְשִׁיבִים: חֲדָשׁוֹת",
+ "title": "Listening: news Hebrew",
+ "section": "B2 · Listening",
+ "goal": "Write down headline-style sentences in formal news Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Each question is read aloud by your device's Hebrew voice. Press **▶ Listen** (or **Slower**) as often as you like, then type what you hear **without points**. Everyday spelling (ktiv male, with extra ו and י) is expected. If your device has no Hebrew voice, install one in its speech settings (on iPhone: Settings › Accessibility › Spoken Content › Voices › Hebrew; on Android: Google speech services › Hebrew), or use the button that shows the text."
+  },
+  {
+   "type": "callout",
+   "text": "**News Hebrew** is fast and formal: action nouns (**הַצְבָּעָה, הַצָּעַת חֹק**), hedges (**לְדִבְרֵי, סָבִיר לְהַנִּיחַ**) and **כִּי** for 'that'. Radio bulletins on **כָּאן רֶשֶׁת ב** and **גַּלֵּי צַהַ״ל** start every hour; they are the best free listening practice."
+  },
+  {
+   "type": "examples",
+   "title": "Hear these first",
+   "items": [
+    {
+     "he": "לְדִבְרֵי הַמִּשְׁטָרָה, הַחָשׁוּד נִמְלַט מֵהַמָּקוֹם",
+     "en": "According to the police, the suspect fled the scene"
+    },
+    {
+     "he": "הַמֶּמְשָׁלָה הֶחְלִיטָה לְהַעֲלוֹת אֶת שְׂכַר הַמִּינִימוּם",
+     "en": "The government decided to raise the minimum wage"
+    },
+    {
+     "he": "סָבִיר לְהַנִּיחַ כִּי הַמְּחִירִים יַמְשִׁיכוּ לַעֲלוֹת",
+     "en": "It is reasonable to assume prices will keep rising"
+    }
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "dictation",
+   "items": [
+    {
+     "he": "לְדִבְרֵי הַמִּשְׁטָרָה, הַחָשׁוּד נִמְלַט מֵהַמָּקוֹם",
+     "plain": "לדברי המשטרה, החשוד נמלט מהמקום",
+     "en": "According to the police, the suspect fled the scene"
+    },
+    {
+     "he": "הַמֶּמְשָׁלָה הֶחְלִיטָה לְהַעֲלוֹת אֶת שְׂכַר הַמִּינִימוּם",
+     "plain": "הממשלה החליטה להעלות את שכר המינימום",
+     "en": "The government decided to raise the minimum wage"
+    },
+    {
+     "he": "סָבִיר לְהַנִּיחַ כִּי הַמְּחִירִים יַמְשִׁיכוּ לַעֲלוֹת",
+     "plain": "סביר להניח כי המחירים ימשיכו לעלות",
+     "en": "It is reasonable to assume prices will keep rising"
+    },
+    {
+     "he": "מֶזֶג הָאֲוִיר: נָאֶה, וּבְהֶמְשֵׁךְ הַיּוֹם עֲנָנוּת חֶלְקִית",
+     "plain": "מזג האוויר: נאה, ובהמשך היום עננות חלקית",
+     "en": "The weather: fine, later partly cloudy"
+    },
+    {
+     "he": "הַהַצְבָּעָה בַּכְּנֶסֶת נִדְחֲתָה לַשָּׁבוּעַ הַבָּא",
+     "plain": "ההצבעה בכנסת נדחתה לשבוע הבא",
+     "en": "The Knesset vote was postponed to next week"
+    },
+    {
+     "he": "רֹב הַצִּבּוּר תּוֹמֵךְ בְּהַצָּעַת הַחֹק",
+     "plain": "רוב הציבור תומך בהצעת החוק",
+     "en": "Most of the public supports the bill"
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

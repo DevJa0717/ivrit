@@ -234,6 +234,22 @@
     async "mc"(spec) {
       return (spec.n ? sample(spec.items, spec.n) : spec.items).map((q) => mc(q.prompt, q.answer, q.options, { big: q.big, why: q.why, nOpts: q.options.length }));
     },
+    async "listen-word"(spec) {
+      // Hear a word from the lexicon (device voice), then pick its meaning or, with spec.write, type it.
+      const lex = (await lexicon()).filter((e) => e.gloss && (!spec.tag || (e.tags || []).includes(spec.tag)) && (!spec.maxRank || e.rank <= spec.maxRank));
+      return sample(lex, spec.n ?? 8).map((e) => {
+        const plain = e.plain || stripNiqqud(e.lemma);
+        if (spec.write) return { kind: "Listen and write", prompt: "Write what you hear, without points.", say: e.lemma, answer: plain, accept: uniq([plain, stripNiqqud(e.lemma), e.lemma]), why: `${e.lemma} · ${e.translit} · ${e.gloss}` };
+        return mc("Listen. What does it mean?", e.gloss, lex.filter((x) => x !== e && x.pos === e.pos).map((x) => x.gloss), { kind: "Listen", say: e.lemma, why: `${e.lemma} · ${e.translit}` });
+      });
+    },
+    async "dictation"(spec) {
+      // Hear a sentence, type it without points. Items: { he, en }.
+      return (spec.n ? sample(spec.items, spec.n) : spec.items).map((q) => {
+        const plain = q.plain || stripNiqqud(q.he).replace(/[״"]/g, '"');
+        return { kind: "Dictation", prompt: "Write what you hear, without points.", say: q.he, answer: plain, accept: uniq([plain, stripNiqqud(q.he), ...(q.accept || [])]), why: `${q.he} · *${q.en}*` };
+      });
+    },
     async "type"(spec) {
       return (spec.n ? sample(spec.items, spec.n) : spec.items).map((q) => ({ kind: "Type", prompt: q.prompt, big: q.big, answer: q.answer, accept: q.accept || [q.answer], why: q.why, points: q.points }));
     },
@@ -847,6 +863,8 @@
         // Dictation: the device's Hebrew voice reads the line; the learner types it.
         const speak = async (rate) => { const v = await hebrewVoices(), ss = window.speechSynthesis; if (!v.length) return; ss.cancel(); const u = new SpeechSynthesisUtterance(item.say); u.lang = "he-IL"; u.voice = v[0]; u.rate = rate; ss.speak(u); };
         $("#say-btn").onclick = () => speak(0.95); $("#say-slow").onclick = () => speak(0.7); speak(0.95);
+        // No Hebrew voice on this device: offer the text so the question can still be done as reading.
+        hebrewVoices().then((v) => { if (!v.length && $("#say-btn")) { const b = document.createElement("button"); b.className = "btn small ghost"; b.textContent = "No Hebrew voice here: show the text"; b.onclick = () => { b.outerHTML = `<div class="q-big mid" lang="he" dir="auto">${esc(item.say)}</div>`; }; $("#say-btn").parentElement.append(b); } });
       }
       const record = (result, shown) => {
         let snap = null;

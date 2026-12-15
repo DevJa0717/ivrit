@@ -173,6 +173,24 @@
    ]
   },
   {
+   "label": "A1 · Listening",
+   "title": "Dictation and listening",
+   "lessons": [
+    {
+     "id": "listen-a1-words",
+     "he": "מַקְשִׁיבִים: מִלִּים",
+     "title": "Listening: first words",
+     "file": "listen-a1-words.json"
+    },
+    {
+     "id": "listen-a1-sentences",
+     "he": "מַקְשִׁיבִים: מִשְׁפָּטִים",
+     "title": "Listening: short sentences",
+     "file": "listen-a1-sentences.json"
+    }
+   ]
+  },
+  {
    "label": "A2 · Unit 4",
    "title": "Roots and patterns",
    "lessons": [
@@ -305,6 +323,18 @@
      "title": "How was the holiday?",
      "file": "dlg-a2-holidays.json",
      "reading": true
+    }
+   ]
+  },
+  {
+   "label": "A2 · Listening",
+   "title": "Dictation and listening",
+   "lessons": [
+    {
+     "id": "listen-a2-sentences",
+     "he": "מַקְשִׁיבִים: עָבָר וְעָתִיד",
+     "title": "Listening: past and future",
+     "file": "listen-a2-sentences.json"
     }
    ]
   },
@@ -830,6 +860,18 @@
    ]
   },
   {
+   "label": "B1 · Listening",
+   "title": "Dictation and listening",
+   "lessons": [
+    {
+     "id": "listen-b1-sentences",
+     "he": "מַקְשִׁיבִים: מִשְׁפָּטִים מֻרְכָּבִים",
+     "title": "Listening: complex sentences",
+     "file": "listen-b1-sentences.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Graded readings",
    "title": "News, history, nature, work",
    "lessons": [
@@ -1176,6 +1218,18 @@
      "he": "תְּבִיעָה לְחֶבְרַת הַבִּטּוּחַ",
      "title": "Calling the insurance company",
      "file": "dlg-b2-insurance.json"
+    }
+   ]
+  },
+  {
+   "label": "B2 · Listening",
+   "title": "Dictation and listening",
+   "lessons": [
+    {
+     "id": "listen-b2-news",
+     "he": "מַקְשִׁיבִים: חֲדָשׁוֹת",
+     "title": "Listening: news Hebrew",
+     "file": "listen-b2-news.json"
     }
    ]
   },
