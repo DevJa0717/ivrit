@@ -1,30 +1,110 @@
 {
  "intro": "Free tools and media to use alongside the course. All links open the original site in a new tab.",
  "sections": [
-  {"title": "Printable materials", "items": [
-   {"name": "Ivrit study pack (PDF)", "url": "pdf/ivrit-study-pack.pdf", "note": "Alef-bet, verb tables, vocabulary by theme and phrase banks, to print or keep on your phone."}
-  ]},
-  {"title": "Dictionaries and conjugation", "items": [
-   {"name": "Pealim", "url": "https://www.pealim.com/", "note": "Full conjugation tables for every verb, with points and audio. The best companion to the binyan lessons."},
-   {"name": "Morfix", "url": "https://www.morfix.co.il/", "note": "Hebrew–English dictionary used by most Israelis."},
-   {"name": "Milog", "url": "https://milog.co.il/", "note": "Hebrew–Hebrew dictionary with idioms and examples, for B2 and up."},
-   {"name": "Reverso Context", "url": "https://context.reverso.net/translation/hebrew-english/", "note": "See a word in real translated sentences."},
-   {"name": "Forvo", "url": "https://forvo.com/languages/he/", "note": "Words recorded by native speakers."},
-   {"name": "Academy of the Hebrew Language", "url": "https://hebrew-academy.org.il/", "note": "Official spelling rules, new words and answers to usage questions (in Hebrew)."}
-  ]},
-  {"title": "Listening", "items": [
-   {"name": "Streetwise Hebrew (podcast)", "url": "https://podcasts.apple.com/podcast/704434205", "note": "Short episodes on everyday spoken Hebrew and slang, explained in English. A2 and up."},
-   {"name": "Kan, the public broadcaster", "url": "https://www.kan.org.il/", "note": "News, radio (Reshet Bet) and TV series, many free to stream."},
-   {"name": "Galei Tzahal (army radio)", "url": "https://glz.co.il/", "note": "News on the hour and the Galgalatz music station."}
-  ]},
-  {"title": "Reading", "items": [
-   {"name": "Hebrew Wikipedia", "url": "https://he.wikipedia.org/", "note": "Read about things you already know well; tap words in the app's lookup to compare."},
-   {"name": "Project Ben-Yehuda", "url": "https://benyehuda.org/", "note": "Free library of public-domain Hebrew literature: Bialik, Rachel, Tchernichovsky and many more."},
-   {"name": "Sefaria", "url": "https://www.sefaria.org/", "note": "The Bible and rabbinic texts with vowels and parallel English, for the C1 units."},
-   {"name": "Ynet", "url": "https://www.ynet.co.il/", "note": "Israel's most-read news site: short, everyday news Hebrew."}
-  ]},
-  {"title": "Teachers and classes", "items": [
-   {"name": "Ministry of Education: Hebrew for new immigrants", "url": "https://pop.education.gov.il/new-immigrants/hebrew-second-language/learning-teaching-materials/", "note": "Free ulpan teaching materials and graded texts (in Hebrew)."}
-  ]}
+  {
+   "title": "Printable materials",
+   "items": [
+    {
+     "name": "Ivrit study pack (PDF)",
+     "url": "pdf/ivrit-study-pack.pdf",
+     "note": "Alef-bet, verb tables, vocabulary by theme and phrase banks, to print or keep on your phone."
+    },
+    {
+     "name": "The Ivrit Reader (PDF, 125 pages)",
+     "url": "pdf/ivrit-reader.pdf",
+     "note": "Every reading, story and dialogue in the course, A1 to C1, with pointed text, word lists, questions, translations and upside-down answers."
+    }
+   ]
+  },
+  {
+   "title": "Dictionaries and conjugation",
+   "items": [
+    {
+     "name": "Pealim",
+     "url": "https://www.pealim.com/",
+     "note": "Full conjugation tables for every verb, with points and audio. The best companion to the binyan lessons."
+    },
+    {
+     "name": "Morfix",
+     "url": "https://www.morfix.co.il/",
+     "note": "Hebrew–English dictionary used by most Israelis."
+    },
+    {
+     "name": "Milog",
+     "url": "https://milog.co.il/",
+     "note": "Hebrew–Hebrew dictionary with idioms and examples, for B2 and up."
+    },
+    {
+     "name": "Reverso Context",
+     "url": "https://context.reverso.net/translation/hebrew-english/",
+     "note": "See a word in real translated sentences."
+    },
+    {
+     "name": "Forvo",
+     "url": "https://forvo.com/languages/he/",
+     "note": "Words recorded by native speakers."
+    },
+    {
+     "name": "Academy of the Hebrew Language",
+     "url": "https://hebrew-academy.org.il/",
+     "note": "Official spelling rules, new words and answers to usage questions (in Hebrew)."
+    }
+   ]
+  },
+  {
+   "title": "Listening",
+   "items": [
+    {
+     "name": "Streetwise Hebrew (podcast)",
+     "url": "https://podcasts.apple.com/podcast/704434205",
+     "note": "Short episodes on everyday spoken Hebrew and slang, explained in English. A2 and up."
+    },
+    {
+     "name": "Kan, the public broadcaster",
+     "url": "https://www.kan.org.il/",
+     "note": "News, radio (Reshet Bet) and TV series, many free to stream."
+    },
+    {
+     "name": "Galei Tzahal (army radio)",
+     "url": "https://glz.co.il/",
+     "note": "News on the hour and the Galgalatz music station."
+    }
+   ]
+  },
+  {
+   "title": "Reading",
+   "items": [
+    {
+     "name": "Hebrew Wikipedia",
+     "url": "https://he.wikipedia.org/",
+     "note": "Read about things you already know well; tap words in the app's lookup to compare."
+    },
+    {
+     "name": "Project Ben-Yehuda",
+     "url": "https://benyehuda.org/",
+     "note": "Free library of public-domain Hebrew literature: Bialik, Rachel, Tchernichovsky and many more."
+    },
+    {
+     "name": "Sefaria",
+     "url": "https://www.sefaria.org/",
+     "note": "The Bible and rabbinic texts with vowels and parallel English, for the C1 units."
+    },
+    {
+     "name": "Ynet",
+     "url": "https://www.ynet.co.il/",
+     "note": "Israel's most-read news site: short, everyday news Hebrew."
+    }
+   ]
+  },
+  {
+   "title": "Teachers and classes",
+   "items": [
+    {
+     "name": "Ministry of Education: Hebrew for new immigrants",
+     "url": "https://pop.education.gov.il/new-immigrants/hebrew-second-language/learning-teaching-materials/",
+     "note": "Free ulpan teaching materials and graded texts (in Hebrew)."
+    }
+   ]
+  }
  ]
 }
