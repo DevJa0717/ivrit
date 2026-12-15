@@ -1,0 +1,261 @@
+{
+ "he": "פְּעָלִים בְּסִיסִיִּים 1",
+ "title": "Core verbs 1: the thirty you need first",
+ "section": "A2 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core verbs 1",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לָדַעַת**",
+     "ladá'at",
+     "to know"
+    ],
+    [
+     "**לַחְשֹׁב**",
+     "lakhshóv",
+     "to think"
+    ],
+    [
+     "**לְהָבִין**",
+     "lehavín",
+     "to understand"
+    ],
+    [
+     "**לַעֲזֹר**",
+     "la'azór",
+     "to help"
+    ],
+    [
+     "**לְחַכּוֹת**",
+     "lekhakót",
+     "to wait"
+    ],
+    [
+     "**לִשְׁאֹל**",
+     "lish'ól",
+     "to ask (a question)"
+    ],
+    [
+     "**לַעֲנוֹת**",
+     "la'anót",
+     "to answer"
+    ],
+    [
+     "**לִפְתֹּחַ**",
+     "liftó'akh",
+     "to open"
+    ],
+    [
+     "**לִסְגֹּר**",
+     "lisgór",
+     "to close"
+    ],
+    [
+     "**לָתֵת**",
+     "latét",
+     "to give"
+    ],
+    [
+     "**לָקַחַת**",
+     "lakákhat",
+     "to take"
+    ],
+    [
+     "**לָשִׂים**",
+     "lasím",
+     "to put"
+    ],
+    [
+     "**לְהָבִיא**",
+     "lehaví",
+     "to bring"
+    ],
+    [
+     "**לָבוֹא**",
+     "lavó",
+     "to come"
+    ],
+    [
+     "**לָצֵאת**",
+     "latsét",
+     "to go out, leave"
+    ],
+    [
+     "**לְהִכָּנֵס**",
+     "lehikanés",
+     "to enter, come in"
+    ],
+    [
+     "**לָשֶׁבֶת**",
+     "lashévet",
+     "to sit"
+    ],
+    [
+     "**לַעֲמֹד**",
+     "la'amód",
+     "to stand"
+    ],
+    [
+     "**לָקוּם**",
+     "lakúm",
+     "to get up"
+    ],
+    [
+     "**לִישֹׁן**",
+     "lishón",
+     "to sleep"
+    ],
+    [
+     "**לַעֲבֹד**",
+     "la'avód",
+     "to work"
+    ],
+    [
+     "**לִלְמֹד**",
+     "lilmód",
+     "to learn, study"
+    ],
+    [
+     "**לְלַמֵּד**",
+     "lelaméd",
+     "to teach"
+    ],
+    [
+     "**לָגוּר**",
+     "lagúr",
+     "to live (reside)"
+    ],
+    [
+     "**לֶאֱהֹב**",
+     "le'ehóv",
+     "to love, like"
+    ],
+    [
+     "**לִרְצוֹת**",
+     "lirtsót",
+     "to want"
+    ],
+    [
+     "**לִרְאוֹת**",
+     "lir'ót",
+     "to see"
+    ],
+    [
+     "**לִשְׁמֹעַ**",
+     "lishmó'a",
+     "to hear"
+    ],
+    [
+     "**לְהַגִּיד**",
+     "lehagíd",
+     "to say, tell"
+    ],
+    [
+     "**לְדַבֵּר**",
+     "ledabér",
+     "to speak"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Hebrew dictionaries list verbs by the past 'he' form** (*לָמַד*), but learners usually learn the **infinitive** first, since that's what you need after *רוֹצֶה, צָרִיךְ, יָכוֹל, אֶפְשָׁר*: *אֲנִי רוֹצֶה לִלְמֹד*. Most infinitives start with **לְ־** and many pa'al ones end in **־וֹ־** + last letter: *לִכְתֹּב, לִשְׁמֹר*."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-verbs-1",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "לָדַעַת",
+    "לַחְשֹׁב",
+    "לְהָבִין",
+    "לַעֲזֹר",
+    "לְחַכּוֹת",
+    "לִשְׁאֹל",
+    "לַעֲנוֹת",
+    "לִפְתֹּחַ",
+    "לִסְגֹּר",
+    "לָתֵת",
+    "לָקַחַת",
+    "לָשִׂים",
+    "לְהָבִיא",
+    "לָבוֹא",
+    "לָצֵאת",
+    "לְהִכָּנֵס",
+    "לָשֶׁבֶת",
+    "לַעֲמֹד",
+    "לָקוּם",
+    "לִישֹׁן",
+    "לַעֲבֹד",
+    "לִלְמֹד",
+    "לְלַמֵּד",
+    "לָגוּר",
+    "לֶאֱהֹב",
+    "לִרְצוֹת",
+    "לִרְאוֹת",
+    "לִשְׁמֹעַ",
+    "לְהַגִּיד",
+    "לְדַבֵּר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-verbs-1",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-verbs-1",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "לָדַעַת",
+  "לַחְשֹׁב",
+  "לְהָבִין",
+  "לַעֲזֹר",
+  "לְחַכּוֹת",
+  "לִשְׁאֹל",
+  "לַעֲנוֹת",
+  "לִפְתֹּחַ",
+  "לִסְגֹּר",
+  "לָתֵת",
+  "לָקַחַת",
+  "לָשִׂים",
+  "לְהָבִיא",
+  "לָבוֹא",
+  "לָצֵאת",
+  "לְהִכָּנֵס",
+  "לָשֶׁבֶת",
+  "לַעֲמֹד",
+  "לָקוּם",
+  "לִישֹׁן",
+  "לַעֲבֹד",
+  "לִלְמֹד",
+  "לְלַמֵּד",
+  "לָגוּר",
+  "לֶאֱהֹב",
+  "לִרְצוֹת",
+  "לִרְאוֹת",
+  "לִשְׁמֹעַ",
+  "לְהַגִּיד",
+  "לְדַבֵּר"
+ ]
+}

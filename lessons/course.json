@@ -343,6 +343,36 @@
    ]
   },
   {
+   "label": "A2 · Core vocabulary",
+   "title": "The most useful verbs, adjectives and adverbs",
+   "lessons": [
+    {
+     "id": "core-verbs-1",
+     "he": "פְּעָלִים בְּסִיסִיִּים 1",
+     "title": "Core verbs 1: the thirty you need first",
+     "file": "core-verbs-1.json"
+    },
+    {
+     "id": "core-verbs-2",
+     "he": "פְּעָלִים בְּסִיסִיִּים 2",
+     "title": "Core verbs 2: start, try, decide, feel",
+     "file": "core-verbs-2.json"
+    },
+    {
+     "id": "core-adjectives",
+     "he": "תְּאָרִים בְּסִיסִיִּים",
+     "title": "Core adjectives: opposites in pairs",
+     "file": "core-adjectives.json"
+    },
+    {
+     "id": "core-adverbs",
+     "he": "תֹּאַר הַפֹּעַל וּמִלִּים קְטַנּוֹת",
+     "title": "Core adverbs: when, how often, how much",
+     "file": "core-adverbs.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Unit 6",
    "title": "The verb system in depth",
    "lessons": [

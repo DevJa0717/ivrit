@@ -1,0 +1,261 @@
+{
+ "he": "פְּעָלִים בְּסִיסִיִּים 2",
+ "title": "Core verbs 2: start, try, decide, feel",
+ "section": "A2 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core verbs 2",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לְהַתְחִיל**",
+     "lehatkhíl",
+     "to begin"
+    ],
+    [
+     "**לִגְמֹר**",
+     "ligmór",
+     "to finish"
+    ],
+    [
+     "**לְהַמְשִׁיךְ**",
+     "lehamshíkh",
+     "to continue"
+    ],
+    [
+     "**לְנַסּוֹת**",
+     "lenasót",
+     "to try"
+    ],
+    [
+     "**לְהַצְלִיחַ**",
+     "lehatslí'akh",
+     "to succeed, manage"
+    ],
+    [
+     "**לְהַחְלִיט**",
+     "lehakhlít",
+     "to decide"
+    ],
+    [
+     "**לִבְחֹר**",
+     "livkhór",
+     "to choose"
+    ],
+    [
+     "**לִשְׁכֹּחַ**",
+     "lishkó'akh",
+     "to forget"
+    ],
+    [
+     "**לִזְכֹּר**",
+     "lizkór",
+     "to remember"
+    ],
+    [
+     "**לְהַרְגִּישׁ**",
+     "lehargísh",
+     "to feel"
+    ],
+    [
+     "**לִחְיוֹת**",
+     "likhyót",
+     "to live (be alive)"
+    ],
+    [
+     "**לָמוּת**",
+     "lamút",
+     "to die"
+    ],
+    [
+     "**לְשַׁנּוֹת**",
+     "leshanót",
+     "to change (something)"
+    ],
+    [
+     "**לְהִשְׁתַּנּוֹת**",
+     "lehishtanót",
+     "to change (become different)"
+    ],
+    [
+     "**לִשְׁלֹחַ**",
+     "lishló'akh",
+     "to send"
+    ],
+    [
+     "**לְקַבֵּל**",
+     "lekabél",
+     "to receive, get"
+    ],
+    [
+     "**לִמְצֹא**",
+     "limtsó",
+     "to find"
+    ],
+    [
+     "**לְחַפֵּשׂ**",
+     "lekhapés",
+     "to look for"
+    ],
+    [
+     "**לְאַבֵּד**",
+     "le'abéd",
+     "to lose (something)"
+    ],
+    [
+     "**לְבַקֵּשׁ**",
+     "levakésh",
+     "to ask for, request"
+    ],
+    [
+     "**לְהַצִּיעַ**",
+     "lehatsí'a",
+     "to offer, suggest"
+    ],
+    [
+     "**לְסַפֵּר**",
+     "lesapér",
+     "to tell (a story)"
+    ],
+    [
+     "**לְהַסְבִּיר**",
+     "lehasbír",
+     "to explain"
+    ],
+    [
+     "**לִשְׂנֹא**",
+     "lisnó",
+     "to hate"
+    ],
+    [
+     "**לְפַחֵד**",
+     "lefakhéd",
+     "to be afraid"
+    ],
+    [
+     "**לִצְחֹק**",
+     "litskhók",
+     "to laugh"
+    ],
+    [
+     "**לִבְכּוֹת**",
+     "livkót",
+     "to cry"
+    ],
+    [
+     "**לָשִׁיר**",
+     "lashír",
+     "to sing"
+    ],
+    [
+     "**לִרְקֹד**",
+     "lirkód",
+     "to dance"
+    ],
+    [
+     "**לְנַגֵּן**",
+     "lenagén",
+     "to play (an instrument)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Two of these change by binyan:** **לְשַׁנּוֹת** (pi'el) is to change something, **לְהִשְׁתַּנּוֹת** (hitpa'el) is to change yourself or become different. *הוּא שִׁנָּה אֶת הַתָּכְנִית* 'he changed the plan' but *הָעִיר הִשְׁתַּנְּתָה* 'the city has changed'. Notice also **לְבַקֵּשׁ** 'ask for' versus **לִשְׁאֹל** 'ask a question'."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-verbs-2",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "לְהַתְחִיל",
+    "לִגְמֹר",
+    "לְהַמְשִׁיךְ",
+    "לְנַסּוֹת",
+    "לְהַצְלִיחַ",
+    "לְהַחְלִיט",
+    "לִבְחֹר",
+    "לִשְׁכֹּחַ",
+    "לִזְכֹּר",
+    "לְהַרְגִּישׁ",
+    "לִחְיוֹת",
+    "לָמוּת",
+    "לְשַׁנּוֹת",
+    "לְהִשְׁתַּנּוֹת",
+    "לִשְׁלֹחַ",
+    "לְקַבֵּל",
+    "לִמְצֹא",
+    "לְחַפֵּשׂ",
+    "לְאַבֵּד",
+    "לְבַקֵּשׁ",
+    "לְהַצִּיעַ",
+    "לְסַפֵּר",
+    "לְהַסְבִּיר",
+    "לִשְׂנֹא",
+    "לְפַחֵד",
+    "לִצְחֹק",
+    "לִבְכּוֹת",
+    "לָשִׁיר",
+    "לִרְקֹד",
+    "לְנַגֵּן"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-verbs-2",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-verbs-2",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "לְהַתְחִיל",
+  "לִגְמֹר",
+  "לְהַמְשִׁיךְ",
+  "לְנַסּוֹת",
+  "לְהַצְלִיחַ",
+  "לְהַחְלִיט",
+  "לִבְחֹר",
+  "לִשְׁכֹּחַ",
+  "לִזְכֹּר",
+  "לְהַרְגִּישׁ",
+  "לִחְיוֹת",
+  "לָמוּת",
+  "לְשַׁנּוֹת",
+  "לְהִשְׁתַּנּוֹת",
+  "לִשְׁלֹחַ",
+  "לְקַבֵּל",
+  "לִמְצֹא",
+  "לְחַפֵּשׂ",
+  "לְאַבֵּד",
+  "לְבַקֵּשׁ",
+  "לְהַצִּיעַ",
+  "לְסַפֵּר",
+  "לְהַסְבִּיר",
+  "לִשְׂנֹא",
+  "לְפַחֵד",
+  "לִצְחֹק",
+  "לִבְכּוֹת",
+  "לָשִׁיר",
+  "לִרְקֹד",
+  "לְנַגֵּן"
+ ]
+}

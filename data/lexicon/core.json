@@ -5478,7 +5478,9 @@
    "rank": 458,
    "tags": [
     "colloquial",
-    "slang7"
+    "slang7",
+    "a2",
+    "core-verbs-1"
    ]
   },
   {
@@ -9393,6 +9395,1470 @@
    "tags": [
     "c1",
     "c1-exam"
+   ]
+  },
+  {
+   "lemma": "לָדַעַת",
+   "plain": "לדעת",
+   "translit": "ladá'at",
+   "gloss": "to know",
+   "pos": "verb",
+   "rank": 770,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לַחְשֹׁב",
+   "plain": "לחשוב",
+   "translit": "lakhshóv",
+   "gloss": "to think",
+   "pos": "verb",
+   "rank": 771,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְהָבִין",
+   "plain": "להבין",
+   "translit": "lehavín",
+   "gloss": "to understand",
+   "pos": "verb",
+   "rank": 772,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לַעֲזֹר",
+   "plain": "לעזור",
+   "translit": "la'azór",
+   "gloss": "to help",
+   "pos": "verb",
+   "rank": 773,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְחַכּוֹת",
+   "plain": "לחכות",
+   "translit": "lekhakót",
+   "gloss": "to wait",
+   "pos": "verb",
+   "rank": 774,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִשְׁאֹל",
+   "plain": "לשאול",
+   "translit": "lish'ól",
+   "gloss": "to ask (a question)",
+   "pos": "verb",
+   "rank": 775,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לַעֲנוֹת",
+   "plain": "לענות",
+   "translit": "la'anót",
+   "gloss": "to answer",
+   "pos": "verb",
+   "rank": 776,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִפְתֹּחַ",
+   "plain": "לפתוח",
+   "translit": "liftó'akh",
+   "gloss": "to open",
+   "pos": "verb",
+   "rank": 777,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִסְגֹּר",
+   "plain": "לסגור",
+   "translit": "lisgór",
+   "gloss": "to close",
+   "pos": "verb",
+   "rank": 778,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָתֵת",
+   "plain": "לתת",
+   "translit": "latét",
+   "gloss": "to give",
+   "pos": "verb",
+   "rank": 779,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָקַחַת",
+   "plain": "לקחת",
+   "translit": "lakákhat",
+   "gloss": "to take",
+   "pos": "verb",
+   "rank": 780,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָשִׂים",
+   "plain": "לשים",
+   "translit": "lasím",
+   "gloss": "to put",
+   "pos": "verb",
+   "rank": 781,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְהָבִיא",
+   "plain": "להביא",
+   "translit": "lehaví",
+   "gloss": "to bring",
+   "pos": "verb",
+   "rank": 782,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָבוֹא",
+   "plain": "לבוא",
+   "translit": "lavó",
+   "gloss": "to come",
+   "pos": "verb",
+   "rank": 783,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְהִכָּנֵס",
+   "plain": "להיכנס",
+   "translit": "lehikanés",
+   "gloss": "to enter, come in",
+   "pos": "verb",
+   "rank": 784,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָשֶׁבֶת",
+   "plain": "לשבת",
+   "translit": "lashévet",
+   "gloss": "to sit",
+   "pos": "verb",
+   "rank": 785,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לַעֲמֹד",
+   "plain": "לעמוד",
+   "translit": "la'amód",
+   "gloss": "to stand",
+   "pos": "verb",
+   "rank": 786,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָקוּם",
+   "plain": "לקום",
+   "translit": "lakúm",
+   "gloss": "to get up",
+   "pos": "verb",
+   "rank": 787,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִישֹׁן",
+   "plain": "לישון",
+   "translit": "lishón",
+   "gloss": "to sleep",
+   "pos": "verb",
+   "rank": 788,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לַעֲבֹד",
+   "plain": "לעבוד",
+   "translit": "la'avód",
+   "gloss": "to work",
+   "pos": "verb",
+   "rank": 789,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִלְמֹד",
+   "plain": "ללמוד",
+   "translit": "lilmód",
+   "gloss": "to learn, study",
+   "pos": "verb",
+   "rank": 790,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְלַמֵּד",
+   "plain": "ללמד",
+   "translit": "lelaméd",
+   "gloss": "to teach",
+   "pos": "verb",
+   "rank": 791,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לָגוּר",
+   "plain": "לגור",
+   "translit": "lagúr",
+   "gloss": "to live (reside)",
+   "pos": "verb",
+   "rank": 792,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לֶאֱהֹב",
+   "plain": "לאהוב",
+   "translit": "le'ehóv",
+   "gloss": "to love, like",
+   "pos": "verb",
+   "rank": 793,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִרְצוֹת",
+   "plain": "לרצות",
+   "translit": "lirtsót",
+   "gloss": "to want",
+   "pos": "verb",
+   "rank": 794,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִרְאוֹת",
+   "plain": "לראות",
+   "translit": "lir'ót",
+   "gloss": "to see",
+   "pos": "verb",
+   "rank": 795,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לִשְׁמֹעַ",
+   "plain": "לשמוע",
+   "translit": "lishmó'a",
+   "gloss": "to hear",
+   "pos": "verb",
+   "rank": 796,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְהַגִּיד",
+   "plain": "להגיד",
+   "translit": "lehagíd",
+   "gloss": "to say, tell",
+   "pos": "verb",
+   "rank": 797,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְדַבֵּר",
+   "plain": "לדבר",
+   "translit": "ledabér",
+   "gloss": "to speak",
+   "pos": "verb",
+   "rank": 798,
+   "tags": [
+    "a2",
+    "core-verbs-1"
+   ]
+  },
+  {
+   "lemma": "לְהַתְחִיל",
+   "plain": "להתחיל",
+   "translit": "lehatkhíl",
+   "gloss": "to begin",
+   "pos": "verb",
+   "rank": 799,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִגְמֹר",
+   "plain": "לגמור",
+   "translit": "ligmór",
+   "gloss": "to finish",
+   "pos": "verb",
+   "rank": 800,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהַמְשִׁיךְ",
+   "plain": "להמשיך",
+   "translit": "lehamshíkh",
+   "gloss": "to continue",
+   "pos": "verb",
+   "rank": 801,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְנַסּוֹת",
+   "plain": "לנסות",
+   "translit": "lenasót",
+   "gloss": "to try",
+   "pos": "verb",
+   "rank": 802,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהַצְלִיחַ",
+   "plain": "להצליח",
+   "translit": "lehatslí'akh",
+   "gloss": "to succeed, manage",
+   "pos": "verb",
+   "rank": 803,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהַחְלִיט",
+   "plain": "להחליט",
+   "translit": "lehakhlít",
+   "gloss": "to decide",
+   "pos": "verb",
+   "rank": 804,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִבְחֹר",
+   "plain": "לבחור",
+   "translit": "livkhór",
+   "gloss": "to choose",
+   "pos": "verb",
+   "rank": 805,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִשְׁכֹּחַ",
+   "plain": "לשכוח",
+   "translit": "lishkó'akh",
+   "gloss": "to forget",
+   "pos": "verb",
+   "rank": 806,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִזְכֹּר",
+   "plain": "לזכור",
+   "translit": "lizkór",
+   "gloss": "to remember",
+   "pos": "verb",
+   "rank": 807,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהַרְגִּישׁ",
+   "plain": "להרגיש",
+   "translit": "lehargísh",
+   "gloss": "to feel",
+   "pos": "verb",
+   "rank": 808,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִחְיוֹת",
+   "plain": "לחיות",
+   "translit": "likhyót",
+   "gloss": "to live (be alive)",
+   "pos": "verb",
+   "rank": 809,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לָמוּת",
+   "plain": "למות",
+   "translit": "lamút",
+   "gloss": "to die",
+   "pos": "verb",
+   "rank": 810,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְשַׁנּוֹת",
+   "plain": "לשנות",
+   "translit": "leshanót",
+   "gloss": "to change (something)",
+   "pos": "verb",
+   "rank": 811,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהִשְׁתַּנּוֹת",
+   "plain": "להשתנות",
+   "translit": "lehishtanót",
+   "gloss": "to change (become different)",
+   "pos": "verb",
+   "rank": 812,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִשְׁלֹחַ",
+   "plain": "לשלוח",
+   "translit": "lishló'akh",
+   "gloss": "to send",
+   "pos": "verb",
+   "rank": 813,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְקַבֵּל",
+   "plain": "לקבל",
+   "translit": "lekabél",
+   "gloss": "to receive, get",
+   "pos": "verb",
+   "rank": 814,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִמְצֹא",
+   "plain": "למצוא",
+   "translit": "limtsó",
+   "gloss": "to find",
+   "pos": "verb",
+   "rank": 815,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְחַפֵּשׂ",
+   "plain": "לחפש",
+   "translit": "lekhapés",
+   "gloss": "to look for",
+   "pos": "verb",
+   "rank": 816,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְאַבֵּד",
+   "plain": "לאבד",
+   "translit": "le'abéd",
+   "gloss": "to lose (something)",
+   "pos": "verb",
+   "rank": 817,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְבַקֵּשׁ",
+   "plain": "לבקש",
+   "translit": "levakésh",
+   "gloss": "to ask for, request",
+   "pos": "verb",
+   "rank": 818,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהַצִּיעַ",
+   "plain": "להציע",
+   "translit": "lehatsí'a",
+   "gloss": "to offer, suggest",
+   "pos": "verb",
+   "rank": 819,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְסַפֵּר",
+   "plain": "לספר",
+   "translit": "lesapér",
+   "gloss": "to tell (a story)",
+   "pos": "verb",
+   "rank": 820,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְהַסְבִּיר",
+   "plain": "להסביר",
+   "translit": "lehasbír",
+   "gloss": "to explain",
+   "pos": "verb",
+   "rank": 821,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִשְׂנֹא",
+   "plain": "לשנוא",
+   "translit": "lisnó",
+   "gloss": "to hate",
+   "pos": "verb",
+   "rank": 822,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְפַחֵד",
+   "plain": "לפחד",
+   "translit": "lefakhéd",
+   "gloss": "to be afraid",
+   "pos": "verb",
+   "rank": 823,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִצְחֹק",
+   "plain": "לצחוק",
+   "translit": "litskhók",
+   "gloss": "to laugh",
+   "pos": "verb",
+   "rank": 824,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִבְכּוֹת",
+   "plain": "לבכות",
+   "translit": "livkót",
+   "gloss": "to cry",
+   "pos": "verb",
+   "rank": 825,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לָשִׁיר",
+   "plain": "לשיר",
+   "translit": "lashír",
+   "gloss": "to sing",
+   "pos": "verb",
+   "rank": 826,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לִרְקֹד",
+   "plain": "לרקוד",
+   "translit": "lirkód",
+   "gloss": "to dance",
+   "pos": "verb",
+   "rank": 827,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "לְנַגֵּן",
+   "plain": "לנגן",
+   "translit": "lenagén",
+   "gloss": "to play (an instrument)",
+   "pos": "verb",
+   "rank": 828,
+   "tags": [
+    "a2",
+    "core-verbs-2"
+   ]
+  },
+  {
+   "lemma": "אָרֹךְ",
+   "plain": "ארוך",
+   "translit": "arókh",
+   "gloss": "long",
+   "pos": "adjective",
+   "rank": 829,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "קָצָר",
+   "plain": "קצר",
+   "translit": "katsár",
+   "gloss": "short",
+   "pos": "adjective",
+   "rank": 830,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "צַר",
+   "plain": "צר",
+   "translit": "tsar",
+   "gloss": "narrow",
+   "pos": "adjective",
+   "rank": 831,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "כָּבֵד",
+   "plain": "כבד",
+   "translit": "kavéd",
+   "gloss": "heavy",
+   "pos": "adjective",
+   "rank": 832,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "קַל",
+   "plain": "קל",
+   "translit": "kal",
+   "gloss": "light; easy",
+   "pos": "adjective",
+   "rank": 833,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "קָשֶׁה",
+   "plain": "קשה",
+   "translit": "kashé",
+   "gloss": "hard, difficult",
+   "pos": "adjective",
+   "rank": 834,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "נָקִי",
+   "plain": "נקי",
+   "translit": "nakí",
+   "gloss": "clean",
+   "pos": "adjective",
+   "rank": 835,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "מְלֻכְלָךְ",
+   "plain": "מלוכלך",
+   "translit": "melukhlákh",
+   "gloss": "dirty",
+   "pos": "adjective",
+   "rank": 836,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "רֵיק",
+   "plain": "ריק",
+   "translit": "rek",
+   "gloss": "empty",
+   "pos": "adjective",
+   "rank": 837,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "מָלֵא",
+   "plain": "מלא",
+   "translit": "malé",
+   "gloss": "full",
+   "pos": "adjective",
+   "rank": 838,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "חָזָק",
+   "plain": "חזק",
+   "translit": "khazák",
+   "gloss": "strong",
+   "pos": "adjective",
+   "rank": 839,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "חַלָּשׁ",
+   "plain": "חלש",
+   "translit": "khalásh",
+   "gloss": "weak",
+   "pos": "adjective",
+   "rank": 840,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "מָהִיר",
+   "plain": "מהיר",
+   "translit": "mahír",
+   "gloss": "fast",
+   "pos": "adjective",
+   "rank": 841,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "אִטִּי",
+   "plain": "איטי",
+   "translit": "ití",
+   "gloss": "slow",
+   "pos": "adjective",
+   "rank": 842,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "שָׁקֵט",
+   "plain": "שקט",
+   "translit": "shakét",
+   "gloss": "quiet",
+   "pos": "adjective",
+   "rank": 843,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "רוֹעֵשׁ",
+   "plain": "רועש",
+   "translit": "ro'ésh",
+   "gloss": "noisy",
+   "pos": "adjective",
+   "rank": 844,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "עָשִׁיר",
+   "plain": "עשיר",
+   "translit": "ashír",
+   "gloss": "rich",
+   "pos": "adjective",
+   "rank": 845,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "עָנִי",
+   "plain": "עני",
+   "translit": "aní",
+   "gloss": "poor",
+   "pos": "adjective",
+   "rank": 846,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "צָעִיר",
+   "plain": "צעיר",
+   "translit": "tsa'ír",
+   "gloss": "young",
+   "pos": "adjective",
+   "rank": 847,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "בָּרִיא",
+   "plain": "בריא",
+   "translit": "barí",
+   "gloss": "healthy",
+   "pos": "adjective",
+   "rank": 848,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "חוֹלֶה",
+   "plain": "חולה",
+   "translit": "kholé",
+   "gloss": "ill",
+   "pos": "adjective",
+   "rank": 849,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "חָשׁוּב",
+   "plain": "חשוב",
+   "translit": "khashúv",
+   "gloss": "important",
+   "pos": "adjective",
+   "rank": 850,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "מְעַנְיֵן",
+   "plain": "מעניין",
+   "translit": "me'anyén",
+   "gloss": "interesting",
+   "pos": "adjective",
+   "rank": 851,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "מְשַׁעֲמֵם",
+   "plain": "משעמם",
+   "translit": "mesha'amém",
+   "gloss": "boring",
+   "pos": "adjective",
+   "rank": 852,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "פָּשׁוּט",
+   "plain": "פשוט",
+   "translit": "pashút",
+   "gloss": "simple",
+   "pos": "adjective",
+   "rank": 853,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "מְסֻבָּךְ",
+   "plain": "מסובך",
+   "translit": "mesubákh",
+   "gloss": "complicated",
+   "pos": "adjective",
+   "rank": 854,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "נָכוֹן",
+   "plain": "נכון",
+   "translit": "nakhón",
+   "gloss": "correct, true",
+   "pos": "adjective",
+   "rank": 855,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "שׁוֹנֶה",
+   "plain": "שונה",
+   "translit": "shoné",
+   "gloss": "different",
+   "pos": "adjective",
+   "rank": 856,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "דּוֹמֶה",
+   "plain": "דומה",
+   "translit": "domé",
+   "gloss": "similar",
+   "pos": "adjective",
+   "rank": 857,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "עָסוּק",
+   "plain": "עסוק",
+   "translit": "asúk",
+   "gloss": "busy",
+   "pos": "adjective",
+   "rank": 858,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "פָּנוּי",
+   "plain": "פנוי",
+   "translit": "panúy",
+   "gloss": "free, available",
+   "pos": "adjective",
+   "rank": 859,
+   "tags": [
+    "a2",
+    "core-adjectives"
+   ]
+  },
+  {
+   "lemma": "תָּמִיד",
+   "plain": "תמיד",
+   "translit": "tamíd",
+   "gloss": "always",
+   "pos": "adverb",
+   "rank": 860,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "אַף פַּעַם",
+   "plain": "אף פעם",
+   "translit": "af pá'am",
+   "gloss": "never",
+   "pos": "adverb",
+   "rank": 861,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "לִפְעָמִים",
+   "plain": "לפעמים",
+   "translit": "lif'amím",
+   "gloss": "sometimes",
+   "pos": "adverb",
+   "rank": 862,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בְּדֶרֶךְ כְּלָל",
+   "plain": "בדרך כלל",
+   "translit": "bedérekh klal",
+   "gloss": "usually",
+   "pos": "adverb",
+   "rank": 863,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "כְּבָר",
+   "plain": "כבר",
+   "translit": "kvar",
+   "gloss": "already",
+   "pos": "adverb",
+   "rank": 864,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "עֲדַיִן",
+   "plain": "עדיין",
+   "translit": "adáyin",
+   "gloss": "still, yet",
+   "pos": "adverb",
+   "rank": 865,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "שׁוּב",
+   "plain": "שוב",
+   "translit": "shuv",
+   "gloss": "again",
+   "pos": "adverb",
+   "rank": 866,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "מַהֵר",
+   "plain": "מהר",
+   "translit": "mahér",
+   "gloss": "quickly",
+   "pos": "adverb",
+   "rank": 867,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "לְאַט",
+   "plain": "לאט",
+   "translit": "le'át",
+   "gloss": "slowly",
+   "pos": "adverb",
+   "rank": 868,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בְּיַחַד",
+   "plain": "ביחד",
+   "translit": "beyákhad",
+   "gloss": "together",
+   "pos": "adverb",
+   "rank": 869,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "לְבַד",
+   "plain": "לבד",
+   "translit": "levád",
+   "gloss": "alone",
+   "pos": "adverb",
+   "rank": 870,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "כִּמְעַט",
+   "plain": "כמעט",
+   "translit": "kim'át",
+   "gloss": "almost",
+   "pos": "adverb",
+   "rank": 871,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בְּעֵרֶךְ",
+   "plain": "בערך",
+   "translit": "be'érekh",
+   "gloss": "about, approximately",
+   "pos": "adverb",
+   "rank": 872,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בֶּטַח",
+   "plain": "בטח",
+   "translit": "bétakh",
+   "gloss": "sure, of course",
+   "pos": "adverb",
+   "rank": 873,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בֶּאֱמֶת",
+   "plain": "באמת",
+   "translit": "be'emét",
+   "gloss": "really, truly",
+   "pos": "adverb",
+   "rank": 874,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "אַחַר כָּךְ",
+   "plain": "אחר כך",
+   "translit": "akhár kakh",
+   "gloss": "afterwards",
+   "pos": "adverb",
+   "rank": 875,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "קֹדֶם",
+   "plain": "קודם",
+   "translit": "kódem",
+   "gloss": "first, before",
+   "pos": "adverb",
+   "rank": 876,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "פִּתְאוֹם",
+   "plain": "פתאום",
+   "translit": "pit'óm",
+   "gloss": "suddenly",
+   "pos": "adverb",
+   "rank": 877,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "מִיָּד",
+   "plain": "מיד",
+   "translit": "miyád",
+   "gloss": "immediately",
+   "pos": "adverb",
+   "rank": 878,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בַּסּוֹף",
+   "plain": "בסוף",
+   "translit": "basóf",
+   "gloss": "in the end",
+   "pos": "adverb",
+   "rank": 879,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בַּהַתְחָלָה",
+   "plain": "בהתחלה",
+   "translit": "bahatkhalá",
+   "gloss": "at first",
+   "pos": "adverb",
+   "rank": 880,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "לְמַעְלָה",
+   "plain": "למעלה",
+   "translit": "lemá'la",
+   "gloss": "up, upstairs",
+   "pos": "adverb",
+   "rank": 881,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "לְמַטָּה",
+   "plain": "למטה",
+   "translit": "lemáta",
+   "gloss": "down, downstairs",
+   "pos": "adverb",
+   "rank": 882,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בַּחוּץ",
+   "plain": "בחוץ",
+   "translit": "bakhúts",
+   "gloss": "outside",
+   "pos": "adverb",
+   "rank": 883,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "בִּפְנִים",
+   "plain": "בפנים",
+   "translit": "bifním",
+   "gloss": "inside",
+   "pos": "adverb",
+   "rank": 884,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "כָּאן",
+   "plain": "כאן",
+   "translit": "kan",
+   "gloss": "here",
+   "pos": "adverb",
+   "rank": 885,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "הַרְבֵּה",
+   "plain": "הרבה",
+   "translit": "harbé",
+   "gloss": "a lot, many",
+   "pos": "adverb",
+   "rank": 886,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "קְצָת",
+   "plain": "קצת",
+   "translit": "ktsat",
+   "gloss": "a little",
+   "pos": "adverb",
+   "rank": 887,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "מַסְפִּיק",
+   "plain": "מספיק",
+   "translit": "maspík",
+   "gloss": "enough",
+   "pos": "adverb",
+   "rank": 888,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "יוֹתֵר",
+   "plain": "יותר",
+   "translit": "yotér",
+   "gloss": "more",
+   "pos": "adverb",
+   "rank": 889,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "פָּחוֹת",
+   "plain": "פחות",
+   "translit": "pakhót",
+   "gloss": "less",
+   "pos": "adverb",
+   "rank": 890,
+   "tags": [
+    "a2",
+    "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "כָּל כָּךְ",
+   "plain": "כל כך",
+   "translit": "kol kakh",
+   "gloss": "so (much)",
+   "pos": "adverb",
+   "rank": 891,
+   "tags": [
+    "a2",
+    "core-adverbs"
    ]
   }
  ]

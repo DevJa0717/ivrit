@@ -1,0 +1,268 @@
+{
+ "he": "תְּאָרִים בְּסִיסִיִּים",
+ "title": "Core adjectives: opposites in pairs",
+ "section": "A2 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core adjectives",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**אָרֹךְ**",
+     "arókh",
+     "long"
+    ],
+    [
+     "**קָצָר**",
+     "katsár",
+     "short"
+    ],
+    [
+     "**צַר**",
+     "tsar",
+     "narrow"
+    ],
+    [
+     "**כָּבֵד**",
+     "kavéd",
+     "heavy"
+    ],
+    [
+     "**קַל**",
+     "kal",
+     "light; easy"
+    ],
+    [
+     "**קָשֶׁה**",
+     "kashé",
+     "hard, difficult"
+    ],
+    [
+     "**נָקִי**",
+     "nakí",
+     "clean"
+    ],
+    [
+     "**מְלֻכְלָךְ**",
+     "melukhlákh",
+     "dirty"
+    ],
+    [
+     "**רֵיק**",
+     "rek",
+     "empty"
+    ],
+    [
+     "**מָלֵא**",
+     "malé",
+     "full"
+    ],
+    [
+     "**חָזָק**",
+     "khazák",
+     "strong"
+    ],
+    [
+     "**חַלָּשׁ**",
+     "khalásh",
+     "weak"
+    ],
+    [
+     "**מָהִיר**",
+     "mahír",
+     "fast"
+    ],
+    [
+     "**אִטִּי**",
+     "ití",
+     "slow"
+    ],
+    [
+     "**שָׁקֵט**",
+     "shakét",
+     "quiet"
+    ],
+    [
+     "**רוֹעֵשׁ**",
+     "ro'ésh",
+     "noisy"
+    ],
+    [
+     "**עָשִׁיר**",
+     "ashír",
+     "rich"
+    ],
+    [
+     "**עָנִי**",
+     "aní",
+     "poor"
+    ],
+    [
+     "**צָעִיר**",
+     "tsa'ír",
+     "young"
+    ],
+    [
+     "**בָּרִיא**",
+     "barí",
+     "healthy"
+    ],
+    [
+     "**חוֹלֶה**",
+     "kholé",
+     "ill"
+    ],
+    [
+     "**חָשׁוּב**",
+     "khashúv",
+     "important"
+    ],
+    [
+     "**מְעַנְיֵן**",
+     "me'anyén",
+     "interesting"
+    ],
+    [
+     "**מְשַׁעֲמֵם**",
+     "mesha'amém",
+     "boring"
+    ],
+    [
+     "**פָּשׁוּט**",
+     "pashút",
+     "simple"
+    ],
+    [
+     "**מְסֻבָּךְ**",
+     "mesubákh",
+     "complicated"
+    ],
+    [
+     "**נָכוֹן**",
+     "nakhón",
+     "correct, true"
+    ],
+    [
+     "**שׁוֹנֶה**",
+     "shoné",
+     "different"
+    ],
+    [
+     "**דּוֹמֶה**",
+     "domé",
+     "similar"
+    ],
+    [
+     "**עָסוּק**",
+     "asúk",
+     "busy"
+    ],
+    [
+     "**פָּנוּי**",
+     "panúy",
+     "free, available"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Learn adjectives in pairs** and with their feminine: *אָרֹךְ / אֲרֻכָּה, קָצָר / קְצָרָה, קַל / קַלָּה, קָשֶׁה / קָשָׁה*. **קַל** means both 'light' and 'easy', and **כָּבֵד** 'heavy' also means 'serious, grave'. The adjective follows the noun and takes the article too: *הַבַּיִת הַגָּדוֹל*."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-adjectives",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "אָרֹךְ",
+    "קָצָר",
+    "צַר",
+    "כָּבֵד",
+    "קַל",
+    "קָשֶׁה",
+    "נָקִי",
+    "מְלֻכְלָךְ",
+    "רֵיק",
+    "מָלֵא",
+    "חָזָק",
+    "חַלָּשׁ",
+    "מָהִיר",
+    "אִטִּי",
+    "שָׁקֵט",
+    "רוֹעֵשׁ",
+    "עָשִׁיר",
+    "עָנִי",
+    "צָעִיר",
+    "בָּרִיא",
+    "חוֹלֶה",
+    "חָשׁוּב",
+    "מְעַנְיֵן",
+    "מְשַׁעֲמֵם",
+    "פָּשׁוּט",
+    "מְסֻבָּךְ",
+    "נָכוֹן",
+    "שׁוֹנֶה",
+    "דּוֹמֶה",
+    "עָסוּק",
+    "פָּנוּי"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-adjectives",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-adjectives",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "אָרֹךְ",
+  "קָצָר",
+  "צַר",
+  "כָּבֵד",
+  "קַל",
+  "קָשֶׁה",
+  "נָקִי",
+  "מְלֻכְלָךְ",
+  "רֵיק",
+  "מָלֵא",
+  "חָזָק",
+  "חַלָּשׁ",
+  "מָהִיר",
+  "אִטִּי",
+  "שָׁקֵט",
+  "רוֹעֵשׁ",
+  "עָשִׁיר",
+  "עָנִי",
+  "צָעִיר",
+  "בָּרִיא",
+  "חוֹלֶה",
+  "חָשׁוּב",
+  "מְעַנְיֵן",
+  "מְשַׁעֲמֵם",
+  "פָּשׁוּט",
+  "מְסֻבָּךְ",
+  "נָכוֹן",
+  "שׁוֹנֶה",
+  "דּוֹמֶה",
+  "עָסוּק",
+  "פָּנוּי"
+ ]
+}
