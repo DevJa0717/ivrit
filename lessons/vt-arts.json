@@ -1,0 +1,191 @@
+{
+ "he": "אָמָנוּת וְתַרְבּוּת",
+ "title": "Arts and culture",
+ "section": "B2 · Vocabulary themes",
+ "goal": "Talk about books, music, theatre and art.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Arts and culture",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**אָמָנוּת**",
+     "omanút",
+     "art"
+    ],
+    [
+     "**אָמָן**",
+     "omán",
+     "artist"
+    ],
+    [
+     "**תַּעֲרוּכָה**",
+     "ta'arukhá",
+     "exhibition"
+    ],
+    [
+     "**מוּזֵאוֹן**",
+     "muzé'on",
+     "museum"
+    ],
+    [
+     "**צִיּוּר**",
+     "tsiyúr",
+     "painting, drawing"
+    ],
+    [
+     "**פֶּסֶל**",
+     "pésel",
+     "sculpture, statue"
+    ],
+    [
+     "**סִפְרוּת**",
+     "sifrút",
+     "literature"
+    ],
+    [
+     "**שִׁירָה**",
+     "shirá",
+     "poetry"
+    ],
+    [
+     "**מְשׁוֹרֵר**",
+     "meshorér",
+     "poet"
+    ],
+    [
+     "**סוֹפֵר**",
+     "sofér",
+     "writer, author"
+    ],
+    [
+     "**רוֹמָן**",
+     "román",
+     "novel"
+    ],
+    [
+     "**תֵּאַטְרוֹן**",
+     "te'atrón",
+     "theatre"
+    ],
+    [
+     "**שַׂחְקָן**",
+     "sakhkán",
+     "actor; player"
+    ],
+    [
+     "**בַּמַּאי**",
+     "bamáy",
+     "director (film, theatre)"
+    ],
+    [
+     "**מַחֲזֶה**",
+     "makhazé",
+     "play (script)"
+    ],
+    [
+     "**תִּזְמֹרֶת**",
+     "tizmóret",
+     "orchestra"
+    ],
+    [
+     "**לַהֲקָה**",
+     "lahaká",
+     "band; troupe"
+    ],
+    [
+     "**לְצַיֵּר**",
+     "letsayér",
+     "to paint, draw"
+    ],
+    [
+     "**לְהַלְחִין**",
+     "lehalkhín",
+     "to compose (music)"
+    ],
+    [
+     "**לְבַקֵּר**",
+     "levakér",
+     "to visit; to review, criticise"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**לְבַקֵּר has two meanings:** to visit, and to criticise, and **מְבַקֵּר** is both a visitor and a critic. A literary review is a **בִּקֹּרֶת**. Israelis read a great deal per head; **שָׁבוּעַ הַסֵּפֶר** 'Book Week' every June fills city squares with stalls. Writers you'll meet: S. Y. Agnon (Nobel 1966), Amos Oz, Yehuda Amichai, David Grossman, Etgar Keret."
+  },
+  {
+   "type": "vocab",
+   "title": "Arts and culture",
+   "tag": "vt-arts",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-arts",
+   "n": 10,
+   "words": [
+    "אָמָנוּת",
+    "אָמָן",
+    "תַּעֲרוּכָה",
+    "מוּזֵאוֹן",
+    "צִיּוּר",
+    "פֶּסֶל",
+    "סִפְרוּת",
+    "שִׁירָה",
+    "מְשׁוֹרֵר",
+    "סוֹפֵר",
+    "רוֹמָן",
+    "תֵּאַטְרוֹן",
+    "שַׂחְקָן",
+    "בַּמַּאי",
+    "מַחֲזֶה",
+    "תִּזְמֹרֶת",
+    "לַהֲקָה",
+    "לְצַיֵּר",
+    "לְהַלְחִין",
+    "לְבַקֵּר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-arts",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-arts",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "אָמָנוּת",
+  "אָמָן",
+  "תַּעֲרוּכָה",
+  "מוּזֵאוֹן",
+  "צִיּוּר",
+  "פֶּסֶל",
+  "סִפְרוּת",
+  "שִׁירָה",
+  "מְשׁוֹרֵר",
+  "סוֹפֵר",
+  "רוֹמָן",
+  "תֵּאַטְרוֹן",
+  "שַׂחְקָן",
+  "בַּמַּאי",
+  "מַחֲזֶה",
+  "תִּזְמֹרֶת",
+  "לַהֲקָה",
+  "לְצַיֵּר",
+  "לְהַלְחִין",
+  "לְבַקֵּר"
+ ]
+}

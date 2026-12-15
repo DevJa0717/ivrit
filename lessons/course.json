@@ -781,6 +781,48 @@
    ]
   },
   {
+   "label": "B2 · Vocabulary themes",
+   "title": "Politics, law, media, economy, science, arts",
+   "lessons": [
+    {
+     "id": "vt-politics",
+     "he": "פּוֹלִיטִיקָה וּמִמְשָׁל",
+     "title": "Politics and government",
+     "file": "vt-politics.json"
+    },
+    {
+     "id": "vt-law",
+     "he": "חֹק וּמִשְׁפָּט",
+     "title": "Law and justice",
+     "file": "vt-law.json"
+    },
+    {
+     "id": "vt-media",
+     "he": "תִּקְשֹׁרֶת",
+     "title": "Media and the news",
+     "file": "vt-media.json"
+    },
+    {
+     "id": "vt-economy",
+     "he": "כַּלְכָּלָה",
+     "title": "The economy",
+     "file": "vt-economy.json"
+    },
+    {
+     "id": "vt-science",
+     "he": "מַדָּע",
+     "title": "Science and research",
+     "file": "vt-science.json"
+    },
+    {
+     "id": "vt-arts",
+     "he": "אָמָנוּת וְתַרְבּוּת",
+     "title": "Arts and culture",
+     "file": "vt-arts.json"
+    }
+   ]
+  },
+  {
    "label": "B2 · Writing and speaking",
    "title": "Messages, formal letters, essays and the oral exam",
    "lessons": [

@@ -1,0 +1,191 @@
+{
+ "he": "תִּקְשֹׁרֶת",
+ "title": "Media and the news",
+ "section": "B2 · Vocabulary themes",
+ "goal": "Talk about news, journalism and social media.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Media and the news",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**תִּקְשֹׁרֶת**",
+     "tikshóret",
+     "media; communication"
+    ],
+    [
+     "**חֲדָשׁוֹת**",
+     "khadashót",
+     "news"
+    ],
+    [
+     "**עִתּוֹן**",
+     "itón",
+     "newspaper"
+    ],
+    [
+     "**כַּתָּב**",
+     "katáv",
+     "reporter, correspondent"
+    ],
+    [
+     "**כּוֹתֶרֶת**",
+     "kotéret",
+     "headline, title"
+    ],
+    [
+     "**כַּתָּבָה**",
+     "katavá",
+     "article, report"
+    ],
+    [
+     "**מַאֲמָר**",
+     "ma'amár",
+     "article (opinion, academic)"
+    ],
+    [
+     "**רַאֲיוֹן**",
+     "re'ayón",
+     "interview"
+    ],
+    [
+     "**מַהֲדוּרָה**",
+     "mahadurá",
+     "edition; news bulletin"
+    ],
+    [
+     "**שִׁדּוּר**",
+     "shidúr",
+     "broadcast"
+    ],
+    [
+     "**שִׁדּוּר חַי**",
+     "shidúr khay",
+     "live broadcast"
+    ],
+    [
+     "**צֶנְזוּרָה**",
+     "tsenzúra",
+     "censorship"
+    ],
+    [
+     "**רְשָׁתוֹת חֶבְרָתִיּוֹת**",
+     "reshatót khevratiyót",
+     "social media"
+    ],
+    [
+     "**פּוֹסְט**",
+     "post",
+     "post (online)"
+    ],
+    [
+     "**פֵייק נְיוּז**",
+     "feyk nyuz",
+     "fake news"
+    ],
+    [
+     "**מְקוֹר**",
+     "makór",
+     "source"
+    ],
+    [
+     "**לְדַוֵּחַ**",
+     "ledavé'akh",
+     "to report"
+    ],
+    [
+     "**לְפַרְסֵם**",
+     "lefarsém",
+     "to publish; to advertise"
+    ],
+    [
+     "**לְשַׁדֵּר**",
+     "leshadér",
+     "to broadcast"
+    ],
+    [
+     "**לְרַאְיֵן**",
+     "lera'yén",
+     "to interview"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The eight o'clock news,** *מַהֲדוּרַת הַשְּׁמוֹנֶה*, is a national ritual, and in wartime its music clears the room. The radio news is on the hour, every hour, often on buses at full volume. Military matters pass the **צֶנְזוּרָה הַצְּבָאִית**, so reports sometimes say *לְפִי פִּרְסוּמִים זָרִים* 'according to foreign publications': that's how Israeli media report what they can't confirm themselves."
+  },
+  {
+   "type": "vocab",
+   "title": "Media and the news",
+   "tag": "vt-media",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-media",
+   "n": 10,
+   "words": [
+    "תִּקְשֹׁרֶת",
+    "חֲדָשׁוֹת",
+    "עִתּוֹן",
+    "כַּתָּב",
+    "כּוֹתֶרֶת",
+    "כַּתָּבָה",
+    "מַאֲמָר",
+    "רַאֲיוֹן",
+    "מַהֲדוּרָה",
+    "שִׁדּוּר",
+    "שִׁדּוּר חַי",
+    "צֶנְזוּרָה",
+    "רְשָׁתוֹת חֶבְרָתִיּוֹת",
+    "פּוֹסְט",
+    "פֵייק נְיוּז",
+    "מְקוֹר",
+    "לְדַוֵּחַ",
+    "לְפַרְסֵם",
+    "לְשַׁדֵּר",
+    "לְרַאְיֵן"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-media",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-media",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "תִּקְשֹׁרֶת",
+  "חֲדָשׁוֹת",
+  "עִתּוֹן",
+  "כַּתָּב",
+  "כּוֹתֶרֶת",
+  "כַּתָּבָה",
+  "מַאֲמָר",
+  "רַאֲיוֹן",
+  "מַהֲדוּרָה",
+  "שִׁדּוּר",
+  "שִׁדּוּר חַי",
+  "צֶנְזוּרָה",
+  "רְשָׁתוֹת חֶבְרָתִיּוֹת",
+  "פּוֹסְט",
+  "פֵייק נְיוּז",
+  "מְקוֹר",
+  "לְדַוֵּחַ",
+  "לְפַרְסֵם",
+  "לְשַׁדֵּר",
+  "לְרַאְיֵן"
+ ]
+}

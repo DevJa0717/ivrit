@@ -1,0 +1,191 @@
+{
+ "he": "חֹק וּמִשְׁפָּט",
+ "title": "Law and justice",
+ "section": "B2 · Vocabulary themes",
+ "goal": "Read about courts, crime and rights.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Law and justice",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מִשְׁפָּט**",
+     "mishpát",
+     "trial; law; sentence"
+    ],
+    [
+     "**בֵּית מִשְׁפָּט**",
+     "beyt mishpát",
+     "court"
+    ],
+    [
+     "**בֵּית הַמִּשְׁפָּט הָעֶלְיוֹן**",
+     "beyt hamishpát ha'elyón",
+     "Supreme Court"
+    ],
+    [
+     "**שׁוֹפֵט**",
+     "shofét",
+     "judge"
+    ],
+    [
+     "**נֶאֱשָׁם**",
+     "ne'eshám",
+     "defendant, accused"
+    ],
+    [
+     "**עֵד**",
+     "ed",
+     "witness"
+    ],
+    [
+     "**עֵדוּת**",
+     "edút",
+     "testimony"
+    ],
+    [
+     "**פֶּשַׁע**",
+     "pésha",
+     "crime"
+    ],
+    [
+     "**עֲבַרְיָן**",
+     "avaryán",
+     "criminal, offender"
+    ],
+    [
+     "**גְּנֵבָה**",
+     "gnevá",
+     "theft"
+    ],
+    [
+     "**חֲקִירָה**",
+     "khakirá",
+     "investigation; interrogation"
+    ],
+    [
+     "**כֶּלֶא**",
+     "kéle",
+     "prison"
+    ],
+    [
+     "**קְנָס**",
+     "knas",
+     "fine"
+    ],
+    [
+     "**עֹנֶשׁ**",
+     "ónesh",
+     "punishment, sentence"
+    ],
+    [
+     "**זְכוּת**",
+     "zkhut",
+     "right"
+    ],
+    [
+     "**לְהַאֲשִׁים**",
+     "leha'ashím",
+     "to accuse"
+    ],
+    [
+     "**לְהַרְשִׁיעַ**",
+     "leharshí'a",
+     "to convict"
+    ],
+    [
+     "**לְזַכּוֹת**",
+     "lezakót",
+     "to acquit"
+    ],
+    [
+     "**לַחְקֹר**",
+     "lakhkór",
+     "to investigate"
+    ],
+    [
+     "**אָשֵׁם**",
+     "ashém",
+     "guilty"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**One root, three meanings:** **מִשְׁפָּט** (ש־פ־ט 'judge') is a trial, the law as a field (*לִלְמֹד מִשְׁפָּטִים* 'to study law'), and a grammatical sentence. **זְכוּת** 'a right' and **לְזַכּוֹת** 'to acquit' share ז־כ־ה with *לִזְכּוֹת* 'to win'. Israel has no single written constitution; its **חֻקֵּי יְסוֹד** 'Basic Laws' play that role, and the power of the Supreme Court to review them is one of the country's sharpest political debates."
+  },
+  {
+   "type": "vocab",
+   "title": "Law and justice",
+   "tag": "vt-law",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-law",
+   "n": 10,
+   "words": [
+    "מִשְׁפָּט",
+    "בֵּית מִשְׁפָּט",
+    "בֵּית הַמִּשְׁפָּט הָעֶלְיוֹן",
+    "שׁוֹפֵט",
+    "נֶאֱשָׁם",
+    "עֵד",
+    "עֵדוּת",
+    "פֶּשַׁע",
+    "עֲבַרְיָן",
+    "גְּנֵבָה",
+    "חֲקִירָה",
+    "כֶּלֶא",
+    "קְנָס",
+    "עֹנֶשׁ",
+    "זְכוּת",
+    "לְהַאֲשִׁים",
+    "לְהַרְשִׁיעַ",
+    "לְזַכּוֹת",
+    "לַחְקֹר",
+    "אָשֵׁם"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-law",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-law",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מִשְׁפָּט",
+  "בֵּית מִשְׁפָּט",
+  "בֵּית הַמִּשְׁפָּט הָעֶלְיוֹן",
+  "שׁוֹפֵט",
+  "נֶאֱשָׁם",
+  "עֵד",
+  "עֵדוּת",
+  "פֶּשַׁע",
+  "עֲבַרְיָן",
+  "גְּנֵבָה",
+  "חֲקִירָה",
+  "כֶּלֶא",
+  "קְנָס",
+  "עֹנֶשׁ",
+  "זְכוּת",
+  "לְהַאֲשִׁים",
+  "לְהַרְשִׁיעַ",
+  "לְזַכּוֹת",
+  "לַחְקֹר",
+  "אָשֵׁם"
+ ]
+}

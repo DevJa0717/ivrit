@@ -1,0 +1,184 @@
+{
+ "he": "כַּלְכָּלָה",
+ "title": "The economy",
+ "section": "B2 · Vocabulary themes",
+ "goal": "Read about prices, markets and the cost of living.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "The economy",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**כַּלְכָּלָה**",
+     "kalkalá",
+     "economy; economics"
+    ],
+    [
+     "**יֹקֶר הַמִּחְיָה**",
+     "yóker hamikhyá",
+     "cost of living"
+    ],
+    [
+     "**אִינְפְלַצְיָה**",
+     "inflátsya",
+     "inflation"
+    ],
+    [
+     "**רִבִּית**",
+     "ribít",
+     "interest (rate)"
+    ],
+    [
+     "**צְמִיחָה**",
+     "tsmikhá",
+     "growth"
+    ],
+    [
+     "**מִשְׁבָּר**",
+     "mashbér",
+     "crisis"
+    ],
+    [
+     "**מִיתוּן**",
+     "mitún",
+     "recession"
+    ],
+    [
+     "**יְצוּא**",
+     "yetsú",
+     "export"
+    ],
+    [
+     "**יְבוּא**",
+     "yevú",
+     "import"
+    ],
+    [
+     "**מְנָיָה**",
+     "menayá",
+     "share, stock"
+    ],
+    [
+     "**בּוּרְסָה**",
+     "búrsa",
+     "stock exchange"
+    ],
+    [
+     "**הַשְׁקָעָה**",
+     "hashka'á",
+     "investment"
+    ],
+    [
+     "**רֶוַח**",
+     "révakh",
+     "profit"
+    ],
+    [
+     "**הֶפְסֵד**",
+     "hefséd",
+     "loss"
+    ],
+    [
+     "**מִסְחָר**",
+     "miskhár",
+     "trade, commerce"
+    ],
+    [
+     "**צַרְכָן**",
+     "tsarkhán",
+     "consumer"
+    ],
+    [
+     "**לְהַשְׁקִיעַ**",
+     "lehashkí'a",
+     "to invest"
+    ],
+    [
+     "**לְהִתְיַקֵּר**",
+     "lehityakér",
+     "to get more expensive"
+    ],
+    [
+     "**לְהוֹזִיל**",
+     "lehozíl",
+     "to make cheaper"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Two verbs every Israeli knows:** **מִתְיַקֵּר** 'is getting more expensive' and *לֹא מִתְיַקֵּר* almost never. The cost of living is a permanent headline: in 2011 the **מְחָאַת הַקּוֹטֶג'**, a consumer boycott over the price of cottage cheese, was followed weeks later by the tent protests, the largest social protest the country had seen. The **הַיי־טֶק** sector produces a large share of exports, and much of the economic news is about it."
+  },
+  {
+   "type": "vocab",
+   "title": "The economy",
+   "tag": "vt-economy",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-economy",
+   "n": 10,
+   "words": [
+    "כַּלְכָּלָה",
+    "יֹקֶר הַמִּחְיָה",
+    "אִינְפְלַצְיָה",
+    "רִבִּית",
+    "צְמִיחָה",
+    "מִשְׁבָּר",
+    "מִיתוּן",
+    "יְצוּא",
+    "יְבוּא",
+    "מְנָיָה",
+    "בּוּרְסָה",
+    "הַשְׁקָעָה",
+    "רֶוַח",
+    "הֶפְסֵד",
+    "מִסְחָר",
+    "צַרְכָן",
+    "לְהַשְׁקִיעַ",
+    "לְהִתְיַקֵּר",
+    "לְהוֹזִיל"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-economy",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-economy",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "כַּלְכָּלָה",
+  "יֹקֶר הַמִּחְיָה",
+  "אִינְפְלַצְיָה",
+  "רִבִּית",
+  "צְמִיחָה",
+  "מִשְׁבָּר",
+  "מִיתוּן",
+  "יְצוּא",
+  "יְבוּא",
+  "מְנָיָה",
+  "בּוּרְסָה",
+  "הַשְׁקָעָה",
+  "רֶוַח",
+  "הֶפְסֵד",
+  "מִסְחָר",
+  "צַרְכָן",
+  "לְהַשְׁקִיעַ",
+  "לְהִתְיַקֵּר",
+  "לְהוֹזִיל"
+ ]
+}

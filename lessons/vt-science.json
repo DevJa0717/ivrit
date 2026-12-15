@@ -1,0 +1,191 @@
+{
+ "he": "מַדָּע",
+ "title": "Science and research",
+ "section": "B2 · Vocabulary themes",
+ "goal": "Talk about science, medicine and technology.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Science and research",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מַדָּע**",
+     "madá",
+     "science"
+    ],
+    [
+     "**מַדְעָן**",
+     "mad'án",
+     "scientist"
+    ],
+    [
+     "**נִסּוּי**",
+     "nisúy",
+     "experiment"
+    ],
+    [
+     "**מַעְבָּדָה**",
+     "ma'abadá",
+     "laboratory"
+    ],
+    [
+     "**תַּגְלִית**",
+     "taglít",
+     "discovery"
+    ],
+    [
+     "**הַמְצָאָה**",
+     "hamtsa'á",
+     "invention"
+    ],
+    [
+     "**תֵּאוֹרְיָה**",
+     "te'órya",
+     "theory"
+    ],
+    [
+     "**פִיזִיקָה**",
+     "fízika",
+     "physics"
+    ],
+    [
+     "**כִימְיָה**",
+     "khímya",
+     "chemistry"
+    ],
+    [
+     "**בִּיּוֹלוֹגְיָה**",
+     "biológya",
+     "biology"
+    ],
+    [
+     "**מָתֵמָטִיקָה**",
+     "matemátika",
+     "mathematics"
+    ],
+    [
+     "**חָלָל**",
+     "khalál",
+     "space"
+    ],
+    [
+     "**כּוֹכַב לֶכֶת**",
+     "kokhav lékhet",
+     "planet"
+    ],
+    [
+     "**תָּא**",
+     "ta",
+     "cell; booth"
+    ],
+    [
+     "**גֵּן**",
+     "gen",
+     "gene; garden"
+    ],
+    [
+     "**פְּרָס נוֹבֶּל**",
+     "pras nobél",
+     "Nobel Prize"
+    ],
+    [
+     "**לְגַלּוֹת**",
+     "legalót",
+     "to discover"
+    ],
+    [
+     "**לְהַמְצִיא**",
+     "lehamtsí",
+     "to invent"
+    ],
+    [
+     "**לִמְדֹּד**",
+     "limdód",
+     "to measure"
+    ],
+    [
+     "**מַדָּעִי**",
+     "mada'í",
+     "scientific"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Hebrew built its scientific vocabulary in a century.** Eliezer Ben-Yehuda's circle and later the Academy of the Hebrew Language coined words from old roots: **מַחְשֵׁב** 'computer' from ח־ש־ב 'think', **מַעְבָּדָה** 'lab' from ע־ב־ד 'work'. Many fields still use international words (*פִיזִיקָה, בִּיּוֹלוֹגְיָה*). Israeli scientists have won Nobel Prizes in chemistry, including Ada Yonath in 2009 for her work on the ribosome."
+  },
+  {
+   "type": "vocab",
+   "title": "Science and research",
+   "tag": "vt-science",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-science",
+   "n": 10,
+   "words": [
+    "מַדָּע",
+    "מַדְעָן",
+    "נִסּוּי",
+    "מַעְבָּדָה",
+    "תַּגְלִית",
+    "הַמְצָאָה",
+    "תֵּאוֹרְיָה",
+    "פִיזִיקָה",
+    "כִימְיָה",
+    "בִּיּוֹלוֹגְיָה",
+    "מָתֵמָטִיקָה",
+    "חָלָל",
+    "כּוֹכַב לֶכֶת",
+    "תָּא",
+    "גֵּן",
+    "פְּרָס נוֹבֶּל",
+    "לְגַלּוֹת",
+    "לְהַמְצִיא",
+    "לִמְדֹּד",
+    "מַדָּעִי"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-science",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-science",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מַדָּע",
+  "מַדְעָן",
+  "נִסּוּי",
+  "מַעְבָּדָה",
+  "תַּגְלִית",
+  "הַמְצָאָה",
+  "תֵּאוֹרְיָה",
+  "פִיזִיקָה",
+  "כִימְיָה",
+  "בִּיּוֹלוֹגְיָה",
+  "מָתֵמָטִיקָה",
+  "חָלָל",
+  "כּוֹכַב לֶכֶת",
+  "תָּא",
+  "גֵּן",
+  "פְּרָס נוֹבֶּל",
+  "לְגַלּוֹת",
+  "לְהַמְצִיא",
+  "לִמְדֹּד",
+  "מַדָּעִי"
+ ]
+}

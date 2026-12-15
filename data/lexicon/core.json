@@ -2762,7 +2762,9 @@
    "rank": 235,
    "gender": "m",
    "tags": [
-    "phone"
+    "phone",
+    "b2",
+    "vt-politics"
    ]
   },
   {
@@ -7460,7 +7462,9 @@
    "rank": 616,
    "tags": [
     "b1",
-    "vt-clothes"
+    "vt-clothes",
+    "b2",
+    "vt-science"
    ]
   },
   {
@@ -7497,7 +7501,9 @@
    "rank": 619,
    "tags": [
     "b1",
-    "vt-city"
+    "vt-city",
+    "b2",
+    "vt-politics"
    ]
   },
   {
@@ -10859,6 +10865,1494 @@
    "tags": [
     "a2",
     "core-adverbs"
+   ]
+  },
+  {
+   "lemma": "מֶמְשָׁלָה",
+   "plain": "ממשלה",
+   "translit": "memshalá",
+   "gloss": "government",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 892,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "רֹאשׁ מֶמְשָׁלָה",
+   "plain": "ראש ממשלה",
+   "translit": "rosh memshalá",
+   "gloss": "prime minister",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 893,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "שַׂר",
+   "plain": "שר",
+   "translit": "sar",
+   "gloss": "minister",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 894,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "כְּנֶסֶת",
+   "plain": "כנסת",
+   "translit": "knéset",
+   "gloss": "Knesset (parliament)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 895,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "חֲבֵר כְּנֶסֶת",
+   "plain": "חבר כנסת",
+   "translit": "khaver knéset",
+   "gloss": "member of the Knesset",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 896,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "מִפְלָגָה",
+   "plain": "מפלגה",
+   "translit": "miflagá",
+   "gloss": "party",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 897,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "בְּחִירוֹת",
+   "plain": "בחירות",
+   "translit": "bkhirót",
+   "gloss": "elections",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 898,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "קוֹאָלִיצְיָה",
+   "plain": "קואליציה",
+   "translit": "ko'alítsya",
+   "gloss": "coalition",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 899,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "אוֹפּוֹזִיצְיָה",
+   "plain": "אופוזיציה",
+   "translit": "opozítsya",
+   "gloss": "opposition",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 900,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "הַצְבָּעָה",
+   "plain": "הצבעה",
+   "translit": "hatsba'á",
+   "gloss": "vote, voting",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 901,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "חֹק",
+   "plain": "חוק",
+   "translit": "khok",
+   "gloss": "law",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 902,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "הַצָּעַת חֹק",
+   "plain": "הצעת חוק",
+   "translit": "hatsa'át khok",
+   "gloss": "bill",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 903,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "נָשִׂיא",
+   "plain": "נשיא",
+   "translit": "nasí",
+   "gloss": "president",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 904,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "רֹאשׁ עִיר",
+   "plain": "ראש עיר",
+   "translit": "rosh ir",
+   "gloss": "mayor",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 905,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "תַּקְצִיב",
+   "plain": "תקציב",
+   "translit": "taktsív",
+   "gloss": "budget",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 906,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "מְדִינִיּוּת",
+   "plain": "מדיניות",
+   "translit": "mediniyút",
+   "gloss": "policy",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 907,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "לְהַצְבִּיעַ",
+   "plain": "להצביע",
+   "translit": "lehatsbí'a",
+   "gloss": "to vote; to point",
+   "pos": "verb",
+   "rank": 908,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "לְהִתְפַּטֵּר",
+   "plain": "להתפטר",
+   "translit": "lehitpatér",
+   "gloss": "to resign",
+   "pos": "verb",
+   "rank": 909,
+   "tags": [
+    "b2",
+    "vt-politics"
+   ]
+  },
+  {
+   "lemma": "מִשְׁפָּט",
+   "plain": "משפט",
+   "translit": "mishpát",
+   "gloss": "trial; law; sentence",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 910,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "בֵּית מִשְׁפָּט",
+   "plain": "בית משפט",
+   "translit": "beyt mishpát",
+   "gloss": "court",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 911,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "בֵּית הַמִּשְׁפָּט הָעֶלְיוֹן",
+   "plain": "בית המשפט העליון",
+   "translit": "beyt hamishpát ha'elyón",
+   "gloss": "Supreme Court",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 912,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "שׁוֹפֵט",
+   "plain": "שופט",
+   "translit": "shofét",
+   "gloss": "judge",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 913,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "נֶאֱשָׁם",
+   "plain": "נאשם",
+   "translit": "ne'eshám",
+   "gloss": "defendant, accused",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 914,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "עֵד",
+   "plain": "עד",
+   "translit": "ed",
+   "gloss": "witness",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 915,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "עֵדוּת",
+   "plain": "עדות",
+   "translit": "edút",
+   "gloss": "testimony",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 916,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "פֶּשַׁע",
+   "plain": "פשע",
+   "translit": "pésha",
+   "gloss": "crime",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 917,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "עֲבַרְיָן",
+   "plain": "עבריין",
+   "translit": "avaryán",
+   "gloss": "criminal, offender",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 918,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "גְּנֵבָה",
+   "plain": "גניבה",
+   "translit": "gnevá",
+   "gloss": "theft",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 919,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "חֲקִירָה",
+   "plain": "חקירה",
+   "translit": "khakirá",
+   "gloss": "investigation; interrogation",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 920,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "כֶּלֶא",
+   "plain": "כלא",
+   "translit": "kéle",
+   "gloss": "prison",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 921,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "קְנָס",
+   "plain": "קנס",
+   "translit": "knas",
+   "gloss": "fine",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 922,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "עֹנֶשׁ",
+   "plain": "עונש",
+   "translit": "ónesh",
+   "gloss": "punishment, sentence",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 923,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "זְכוּת",
+   "plain": "זכות",
+   "translit": "zkhut",
+   "gloss": "right",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 924,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "לְהַאֲשִׁים",
+   "plain": "להאשים",
+   "translit": "leha'ashím",
+   "gloss": "to accuse",
+   "pos": "verb",
+   "rank": 925,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "לְהַרְשִׁיעַ",
+   "plain": "להרשיע",
+   "translit": "leharshí'a",
+   "gloss": "to convict",
+   "pos": "verb",
+   "rank": 926,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "לְזַכּוֹת",
+   "plain": "לזכות",
+   "translit": "lezakót",
+   "gloss": "to acquit",
+   "pos": "verb",
+   "rank": 927,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "לַחְקֹר",
+   "plain": "לחקור",
+   "translit": "lakhkór",
+   "gloss": "to investigate",
+   "pos": "verb",
+   "rank": 928,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "אָשֵׁם",
+   "plain": "אשם",
+   "translit": "ashém",
+   "gloss": "guilty",
+   "pos": "adjective",
+   "rank": 929,
+   "tags": [
+    "b2",
+    "vt-law"
+   ]
+  },
+  {
+   "lemma": "תִּקְשֹׁרֶת",
+   "plain": "תקשורת",
+   "translit": "tikshóret",
+   "gloss": "media; communication",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 930,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "חֲדָשׁוֹת",
+   "plain": "חדשות",
+   "translit": "khadashót",
+   "gloss": "news",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 931,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "עִתּוֹן",
+   "plain": "עיתון",
+   "translit": "itón",
+   "gloss": "newspaper",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 932,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "כַּתָּב",
+   "plain": "כתב",
+   "translit": "katáv",
+   "gloss": "reporter, correspondent",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 933,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "כּוֹתֶרֶת",
+   "plain": "כותרת",
+   "translit": "kotéret",
+   "gloss": "headline, title",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 934,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "כַּתָּבָה",
+   "plain": "כתבה",
+   "translit": "katavá",
+   "gloss": "article, report",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 935,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "מַאֲמָר",
+   "plain": "מאמר",
+   "translit": "ma'amár",
+   "gloss": "article (opinion, academic)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 936,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "רַאֲיוֹן",
+   "plain": "ראיון",
+   "translit": "re'ayón",
+   "gloss": "interview",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 937,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "מַהֲדוּרָה",
+   "plain": "מהדורה",
+   "translit": "mahadurá",
+   "gloss": "edition; news bulletin",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 938,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "שִׁדּוּר",
+   "plain": "שידור",
+   "translit": "shidúr",
+   "gloss": "broadcast",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 939,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "שִׁדּוּר חַי",
+   "plain": "שידור חי",
+   "translit": "shidúr khay",
+   "gloss": "live broadcast",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 940,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "צֶנְזוּרָה",
+   "plain": "צנזורה",
+   "translit": "tsenzúra",
+   "gloss": "censorship",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 941,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "רְשָׁתוֹת חֶבְרָתִיּוֹת",
+   "plain": "רשתות חברתיות",
+   "translit": "reshatót khevratiyót",
+   "gloss": "social media",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 942,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "פּוֹסְט",
+   "plain": "פוסט",
+   "translit": "post",
+   "gloss": "post (online)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 943,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "פֵייק נְיוּז",
+   "plain": "פייק ניוז",
+   "translit": "feyk nyuz",
+   "gloss": "fake news",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 944,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "מְקוֹר",
+   "plain": "מקור",
+   "translit": "makór",
+   "gloss": "source",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 945,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "לְדַוֵּחַ",
+   "plain": "לדווח",
+   "translit": "ledavé'akh",
+   "gloss": "to report",
+   "pos": "verb",
+   "rank": 946,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "לְפַרְסֵם",
+   "plain": "לפרסם",
+   "translit": "lefarsém",
+   "gloss": "to publish; to advertise",
+   "pos": "verb",
+   "rank": 947,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "לְשַׁדֵּר",
+   "plain": "לשדר",
+   "translit": "leshadér",
+   "gloss": "to broadcast",
+   "pos": "verb",
+   "rank": 948,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "לְרַאְיֵן",
+   "plain": "לראיין",
+   "translit": "lera'yén",
+   "gloss": "to interview",
+   "pos": "verb",
+   "rank": 949,
+   "tags": [
+    "b2",
+    "vt-media"
+   ]
+  },
+  {
+   "lemma": "כַּלְכָּלָה",
+   "plain": "כלכלה",
+   "translit": "kalkalá",
+   "gloss": "economy; economics",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 950,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "יֹקֶר הַמִּחְיָה",
+   "plain": "יוקר המחיה",
+   "translit": "yóker hamikhyá",
+   "gloss": "cost of living",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 951,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "אִינְפְלַצְיָה",
+   "plain": "אינפלציה",
+   "translit": "inflátsya",
+   "gloss": "inflation",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 952,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "רִבִּית",
+   "plain": "ריבית",
+   "translit": "ribít",
+   "gloss": "interest (rate)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 953,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "צְמִיחָה",
+   "plain": "צמיחה",
+   "translit": "tsmikhá",
+   "gloss": "growth",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 954,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "מִשְׁבָּר",
+   "plain": "משבר",
+   "translit": "mashbér",
+   "gloss": "crisis",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 955,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "מִיתוּן",
+   "plain": "מיתון",
+   "translit": "mitún",
+   "gloss": "recession",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 956,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "יְצוּא",
+   "plain": "יצוא",
+   "translit": "yetsú",
+   "gloss": "export",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 957,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "יְבוּא",
+   "plain": "יבוא",
+   "translit": "yevú",
+   "gloss": "import",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 958,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "מְנָיָה",
+   "plain": "מניה",
+   "translit": "menayá",
+   "gloss": "share, stock",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 959,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "בּוּרְסָה",
+   "plain": "בורסה",
+   "translit": "búrsa",
+   "gloss": "stock exchange",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 960,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "הַשְׁקָעָה",
+   "plain": "השקעה",
+   "translit": "hashka'á",
+   "gloss": "investment",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 961,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "רֶוַח",
+   "plain": "רווח",
+   "translit": "révakh",
+   "gloss": "profit",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 962,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "הֶפְסֵד",
+   "plain": "הפסד",
+   "translit": "hefséd",
+   "gloss": "loss",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 963,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "מִסְחָר",
+   "plain": "מסחר",
+   "translit": "miskhár",
+   "gloss": "trade, commerce",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 964,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "צַרְכָן",
+   "plain": "צרכן",
+   "translit": "tsarkhán",
+   "gloss": "consumer",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 965,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "לְהַשְׁקִיעַ",
+   "plain": "להשקיע",
+   "translit": "lehashkí'a",
+   "gloss": "to invest",
+   "pos": "verb",
+   "rank": 966,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "לְהִתְיַקֵּר",
+   "plain": "להתייקר",
+   "translit": "lehityakér",
+   "gloss": "to get more expensive",
+   "pos": "verb",
+   "rank": 967,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "לְהוֹזִיל",
+   "plain": "להוזיל",
+   "translit": "lehozíl",
+   "gloss": "to make cheaper",
+   "pos": "verb",
+   "rank": 968,
+   "tags": [
+    "b2",
+    "vt-economy"
+   ]
+  },
+  {
+   "lemma": "מַדָּע",
+   "plain": "מדע",
+   "translit": "madá",
+   "gloss": "science",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 969,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "מַדְעָן",
+   "plain": "מדען",
+   "translit": "mad'án",
+   "gloss": "scientist",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 970,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "נִסּוּי",
+   "plain": "ניסוי",
+   "translit": "nisúy",
+   "gloss": "experiment",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 971,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "מַעְבָּדָה",
+   "plain": "מעבדה",
+   "translit": "ma'abadá",
+   "gloss": "laboratory",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 972,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "תַּגְלִית",
+   "plain": "תגלית",
+   "translit": "taglít",
+   "gloss": "discovery",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 973,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "הַמְצָאָה",
+   "plain": "המצאה",
+   "translit": "hamtsa'á",
+   "gloss": "invention",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 974,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "תֵּאוֹרְיָה",
+   "plain": "תאוריה",
+   "translit": "te'órya",
+   "gloss": "theory",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 975,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "פִיזִיקָה",
+   "plain": "פיזיקה",
+   "translit": "fízika",
+   "gloss": "physics",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 976,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "כִימְיָה",
+   "plain": "כימיה",
+   "translit": "khímya",
+   "gloss": "chemistry",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 977,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "בִּיּוֹלוֹגְיָה",
+   "plain": "ביולוגיה",
+   "translit": "biológya",
+   "gloss": "biology",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 978,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "מָתֵמָטִיקָה",
+   "plain": "מתמטיקה",
+   "translit": "matemátika",
+   "gloss": "mathematics",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 979,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "חָלָל",
+   "plain": "חלל",
+   "translit": "khalál",
+   "gloss": "space",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 980,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "כּוֹכַב לֶכֶת",
+   "plain": "כוכב לכת",
+   "translit": "kokhav lékhet",
+   "gloss": "planet",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 981,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "תָּא",
+   "plain": "תא",
+   "translit": "ta",
+   "gloss": "cell; booth",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 982,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "גֵּן",
+   "plain": "גן",
+   "translit": "gen",
+   "gloss": "gene; garden",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 983,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "פְּרָס נוֹבֶּל",
+   "plain": "פרס נובל",
+   "translit": "pras nobél",
+   "gloss": "Nobel Prize",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 984,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "לְגַלּוֹת",
+   "plain": "לגלות",
+   "translit": "legalót",
+   "gloss": "to discover",
+   "pos": "verb",
+   "rank": 985,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "לְהַמְצִיא",
+   "plain": "להמציא",
+   "translit": "lehamtsí",
+   "gloss": "to invent",
+   "pos": "verb",
+   "rank": 986,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "מַדָּעִי",
+   "plain": "מדעי",
+   "translit": "mada'í",
+   "gloss": "scientific",
+   "pos": "adjective",
+   "rank": 987,
+   "tags": [
+    "b2",
+    "vt-science"
+   ]
+  },
+  {
+   "lemma": "אָמָנוּת",
+   "plain": "אמנות",
+   "translit": "omanút",
+   "gloss": "art",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 988,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "אָמָן",
+   "plain": "אמן",
+   "translit": "omán",
+   "gloss": "artist",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 989,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "תַּעֲרוּכָה",
+   "plain": "תערוכה",
+   "translit": "ta'arukhá",
+   "gloss": "exhibition",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 990,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "מוּזֵאוֹן",
+   "plain": "מוזיאון",
+   "translit": "muzé'on",
+   "gloss": "museum",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 991,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "צִיּוּר",
+   "plain": "ציור",
+   "translit": "tsiyúr",
+   "gloss": "painting, drawing",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 992,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "פֶּסֶל",
+   "plain": "פסל",
+   "translit": "pésel",
+   "gloss": "sculpture, statue",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 993,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "סִפְרוּת",
+   "plain": "ספרות",
+   "translit": "sifrút",
+   "gloss": "literature",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 994,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "שִׁירָה",
+   "plain": "שירה",
+   "translit": "shirá",
+   "gloss": "poetry",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 995,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "מְשׁוֹרֵר",
+   "plain": "משורר",
+   "translit": "meshorér",
+   "gloss": "poet",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 996,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "סוֹפֵר",
+   "plain": "סופר",
+   "translit": "sofér",
+   "gloss": "writer, author",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 997,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "רוֹמָן",
+   "plain": "רומן",
+   "translit": "román",
+   "gloss": "novel",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 998,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "תֵּאַטְרוֹן",
+   "plain": "תיאטרון",
+   "translit": "te'atrón",
+   "gloss": "theatre",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 999,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "שַׂחְקָן",
+   "plain": "שחקן",
+   "translit": "sakhkán",
+   "gloss": "actor; player",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1000,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "בַּמַּאי",
+   "plain": "במאי",
+   "translit": "bamáy",
+   "gloss": "director (film, theatre)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1001,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "מַחֲזֶה",
+   "plain": "מחזה",
+   "translit": "makhazé",
+   "gloss": "play (script)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1002,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "תִּזְמֹרֶת",
+   "plain": "תזמורת",
+   "translit": "tizmóret",
+   "gloss": "orchestra",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1003,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "לַהֲקָה",
+   "plain": "להקה",
+   "translit": "lahaká",
+   "gloss": "band; troupe",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1004,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "לְצַיֵּר",
+   "plain": "לצייר",
+   "translit": "letsayér",
+   "gloss": "to paint, draw",
+   "pos": "verb",
+   "rank": 1005,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "לְהַלְחִין",
+   "plain": "להלחין",
+   "translit": "lehalkhín",
+   "gloss": "to compose (music)",
+   "pos": "verb",
+   "rank": 1006,
+   "tags": [
+    "b2",
+    "vt-arts"
+   ]
+  },
+  {
+   "lemma": "לְבַקֵּר",
+   "plain": "לבקר",
+   "translit": "levakér",
+   "gloss": "to visit; to review, criticise",
+   "pos": "verb",
+   "rank": 1007,
+   "tags": [
+    "b2",
+    "vt-arts"
    ]
   }
  ]

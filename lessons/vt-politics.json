@@ -1,0 +1,191 @@
+{
+ "he": "פּוֹלִיטִיקָה וּמִמְשָׁל",
+ "title": "Politics and government",
+ "section": "B2 · Vocabulary themes",
+ "goal": "Follow the news about the Knesset, elections and government.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Politics and government",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מֶמְשָׁלָה**",
+     "memshalá",
+     "government"
+    ],
+    [
+     "**רֹאשׁ מֶמְשָׁלָה**",
+     "rosh memshalá",
+     "prime minister"
+    ],
+    [
+     "**שַׂר**",
+     "sar",
+     "minister"
+    ],
+    [
+     "**מִשְׂרָד**",
+     "misrád",
+     "ministry; office"
+    ],
+    [
+     "**כְּנֶסֶת**",
+     "knéset",
+     "Knesset (parliament)"
+    ],
+    [
+     "**חֲבֵר כְּנֶסֶת**",
+     "khaver knéset",
+     "member of the Knesset"
+    ],
+    [
+     "**מִפְלָגָה**",
+     "miflagá",
+     "party"
+    ],
+    [
+     "**בְּחִירוֹת**",
+     "bkhirót",
+     "elections"
+    ],
+    [
+     "**קוֹאָלִיצְיָה**",
+     "ko'alítsya",
+     "coalition"
+    ],
+    [
+     "**אוֹפּוֹזִיצְיָה**",
+     "opozítsya",
+     "opposition"
+    ],
+    [
+     "**הַצְבָּעָה**",
+     "hatsba'á",
+     "vote, voting"
+    ],
+    [
+     "**חֹק**",
+     "khok",
+     "law"
+    ],
+    [
+     "**הַצָּעַת חֹק**",
+     "hatsa'át khok",
+     "bill"
+    ],
+    [
+     "**נָשִׂיא**",
+     "nasí",
+     "president"
+    ],
+    [
+     "**עִירִיָּה**",
+     "iriyá",
+     "municipality"
+    ],
+    [
+     "**רֹאשׁ עִיר**",
+     "rosh ir",
+     "mayor"
+    ],
+    [
+     "**תַּקְצִיב**",
+     "taktsív",
+     "budget"
+    ],
+    [
+     "**מְדִינִיּוּת**",
+     "mediniyút",
+     "policy"
+    ],
+    [
+     "**לְהַצְבִּיעַ**",
+     "lehatsbí'a",
+     "to vote; to point"
+    ],
+    [
+     "**לְהִתְפַּטֵּר**",
+     "lehitpatér",
+     "to resign"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Israel elects the Knesset, not a prime minister:** 120 seats by national proportional representation, with a 3.25% threshold. No party has ever won a majority alone, so every government is a **קוֹאָלִיצְיָה**, and the word **קוֹאָלִיצְיוֹנִי** colours the news. *הַמֶּמְשָׁלָה נָפְלָה* 'the government fell' and *הוֹלְכִים לִבְחִירוֹת* 'we're going to elections' are phrases you will hear more often than in most countries."
+  },
+  {
+   "type": "vocab",
+   "title": "Politics and government",
+   "tag": "vt-politics",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-politics",
+   "n": 10,
+   "words": [
+    "מֶמְשָׁלָה",
+    "רֹאשׁ מֶמְשָׁלָה",
+    "שַׂר",
+    "מִשְׂרָד",
+    "כְּנֶסֶת",
+    "חֲבֵר כְּנֶסֶת",
+    "מִפְלָגָה",
+    "בְּחִירוֹת",
+    "קוֹאָלִיצְיָה",
+    "אוֹפּוֹזִיצְיָה",
+    "הַצְבָּעָה",
+    "חֹק",
+    "הַצָּעַת חֹק",
+    "נָשִׂיא",
+    "עִירִיָּה",
+    "רֹאשׁ עִיר",
+    "תַּקְצִיב",
+    "מְדִינִיּוּת",
+    "לְהַצְבִּיעַ",
+    "לְהִתְפַּטֵּר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-politics",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-politics",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מֶמְשָׁלָה",
+  "רֹאשׁ מֶמְשָׁלָה",
+  "שַׂר",
+  "מִשְׂרָד",
+  "כְּנֶסֶת",
+  "חֲבֵר כְּנֶסֶת",
+  "מִפְלָגָה",
+  "בְּחִירוֹת",
+  "קוֹאָלִיצְיָה",
+  "אוֹפּוֹזִיצְיָה",
+  "הַצְבָּעָה",
+  "חֹק",
+  "הַצָּעַת חֹק",
+  "נָשִׂיא",
+  "עִירִיָּה",
+  "רֹאשׁ עִיר",
+  "תַּקְצִיב",
+  "מְדִינִיּוּת",
+  "לְהַצְבִּיעַ",
+  "לְהִתְפַּטֵּר"
+ ]
+}
