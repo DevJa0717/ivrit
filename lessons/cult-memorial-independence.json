@@ -1,0 +1,112 @@
+{
+ "he": "מִיּוֹם הַזִּכָּרוֹן לְיוֹם הָעַצְמָאוּת",
+ "title": "Memorial Day and Independence Day",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "Two sirens",
+   "text": "**יוֹם הַשּׁוֹאָה**, Holocaust Remembrance Day, comes in spring; a week later comes **יוֹם הַזִּכָּרוֹן**, the memorial day for fallen soldiers and victims of terror. On both, a **צְפִירָה**, an air-raid siren, sounds across the country, and everything stops: drivers get out of their cars on the motorway and stand still, pedestrians freeze in the street. TV channels show only memorial programmes, and cafés and bars close the evening before."
+  },
+  {
+   "type": "culture",
+   "title": "From mourning to celebration",
+   "text": "Memorial Day ends at sunset, and **יוֹם הָעַצְמָאוּת**, Independence Day, begins immediately: from grief to fireworks in a few minutes, a transition many Israelis find intense. Independence Day means street parties, flags on every car, the air-force flypast and, above all, the **מַנְגַּל**: barbecues in every park in the country. The greeting is **חַג עַצְמָאוּת שָׂמֵחַ**."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**יוֹם הַזִּכָּרוֹן**",
+     "Memorial Day"
+    ],
+    [
+     "**יוֹם הָעַצְמָאוּת**",
+     "Independence Day"
+    ],
+    [
+     "**יוֹם הַשּׁוֹאָה**",
+     "Holocaust Remembrance Day"
+    ],
+    [
+     "**צְפִירָה**",
+     "siren"
+    ],
+    [
+     "**טֶקֶס**",
+     "ceremony"
+    ],
+    [
+     "**מַנְגַּל**",
+     "barbecue"
+    ],
+    [
+     "**דֶּגֶל**",
+     "flag"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "What is a **צְפִירָה**?",
+     "answer": "a siren",
+     "options": [
+      "a siren",
+      "a ceremony",
+      "a flag"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do drivers do during the siren?",
+     "answer": "stop and stand still",
+     "options": [
+      "stop and stand still",
+      "honk",
+      "drive slowly"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "When does Independence Day start?",
+     "answer": "right after Memorial Day ends",
+     "options": [
+      "right after Memorial Day ends",
+      "a week after Memorial Day",
+      "on the same morning"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "The national Independence Day pastime",
+     "answer": "the barbecue (מַנְגַּל)",
+     "options": [
+      "the barbecue (מַנְגַּל)",
+      "fasting",
+      "lighting candles"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "יוֹם הַזִּכָּרוֹן",
+  "יוֹם הָעַצְמָאוּת",
+  "יוֹם הַשּׁוֹאָה",
+  "צְפִירָה",
+  "טֶקֶס",
+  "מַנְגַּל",
+  "דֶּגֶל"
+ ]
+}

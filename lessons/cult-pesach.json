@@ -1,0 +1,122 @@
+{
+ "he": "פֶּסַח",
+ "title": "Pesach",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "The seder",
+   "text": "**פֶּסַח**, Passover, in March or April, celebrates the Exodus from Egypt. On the first evening families gather for the **סֵדֶר**, a long meal with a fixed order: reading the **הַגָּדָה**, four cups of wine, and the youngest child singing **מַה נִּשְׁתַּנָּה** 'why is this night different?'. Even very secular families hold a seder."
+  },
+  {
+   "type": "culture",
+   "title": "A week without bread",
+   "text": "For seven days observant Jews eat no **חָמֵץ**, leavened food, and eat **מַצָּה** instead. Before the holiday, homes are cleaned top to bottom: **נִקְיוֹן פֶּסַח** is a national ritual. Supermarkets cover their bread shelves with plastic sheets, and many restaurants announce **כָּשֵׁר לְפֶסַח**. The week in the middle, **חֹל הַמּוֹעֵד**, is holiday time: parks and nature reserves are packed."
+  },
+  {
+   "type": "culture",
+   "title": "Spring",
+   "text": "Pesach is also **חַג הָאָבִיב**, the spring festival. On kibbutzim it is celebrated with harvest ceremonies. The greeting is **חַג שָׂמֵחַ** or **חַג פֶּסַח שָׂמֵחַ**, and to wish a kosher and happy holiday, **חַג כָּשֵׁר וְשָׂמֵחַ**."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**פֶּסַח**",
+     "Passover"
+    ],
+    [
+     "**סֵדֶר**",
+     "order; the seder"
+    ],
+    [
+     "**הַגָּדָה**",
+     "Haggadah"
+    ],
+    [
+     "**מַצָּה**",
+     "matzah"
+    ],
+    [
+     "**חָמֵץ**",
+     "leavened food"
+    ],
+    [
+     "**חֹל הַמּוֹעֵד**",
+     "intermediate festival days"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "What is the **סֵדֶר**?",
+     "answer": "the festive Pesach meal",
+     "options": [
+      "the festive Pesach meal",
+      "the Pesach cleaning",
+      "the spring market"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What replaces bread at Pesach?",
+     "answer": "matzah",
+     "options": [
+      "matzah",
+      "pita",
+      "challah"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חָמֵץ** is…",
+     "answer": "leavened food",
+     "options": [
+      "leavened food",
+      "wine",
+      "bitter herbs"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who sings **מַה נִּשְׁתַּנָּה**?",
+     "answer": "the youngest child",
+     "options": [
+      "the youngest child",
+      "the grandfather",
+      "everyone at once"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חֹל הַמּוֹעֵד** is…",
+     "answer": "the intermediate holiday days",
+     "options": [
+      "the intermediate holiday days",
+      "the first night",
+      "the cleaning day"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "פֶּסַח",
+  "סֵדֶר",
+  "הַגָּדָה",
+  "מַצָּה",
+  "חָמֵץ",
+  "חֹל הַמּוֹעֵד"
+ ]
+}

@@ -1502,6 +1502,42 @@
      "he": "תַּרְבּוּת הָאֹכֶל",
      "title": "Food culture: hummus wars and the Israeli breakfast",
      "file": "cult-food.json"
+    },
+    {
+     "id": "cult-high-holidays",
+     "he": "הַחַגִּים",
+     "title": "The High Holidays",
+     "file": "cult-high-holidays.json"
+    },
+    {
+     "id": "cult-pesach",
+     "he": "פֶּסַח",
+     "title": "Pesach",
+     "file": "cult-pesach.json"
+    },
+    {
+     "id": "cult-hanukkah-purim",
+     "he": "חֲנֻכָּה וּפוּרִים",
+     "title": "Hanukkah and Purim",
+     "file": "cult-hanukkah-purim.json"
+    },
+    {
+     "id": "cult-memorial-independence",
+     "he": "מִיּוֹם הַזִּכָּרוֹן לְיוֹם הָעַצְמָאוּת",
+     "title": "Memorial Day and Independence Day",
+     "file": "cult-memorial-independence.json"
+    },
+    {
+     "id": "cult-music",
+     "he": "מוּזִיקָה יִשְׂרְאֵלִית",
+     "title": "Israeli music",
+     "file": "cult-music.json"
+    },
+    {
+     "id": "cult-languages",
+     "he": "הַשָּׂפוֹת שֶׁל יִשְׂרָאֵל",
+     "title": "The languages of Israel",
+     "file": "cult-languages.json"
     }
    ]
   },

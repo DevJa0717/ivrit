@@ -1,0 +1,107 @@
+{
+ "he": "הַשָּׂפוֹת שֶׁל יִשְׂרָאֵל",
+ "title": "The languages of Israel",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "More than Hebrew",
+   "text": "Hebrew is the state's language, but you will hear many others. **Arabic** is the mother tongue of about a fifth of citizens; it has a 'special status' in law, and road signs are in Hebrew, Arabic and English. **Russian** is spoken by around a million people who came from the former Soviet Union, with its own newspapers and TV channel. You'll also hear **Amharic** (from Ethiopia), **French**, **English**, **Spanish**, and in Haredi neighbourhoods **Yiddish**, which many there keep as an everyday language."
+  },
+  {
+   "type": "culture",
+   "title": "How it shows in Hebrew",
+   "text": "This mix shapes everyday Hebrew: slang from Arabic and Yiddish, accents from everywhere, and code-switching mid-sentence. Many Israelis are bilingual, and asking **מֵאֵיפֹה הַמִּבְטָא?** 'where's the accent from?' is a normal, friendly question. Learners are welcome, though Israelis may switch to English to be helpful: **אֲנִי רוֹצֶה לְתַרְגֵּל עִבְרִית** 'I want to practise Hebrew' usually brings them back."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שָׂפָה**",
+     "language"
+    ],
+    [
+     "**עֲרָבִית**",
+     "Arabic"
+    ],
+    [
+     "**רוּסִית**",
+     "Russian"
+    ],
+    [
+     "**יִידִישׁ**",
+     "Yiddish"
+    ],
+    [
+     "**מִבְטָא**",
+     "accent"
+    ],
+    [
+     "**לְתַרְגֵּל**",
+     "to practise"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Which languages are on road signs?",
+     "answer": "Hebrew, Arabic and English",
+     "options": [
+      "Hebrew, Arabic and English",
+      "Hebrew and Russian",
+      "Hebrew only"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "About how many Russian speakers live in Israel?",
+     "answer": "around a million",
+     "options": [
+      "around a million",
+      "around ten thousand",
+      "around five million"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where is Yiddish an everyday language?",
+     "answer": "in Haredi neighbourhoods",
+     "options": [
+      "in Haredi neighbourhoods",
+      "in the army",
+      "in Eilat"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מִבְטָא** means…",
+     "answer": "accent",
+     "options": [
+      "accent",
+      "language",
+      "dictionary"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "שָׂפָה",
+  "עֲרָבִית",
+  "רוּסִית",
+  "יִידִישׁ",
+  "מִבְטָא",
+  "לְתַרְגֵּל"
+ ]
+}

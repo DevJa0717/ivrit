@@ -1,0 +1,122 @@
+{
+ "he": "חֲנֻכָּה וּפוּרִים",
+ "title": "Hanukkah and Purim",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "Hanukkah",
+   "text": "**חֲנֻכָּה**, the festival of lights, lasts eight nights in December. Each night one more candle is lit in the **חֲנֻכִּיָּה**, and families sing **מָעוֹז צוּר**. The food is fried, to recall the miracle of the oil: **לְבִיבוֹת** (potato pancakes) and **סֻפְגָּנִיּוֹת** (doughnuts), which bakeries compete to fill with ever more creative toppings. Children play with a **סְבִיבוֹן**, a spinning top; in Israel its letters read **נֵס גָּדוֹל הָיָה פֹּה** 'a great miracle happened here'."
+  },
+  {
+   "type": "culture",
+   "title": "Purim",
+   "text": "**פּוּרִים**, in February or March, celebrates the story of Esther. It is the most carnival-like day of the year: children and adults wear **תַּחְפּוֹשׂוֹת** (costumes) to school and work, people send **מִשְׁלוֹחַ מָנוֹת**, gift parcels of sweets, to friends, and the Book of Esther, **מְגִלַּת אֶסְתֵּר**, is read aloud while children make noise whenever the villain Haman is named. The pastry is **אָזְנֵי הָמָן**, 'Haman's ears'. Tel Aviv and Holon hold street parades called **עַדְלָאִידָע**."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**חֲנֻכָּה**",
+     "Hanukkah"
+    ],
+    [
+     "**חֲנֻכִּיָּה**",
+     "Hanukkah lamp"
+    ],
+    [
+     "**סֻפְגָּנִיָּה**",
+     "doughnut"
+    ],
+    [
+     "**סְבִיבוֹן**",
+     "spinning top"
+    ],
+    [
+     "**פּוּרִים**",
+     "Purim"
+    ],
+    [
+     "**תַּחְפֹּשֶׂת**",
+     "costume"
+    ],
+    [
+     "**מִשְׁלוֹחַ מָנוֹת**",
+     "Purim gift parcel"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "How many nights is Hanukkah?",
+     "answer": "eight",
+     "options": [
+      "eight",
+      "seven",
+      "one"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What are **סֻפְגָּנִיּוֹת**?",
+     "answer": "doughnuts",
+     "options": [
+      "doughnuts",
+      "candles",
+      "costumes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Letters on an Israeli spinning top mean…",
+     "answer": "a great miracle happened here",
+     "options": [
+      "a great miracle happened here",
+      "a great miracle happened there",
+      "happy holiday"
+     ],
+     "why": "Outside Israel: 'there' (שָׁם)."
+    },
+    {
+     "prompt": "What do people wear on Purim?",
+     "answer": "costumes",
+     "options": [
+      "costumes",
+      "white clothes",
+      "new shoes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אָזְנֵי הָמָן** are…",
+     "answer": "filled pastries",
+     "options": [
+      "filled pastries",
+      "noisemakers",
+      "gift parcels"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "חֲנֻכָּה",
+  "חֲנֻכִּיָּה",
+  "סֻפְגָּנִיָּה",
+  "סְבִיבוֹן",
+  "פּוּרִים",
+  "תַּחְפֹּשֶׂת",
+  "מִשְׁלוֹחַ מָנוֹת"
+ ]
+}

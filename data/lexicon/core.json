@@ -8138,6 +8138,7 @@
    "rank": 668,
    "tags": [
     "b1",
+    "culture",
     "vt-leisure"
    ]
   },
@@ -8973,6 +8974,7 @@
    "rank": 733,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -8986,6 +8988,7 @@
    "rank": 734,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -8998,6 +9001,7 @@
    "rank": 735,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9011,6 +9015,7 @@
    "rank": 736,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9037,6 +9042,7 @@
    "rank": 738,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9050,6 +9056,7 @@
    "rank": 739,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9063,6 +9070,7 @@
    "rank": 740,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9076,6 +9084,7 @@
    "rank": 741,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9089,6 +9098,7 @@
    "rank": 742,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9102,6 +9112,7 @@
    "rank": 743,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9115,6 +9126,7 @@
    "rank": 744,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9128,6 +9140,7 @@
    "rank": 745,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9141,6 +9154,7 @@
    "rank": 746,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -9154,6 +9168,7 @@
    "rank": 747,
    "tags": [
     "b1",
+    "culture",
     "vt-holidays"
    ]
   },
@@ -12339,6 +12354,7 @@
    "rank": 1004,
    "tags": [
     "b2",
+    "culture",
     "vt-arts"
    ]
   },
@@ -13081,7 +13097,8 @@
    "rank": 1061,
    "tags": [
     "a2",
-    "core-nouns-ideas"
+    "core-nouns-ideas",
+    "culture"
    ]
   },
   {
@@ -13860,6 +13877,7 @@
    "rank": 1122,
    "tags": [
     "a2",
+    "culture",
     "vt-countries"
    ]
   },
@@ -13886,6 +13904,7 @@
    "rank": 1124,
    "tags": [
     "a2",
+    "culture",
     "vt-countries"
    ]
   },
@@ -13912,6 +13931,7 @@
    "rank": 1126,
    "tags": [
     "a2",
+    "culture",
     "vt-countries"
    ]
   },
@@ -21201,6 +21221,215 @@
    "tags": [
     "c1",
     "c1-formal-verbs"
+   ]
+  },
+  {
+   "lemma": "צוֹם",
+   "plain": "צום",
+   "translit": "tsom",
+   "gloss": "fast",
+   "pos": "noun",
+   "rank": 1704,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "אַחֲרֵי הַחַגִּים",
+   "plain": "אחרי החגים",
+   "translit": "akharéy hakhagím",
+   "gloss": "after the holidays",
+   "pos": "phrase",
+   "rank": 1705,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "הַגָּדָה",
+   "plain": "הגדה",
+   "translit": "hagadá",
+   "gloss": "Haggadah",
+   "pos": "noun",
+   "rank": 1706,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "חָמֵץ",
+   "plain": "חמץ",
+   "translit": "khaméts",
+   "gloss": "leavened food",
+   "pos": "noun",
+   "rank": 1707,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "חֹל הַמּוֹעֵד",
+   "plain": "חול המועד",
+   "translit": "khol hamo'éd",
+   "gloss": "intermediate festival days",
+   "pos": "noun",
+   "rank": 1708,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "חֲנֻכִּיָּה",
+   "plain": "חנוכייה",
+   "translit": "khanukiyá",
+   "gloss": "Hanukkah lamp",
+   "pos": "noun",
+   "rank": 1709,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "סְבִיבוֹן",
+   "plain": "סביבון",
+   "translit": "svivón",
+   "gloss": "spinning top",
+   "pos": "noun",
+   "rank": 1710,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "מִשְׁלוֹחַ מָנוֹת",
+   "plain": "משלוח מנות",
+   "translit": "mishlóakh manót",
+   "gloss": "Purim gift parcel",
+   "pos": "noun",
+   "rank": 1711,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "יוֹם הַשּׁוֹאָה",
+   "plain": "יום השואה",
+   "translit": "yom hashoá",
+   "gloss": "Holocaust Remembrance Day",
+   "pos": "noun",
+   "rank": 1712,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "צְפִירָה",
+   "plain": "צפירה",
+   "translit": "tsfirá",
+   "gloss": "siren",
+   "pos": "noun",
+   "rank": 1713,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "טֶקֶס",
+   "plain": "טקס",
+   "translit": "tékes",
+   "gloss": "ceremony",
+   "pos": "noun",
+   "rank": 1714,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "מַנְגַּל",
+   "plain": "מנגל",
+   "translit": "mangál",
+   "gloss": "barbecue",
+   "pos": "noun",
+   "rank": 1715,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "דֶּגֶל",
+   "plain": "דגל",
+   "translit": "dégel",
+   "gloss": "flag",
+   "pos": "noun",
+   "rank": 1716,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "שִׁיר",
+   "plain": "שיר",
+   "translit": "shir",
+   "gloss": "song; poem",
+   "pos": "noun",
+   "rank": 1717,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "זַמָּר",
+   "plain": "זמר",
+   "translit": "zamár",
+   "gloss": "singer",
+   "pos": "noun",
+   "rank": 1718,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "מִזְרָחִי",
+   "plain": "מזרחי",
+   "translit": "mizrakhí",
+   "gloss": "Mizrahi, eastern",
+   "pos": "noun",
+   "rank": 1719,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "שִׁירָה בְּצִבּוּר",
+   "plain": "שירה בציבור",
+   "translit": "shirá betsibúr",
+   "gloss": "community singing",
+   "pos": "noun",
+   "rank": 1720,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "מִבְטָא",
+   "plain": "מבטא",
+   "translit": "mivtá",
+   "gloss": "accent",
+   "pos": "noun",
+   "rank": 1721,
+   "tags": [
+    "culture"
+   ]
+  },
+  {
+   "lemma": "לְתַרְגֵּל",
+   "plain": "לתרגל",
+   "translit": "letargél",
+   "gloss": "to practise",
+   "pos": "phrase",
+   "rank": 1722,
+   "tags": [
+    "culture"
    ]
   }
  ]

@@ -1,0 +1,107 @@
+{
+ "he": "מוּזִיקָה יִשְׂרְאֵלִית",
+ "title": "Israeli music",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "From pioneer songs to Mizrahi pop",
+   "text": "Early Israeli music was **שִׁירֵי אֶרֶץ יִשְׂרָאֵל**, songs of the land, sung in groups, at school and around campfires; many people still know dozens by heart, and **שִׁירָה בְּצִבּוּר** (community singing evenings) remain popular. From the 1970s, **מוּזִיקָה מִזְרָחִית**, music with Arabic, Greek and Turkish influences brought by Jews from the Middle East and North Africa, grew from cassettes sold at the Tel Aviv central bus station to the mainstream. Today it dominates the charts."
+  },
+  {
+   "type": "culture",
+   "title": "Where you'll hear it",
+   "text": "The army radio station **גַּלַּ״צ** (and its music channel **גַּלְגַּלַ״צ**) shapes popular taste. Israel has taken part in the Eurovision Song Contest since 1973 and won it four times, and Eurovision night is a national event. Songs are a great way to learn: lyrics are easy to find online, and many classics are slow and clearly sung."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**שִׁיר**",
+     "song; poem"
+    ],
+    [
+     "**זַמָּר**",
+     "singer"
+    ],
+    [
+     "**לַהֲקָה**",
+     "band"
+    ],
+    [
+     "**הוֹפָעָה**",
+     "concert, show"
+    ],
+    [
+     "**מִזְרָחִי**",
+     "Mizrahi, eastern"
+    ],
+    [
+     "**שִׁירָה בְּצִבּוּר**",
+     "community singing"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**שִׁירָה בְּצִבּוּר** is…",
+     "answer": "community singing",
+     "options": [
+      "community singing",
+      "a choir competition",
+      "a radio station"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מוּזִיקָה מִזְרָחִית** has influences from…",
+     "answer": "the Middle East and North Africa",
+     "options": [
+      "the Middle East and North Africa",
+      "Russia",
+      "America"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גַּלַּ״צ** is…",
+     "answer": "the army radio station",
+     "options": [
+      "the army radio station",
+      "a music festival",
+      "a TV channel"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "How many times has Israel won Eurovision?",
+     "answer": "four",
+     "options": [
+      "four",
+      "once",
+      "never"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "שִׁיר",
+  "זַמָּר",
+  "לַהֲקָה",
+  "הוֹפָעָה",
+  "מִזְרָחִי",
+  "שִׁירָה בְּצִבּוּר"
+ ]
+}

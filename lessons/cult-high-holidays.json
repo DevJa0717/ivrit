@@ -1,0 +1,137 @@
+{
+ "he": "הַחַגִּים",
+ "title": "The High Holidays",
+ "section": "Culture",
+ "goal": "Understand the culture behind the language, and the words that go with it.",
+ "blocks": [
+  {
+   "type": "culture",
+   "title": "Rosh Hashana",
+   "text": "**רֹאשׁ הַשָּׁנָה**, the Jewish New Year, falls in September or October. Families eat **תַּפּוּחַ בִּדְבַשׁ** (apple dipped in honey) for a sweet year, and a pomegranate, **רִמּוֹן**, for many good deeds. The greeting is **שָׁנָה טוֹבָה** or **שָׁנָה טוֹבָה וּמְתוּקָה**. For weeks afterwards, emails and shop signs say **אַחֲרֵי הַחַגִּים** 'after the holidays': the whole country postpones decisions until the season ends."
+  },
+  {
+   "type": "culture",
+   "title": "Yom Kippur",
+   "text": "**יוֹם כִּפּוּר**, the Day of Atonement, ten days later, is the most solemn day of the year. Many Israelis, including many secular ones, fast for 25 hours. The roads empty completely: no cars drive, radio and TV stop, and children ride bicycles down the motorways. The greeting is **גְּמַר חֲתִימָה טוֹבָה** 'a good final sealing' or simply **צוֹם קַל** 'an easy fast'."
+  },
+  {
+   "type": "culture",
+   "title": "Sukkot",
+   "text": "**סֻכּוֹת**, five days after Yom Kippur, is a week-long harvest festival. Families build a **סֻכָּה**, a hut with a roof of branches, on balconies and in yards, and eat in it. Schools close and many people take a holiday: it is the busiest week for hiking and camping. The season ends with **שִׂמְחַת תּוֹרָה**, dancing with the Torah scrolls."
+  },
+  {
+   "type": "table",
+   "title": "Key words",
+   "head": [
+    "Hebrew",
+    "English"
+   ],
+   "rows": [
+    [
+     "**רֹאשׁ הַשָּׁנָה**",
+     "Jewish New Year"
+    ],
+    [
+     "**שָׁנָה טוֹבָה**",
+     "Happy New Year"
+    ],
+    [
+     "**יוֹם כִּפּוּר**",
+     "Day of Atonement"
+    ],
+    [
+     "**צוֹם**",
+     "fast"
+    ],
+    [
+     "**סֻכָּה**",
+     "sukkah, festival hut"
+    ],
+    [
+     "**חַג שָׂמֵחַ**",
+     "happy holiday"
+    ],
+    [
+     "**אַחֲרֵי הַחַגִּים**",
+     "after the holidays"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "The Rosh Hashana greeting",
+     "answer": "שָׁנָה טוֹבָה",
+     "options": [
+      "שָׁנָה טוֹבָה",
+      "שַׁבַּת שָׁלוֹם",
+      "חַג שָׂמֵחַ פֶּסַח"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What do people eat for a sweet year?",
+     "answer": "apple with honey",
+     "options": [
+      "apple with honey",
+      "matzah",
+      "doughnuts"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happens on the roads on Yom Kippur?",
+     "answer": "no cars drive",
+     "options": [
+      "no cars drive",
+      "traffic jams",
+      "free buses"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**צוֹם קַל** means…",
+     "answer": "an easy fast",
+     "options": [
+      "an easy fast",
+      "a quick meal",
+      "a short holiday"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "A **סֻכָּה** is…",
+     "answer": "a hut with a roof of branches",
+     "options": [
+      "a hut with a roof of branches",
+      "a festive meal",
+      "a prayer book"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אַחֲרֵי הַחַגִּים** means…",
+     "answer": "after the holidays (later)",
+     "options": [
+      "after the holidays (later)",
+      "before the holidays",
+      "during the holidays"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "רֹאשׁ הַשָּׁנָה",
+  "שָׁנָה טוֹבָה",
+  "יוֹם כִּפּוּר",
+  "צוֹם",
+  "סֻכָּה",
+  "חַג שָׂמֵחַ",
+  "אַחֲרֵי הַחַגִּים"
+ ]
+}
