@@ -1076,6 +1076,18 @@
      "he": "מִלּוֹת קִשּׁוּר",
      "title": "Connector bank: יֶתֶר עַל כֵּן, לְעֻמַּת זֹאת, אַף עַל פִּי כֵן",
      "file": "c1-bank-connectors.json"
+    },
+    {
+     "id": "c1-bank-coll-1",
+     "he": "צֵרוּפִים קְבוּעִים (1)",
+     "title": "Collocation bank 1: עוֹמֵד בִּתְנָאִים, מַגִּיעַ לְהֶסְכֵּם, בָּא לִידֵי בִּטּוּי",
+     "file": "c1-bank-coll-1.json"
+    },
+    {
+     "id": "c1-bank-coll-2",
+     "he": "צֵרוּפִים קְבוּעִים (2)",
+     "title": "Collocation bank 2: חֲשִׁיבוּת רַבָּה, פַּעַר עָמֹק, וִכּוּחַ סוֹעֵר",
+     "file": "c1-bank-coll-2.json"
     }
    ]
   },

@@ -1,0 +1,614 @@
+{
+ "he": "צֵרוּפִים קְבוּעִים (2)",
+ "title": "Collocation bank 2: חֲשִׁיבוּת רַבָּה, פַּעַר עָמֹק, וִכּוּחַ סוֹעֵר",
+ "section": "C1 · Phrase bank",
+ "goal": "Fifteen collocations for formal speech and writing.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Collocations are the word partnerships that make Hebrew sound native: you *raise* suspicion (*מַעֲלִים חֲשָׁד*), you don't *make* it. Read the table out loud, then let Practice test meaning, completion and use. Examples are unpointed, in the style of the news."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**חֲשִׁיבוּת רַבָּה**",
+     "great importance",
+     "great importance",
+     "*יש לכך חשיבות רבה.* This is of great importance."
+    ],
+    [
+     "**וִכּוּחַ סוֹעֵר**",
+     "heated debate",
+     "stormy argument",
+     "*בכנסת התנהל ויכוח סוער.* A heated debate took place in the Knesset."
+    ],
+    [
+     "**פַּעַר עָמֹק**",
+     "wide gap",
+     "deep gap",
+     "*יש פער עמוק בין המרכז לפריפריה.* There is a wide gap between the centre and the periphery."
+    ],
+    [
+     "**עֲלִיָּה חַדָּה**",
+     "sharp rise",
+     "sharp rise",
+     "*נרשמה עלייה חדה במחירי הדירות.* A sharp rise in flat prices was recorded."
+    ],
+    [
+     "**יְרִידָה מְתוּנָה**",
+     "slight decline",
+     "moderate fall",
+     "*האבטלה ירדה ירידה מתונה.* Unemployment fell slightly."
+    ],
+    [
+     "**בִּקֹּרֶת נוֹקֶבֶת**",
+     "scathing criticism",
+     "piercing criticism",
+     "*הדו\"ח מתח ביקורת נוקבת על המשרד.* The report sharply criticised the ministry."
+    ],
+    [
+     "**מְתִיחַת בִּקֹּרֶת**",
+     "criticism, criticising",
+     "stretching criticism",
+     "*השופט מתח ביקורת על המשטרה.* The judge criticised the police."
+    ],
+    [
+     "**הַחְלָטָה גּוֹרָלִית**",
+     "fateful decision",
+     "fateful decision",
+     "*זו הייתה החלטה גורלית למדינה.* It was a fateful decision for the country."
+    ],
+    [
+     "**מַצָּב רָגִישׁ**",
+     "delicate situation",
+     "sensitive situation",
+     "*זה מצב רגיש, צריך לפעול בזהירות.* It's a delicate situation; we need to act carefully."
+    ],
+    [
+     "**שִׁנּוּי מַהוּתִי**",
+     "fundamental change",
+     "essential change",
+     "*אנחנו צריכים שינוי מהותי, לא קוסמטי.* We need a fundamental change, not a cosmetic one."
+    ],
+    [
+     "**תְּמִיכָה גּוֹרֶפֶת**",
+     "overwhelming support",
+     "sweeping support",
+     "*ההצעה זכתה לתמיכה גורפת.* The proposal won overwhelming support."
+    ],
+    [
+     "**סָפֵק סָבִיר**",
+     "reasonable doubt",
+     "reasonable doubt",
+     "*יש להוכיח אשמה מעבר לספק סביר.* Guilt must be proved beyond reasonable doubt."
+    ],
+    [
+     "**פִּתְרוֹן יְצִירָתִי**",
+     "creative solution",
+     "creative solution",
+     "*מצאנו פתרון יצירתי לבעיית החנייה.* We found a creative solution to the parking problem."
+    ],
+    [
+     "**אֶתְגָּר מַשְׁמָעוּתִי**",
+     "major challenge",
+     "significant challenge",
+     "*זה אתגר משמעותי לכל המערכת.* It's a major challenge for the whole system."
+    ],
+    [
+     "**הַשְׁפָּעָה מַכְרַעַת**",
+     "decisive influence",
+     "decisive influence",
+     "*למורה הייתה השפעה מכרעת על חיי.* The teacher had a decisive influence on my life."
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**חֲשִׁיבוּת רַבָּה** means…",
+     "answer": "great importance",
+     "options": [
+      "great importance",
+      "decisive influence",
+      "wide gap",
+      "heated debate"
+     ],
+     "why": "Literally 'great importance'. יש לכך חשיבות רבה. *This is of great importance.*"
+    },
+    {
+     "prompt": "**וִכּוּחַ סוֹעֵר** means…",
+     "answer": "heated debate",
+     "options": [
+      "heated debate",
+      "overwhelming support",
+      "decisive influence",
+      "great importance"
+     ],
+     "why": "Literally 'stormy argument'. בכנסת התנהל ויכוח סוער. *A heated debate took place in the Knesset.*"
+    },
+    {
+     "prompt": "**פַּעַר עָמֹק** means…",
+     "answer": "wide gap",
+     "options": [
+      "wide gap",
+      "fateful decision",
+      "creative solution",
+      "overwhelming support"
+     ],
+     "why": "Literally 'deep gap'. יש פער עמוק בין המרכז לפריפריה. *There is a wide gap between the centre and the periphery.*"
+    },
+    {
+     "prompt": "**עֲלִיָּה חַדָּה** means…",
+     "answer": "sharp rise",
+     "options": [
+      "sharp rise",
+      "criticism, criticising",
+      "fundamental change",
+      "scathing criticism"
+     ],
+     "why": "Literally 'sharp rise'. נרשמה עלייה חדה במחירי הדירות. *A sharp rise in flat prices was recorded.*"
+    },
+    {
+     "prompt": "**יְרִידָה מְתוּנָה** means…",
+     "answer": "slight decline",
+     "options": [
+      "slight decline",
+      "fundamental change",
+      "sharp rise",
+      "great importance"
+     ],
+     "why": "Literally 'moderate fall'. האבטלה ירדה ירידה מתונה. *Unemployment fell slightly.*"
+    },
+    {
+     "prompt": "**בִּקֹּרֶת נוֹקֶבֶת** means…",
+     "answer": "scathing criticism",
+     "options": [
+      "scathing criticism",
+      "slight decline",
+      "great importance",
+      "heated debate"
+     ],
+     "why": "Literally 'piercing criticism'. הדו\"ח מתח ביקורת נוקבת על המשרד. *The report sharply criticised the ministry.*"
+    },
+    {
+     "prompt": "**מְתִיחַת בִּקֹּרֶת** means…",
+     "answer": "criticism, criticising",
+     "options": [
+      "criticism, criticising",
+      "heated debate",
+      "overwhelming support",
+      "fundamental change"
+     ],
+     "why": "Literally 'stretching criticism'. השופט מתח ביקורת על המשטרה. *The judge criticised the police.*"
+    },
+    {
+     "prompt": "**הַחְלָטָה גּוֹרָלִית** means…",
+     "answer": "fateful decision",
+     "options": [
+      "fateful decision",
+      "great importance",
+      "sharp rise",
+      "criticism, criticising"
+     ],
+     "why": "Literally 'fateful decision'. זו הייתה החלטה גורלית למדינה. *It was a fateful decision for the country.*"
+    },
+    {
+     "prompt": "**מַצָּב רָגִישׁ** means…",
+     "answer": "delicate situation",
+     "options": [
+      "delicate situation",
+      "slight decline",
+      "overwhelming support",
+      "decisive influence"
+     ],
+     "why": "Literally 'sensitive situation'. זה מצב רגיש, צריך לפעול בזהירות. *It's a delicate situation; we need to act carefully.*"
+    },
+    {
+     "prompt": "**שִׁנּוּי מַהוּתִי** means…",
+     "answer": "fundamental change",
+     "options": [
+      "fundamental change",
+      "wide gap",
+      "creative solution",
+      "great importance"
+     ],
+     "why": "Literally 'essential change'. אנחנו צריכים שינוי מהותי, לא קוסמטי. *We need a fundamental change, not a cosmetic one.*"
+    },
+    {
+     "prompt": "**תְּמִיכָה גּוֹרֶפֶת** means…",
+     "answer": "overwhelming support",
+     "options": [
+      "overwhelming support",
+      "decisive influence",
+      "scathing criticism",
+      "major challenge"
+     ],
+     "why": "Literally 'sweeping support'. ההצעה זכתה לתמיכה גורפת. *The proposal won overwhelming support.*"
+    },
+    {
+     "prompt": "**סָפֵק סָבִיר** means…",
+     "answer": "reasonable doubt",
+     "options": [
+      "reasonable doubt",
+      "scathing criticism",
+      "wide gap",
+      "criticism, criticising"
+     ],
+     "why": "Literally 'reasonable doubt'. יש להוכיח אשמה מעבר לספק סביר. *Guilt must be proved beyond reasonable doubt.*"
+    },
+    {
+     "prompt": "**פִּתְרוֹן יְצִירָתִי** means…",
+     "answer": "creative solution",
+     "options": [
+      "creative solution",
+      "criticism, criticising",
+      "fateful decision",
+      "delicate situation"
+     ],
+     "why": "Literally 'creative solution'. מצאנו פתרון יצירתי לבעיית החנייה. *We found a creative solution to the parking problem.*"
+    },
+    {
+     "prompt": "**אֶתְגָּר מַשְׁמָעוּתִי** means…",
+     "answer": "major challenge",
+     "options": [
+      "major challenge",
+      "criticism, criticising",
+      "overwhelming support",
+      "fundamental change"
+     ],
+     "why": "Literally 'significant challenge'. זה אתגר משמעותי לכל המערכת. *It's a major challenge for the whole system.*"
+    },
+    {
+     "prompt": "**הַשְׁפָּעָה מַכְרַעַת** means…",
+     "answer": "decisive influence",
+     "options": [
+      "decisive influence",
+      "overwhelming support",
+      "delicate situation",
+      "heated debate"
+     ],
+     "why": "Literally 'decisive influence'. למורה הייתה השפעה מכרעת על חיי. *The teacher had a decisive influence on my life.*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **חֲשִׁיבוּת ___** (great importance)",
+     "answer": "רַבָּה",
+     "options": [
+      "רַבָּה",
+      "גּוֹרֶפֶת",
+      "מַשְׁמָעוּתִי",
+      "מַהוּתִי"
+     ],
+     "why": "חֲשִׁיבוּת רַבָּה"
+    },
+    {
+     "prompt": "Complete: **וִכּוּחַ ___** (heated debate)",
+     "answer": "סוֹעֵר",
+     "options": [
+      "סוֹעֵר",
+      "נוֹקֶבֶת",
+      "גּוֹרָלִית",
+      "סָבִיר"
+     ],
+     "why": "וִכּוּחַ סוֹעֵר"
+    },
+    {
+     "prompt": "Complete: **פַּעַר ___** (wide gap)",
+     "answer": "עָמֹק",
+     "options": [
+      "עָמֹק",
+      "יְצִירָתִי",
+      "מַכְרַעַת",
+      "מְתוּנָה"
+     ],
+     "why": "פַּעַר עָמֹק"
+    },
+    {
+     "prompt": "Complete: **עֲלִיָּה ___** (sharp rise)",
+     "answer": "חַדָּה",
+     "options": [
+      "חַדָּה",
+      "נוֹקֶבֶת",
+      "גּוֹרָלִית",
+      "מַכְרַעַת"
+     ],
+     "why": "עֲלִיָּה חַדָּה"
+    },
+    {
+     "prompt": "Complete: **יְרִידָה ___** (slight decline)",
+     "answer": "מְתוּנָה",
+     "options": [
+      "מְתוּנָה",
+      "מַהוּתִי",
+      "נוֹקֶבֶת",
+      "מַכְרַעַת"
+     ],
+     "why": "יְרִידָה מְתוּנָה"
+    },
+    {
+     "prompt": "Complete: **בִּקֹּרֶת ___** (scathing criticism)",
+     "answer": "נוֹקֶבֶת",
+     "options": [
+      "נוֹקֶבֶת",
+      "מְתִיחַת",
+      "רַבָּה",
+      "גּוֹרָלִית"
+     ],
+     "why": "בִּקֹּרֶת נוֹקֶבֶת"
+    },
+    {
+     "prompt": "Complete: **___ בִּקֹּרֶת** (criticism, criticising)",
+     "answer": "מְתִיחַת",
+     "options": [
+      "מְתִיחַת",
+      "גּוֹרֶפֶת",
+      "נוֹקֶבֶת",
+      "רַבָּה"
+     ],
+     "why": "מְתִיחַת בִּקֹּרֶת"
+    },
+    {
+     "prompt": "Complete: **הַחְלָטָה ___** (fateful decision)",
+     "answer": "גּוֹרָלִית",
+     "options": [
+      "גּוֹרָלִית",
+      "מְתִיחַת",
+      "גּוֹרֶפֶת",
+      "מַשְׁמָעוּתִי"
+     ],
+     "why": "הַחְלָטָה גּוֹרָלִית"
+    },
+    {
+     "prompt": "Complete: **מַצָּב ___** (delicate situation)",
+     "answer": "רָגִישׁ",
+     "options": [
+      "רָגִישׁ",
+      "סָבִיר",
+      "עָמֹק",
+      "רַבָּה"
+     ],
+     "why": "מַצָּב רָגִישׁ"
+    },
+    {
+     "prompt": "Complete: **שִׁנּוּי ___** (fundamental change)",
+     "answer": "מַהוּתִי",
+     "options": [
+      "מַהוּתִי",
+      "סָבִיר",
+      "מַכְרַעַת",
+      "נוֹקֶבֶת"
+     ],
+     "why": "שִׁנּוּי מַהוּתִי"
+    },
+    {
+     "prompt": "Complete: **תְּמִיכָה ___** (overwhelming support)",
+     "answer": "גּוֹרֶפֶת",
+     "options": [
+      "גּוֹרֶפֶת",
+      "גּוֹרָלִית",
+      "נוֹקֶבֶת",
+      "סָבִיר"
+     ],
+     "why": "תְּמִיכָה גּוֹרֶפֶת"
+    },
+    {
+     "prompt": "Complete: **סָפֵק ___** (reasonable doubt)",
+     "answer": "סָבִיר",
+     "options": [
+      "סָבִיר",
+      "נוֹקֶבֶת",
+      "מַהוּתִי",
+      "יְצִירָתִי"
+     ],
+     "why": "סָפֵק סָבִיר"
+    },
+    {
+     "prompt": "Complete: **פִּתְרוֹן ___** (creative solution)",
+     "answer": "יְצִירָתִי",
+     "options": [
+      "יְצִירָתִי",
+      "מְתוּנָה",
+      "סָבִיר",
+      "גּוֹרָלִית"
+     ],
+     "why": "פִּתְרוֹן יְצִירָתִי"
+    },
+    {
+     "prompt": "Complete: **אֶתְגָּר ___** (major challenge)",
+     "answer": "מַשְׁמָעוּתִי",
+     "options": [
+      "מַשְׁמָעוּתִי",
+      "רַבָּה",
+      "מַהוּתִי",
+      "מַכְרַעַת"
+     ],
+     "why": "אֶתְגָּר מַשְׁמָעוּתִי"
+    },
+    {
+     "prompt": "Complete: **הַשְׁפָּעָה ___** (decisive influence)",
+     "answer": "מַכְרַעַת",
+     "options": [
+      "מַכְרַעַת",
+      "גּוֹרֶפֶת",
+      "רַבָּה",
+      "נוֹקֶבֶת"
+     ],
+     "why": "הַשְׁפָּעָה מַכְרַעַת"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *This is of great importance.*",
+     "answer": "חֲשִׁיבוּת רַבָּה",
+     "options": [
+      "חֲשִׁיבוּת רַבָּה",
+      "בִּקֹּרֶת נוֹקֶבֶת",
+      "סָפֵק סָבִיר"
+     ],
+     "why": "יש לכך חשיבות רבה."
+    },
+    {
+     "prompt": "Which fits? *A heated debate took place in the Knesset.*",
+     "answer": "וִכּוּחַ סוֹעֵר",
+     "options": [
+      "וִכּוּחַ סוֹעֵר",
+      "מַצָּב רָגִישׁ",
+      "בִּקֹּרֶת נוֹקֶבֶת"
+     ],
+     "why": "בכנסת התנהל ויכוח סוער."
+    },
+    {
+     "prompt": "Which fits? *There is a wide gap between the centre and the periphery.*",
+     "answer": "פַּעַר עָמֹק",
+     "options": [
+      "פַּעַר עָמֹק",
+      "תְּמִיכָה גּוֹרֶפֶת",
+      "הַשְׁפָּעָה מַכְרַעַת"
+     ],
+     "why": "יש פער עמוק בין המרכז לפריפריה."
+    },
+    {
+     "prompt": "Which fits? *A sharp rise in flat prices was recorded.*",
+     "answer": "עֲלִיָּה חַדָּה",
+     "options": [
+      "עֲלִיָּה חַדָּה",
+      "מְתִיחַת בִּקֹּרֶת",
+      "פַּעַר עָמֹק"
+     ],
+     "why": "נרשמה עלייה חדה במחירי הדירות."
+    },
+    {
+     "prompt": "Which fits? *Unemployment fell slightly.*",
+     "answer": "יְרִידָה מְתוּנָה",
+     "options": [
+      "יְרִידָה מְתוּנָה",
+      "מְתִיחַת בִּקֹּרֶת",
+      "פַּעַר עָמֹק"
+     ],
+     "why": "האבטלה ירדה ירידה מתונה."
+    },
+    {
+     "prompt": "Which fits? *The report sharply criticised the ministry.*",
+     "answer": "בִּקֹּרֶת נוֹקֶבֶת",
+     "options": [
+      "בִּקֹּרֶת נוֹקֶבֶת",
+      "מְתִיחַת בִּקֹּרֶת",
+      "אֶתְגָּר מַשְׁמָעוּתִי"
+     ],
+     "why": "הדו\"ח מתח ביקורת נוקבת על המשרד."
+    },
+    {
+     "prompt": "Which fits? *The judge criticised the police.*",
+     "answer": "מְתִיחַת בִּקֹּרֶת",
+     "options": [
+      "מְתִיחַת בִּקֹּרֶת",
+      "בִּקֹּרֶת נוֹקֶבֶת",
+      "תְּמִיכָה גּוֹרֶפֶת"
+     ],
+     "why": "השופט מתח ביקורת על המשטרה."
+    },
+    {
+     "prompt": "Which fits? *It was a fateful decision for the country.*",
+     "answer": "הַחְלָטָה גּוֹרָלִית",
+     "options": [
+      "הַחְלָטָה גּוֹרָלִית",
+      "יְרִידָה מְתוּנָה",
+      "הַשְׁפָּעָה מַכְרַעַת"
+     ],
+     "why": "זו הייתה החלטה גורלית למדינה."
+    },
+    {
+     "prompt": "Which fits? *It's a delicate situation; we need to act carefully.*",
+     "answer": "מַצָּב רָגִישׁ",
+     "options": [
+      "מַצָּב רָגִישׁ",
+      "אֶתְגָּר מַשְׁמָעוּתִי",
+      "מְתִיחַת בִּקֹּרֶת"
+     ],
+     "why": "זה מצב רגיש, צריך לפעול בזהירות."
+    },
+    {
+     "prompt": "Which fits? *We need a fundamental change, not a cosmetic one.*",
+     "answer": "שִׁנּוּי מַהוּתִי",
+     "options": [
+      "שִׁנּוּי מַהוּתִי",
+      "וִכּוּחַ סוֹעֵר",
+      "אֶתְגָּר מַשְׁמָעוּתִי"
+     ],
+     "why": "אנחנו צריכים שינוי מהותי, לא קוסמטי."
+    },
+    {
+     "prompt": "Which fits? *The proposal won overwhelming support.*",
+     "answer": "תְּמִיכָה גּוֹרֶפֶת",
+     "options": [
+      "תְּמִיכָה גּוֹרֶפֶת",
+      "הַשְׁפָּעָה מַכְרַעַת",
+      "חֲשִׁיבוּת רַבָּה"
+     ],
+     "why": "ההצעה זכתה לתמיכה גורפת."
+    },
+    {
+     "prompt": "Which fits? *Guilt must be proved beyond reasonable doubt.*",
+     "answer": "סָפֵק סָבִיר",
+     "options": [
+      "סָפֵק סָבִיר",
+      "שִׁנּוּי מַהוּתִי",
+      "תְּמִיכָה גּוֹרֶפֶת"
+     ],
+     "why": "יש להוכיח אשמה מעבר לספק סביר."
+    },
+    {
+     "prompt": "Which fits? *We found a creative solution to the parking problem.*",
+     "answer": "פִּתְרוֹן יְצִירָתִי",
+     "options": [
+      "פִּתְרוֹן יְצִירָתִי",
+      "סָפֵק סָבִיר",
+      "פַּעַר עָמֹק"
+     ],
+     "why": "מצאנו פתרון יצירתי לבעיית החנייה."
+    },
+    {
+     "prompt": "Which fits? *It's a major challenge for the whole system.*",
+     "answer": "אֶתְגָּר מַשְׁמָעוּתִי",
+     "options": [
+      "אֶתְגָּר מַשְׁמָעוּתִי",
+      "יְרִידָה מְתוּנָה",
+      "מַצָּב רָגִישׁ"
+     ],
+     "why": "זה אתגר משמעותי לכל המערכת."
+    },
+    {
+     "prompt": "Which fits? *The teacher had a decisive influence on my life.*",
+     "answer": "הַשְׁפָּעָה מַכְרַעַת",
+     "options": [
+      "הַשְׁפָּעָה מַכְרַעַת",
+      "עֲלִיָּה חַדָּה",
+      "תְּמִיכָה גּוֹרֶפֶת"
+     ],
+     "why": "למורה הייתה השפעה מכרעת על חיי."
+    }
+   ]
+  }
+ ]
+}

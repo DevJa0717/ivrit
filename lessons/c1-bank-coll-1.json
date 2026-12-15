@@ -1,0 +1,614 @@
+{
+ "he": "צֵרוּפִים קְבוּעִים (1)",
+ "title": "Collocation bank 1: עוֹמֵד בִּתְנָאִים, מַגִּיעַ לְהֶסְכֵּם, בָּא לִידֵי בִּטּוּי",
+ "section": "C1 · Phrase bank",
+ "goal": "Fifteen collocations for formal speech and writing.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Collocations are the word partnerships that make Hebrew sound native: you *raise* suspicion (*מַעֲלִים חֲשָׁד*), you don't *make* it. Read the table out loud, then let Practice test meaning, completion and use. Examples are unpointed, in the style of the news."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**לַעֲמֹד בִּתְנָאִים**",
+     "to meet the requirements",
+     "to stand in conditions",
+     "*הבקשה לא עמדה בתנאי המלגה.* The application didn't meet the scholarship requirements."
+    ],
+    [
+     "**לַעֲמֹד בַּלַּחַץ**",
+     "to withstand pressure",
+     "to stand in the pressure",
+     "*השחקן הצעיר עמד בלחץ ונבחר לנבחרת.* The young player withstood the pressure and made the national team."
+    ],
+    [
+     "**לָבוֹא לִידֵי בִּטּוּי**",
+     "to find expression, show itself",
+     "to come to the hands of expression",
+     "*הכישרון שלה בא לידי ביטוי בתערוכה.* Her talent showed itself in the exhibition."
+    ],
+    [
+     "**לְהַגִּיעַ לְהֶסְכֵּם**",
+     "to reach an agreement",
+     "to arrive at an agreement",
+     "*הצדדים הגיעו להסכם בשעות הלילה.* The sides reached an agreement during the night."
+    ],
+    [
+     "**לְהַגִּיעַ לְמַסְקָנָה**",
+     "to come to a conclusion",
+     "to arrive at a conclusion",
+     "*הוועדה הגיעה למסקנה שיש לשנות את החוק.* The committee concluded that the law should be changed."
+    ],
+    [
+     "**לְהַפְנוֹת אֶת תְּשׂוּמַת הַלֵּב**",
+     "to draw attention",
+     "to turn the attention",
+     "*ברצוני להפנות את תשומת לבכם לסעיף 4.* I'd like to draw your attention to section 4."
+    ],
+    [
+     "**לְהַטִּיל אַחְרָיוּת**",
+     "to place responsibility, blame",
+     "to cast responsibility",
+     "*השר הטיל את האחריות על הפקידים.* The minister put the blame on the officials."
+    ],
+    [
+     "**לָשֵׂאת בָּאַחְרָיוּת**",
+     "to bear responsibility",
+     "to carry the responsibility",
+     "*ההנהלה תישא באחריות לכישלון.* Management will bear responsibility for the failure."
+    ],
+    [
+     "**לְהַבִּיעַ תְּמִיכָה**",
+     "to express support",
+     "to express support",
+     "*ראש העיר הביע תמיכה במחאה.* The mayor expressed support for the protest."
+    ],
+    [
+     "**לְהַעֲלוֹת חֲשָׁד**",
+     "to arouse suspicion",
+     "to raise suspicion",
+     "*ההתנהגות שלו העלתה חשד.* His behaviour aroused suspicion."
+    ],
+    [
+     "**לִפְתֹּחַ בַּחֲקִירָה**",
+     "to launch an investigation",
+     "to open in an investigation",
+     "*המשטרה פתחה בחקירה.* The police launched an investigation."
+    ],
+    [
+     "**לְהָפִיץ שְׁמוּעוֹת**",
+     "to spread rumours",
+     "to spread rumours",
+     "*מישהו הפיץ שמועות על הפיטורים.* Someone spread rumours about the layoffs."
+    ],
+    [
+     "**לְקַיֵּם הַבְטָחָה**",
+     "to keep a promise",
+     "to fulfil a promise",
+     "*הוא קיים את ההבטחה שלו.* He kept his promise."
+    ],
+    [
+     "**לְהַצִּיב יַעַד**",
+     "to set a goal",
+     "to set a target",
+     "*החברה הציבה יעד של מיליון משתמשים.* The company set a target of a million users."
+    ],
+    [
+     "**לִגְבּוֹת מְחִיר**",
+     "to take a toll, exact a price",
+     "to collect a price",
+     "*המלחמה גבתה מחיר כבד.* The war took a heavy toll."
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**לַעֲמֹד בִּתְנָאִים** means…",
+     "answer": "to meet the requirements",
+     "options": [
+      "to meet the requirements",
+      "to come to a conclusion",
+      "to launch an investigation",
+      "to arouse suspicion"
+     ],
+     "why": "Literally 'to stand in conditions'. הבקשה לא עמדה בתנאי המלגה. *The application didn't meet the scholarship requirements.*"
+    },
+    {
+     "prompt": "**לַעֲמֹד בַּלַּחַץ** means…",
+     "answer": "to withstand pressure",
+     "options": [
+      "to withstand pressure",
+      "to reach an agreement",
+      "to place responsibility, blame",
+      "to launch an investigation"
+     ],
+     "why": "Literally 'to stand in the pressure'. השחקן הצעיר עמד בלחץ ונבחר לנבחרת. *The young player withstood the pressure and made the national team.*"
+    },
+    {
+     "prompt": "**לָבוֹא לִידֵי בִּטּוּי** means…",
+     "answer": "to find expression, show itself",
+     "options": [
+      "to find expression, show itself",
+      "to express support",
+      "to spread rumours",
+      "to launch an investigation"
+     ],
+     "why": "Literally 'to come to the hands of expression'. הכישרון שלה בא לידי ביטוי בתערוכה. *Her talent showed itself in the exhibition.*"
+    },
+    {
+     "prompt": "**לְהַגִּיעַ לְהֶסְכֵּם** means…",
+     "answer": "to reach an agreement",
+     "options": [
+      "to reach an agreement",
+      "to withstand pressure",
+      "to launch an investigation",
+      "to meet the requirements"
+     ],
+     "why": "Literally 'to arrive at an agreement'. הצדדים הגיעו להסכם בשעות הלילה. *The sides reached an agreement during the night.*"
+    },
+    {
+     "prompt": "**לְהַגִּיעַ לְמַסְקָנָה** means…",
+     "answer": "to come to a conclusion",
+     "options": [
+      "to come to a conclusion",
+      "to take a toll, exact a price",
+      "to express support",
+      "to draw attention"
+     ],
+     "why": "Literally 'to arrive at a conclusion'. הוועדה הגיעה למסקנה שיש לשנות את החוק. *The committee concluded that the law should be changed.*"
+    },
+    {
+     "prompt": "**לְהַפְנוֹת אֶת תְּשׂוּמַת הַלֵּב** means…",
+     "answer": "to draw attention",
+     "options": [
+      "to draw attention",
+      "to arouse suspicion",
+      "to reach an agreement",
+      "to set a goal"
+     ],
+     "why": "Literally 'to turn the attention'. ברצוני להפנות את תשומת לבכם לסעיף 4. *I'd like to draw your attention to section 4.*"
+    },
+    {
+     "prompt": "**לְהַטִּיל אַחְרָיוּת** means…",
+     "answer": "to place responsibility, blame",
+     "options": [
+      "to place responsibility, blame",
+      "to keep a promise",
+      "to express support",
+      "to arouse suspicion"
+     ],
+     "why": "Literally 'to cast responsibility'. השר הטיל את האחריות על הפקידים. *The minister put the blame on the officials.*"
+    },
+    {
+     "prompt": "**לָשֵׂאת בָּאַחְרָיוּת** means…",
+     "answer": "to bear responsibility",
+     "options": [
+      "to bear responsibility",
+      "to take a toll, exact a price",
+      "to arouse suspicion",
+      "to express support"
+     ],
+     "why": "Literally 'to carry the responsibility'. ההנהלה תישא באחריות לכישלון. *Management will bear responsibility for the failure.*"
+    },
+    {
+     "prompt": "**לְהַבִּיעַ תְּמִיכָה** means…",
+     "answer": "to express support",
+     "options": [
+      "to express support",
+      "to place responsibility, blame",
+      "to spread rumours",
+      "to find expression, show itself"
+     ],
+     "why": "Literally 'to express support'. ראש העיר הביע תמיכה במחאה. *The mayor expressed support for the protest.*"
+    },
+    {
+     "prompt": "**לְהַעֲלוֹת חֲשָׁד** means…",
+     "answer": "to arouse suspicion",
+     "options": [
+      "to arouse suspicion",
+      "to reach an agreement",
+      "to spread rumours",
+      "to find expression, show itself"
+     ],
+     "why": "Literally 'to raise suspicion'. ההתנהגות שלו העלתה חשד. *His behaviour aroused suspicion.*"
+    },
+    {
+     "prompt": "**לִפְתֹּחַ בַּחֲקִירָה** means…",
+     "answer": "to launch an investigation",
+     "options": [
+      "to launch an investigation",
+      "to take a toll, exact a price",
+      "to express support",
+      "to place responsibility, blame"
+     ],
+     "why": "Literally 'to open in an investigation'. המשטרה פתחה בחקירה. *The police launched an investigation.*"
+    },
+    {
+     "prompt": "**לְהָפִיץ שְׁמוּעוֹת** means…",
+     "answer": "to spread rumours",
+     "options": [
+      "to spread rumours",
+      "to keep a promise",
+      "to meet the requirements",
+      "to launch an investigation"
+     ],
+     "why": "Literally 'to spread rumours'. מישהו הפיץ שמועות על הפיטורים. *Someone spread rumours about the layoffs.*"
+    },
+    {
+     "prompt": "**לְקַיֵּם הַבְטָחָה** means…",
+     "answer": "to keep a promise",
+     "options": [
+      "to keep a promise",
+      "to set a goal",
+      "to withstand pressure",
+      "to find expression, show itself"
+     ],
+     "why": "Literally 'to fulfil a promise'. הוא קיים את ההבטחה שלו. *He kept his promise.*"
+    },
+    {
+     "prompt": "**לְהַצִּיב יַעַד** means…",
+     "answer": "to set a goal",
+     "options": [
+      "to set a goal",
+      "to keep a promise",
+      "to arouse suspicion",
+      "to meet the requirements"
+     ],
+     "why": "Literally 'to set a target'. החברה הציבה יעד של מיליון משתמשים. *The company set a target of a million users.*"
+    },
+    {
+     "prompt": "**לִגְבּוֹת מְחִיר** means…",
+     "answer": "to take a toll, exact a price",
+     "options": [
+      "to take a toll, exact a price",
+      "to come to a conclusion",
+      "to keep a promise",
+      "to meet the requirements"
+     ],
+     "why": "Literally 'to collect a price'. המלחמה גבתה מחיר כבד. *The war took a heavy toll.*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **לַעֲמֹד ___** (to meet the requirements)",
+     "answer": "בִּתְנָאִים",
+     "options": [
+      "בִּתְנָאִים",
+      "מְחִיר",
+      "תְּשׂוּמַת",
+      "תְּמִיכָה"
+     ],
+     "why": "לַעֲמֹד בִּתְנָאִים"
+    },
+    {
+     "prompt": "Complete: **לַעֲמֹד ___** (to withstand pressure)",
+     "answer": "בַּלַּחַץ",
+     "options": [
+      "בַּלַּחַץ",
+      "בַּחֲקִירָה",
+      "הַבְטָחָה",
+      "לָשֵׂאת"
+     ],
+     "why": "לַעֲמֹד בַּלַּחַץ"
+    },
+    {
+     "prompt": "Complete: **לָבוֹא לִידֵי ___** (to find expression, show itself)",
+     "answer": "בִּטּוּי",
+     "options": [
+      "בִּטּוּי",
+      "הַבְטָחָה",
+      "יַעַד",
+      "לָשֵׂאת"
+     ],
+     "why": "לָבוֹא לִידֵי בִּטּוּי"
+    },
+    {
+     "prompt": "Complete: **לְהַגִּיעַ ___** (to reach an agreement)",
+     "answer": "לְהֶסְכֵּם",
+     "options": [
+      "לְהֶסְכֵּם",
+      "לָשֵׂאת",
+      "הַבְטָחָה",
+      "בַּחֲקִירָה"
+     ],
+     "why": "לְהַגִּיעַ לְהֶסְכֵּם"
+    },
+    {
+     "prompt": "Complete: **לְהַגִּיעַ ___** (to come to a conclusion)",
+     "answer": "לְמַסְקָנָה",
+     "options": [
+      "לְמַסְקָנָה",
+      "תְּמִיכָה",
+      "בִּטּוּי",
+      "אַחְרָיוּת"
+     ],
+     "why": "לְהַגִּיעַ לְמַסְקָנָה"
+    },
+    {
+     "prompt": "Complete: **לְהַפְנוֹת אֶת ___ הַלֵּב** (to draw attention)",
+     "answer": "תְּשׂוּמַת",
+     "options": [
+      "תְּשׂוּמַת",
+      "בַּלַּחַץ",
+      "בִּתְנָאִים",
+      "בִּטּוּי"
+     ],
+     "why": "לְהַפְנוֹת אֶת תְּשׂוּמַת הַלֵּב"
+    },
+    {
+     "prompt": "Complete: **לְהַטִּיל ___** (to place responsibility, blame)",
+     "answer": "אַחְרָיוּת",
+     "options": [
+      "אַחְרָיוּת",
+      "תְּמִיכָה",
+      "לְהֶסְכֵּם",
+      "לְמַסְקָנָה"
+     ],
+     "why": "לְהַטִּיל אַחְרָיוּת"
+    },
+    {
+     "prompt": "Complete: **___ בָּאַחְרָיוּת** (to bear responsibility)",
+     "answer": "לָשֵׂאת",
+     "options": [
+      "לָשֵׂאת",
+      "שְׁמוּעוֹת",
+      "אַחְרָיוּת",
+      "מְחִיר"
+     ],
+     "why": "לָשֵׂאת בָּאַחְרָיוּת"
+    },
+    {
+     "prompt": "Complete: **לְהַבִּיעַ ___** (to express support)",
+     "answer": "תְּמִיכָה",
+     "options": [
+      "תְּמִיכָה",
+      "מְחִיר",
+      "לְמַסְקָנָה",
+      "אַחְרָיוּת"
+     ],
+     "why": "לְהַבִּיעַ תְּמִיכָה"
+    },
+    {
+     "prompt": "Complete: **לְהַעֲלוֹת ___** (to arouse suspicion)",
+     "answer": "חֲשָׁד",
+     "options": [
+      "חֲשָׁד",
+      "תְּמִיכָה",
+      "אַחְרָיוּת",
+      "בַּחֲקִירָה"
+     ],
+     "why": "לְהַעֲלוֹת חֲשָׁד"
+    },
+    {
+     "prompt": "Complete: **לִפְתֹּחַ ___** (to launch an investigation)",
+     "answer": "בַּחֲקִירָה",
+     "options": [
+      "בַּחֲקִירָה",
+      "תְּשׂוּמַת",
+      "תְּמִיכָה",
+      "חֲשָׁד"
+     ],
+     "why": "לִפְתֹּחַ בַּחֲקִירָה"
+    },
+    {
+     "prompt": "Complete: **לְהָפִיץ ___** (to spread rumours)",
+     "answer": "שְׁמוּעוֹת",
+     "options": [
+      "שְׁמוּעוֹת",
+      "אַחְרָיוּת",
+      "חֲשָׁד",
+      "לְהֶסְכֵּם"
+     ],
+     "why": "לְהָפִיץ שְׁמוּעוֹת"
+    },
+    {
+     "prompt": "Complete: **לְקַיֵּם ___** (to keep a promise)",
+     "answer": "הַבְטָחָה",
+     "options": [
+      "הַבְטָחָה",
+      "תְּשׂוּמַת",
+      "בַּחֲקִירָה",
+      "בִּתְנָאִים"
+     ],
+     "why": "לְקַיֵּם הַבְטָחָה"
+    },
+    {
+     "prompt": "Complete: **לְהַצִּיב ___** (to set a goal)",
+     "answer": "יַעַד",
+     "options": [
+      "יַעַד",
+      "מְחִיר",
+      "לְמַסְקָנָה",
+      "חֲשָׁד"
+     ],
+     "why": "לְהַצִּיב יַעַד"
+    },
+    {
+     "prompt": "Complete: **לִגְבּוֹת ___** (to take a toll, exact a price)",
+     "answer": "מְחִיר",
+     "options": [
+      "מְחִיר",
+      "בַּחֲקִירָה",
+      "שְׁמוּעוֹת",
+      "בִּטּוּי"
+     ],
+     "why": "לִגְבּוֹת מְחִיר"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *The application didn't meet the scholarship requirements.*",
+     "answer": "לַעֲמֹד בִּתְנָאִים",
+     "options": [
+      "לַעֲמֹד בִּתְנָאִים",
+      "לְקַיֵּם הַבְטָחָה",
+      "לְהַטִּיל אַחְרָיוּת"
+     ],
+     "why": "הבקשה לא עמדה בתנאי המלגה."
+    },
+    {
+     "prompt": "Which fits? *The young player withstood the pressure and made the national team.*",
+     "answer": "לַעֲמֹד בַּלַּחַץ",
+     "options": [
+      "לַעֲמֹד בַּלַּחַץ",
+      "לְהַעֲלוֹת חֲשָׁד",
+      "לִפְתֹּחַ בַּחֲקִירָה"
+     ],
+     "why": "השחקן הצעיר עמד בלחץ ונבחר לנבחרת."
+    },
+    {
+     "prompt": "Which fits? *Her talent showed itself in the exhibition.*",
+     "answer": "לָבוֹא לִידֵי בִּטּוּי",
+     "options": [
+      "לָבוֹא לִידֵי בִּטּוּי",
+      "לִפְתֹּחַ בַּחֲקִירָה",
+      "לַעֲמֹד בַּלַּחַץ"
+     ],
+     "why": "הכישרון שלה בא לידי ביטוי בתערוכה."
+    },
+    {
+     "prompt": "Which fits? *The sides reached an agreement during the night.*",
+     "answer": "לְהַגִּיעַ לְהֶסְכֵּם",
+     "options": [
+      "לְהַגִּיעַ לְהֶסְכֵּם",
+      "לְקַיֵּם הַבְטָחָה",
+      "לְהָפִיץ שְׁמוּעוֹת"
+     ],
+     "why": "הצדדים הגיעו להסכם בשעות הלילה."
+    },
+    {
+     "prompt": "Which fits? *The committee concluded that the law should be changed.*",
+     "answer": "לְהַגִּיעַ לְמַסְקָנָה",
+     "options": [
+      "לְהַגִּיעַ לְמַסְקָנָה",
+      "לְהַגִּיעַ לְהֶסְכֵּם",
+      "לְהָפִיץ שְׁמוּעוֹת"
+     ],
+     "why": "הוועדה הגיעה למסקנה שיש לשנות את החוק."
+    },
+    {
+     "prompt": "Which fits? *I'd like to draw your attention to section 4.*",
+     "answer": "לְהַפְנוֹת אֶת תְּשׂוּמַת הַלֵּב",
+     "options": [
+      "לְהַפְנוֹת אֶת תְּשׂוּמַת הַלֵּב",
+      "לִגְבּוֹת מְחִיר",
+      "לִפְתֹּחַ בַּחֲקִירָה"
+     ],
+     "why": "ברצוני להפנות את תשומת לבכם לסעיף 4."
+    },
+    {
+     "prompt": "Which fits? *The minister put the blame on the officials.*",
+     "answer": "לְהַטִּיל אַחְרָיוּת",
+     "options": [
+      "לְהַטִּיל אַחְרָיוּת",
+      "לְהַגִּיעַ לְמַסְקָנָה",
+      "לִגְבּוֹת מְחִיר"
+     ],
+     "why": "השר הטיל את האחריות על הפקידים."
+    },
+    {
+     "prompt": "Which fits? *Management will bear responsibility for the failure.*",
+     "answer": "לָשֵׂאת בָּאַחְרָיוּת",
+     "options": [
+      "לָשֵׂאת בָּאַחְרָיוּת",
+      "לַעֲמֹד בַּלַּחַץ",
+      "לִגְבּוֹת מְחִיר"
+     ],
+     "why": "ההנהלה תישא באחריות לכישלון."
+    },
+    {
+     "prompt": "Which fits? *The mayor expressed support for the protest.*",
+     "answer": "לְהַבִּיעַ תְּמִיכָה",
+     "options": [
+      "לְהַבִּיעַ תְּמִיכָה",
+      "לָשֵׂאת בָּאַחְרָיוּת",
+      "לְהָפִיץ שְׁמוּעוֹת"
+     ],
+     "why": "ראש העיר הביע תמיכה במחאה."
+    },
+    {
+     "prompt": "Which fits? *His behaviour aroused suspicion.*",
+     "answer": "לְהַעֲלוֹת חֲשָׁד",
+     "options": [
+      "לְהַעֲלוֹת חֲשָׁד",
+      "לָשֵׂאת בָּאַחְרָיוּת",
+      "לַעֲמֹד בַּלַּחַץ"
+     ],
+     "why": "ההתנהגות שלו העלתה חשד."
+    },
+    {
+     "prompt": "Which fits? *The police launched an investigation.*",
+     "answer": "לִפְתֹּחַ בַּחֲקִירָה",
+     "options": [
+      "לִפְתֹּחַ בַּחֲקִירָה",
+      "לְהַפְנוֹת אֶת תְּשׂוּמַת הַלֵּב",
+      "לְהַצִּיב יַעַד"
+     ],
+     "why": "המשטרה פתחה בחקירה."
+    },
+    {
+     "prompt": "Which fits? *Someone spread rumours about the layoffs.*",
+     "answer": "לְהָפִיץ שְׁמוּעוֹת",
+     "options": [
+      "לְהָפִיץ שְׁמוּעוֹת",
+      "לַעֲמֹד בַּלַּחַץ",
+      "לְהַטִּיל אַחְרָיוּת"
+     ],
+     "why": "מישהו הפיץ שמועות על הפיטורים."
+    },
+    {
+     "prompt": "Which fits? *He kept his promise.*",
+     "answer": "לְקַיֵּם הַבְטָחָה",
+     "options": [
+      "לְקַיֵּם הַבְטָחָה",
+      "לָבוֹא לִידֵי בִּטּוּי",
+      "לַעֲמֹד בִּתְנָאִים"
+     ],
+     "why": "הוא קיים את ההבטחה שלו."
+    },
+    {
+     "prompt": "Which fits? *The company set a target of a million users.*",
+     "answer": "לְהַצִּיב יַעַד",
+     "options": [
+      "לְהַצִּיב יַעַד",
+      "לְהַגִּיעַ לְמַסְקָנָה",
+      "לְהַטִּיל אַחְרָיוּת"
+     ],
+     "why": "החברה הציבה יעד של מיליון משתמשים."
+    },
+    {
+     "prompt": "Which fits? *The war took a heavy toll.*",
+     "answer": "לִגְבּוֹת מְחִיר",
+     "options": [
+      "לִגְבּוֹת מְחִיר",
+      "לְקַיֵּם הַבְטָחָה",
+      "לְהַטִּיל אַחְרָיוּת"
+     ],
+     "why": "המלחמה גבתה מחיר כבד."
+    }
+   ]
+  }
+ ]
+}
