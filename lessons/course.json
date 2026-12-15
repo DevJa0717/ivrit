@@ -1658,6 +1658,31 @@
    "colloquial": true
   },
   {
+   "label": "Colloquial · Unit 4",
+   "title": "Accents, communities, generations",
+   "colloquial": true,
+   "lessons": [
+    {
+     "id": "slang-accents",
+     "he": "מִבְטָאִים",
+     "title": "Accents and pronunciation",
+     "file": "slang-accents.json"
+    },
+    {
+     "id": "slang-haredi",
+     "he": "עִבְרִית חֲרֵדִית וְדָתִית",
+     "title": "Religious and Haredi Hebrew",
+     "file": "slang-haredi.json"
+    },
+    {
+     "id": "slang-generations",
+     "he": "עִבְרִית שֶׁל צְעִירִים",
+     "title": "Youth slang today",
+     "file": "slang-generations.json"
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 3",
    "title": "Putting it together",
    "lessons": [

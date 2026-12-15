@@ -1,0 +1,120 @@
+{
+ "he": "עִבְרִית חֲרֵדִית וְדָתִית",
+ "title": "Religious and Haredi Hebrew",
+ "section": "Colloquial",
+ "goal": "Understand expressions from religious life that all Israelis hear.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Religious Israelis, and many traditional ones, sprinkle speech with blessings and phrases from prayer. Many have spread to secular speakers too."
+  },
+  {
+   "type": "table",
+   "title": "Phrases you will hear",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Use"
+   ],
+   "rows": [
+    [
+     "**בְּעֶזְרַת הַשֵּׁם** / **בְּעֶ״ה**",
+     "with God's help",
+     "about any plan: 'see you tomorrow, God willing'"
+    ],
+    [
+     "**בָּרוּךְ הַשֵּׁם** / **ב״ה**",
+     "thank God",
+     "answer to 'how are you?'"
+    ],
+    [
+     "**אִם יִרְצֶה הַשֵּׁם**",
+     "God willing",
+     "future hopes"
+    ],
+    [
+     "**חַס וְחָלִילָה**",
+     "God forbid",
+     "about something bad"
+    ],
+    [
+     "**בְּלִי נֶדֶר**",
+     "without a vow",
+     "'I'll try, but I'm not promising'"
+    ],
+    [
+     "**תִּזְכּוּ לְמִצְווֹת**",
+     "may you merit mitzvot",
+     "thanks for a kindness"
+    ],
+    [
+     "**שָׁבוּעַ טוֹב, חֹדֶשׁ טוֹב**",
+     "good week, good month",
+     "greetings at the start of each"
+    ],
+    [
+     "**הַקָּדוֹשׁ בָּרוּךְ הוּא**",
+     "the Holy One, blessed be He",
+     "God, in speech"
+    ]
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "Haredi Hebrew: בְּנֵי בְּרַק",
+   "text": "In **Haredi** (ultra-Orthodox) neighbourhoods like Bnei Brak and Mea Shearim, Hebrew mixes with **Yiddish** and the Ashkenazi pronunciation of prayer (**שַׁבָּס** for שַׁבָּת). People write **ב״ה** at the top of letters and documents. Visitors are expected to dress modestly, and street signs sometimes ask for it."
+  },
+  {
+   "type": "callout",
+   "text": "**בְּלִי נֶדֶר** is useful for anyone: it softens a promise. **אֲנִי אָבוֹא, בְּלִי נֶדֶר** 'I'll come, though I can't promise'. Secular Israelis say **בְּעֶזְרַת הַשֵּׁם** too, sometimes with irony."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בָּרוּךְ הַשֵּׁם** answers…",
+     "answer": "'how are you?'",
+     "options": [
+      "'how are you?'",
+      "'thank you'",
+      "'goodbye'"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בְּלִי נֶדֶר** means…",
+     "answer": "I'll try, but no promises",
+     "options": [
+      "I'll try, but no promises",
+      "without fail",
+      "without money"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חַס וְחָלִילָה** means…",
+     "answer": "God forbid",
+     "options": [
+      "God forbid",
+      "God willing",
+      "thank God"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is often written at the top of a religious letter?",
+     "answer": "ב״ה",
+     "options": [
+      "ב״ה",
+      "ת״ז",
+      "אח״כ"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

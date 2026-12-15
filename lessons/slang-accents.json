@@ -1,0 +1,74 @@
+{
+ "he": "מִבְטָאִים",
+ "title": "Accents and pronunciation",
+ "section": "Colloquial",
+ "goal": "Recognise the main accents of Israeli Hebrew and what they tell listeners.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Standard Israeli Hebrew pronounces **ח** like **כ** [kh] and **ע** like **א** (a glottal stop or nothing), and has a French-like **ר** at the back of the throat. This 'general Israeli' accent comes from the European founders, and it is what you hear on the news and in this course."
+  },
+  {
+   "type": "culture",
+   "title": "Mizrahi pronunciation",
+   "text": "Many older Jews from Arab countries and Yemen, and some of their descendants, keep the **pharyngeal ח** [ħ] and **ע** [ʕ] of Arabic, and a rolled or tapped **ר**. For decades this was looked down on; today it is heard with affection and pride, and singers and politicians use it deliberately. Listeners hear **חַיִּים** with a deep [ħ] as warmer and more 'authentic'."
+  },
+  {
+   "type": "culture",
+   "title": "Russian, Anglo, Arab",
+   "text": "Each large community has a recognisable accent. **Russian speakers** often roll the **ר** and palatalise consonants. **Anglos** (from the US, UK, South Africa) keep an English **r** and flatten vowels: Israelis call them **אַנְגְּלוֹ־סַקְסִים**. **Arab citizens** speaking Hebrew often pronounce **פ** as [b] in some words (Arabic has no [p]) and keep ח and ע. None of this is a mistake: accents are part of everyday Israeli life."
+  },
+  {
+   "type": "callout",
+   "text": "**For learners:** aim for the general Israeli accent, but don't worry about ח vs כ or ע vs א: most Israelis don't distinguish them either. Getting **stress** right (shalóm, not shálom) matters far more for being understood."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "In general Israeli Hebrew, **ח** sounds like…",
+     "answer": "כ without dagesh [kh]",
+     "options": [
+      "כ without dagesh [kh]",
+      "ה [h]",
+      "ק [k]"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who often keeps a pharyngeal **ע**?",
+     "answer": "many Mizrahi speakers",
+     "options": [
+      "many Mizrahi speakers",
+      "news readers",
+      "Russian speakers"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אַנְגְּלוֹ־סַקְסִים** in Israeli usage means…",
+     "answer": "English-speaking immigrants",
+     "options": [
+      "English-speaking immigrants",
+      "British tourists",
+      "American Jews abroad"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What matters most for being understood?",
+     "answer": "stress",
+     "options": [
+      "stress",
+      "the ח/כ distinction",
+      "a rolled ר"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}

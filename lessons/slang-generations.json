@@ -1,0 +1,125 @@
+{
+ "he": "עִבְרִית שֶׁל צְעִירִים",
+ "title": "Youth slang today",
+ "section": "Colloquial",
+ "goal": "Recognise current youth slang and how it changes.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Slang ages fast. What was cool in the 1990s (**אַחְלָה**, **סַבָּבָּה**) is now everyone's Hebrew, and teenagers have moved on. These words are common among under-30s in the 2020s; some will be gone in a few years."
+  },
+  {
+   "type": "table",
+   "title": "Current slang",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**וַאלָה**",
+     "really?, honestly",
+     "**וַאלָה? לֹא יָדַעְתִּי**"
+    ],
+    [
+     "**אַשְׁכָּרָה**",
+     "literally, actually",
+     "**זֶה אַשְׁכָּרָה עָבַד**"
+    ],
+    [
+     "**חוֹלֶה**",
+     "amazing (lit. sick)",
+     "**הַהוֹפָעָה הָיְתָה חוֹלָה**"
+    ],
+    [
+     "**מָטוֹרָף**",
+     "crazy good",
+     "**אֹכֶל מָטוֹרָף**"
+    ],
+    [
+     "**לְהִתְבָּאֵס**",
+     "to be bummed",
+     "**הִתְבָּאַסְתִּי שֶׁלֹּא בָּאת**"
+    ],
+    [
+     "**לַחְפֹּר**",
+     "to go on and on (lit. dig)",
+     "**דַּי לַחְפֹּר!**"
+    ],
+    [
+     "**קְרִינְג'**",
+     "cringe",
+     "**אֵיזֶה קְרִינְג'**"
+    ],
+    [
+     "**וַייבּ**",
+     "vibe",
+     "**יֵשׁ פֹּה וַייבּ טוֹב**"
+    ],
+    [
+     "**סְבָבָה אָחִי**",
+     "all good, bro",
+     "sign-off"
+    ],
+    [
+     "**אֵין דְּבָרִים כָּאֵלֶּה**",
+     "there's nothing like it",
+     "praise"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Verbs from slang nouns** follow the binyanim: **בָּאסָה** 'bummer' → **הִתְבָּאֵס** 'got bummed' (hitpa'el); **חֲפִירָה** 'digging' → **חָפַר** 'bored someone with talk'. English loans get Hebrew plurals: **וַייבִּים**, **קְרִינְגִ'ים**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**הַסֶּרֶט הָיָה חוֹלֶה** means…",
+     "answer": "the film was amazing",
+     "options": [
+      "the film was amazing",
+      "the film was about illness",
+      "the film was bad"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דַּי לַחְפֹּר!** means…",
+     "answer": "stop going on and on!",
+     "options": [
+      "stop going on and on!",
+      "stop digging!",
+      "enough work!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הִתְבָּאַסְתִּי** means…",
+     "answer": "I was bummed",
+     "options": [
+      "I was bummed",
+      "I got lost",
+      "I got bored"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מָטוֹרָף** in slang usually means…",
+     "answer": "amazing, crazy good",
+     "options": [
+      "amazing, crazy good",
+      "angry",
+      "mentally ill"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": []
+}
