@@ -1,0 +1,261 @@
+{
+ "he": "פְּעָלִים שִׁמּוּשִׁיִּים 4",
+ "title": "Core verbs 4: thinking, deciding, acting",
+ "section": "B1 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core verbs 4",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לְהִתְכּוֹנֵן**",
+     "lehitkonén",
+     "to get ready, prepare oneself"
+    ],
+    [
+     "**לְתַכְנֵן**",
+     "letakhnén",
+     "to plan"
+    ],
+    [
+     "**לְאַרְגֵּן**",
+     "le'argén",
+     "to organise"
+    ],
+    [
+     "**לְהַשְׁוֹוֹת**",
+     "lehashvót",
+     "to compare"
+    ],
+    [
+     "**לְהַעֲדִיף**",
+     "leha'adíf",
+     "to prefer"
+    ],
+    [
+     "**לְהִתְלַבֵּט**",
+     "lehitlabét",
+     "to hesitate, be torn"
+    ],
+    [
+     "**לְהִתְוַכֵּחַ**",
+     "lehitvaké'akh",
+     "to argue"
+    ],
+    [
+     "**לְשַׁכְנֵעַ**",
+     "leshakhné'a",
+     "to persuade"
+    ],
+    [
+     "**לְהִתְיַחֵס**",
+     "lehityakhés",
+     "to relate to, treat; to refer to"
+    ],
+    [
+     "**לְהַשְׁפִּיעַ**",
+     "lehashpí'a",
+     "to influence"
+    ],
+    [
+     "**לִדְאֹג**",
+     "lid'óg",
+     "to worry; to take care of"
+    ],
+    [
+     "**לְהִצְטַעֵר**",
+     "lehitsta'ér",
+     "to be sorry, regret"
+    ],
+    [
+     "**לְנַצֵּל**",
+     "lenatsél",
+     "to take advantage of, exploit"
+    ],
+    [
+     "**לְהִשְׁתַּמֵּשׁ**",
+     "lehishtamésh",
+     "to use"
+    ],
+    [
+     "**לִבְדֹּק**",
+     "livdók",
+     "to check"
+    ],
+    [
+     "**לְהַשִּׂיג**",
+     "lehasíg",
+     "to obtain, achieve"
+    ],
+    [
+     "**לְהִשְׁתַּתֵּף**",
+     "lehishtatéf",
+     "to take part"
+    ],
+    [
+     "**לְהִצְטָרֵף**",
+     "lehitstaréf",
+     "to join"
+    ],
+    [
+     "**לְהִתְרַגֵּל**",
+     "lehitragél",
+     "to get used to"
+    ],
+    [
+     "**לְהִתְפַּתֵּחַ**",
+     "lehitpaté'akh",
+     "to develop"
+    ],
+    [
+     "**לְפַתֵּחַ**",
+     "lefaté'akh",
+     "to develop (something)"
+    ],
+    [
+     "**לִגְדֹּל**",
+     "ligdól",
+     "to grow (up)"
+    ],
+    [
+     "**לְגַדֵּל**",
+     "legadél",
+     "to raise, grow (something)"
+    ],
+    [
+     "**לִשְׁמֹר עַל**",
+     "lishmór al",
+     "to look after, protect"
+    ],
+    [
+     "**לְהִתְמוֹדֵד**",
+     "lehitmodéd",
+     "to cope; to compete"
+    ],
+    [
+     "**לְוַתֵּר**",
+     "levatér",
+     "to give up, concede"
+    ],
+    [
+     "**לְהִתְחַשֵּׁב**",
+     "lehitkhashév",
+     "to be considerate, take into account"
+    ],
+    [
+     "**לִסְמֹךְ עַל**",
+     "lismókh al",
+     "to rely on, trust"
+    ],
+    [
+     "**לְהָעֵז**",
+     "leha'éz",
+     "to dare"
+    ],
+    [
+     "**לְהַסְתִּיר**",
+     "lehastír",
+     "to hide (something)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Pairs by binyan:** **לִגְדֹּל** 'to grow up' (pa'al) / **לְגַדֵּל** 'to raise' (pi'el); **לְהִתְפַּתֵּחַ** 'to develop' (itself) / **לְפַתֵּחַ** 'to develop something'. **לְהִתְלַבֵּט**, to be torn between options, is a very Israeli word: *אֲנִי מִתְלַבֵּט* 'I can't decide'."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-verbs-4",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "לְהִתְכּוֹנֵן",
+    "לְתַכְנֵן",
+    "לְאַרְגֵּן",
+    "לְהַשְׁוֹוֹת",
+    "לְהַעֲדִיף",
+    "לְהִתְלַבֵּט",
+    "לְהִתְוַכֵּחַ",
+    "לְשַׁכְנֵעַ",
+    "לְהִתְיַחֵס",
+    "לְהַשְׁפִּיעַ",
+    "לִדְאֹג",
+    "לְהִצְטַעֵר",
+    "לְנַצֵּל",
+    "לְהִשְׁתַּמֵּשׁ",
+    "לִבְדֹּק",
+    "לְהַשִּׂיג",
+    "לְהִשְׁתַּתֵּף",
+    "לְהִצְטָרֵף",
+    "לְהִתְרַגֵּל",
+    "לְהִתְפַּתֵּחַ",
+    "לְפַתֵּחַ",
+    "לִגְדֹּל",
+    "לְגַדֵּל",
+    "לִשְׁמֹר עַל",
+    "לְהִתְמוֹדֵד",
+    "לְוַתֵּר",
+    "לְהִתְחַשֵּׁב",
+    "לִסְמֹךְ עַל",
+    "לְהָעֵז",
+    "לְהַסְתִּיר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-verbs-4",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-verbs-4",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "לְהִתְכּוֹנֵן",
+  "לְתַכְנֵן",
+  "לְאַרְגֵּן",
+  "לְהַשְׁוֹוֹת",
+  "לְהַעֲדִיף",
+  "לְהִתְלַבֵּט",
+  "לְהִתְוַכֵּחַ",
+  "לְשַׁכְנֵעַ",
+  "לְהִתְיַחֵס",
+  "לְהַשְׁפִּיעַ",
+  "לִדְאֹג",
+  "לְהִצְטַעֵר",
+  "לְנַצֵּל",
+  "לְהִשְׁתַּמֵּשׁ",
+  "לִבְדֹּק",
+  "לְהַשִּׂיג",
+  "לְהִשְׁתַּתֵּף",
+  "לְהִצְטָרֵף",
+  "לְהִתְרַגֵּל",
+  "לְהִתְפַּתֵּחַ",
+  "לְפַתֵּחַ",
+  "לִגְדֹּל",
+  "לְגַדֵּל",
+  "לִשְׁמֹר עַל",
+  "לְהִתְמוֹדֵד",
+  "לְוַתֵּר",
+  "לְהִתְחַשֵּׁב",
+  "לִסְמֹךְ עַל",
+  "לְהָעֵז",
+  "לְהַסְתִּיר"
+ ]
+}

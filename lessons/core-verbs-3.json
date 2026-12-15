@@ -1,0 +1,261 @@
+{
+ "he": "פְּעָלִים שִׁמּוּשִׁיִּים 3",
+ "title": "Core verbs 3: daily life",
+ "section": "B1 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core verbs 3",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לְהִתְעוֹרֵר**",
+     "lehit'orér",
+     "to wake up"
+    ],
+    [
+     "**לְהִתְרַחֵץ**",
+     "lehitrakhéts",
+     "to wash oneself"
+    ],
+    [
+     "**לְצַחְצֵחַ**",
+     "letsakhtsé'akh",
+     "to brush (teeth); to polish"
+    ],
+    [
+     "**לְהִסְתָּרֵק**",
+     "lehistarék",
+     "to comb one's hair"
+    ],
+    [
+     "**לְהִתְגַּלֵּחַ**",
+     "lehitgalé'akh",
+     "to shave"
+    ],
+    [
+     "**לְהִתְלַבֵּשׁ**",
+     "lehitlabésh",
+     "to get dressed"
+    ],
+    [
+     "**לְהָכִין**",
+     "lehakhín",
+     "to prepare"
+    ],
+    [
+     "**לְהַזְמִין**",
+     "lehazmín",
+     "to order; to invite"
+    ],
+    [
+     "**לְבַקֵּר**",
+     "levakér",
+     "to visit"
+    ],
+    [
+     "**לְהִפָּגֵשׁ**",
+     "lehipagésh",
+     "to meet (each other)"
+    ],
+    [
+     "**לְהִתְקַשֵּׁר**",
+     "lehitkashér",
+     "to call, phone"
+    ],
+    [
+     "**לְהַזְכִּיר**",
+     "lehazkír",
+     "to remind; to mention"
+    ],
+    [
+     "**לְהַרְשׁוֹת**",
+     "leharshót",
+     "to allow"
+    ],
+    [
+     "**לְהַפְרִיעַ**",
+     "lehafrí'a",
+     "to disturb, bother"
+    ],
+    [
+     "**לְהִתְנַצֵּל**",
+     "lehitnatsél",
+     "to apologise"
+    ],
+    [
+     "**לְהוֹדוֹת**",
+     "lehodót",
+     "to thank; to admit"
+    ],
+    [
+     "**לְבָרֵךְ**",
+     "levarékh",
+     "to bless; to congratulate"
+    ],
+    [
+     "**לְהַבְטִיחַ**",
+     "lehavtí'akh",
+     "to promise"
+    ],
+    [
+     "**לְהַאֲמִין**",
+     "leha'amín",
+     "to believe"
+    ],
+    [
+     "**לְהַסְכִּים**",
+     "lehaskím",
+     "to agree"
+    ],
+    [
+     "**לְסָרֵב**",
+     "lesarév",
+     "to refuse"
+    ],
+    [
+     "**לְהַחְזִיר**",
+     "lehakhzír",
+     "to return (something)"
+    ],
+    [
+     "**לַחֲזֹר**",
+     "lakhazór",
+     "to return, come back"
+    ],
+    [
+     "**לְהִשָּׁאֵר**",
+     "lehisha'ér",
+     "to stay"
+    ],
+    [
+     "**לַעֲזֹב**",
+     "la'azóv",
+     "to leave"
+    ],
+    [
+     "**לְהַגִּיעַ**",
+     "lehagí'a",
+     "to arrive"
+    ],
+    [
+     "**לְאַחֵל**",
+     "le'akhél",
+     "to wish (someone something)"
+    ],
+    [
+     "**לִשְׁכֹּב**",
+     "lishkáv",
+     "to lie down"
+    ],
+    [
+     "**לְהִסְתַּכֵּל**",
+     "lehistakél",
+     "to look (at)"
+    ],
+    [
+     "**לְהַקְשִׁיב**",
+     "lehakshív",
+     "to listen"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Your morning is in hitpa'el:** *מִתְעוֹרֵר, מִתְרַחֵץ, מִסְתָּרֵק, מִתְגַּלֵּחַ, מִתְלַבֵּשׁ*, all things you do to yourself. In **הִסְתָּרֵק** the ת has swapped with the ס of the root (ס־ר־ק). **לַחֲזֹר** is to come back; **לְהַחְזִיר** (hif'il, causative) is to give something back."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-verbs-3",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "לְהִתְעוֹרֵר",
+    "לְהִתְרַחֵץ",
+    "לְצַחְצֵחַ",
+    "לְהִסְתָּרֵק",
+    "לְהִתְגַּלֵּחַ",
+    "לְהִתְלַבֵּשׁ",
+    "לְהָכִין",
+    "לְהַזְמִין",
+    "לְבַקֵּר",
+    "לְהִפָּגֵשׁ",
+    "לְהִתְקַשֵּׁר",
+    "לְהַזְכִּיר",
+    "לְהַרְשׁוֹת",
+    "לְהַפְרִיעַ",
+    "לְהִתְנַצֵּל",
+    "לְהוֹדוֹת",
+    "לְבָרֵךְ",
+    "לְהַבְטִיחַ",
+    "לְהַאֲמִין",
+    "לְהַסְכִּים",
+    "לְסָרֵב",
+    "לְהַחְזִיר",
+    "לַחֲזֹר",
+    "לְהִשָּׁאֵר",
+    "לַעֲזֹב",
+    "לְהַגִּיעַ",
+    "לְאַחֵל",
+    "לִשְׁכֹּב",
+    "לְהִסְתַּכֵּל",
+    "לְהַקְשִׁיב"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-verbs-3",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-verbs-3",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "לְהִתְעוֹרֵר",
+  "לְהִתְרַחֵץ",
+  "לְצַחְצֵחַ",
+  "לְהִסְתָּרֵק",
+  "לְהִתְגַּלֵּחַ",
+  "לְהִתְלַבֵּשׁ",
+  "לְהָכִין",
+  "לְהַזְמִין",
+  "לְבַקֵּר",
+  "לְהִפָּגֵשׁ",
+  "לְהִתְקַשֵּׁר",
+  "לְהַזְכִּיר",
+  "לְהַרְשׁוֹת",
+  "לְהַפְרִיעַ",
+  "לְהִתְנַצֵּל",
+  "לְהוֹדוֹת",
+  "לְבָרֵךְ",
+  "לְהַבְטִיחַ",
+  "לְהַאֲמִין",
+  "לְהַסְכִּים",
+  "לְסָרֵב",
+  "לְהַחְזִיר",
+  "לַחֲזֹר",
+  "לְהִשָּׁאֵר",
+  "לַעֲזֹב",
+  "לְהַגִּיעַ",
+  "לְאַחֵל",
+  "לִשְׁכֹּב",
+  "לְהִסְתַּכֵּל",
+  "לְהַקְשִׁיב"
+ ]
+}

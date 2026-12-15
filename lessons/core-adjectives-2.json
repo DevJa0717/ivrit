@@ -1,0 +1,268 @@
+{
+ "he": "תְּאָרִים 2",
+ "title": "Core adjectives 2: describing people and things",
+ "section": "B1 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core adjectives 2",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מְעֻלֶּה**",
+     "me'ulé",
+     "excellent"
+    ],
+    [
+     "**נוֹרָא**",
+     "norá",
+     "terrible"
+    ],
+    [
+     "**מַדְהִים**",
+     "madhím",
+     "amazing"
+    ],
+    [
+     "**מְשֻׁגָּע**",
+     "meshugá",
+     "crazy"
+    ],
+    [
+     "**מוּזָר**",
+     "muzár",
+     "strange"
+    ],
+    [
+     "**רָגִיל**",
+     "ragíl",
+     "ordinary, usual"
+    ],
+    [
+     "**מְיֻחָד**",
+     "meyukhád",
+     "special"
+    ],
+    [
+     "**מְפֻרְסָם**",
+     "mefursám",
+     "famous"
+    ],
+    [
+     "**אָהוּב**",
+     "ahúv",
+     "beloved, favourite"
+    ],
+    [
+     "**שָׁמֵן**",
+     "shamén",
+     "fat"
+    ],
+    [
+     "**חָמוּד**",
+     "khamúd",
+     "cute, sweet"
+    ],
+    [
+     "**מְכֹעָר**",
+     "mekho'ár",
+     "ugly"
+    ],
+    [
+     "**אַמִּיץ**",
+     "amíts",
+     "brave"
+    ],
+    [
+     "**טִפֵּשׁ**",
+     "tipésh",
+     "stupid"
+    ],
+    [
+     "**נָבוֹן**",
+     "navón",
+     "wise, sensible"
+    ],
+    [
+     "**אַכְזָרִי**",
+     "akhzarí",
+     "cruel"
+    ],
+    [
+     "**עָדִין**",
+     "adín",
+     "gentle, delicate"
+    ],
+    [
+     "**קָשׁוּחַ**",
+     "kashú'akh",
+     "tough"
+    ],
+    [
+     "**עַצְמָאִי**",
+     "atsma'í",
+     "independent; self-employed"
+    ],
+    [
+     "**אַחְרַאי**",
+     "akhráy",
+     "responsible"
+    ],
+    [
+     "**מְנֻמָּס**",
+     "menumás",
+     "polite"
+    ],
+    [
+     "**גַּס**",
+     "gas",
+     "rude, coarse"
+    ],
+    [
+     "**נָאֶה**",
+     "na'é",
+     "handsome, nice-looking"
+    ],
+    [
+     "**מְסֻדָּר**",
+     "mesudár",
+     "tidy, organised"
+    ],
+    [
+     "**מְבֻלְבָּל**",
+     "mevulbál",
+     "confused"
+    ],
+    [
+     "**מוּכָן**",
+     "mukhán",
+     "ready"
+    ],
+    [
+     "**פָּתוּחַ**",
+     "patú'akh",
+     "open"
+    ],
+    [
+     "**סָגוּר**",
+     "sagúr",
+     "closed; sorted (slang)"
+    ],
+    [
+     "**טָרִי**",
+     "tarí",
+     "fresh"
+    ],
+    [
+     "**יָבֵשׁ**",
+     "yavésh",
+     "dry"
+    ],
+    [
+     "**רָטֹב**",
+     "ratóv",
+     "wet"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Many adjectives are passive participles:** *מְסֻדָּר* 'arranged' → tidy, *מְבֻלְבָּל* 'confused', *מְפֻרְסָם* 'publicised' → famous, *מוּכָן* 'prepared' → ready. **סָגוּר** 'closed' in slang means 'settled, agreed': *סָגוּר, נִפָּגֵשׁ בְּשֶׁבַע*. **אַחְרַאי** also means 'the person in charge'."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-adjectives-2",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "מְעֻלֶּה",
+    "נוֹרָא",
+    "מַדְהִים",
+    "מְשֻׁגָּע",
+    "מוּזָר",
+    "רָגִיל",
+    "מְיֻחָד",
+    "מְפֻרְסָם",
+    "אָהוּב",
+    "שָׁמֵן",
+    "חָמוּד",
+    "מְכֹעָר",
+    "אַמִּיץ",
+    "טִפֵּשׁ",
+    "נָבוֹן",
+    "אַכְזָרִי",
+    "עָדִין",
+    "קָשׁוּחַ",
+    "עַצְמָאִי",
+    "אַחְרַאי",
+    "מְנֻמָּס",
+    "גַּס",
+    "נָאֶה",
+    "מְסֻדָּר",
+    "מְבֻלְבָּל",
+    "מוּכָן",
+    "פָּתוּחַ",
+    "סָגוּר",
+    "טָרִי",
+    "יָבֵשׁ",
+    "רָטֹב"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-adjectives-2",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-adjectives-2",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "מְעֻלֶּה",
+  "נוֹרָא",
+  "מַדְהִים",
+  "מְשֻׁגָּע",
+  "מוּזָר",
+  "רָגִיל",
+  "מְיֻחָד",
+  "מְפֻרְסָם",
+  "אָהוּב",
+  "שָׁמֵן",
+  "חָמוּד",
+  "מְכֹעָר",
+  "אַמִּיץ",
+  "טִפֵּשׁ",
+  "נָבוֹן",
+  "אַכְזָרִי",
+  "עָדִין",
+  "קָשׁוּחַ",
+  "עַצְמָאִי",
+  "אַחְרַאי",
+  "מְנֻמָּס",
+  "גַּס",
+  "נָאֶה",
+  "מְסֻדָּר",
+  "מְבֻלְבָּל",
+  "מוּכָן",
+  "פָּתוּחַ",
+  "סָגוּר",
+  "טָרִי",
+  "יָבֵשׁ",
+  "רָטֹב"
+ ]
+}

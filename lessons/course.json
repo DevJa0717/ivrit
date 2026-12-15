@@ -685,6 +685,30 @@
    ]
   },
   {
+   "label": "B1 · Core vocabulary",
+   "title": "More everyday verbs and adjectives",
+   "lessons": [
+    {
+     "id": "core-verbs-3",
+     "he": "פְּעָלִים שִׁמּוּשִׁיִּים 3",
+     "title": "Core verbs 3: daily life",
+     "file": "core-verbs-3.json"
+    },
+    {
+     "id": "core-verbs-4",
+     "he": "פְּעָלִים שִׁמּוּשִׁיִּים 4",
+     "title": "Core verbs 4: thinking, deciding, acting",
+     "file": "core-verbs-4.json"
+    },
+    {
+     "id": "core-adjectives-2",
+     "he": "תְּאָרִים 2",
+     "title": "Core adjectives 2: describing people and things",
+     "file": "core-adjectives-2.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Dialogues",
    "title": "Complain, apply, deal, celebrate",
    "lessons": [
