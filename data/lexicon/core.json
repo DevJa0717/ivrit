@@ -2125,7 +2125,9 @@
    "tags": [
     "b2",
     "plural",
-    "theme-education"
+    "theme-education",
+    "b1",
+    "vt-study"
    ]
   },
   {
@@ -3925,7 +3927,8 @@
    "rank": 332,
    "tags": [
     "b1",
-    "vt-food"
+    "vt-food",
+    "vt-sea"
    ]
   },
   {
@@ -8606,7 +8609,8 @@
    "rank": 706,
    "tags": [
     "b1",
-    "vt-animals"
+    "vt-animals",
+    "vt-tech"
    ]
   },
   {
@@ -8723,7 +8727,8 @@
    "rank": 715,
    "tags": [
     "b1",
-    "vt-jobs"
+    "vt-jobs",
+    "vt-study"
    ]
   },
   {
@@ -14445,6 +14450,1483 @@
    "tags": [
     "a2",
     "vt-places"
+   ]
+  },
+  {
+   "lemma": "טִיסָה",
+   "plain": "טיסה",
+   "translit": "tisá",
+   "gloss": "flight",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1171,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "מָטוֹס",
+   "plain": "מטוס",
+   "translit": "matós",
+   "gloss": "plane",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1172,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "נְמַל תְּעוּפָה",
+   "plain": "נמל תעופה",
+   "translit": "nemál te'ufá",
+   "gloss": "airport",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1173,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "דַּרְכּוֹן",
+   "plain": "דרכון",
+   "translit": "darkón",
+   "gloss": "passport",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1174,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "וִיזָה",
+   "plain": "ויזה",
+   "translit": "víza",
+   "gloss": "visa",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1175,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "מִזְוָדָה",
+   "plain": "מזוודה",
+   "translit": "mizvadá",
+   "gloss": "suitcase",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1176,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "כְּבוּדָה",
+   "plain": "כבודה",
+   "translit": "kvudá",
+   "gloss": "luggage",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1177,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "עֲלִיָּה לַמָּטוֹס",
+   "plain": "עלייה למטוס",
+   "translit": "aliyá lamatós",
+   "gloss": "boarding",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1178,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "שַׁעַר",
+   "plain": "שער",
+   "translit": "shá'ar",
+   "gloss": "gate",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1179,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "מְכֵס",
+   "plain": "מכס",
+   "translit": "mekhés",
+   "gloss": "customs",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1180,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "בִּקֹּרֶת גְּבוּלוֹת",
+   "plain": "ביקורת גבולות",
+   "translit": "bikóret gvulót",
+   "gloss": "passport control",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1181,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "דְּיוּטִי פְרִי",
+   "plain": "דיוטי פרי",
+   "translit": "dyúti fri",
+   "gloss": "duty free",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1182,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "עִכּוּב",
+   "plain": "עיכוב",
+   "translit": "ikúv",
+   "gloss": "delay",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1183,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "הַמְרָאָה",
+   "plain": "המראה",
+   "translit": "hamra'á",
+   "gloss": "take-off",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1184,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "נְחִיתָה",
+   "plain": "נחיתה",
+   "translit": "nekhitá",
+   "gloss": "landing",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1185,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "הֲלוֹךְ וָשׁוֹב",
+   "plain": "הלוך ושוב",
+   "translit": "halókh vashóv",
+   "gloss": "return (ticket), round trip",
+   "pos": "adverb",
+   "rank": 1186,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "לָטוּס",
+   "plain": "לטוס",
+   "translit": "latús",
+   "gloss": "to fly",
+   "pos": "verb",
+   "rank": 1187,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "לְהַמְרִיא",
+   "plain": "להמריא",
+   "translit": "lehamrí",
+   "gloss": "to take off",
+   "pos": "verb",
+   "rank": 1188,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "לִנְחֹת",
+   "plain": "לנחות",
+   "translit": "linkhót",
+   "gloss": "to land",
+   "pos": "verb",
+   "rank": 1189,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "לָאֲרֹז",
+   "plain": "לארוז",
+   "translit": "le'eróz",
+   "gloss": "to pack",
+   "pos": "verb",
+   "rank": 1190,
+   "tags": [
+    "b1",
+    "vt-travel"
+   ]
+  },
+  {
+   "lemma": "סֶלוּלָרִי",
+   "plain": "סלולרי",
+   "translit": "selulári",
+   "gloss": "mobile phone",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1191,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "מַטְעֵן",
+   "plain": "מטען",
+   "translit": "mat'én",
+   "gloss": "charger",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1192,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "סוֹלְלָה",
+   "plain": "סוללה",
+   "translit": "solelá",
+   "gloss": "battery",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1193,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "אֹזְנִיּוֹת",
+   "plain": "אוזניות",
+   "translit": "ozniyót",
+   "gloss": "headphones",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1194,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "מַקְלֶדֶת",
+   "plain": "מקלדת",
+   "translit": "maklédet",
+   "gloss": "keyboard",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1195,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "סִיסְמָה",
+   "plain": "סיסמה",
+   "translit": "sismá",
+   "gloss": "password",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1196,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "קֹבֶץ",
+   "plain": "קובץ",
+   "translit": "kóvets",
+   "gloss": "file",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1197,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "תִּיקִיָּה",
+   "plain": "תיקייה",
+   "translit": "tikiyá",
+   "gloss": "folder",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1198,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "אַתָּר",
+   "plain": "אתר",
+   "translit": "atár",
+   "gloss": "website; site",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1199,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "אִינְטֶרְנֶט",
+   "plain": "אינטרנט",
+   "translit": "ínternet",
+   "gloss": "internet",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1200,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "אַלְחוּטִי",
+   "plain": "אלחוטי",
+   "translit": "alkhutí",
+   "gloss": "wireless; Wi-Fi",
+   "pos": "adjective",
+   "rank": 1201,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "עִדְכּוּן",
+   "plain": "עדכון",
+   "translit": "idkún",
+   "gloss": "update",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1202,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "תַּקָּלָה",
+   "plain": "תקלה",
+   "translit": "takalá",
+   "gloss": "fault, glitch",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1203,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "לְהַטְעִין",
+   "plain": "להטעין",
+   "translit": "lehat'ín",
+   "gloss": "to charge",
+   "pos": "verb",
+   "rank": 1204,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "לְהוֹרִיד",
+   "plain": "להוריד",
+   "translit": "lehoríd",
+   "gloss": "to download; to take down",
+   "pos": "verb",
+   "rank": 1205,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "לְהַעֲלוֹת",
+   "plain": "להעלות",
+   "translit": "leha'alót",
+   "gloss": "to upload; to raise",
+   "pos": "verb",
+   "rank": 1206,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "לִשְׁמֹר",
+   "plain": "לשמור",
+   "translit": "lishmór",
+   "gloss": "to save; to keep",
+   "pos": "verb",
+   "rank": 1207,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "לִמְחֹק",
+   "plain": "למחוק",
+   "translit": "limkhók",
+   "gloss": "to delete",
+   "pos": "verb",
+   "rank": 1208,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "לְהִתְחַבֵּר",
+   "plain": "להתחבר",
+   "translit": "lehitkhabér",
+   "gloss": "to log in; to connect",
+   "pos": "verb",
+   "rank": 1209,
+   "tags": [
+    "b1",
+    "vt-tech"
+   ]
+  },
+  {
+   "lemma": "כִּתָּה",
+   "plain": "כיתה",
+   "translit": "kitá",
+   "gloss": "class; classroom; grade",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1210,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "שִׁעוּר",
+   "plain": "שיעור",
+   "translit": "shi'úr",
+   "gloss": "lesson",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1211,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "שִׁעוּרֵי בַּיִת",
+   "plain": "שיעורי בית",
+   "translit": "shi'urey báyit",
+   "gloss": "homework",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1212,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "מְנַהֵל",
+   "plain": "מנהל",
+   "translit": "menahél",
+   "gloss": "principal; manager",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1213,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "צִיּוּן",
+   "plain": "ציון",
+   "translit": "tsiyún",
+   "gloss": "grade, mark",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1214,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "תְּעוּדָה",
+   "plain": "תעודה",
+   "translit": "te'udá",
+   "gloss": "report card; certificate",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1215,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "הַפְסָקָה",
+   "plain": "הפסקה",
+   "translit": "hafsaká",
+   "gloss": "break",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1216,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "הַרְצָאָה",
+   "plain": "הרצאה",
+   "translit": "hartsa'á",
+   "gloss": "lecture",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1217,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "מַרְצֶה",
+   "plain": "מרצה",
+   "translit": "martsé",
+   "gloss": "lecturer",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1218,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "סֶמֶסְטֶר",
+   "plain": "סמסטר",
+   "translit": "seméster",
+   "gloss": "semester",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1219,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "עֲבוֹדָה סֶמִינַרְיוֹנִית",
+   "plain": "עבודה סמינריונית",
+   "translit": "avodá seminaryonít",
+   "gloss": "seminar paper",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1220,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "פַּקּוּלְטָה",
+   "plain": "פקולטה",
+   "translit": "fakúlta",
+   "gloss": "faculty",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1221,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "תּוֹאַר רִאשׁוֹן",
+   "plain": "תואר ראשון",
+   "translit": "to'ar rishón",
+   "gloss": "bachelor's degree",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1222,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "לְהִבָּחֵן",
+   "plain": "להיבחן",
+   "translit": "lehibakhén",
+   "gloss": "to sit an exam",
+   "pos": "verb",
+   "rank": 1223,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "לְהִרָשֵׁם",
+   "plain": "להירשם",
+   "translit": "lehirashém",
+   "gloss": "to register",
+   "pos": "verb",
+   "rank": 1224,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "לְהַגִּישׁ",
+   "plain": "להגיש",
+   "translit": "lehagísh",
+   "gloss": "to submit; to serve",
+   "pos": "verb",
+   "rank": 1225,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "לְסַיֵּם",
+   "plain": "לסיים",
+   "translit": "lesayém",
+   "gloss": "to finish, graduate",
+   "pos": "verb",
+   "rank": 1226,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "לְהִכָּשֵׁל",
+   "plain": "להיכשל",
+   "translit": "lehikashél",
+   "gloss": "to fail",
+   "pos": "verb",
+   "rank": 1227,
+   "tags": [
+    "b1",
+    "vt-study"
+   ]
+  },
+  {
+   "lemma": "כְּבִיסָה",
+   "plain": "כביסה",
+   "translit": "kvisá",
+   "gloss": "laundry",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1228,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "כֵּלִים",
+   "plain": "כלים",
+   "translit": "kelím",
+   "gloss": "dishes",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1229,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "מְדִיחַ כֵּלִים",
+   "plain": "מדיח כלים",
+   "translit": "medí'akh kelím",
+   "gloss": "dishwasher",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1230,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "שׁוֹאֵב אָבָק",
+   "plain": "שואב אבק",
+   "translit": "sho'év avák",
+   "gloss": "vacuum cleaner",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1231,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "אָבָק",
+   "plain": "אבק",
+   "translit": "avák",
+   "gloss": "dust",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1232,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "זֶבֶל",
+   "plain": "זבל",
+   "translit": "zével",
+   "gloss": "rubbish",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1233,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "פַּח",
+   "plain": "פח",
+   "translit": "pakh",
+   "gloss": "bin",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1234,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "דְּלִיפָה",
+   "plain": "דליפה",
+   "translit": "dlifá",
+   "gloss": "leak",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1235,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "נוּרָה",
+   "plain": "נורה",
+   "translit": "nurá",
+   "gloss": "light bulb",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1236,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "בֶּרֶז",
+   "plain": "ברז",
+   "translit": "bérez",
+   "gloss": "tap",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1237,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "מַבְרֵג",
+   "plain": "מברג",
+   "translit": "mavrég",
+   "gloss": "screwdriver",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1238,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "פַּטִּישׁ",
+   "plain": "פטיש",
+   "translit": "patísh",
+   "gloss": "hammer",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1239,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "מַסְמֵר",
+   "plain": "מסמר",
+   "translit": "masmér",
+   "gloss": "nail",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1240,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "סְפוֹנְגָּ'ה",
+   "plain": "ספונג'ה",
+   "translit": "sponjá",
+   "gloss": "floor-washing",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1241,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "לְכַבֵּס",
+   "plain": "לכבס",
+   "translit": "lekhabés",
+   "gloss": "to do laundry",
+   "pos": "verb",
+   "rank": 1242,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "לִשְׁטֹף",
+   "plain": "לשטוף",
+   "translit": "lishtóf",
+   "gloss": "to wash (floor, dishes)",
+   "pos": "verb",
+   "rank": 1243,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "לְסַדֵּר",
+   "plain": "לסדר",
+   "translit": "lesadér",
+   "gloss": "to tidy, arrange",
+   "pos": "verb",
+   "rank": 1244,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "לְתַקֵּן",
+   "plain": "לתקן",
+   "translit": "letakén",
+   "gloss": "to fix, correct",
+   "pos": "verb",
+   "rank": 1245,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "לְהַחְלִיף",
+   "plain": "להחליף",
+   "translit": "lehakhlíf",
+   "gloss": "to replace, change",
+   "pos": "verb",
+   "rank": 1246,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "לִתְלוֹת",
+   "plain": "לתלות",
+   "translit": "litlót",
+   "gloss": "to hang",
+   "pos": "verb",
+   "rank": 1247,
+   "tags": [
+    "b1",
+    "vt-chores"
+   ]
+  },
+  {
+   "lemma": "כְּאֵב רֹאשׁ",
+   "plain": "כאב ראש",
+   "translit": "ke'év rosh",
+   "gloss": "headache",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1248,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "כְּאֵב גָּרוֹן",
+   "plain": "כאב גרון",
+   "translit": "ke'év garón",
+   "gloss": "sore throat",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1249,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "שִׁעוּל",
+   "plain": "שיעול",
+   "translit": "shi'úl",
+   "gloss": "cough",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1250,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "נַזֶּלֶת",
+   "plain": "נזלת",
+   "translit": "nazélet",
+   "gloss": "runny nose",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1251,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "צִנּוּן",
+   "plain": "צינון",
+   "translit": "tsinún",
+   "gloss": "cold (illness)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1252,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "שַׁפַּעַת",
+   "plain": "שפעת",
+   "translit": "shapá'at",
+   "gloss": "flu",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1253,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "סְחַרְחֹרֶת",
+   "plain": "סחרחורת",
+   "translit": "skharkhóret",
+   "gloss": "dizziness",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1254,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "בְּחִילָה",
+   "plain": "בחילה",
+   "translit": "bkhilá",
+   "gloss": "nausea",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1255,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "שִׁלְשׁוּל",
+   "plain": "שלשול",
+   "translit": "shilshúl",
+   "gloss": "diarrhoea",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1256,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "פְּרִיחָה",
+   "plain": "פריחה",
+   "translit": "prikhá",
+   "gloss": "rash; blooming",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1257,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "אַלֶּרְגְּיָה",
+   "plain": "אלרגיה",
+   "translit": "alérgya",
+   "gloss": "allergy",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1258,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "פֶּצַע",
+   "plain": "פצע",
+   "translit": "pétsa",
+   "gloss": "wound",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1259,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "פְּלַסְטֶר",
+   "plain": "פלסטר",
+   "translit": "pláster",
+   "gloss": "plaster, band-aid",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1260,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "מַשְׁכֵּךְ כְּאֵבִים",
+   "plain": "משכך כאבים",
+   "translit": "mashkhékh ke'evím",
+   "gloss": "painkiller",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1261,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "אַנְטִיבְּיוֹטִיקָה",
+   "plain": "אנטיביוטיקה",
+   "translit": "antibiyótika",
+   "gloss": "antibiotics",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1262,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "מַדְחֹם",
+   "plain": "מדחום",
+   "translit": "madkhóm",
+   "gloss": "thermometer",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1263,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "לְהִשְׁתַּעֵל",
+   "plain": "להשתעל",
+   "translit": "lehishta'él",
+   "gloss": "to cough",
+   "pos": "verb",
+   "rank": 1264,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "לְהַקִּיא",
+   "plain": "להקיא",
+   "translit": "lehakí",
+   "gloss": "to vomit",
+   "pos": "verb",
+   "rank": 1265,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "לְהֵרָפֵא",
+   "plain": "להירפא",
+   "translit": "leherafé",
+   "gloss": "to recover, heal",
+   "pos": "verb",
+   "rank": 1266,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "רְפוּאָה שְׁלֵמָה",
+   "plain": "רפואה שלמה",
+   "translit": "refu'á shlemá",
+   "gloss": "get well soon",
+   "pos": "phrase",
+   "rank": 1267,
+   "tags": [
+    "b1",
+    "vt-symptoms"
+   ]
+  },
+  {
+   "lemma": "גַּל",
+   "plain": "גל",
+   "translit": "gal",
+   "gloss": "wave",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1268,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "חוֹל",
+   "plain": "חול",
+   "translit": "khol",
+   "gloss": "sand",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1269,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "מַצִּיל",
+   "plain": "מציל",
+   "translit": "matsíl",
+   "gloss": "lifeguard",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1270,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "דֶּגֶל שָׁחֹר",
+   "plain": "דגל שחור",
+   "translit": "dégel shakhór",
+   "gloss": "black flag (no swimming)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1271,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "שִׁמְשִׁיָּה",
+   "plain": "שמשייה",
+   "translit": "shimshiyá",
+   "gloss": "beach umbrella",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1272,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "קְרֶם הֲגָנָה",
+   "plain": "קרם הגנה",
+   "translit": "krem haganá",
+   "gloss": "sunscreen",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1273,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "מַטְקוֹת",
+   "plain": "מטקות",
+   "translit": "matkót",
+   "gloss": "matkot (beach paddle game)",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1274,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "מֶדוּזָה",
+   "plain": "מדוזה",
+   "translit": "medúza",
+   "gloss": "jellyfish",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1275,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "צְלִילָה",
+   "plain": "צלילה",
+   "translit": "tslilá",
+   "gloss": "diving",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1276,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "גְּלִישָׁה",
+   "plain": "גלישה",
+   "translit": "glishá",
+   "gloss": "surfing",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1277,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "שְׁקִיעָה",
+   "plain": "שקיעה",
+   "translit": "shki'á",
+   "gloss": "sunset",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1278,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "אִי",
+   "plain": "אי",
+   "translit": "i",
+   "gloss": "island",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1279,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "נָמָל",
+   "plain": "נמל",
+   "translit": "namál",
+   "gloss": "port, harbour",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1280,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "סִירָה",
+   "plain": "סירה",
+   "translit": "sirá",
+   "gloss": "boat",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1281,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "אֳנִיָּה",
+   "plain": "אונייה",
+   "translit": "oniyá",
+   "gloss": "ship",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1282,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "לְהִשְׁתַּזֵּף",
+   "plain": "להשתזף",
+   "translit": "lehishtazéf",
+   "gloss": "to sunbathe, tan",
+   "pos": "verb",
+   "rank": 1283,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "לִצְלֹל",
+   "plain": "לצלול",
+   "translit": "litslól",
+   "gloss": "to dive",
+   "pos": "verb",
+   "rank": 1284,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "לִגְלֹשׁ",
+   "plain": "לגלוש",
+   "translit": "liglósh",
+   "gloss": "to surf",
+   "pos": "verb",
+   "rank": 1285,
+   "tags": [
+    "b1",
+    "vt-sea"
+   ]
+  },
+  {
+   "lemma": "לִטְבֹּעַ",
+   "plain": "לטבוע",
+   "translit": "litbó'a",
+   "gloss": "to drown; to sink",
+   "pos": "verb",
+   "rank": 1286,
+   "tags": [
+    "b1",
+    "vt-sea"
    ]
   }
  ]

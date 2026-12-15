@@ -1,0 +1,191 @@
+{
+ "he": "טֶכְנוֹלוֹגְיָה בְּיוֹם יוֹם",
+ "title": "Everyday technology",
+ "section": "B1 · Vocabulary themes III",
+ "goal": "Talk about phones, apps, the internet and things that break.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Everyday technology",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**סֶלוּלָרִי**",
+     "selulári",
+     "mobile phone"
+    ],
+    [
+     "**מַטְעֵן**",
+     "mat'én",
+     "charger"
+    ],
+    [
+     "**סוֹלְלָה**",
+     "solelá",
+     "battery"
+    ],
+    [
+     "**אֹזְנִיּוֹת**",
+     "ozniyót",
+     "headphones"
+    ],
+    [
+     "**מַקְלֶדֶת**",
+     "maklédet",
+     "keyboard"
+    ],
+    [
+     "**עַכְבָּר**",
+     "akhbár",
+     "mouse"
+    ],
+    [
+     "**סִיסְמָה**",
+     "sismá",
+     "password"
+    ],
+    [
+     "**קֹבֶץ**",
+     "kóvets",
+     "file"
+    ],
+    [
+     "**תִּיקִיָּה**",
+     "tikiyá",
+     "folder"
+    ],
+    [
+     "**אַתָּר**",
+     "atár",
+     "website; site"
+    ],
+    [
+     "**אִינְטֶרְנֶט**",
+     "ínternet",
+     "internet"
+    ],
+    [
+     "**אַלְחוּטִי**",
+     "alkhutí",
+     "wireless; Wi-Fi"
+    ],
+    [
+     "**עִדְכּוּן**",
+     "idkún",
+     "update"
+    ],
+    [
+     "**תַּקָּלָה**",
+     "takalá",
+     "fault, glitch"
+    ],
+    [
+     "**לְהַטְעִין**",
+     "lehat'ín",
+     "to charge"
+    ],
+    [
+     "**לְהוֹרִיד**",
+     "lehoríd",
+     "to download; to take down"
+    ],
+    [
+     "**לְהַעֲלוֹת**",
+     "leha'alót",
+     "to upload; to raise"
+    ],
+    [
+     "**לִשְׁמֹר**",
+     "lishmór",
+     "to save; to keep"
+    ],
+    [
+     "**לִמְחֹק**",
+     "limkhók",
+     "to delete"
+    ],
+    [
+     "**לְהִתְחַבֵּר**",
+     "lehitkhabér",
+     "to log in; to connect"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Computer Hebrew is coined from old roots:** **מַקְלֶדֶת** 'keyboard' from ק־ל־ד 'to type', **מַטְעֵן** 'charger' from ט־ע־ן 'load', **אַלְחוּטִי** 'wireless' from *חוּט* 'wire'. The international words live alongside: in speech people say *הַוַּיְפַיי* rather than *הָאַלְחוּטִי*. *יֵשׁ תַּקָּלָה* 'there's a fault' is the sentence every help desk starts with."
+  },
+  {
+   "type": "vocab",
+   "title": "Everyday technology",
+   "tag": "vt-tech",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-tech",
+   "n": 10,
+   "words": [
+    "סֶלוּלָרִי",
+    "מַטְעֵן",
+    "סוֹלְלָה",
+    "אֹזְנִיּוֹת",
+    "מַקְלֶדֶת",
+    "עַכְבָּר",
+    "סִיסְמָה",
+    "קֹבֶץ",
+    "תִּיקִיָּה",
+    "אַתָּר",
+    "אִינְטֶרְנֶט",
+    "אַלְחוּטִי",
+    "עִדְכּוּן",
+    "תַּקָּלָה",
+    "לְהַטְעִין",
+    "לְהוֹרִיד",
+    "לְהַעֲלוֹת",
+    "לִשְׁמֹר",
+    "לִמְחֹק",
+    "לְהִתְחַבֵּר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-tech",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-tech",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "סֶלוּלָרִי",
+  "מַטְעֵן",
+  "סוֹלְלָה",
+  "אֹזְנִיּוֹת",
+  "מַקְלֶדֶת",
+  "עַכְבָּר",
+  "סִיסְמָה",
+  "קֹבֶץ",
+  "תִּיקִיָּה",
+  "אַתָּר",
+  "אִינְטֶרְנֶט",
+  "אַלְחוּטִי",
+  "עִדְכּוּן",
+  "תַּקָּלָה",
+  "לְהַטְעִין",
+  "לְהוֹרִיד",
+  "לְהַעֲלוֹת",
+  "לִשְׁמֹר",
+  "לִמְחֹק",
+  "לְהִתְחַבֵּר"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "he": "טִיסוֹת וּנְסִיעוֹת",
+ "title": "Travel and the airport",
+ "section": "B1 · Vocabulary themes III",
+ "goal": "Fly, check in, and deal with luggage and passports.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Travel and the airport",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**טִיסָה**",
+     "tisá",
+     "flight"
+    ],
+    [
+     "**מָטוֹס**",
+     "matós",
+     "plane"
+    ],
+    [
+     "**נְמַל תְּעוּפָה**",
+     "nemál te'ufá",
+     "airport"
+    ],
+    [
+     "**דַּרְכּוֹן**",
+     "darkón",
+     "passport"
+    ],
+    [
+     "**וִיזָה**",
+     "víza",
+     "visa"
+    ],
+    [
+     "**מִזְוָדָה**",
+     "mizvadá",
+     "suitcase"
+    ],
+    [
+     "**כְּבוּדָה**",
+     "kvudá",
+     "luggage"
+    ],
+    [
+     "**עֲלִיָּה לַמָּטוֹס**",
+     "aliyá lamatós",
+     "boarding"
+    ],
+    [
+     "**שַׁעַר**",
+     "shá'ar",
+     "gate"
+    ],
+    [
+     "**מְכֵס**",
+     "mekhés",
+     "customs"
+    ],
+    [
+     "**בִּקֹּרֶת גְּבוּלוֹת**",
+     "bikóret gvulót",
+     "passport control"
+    ],
+    [
+     "**דְּיוּטִי פְרִי**",
+     "dyúti fri",
+     "duty free"
+    ],
+    [
+     "**עִכּוּב**",
+     "ikúv",
+     "delay"
+    ],
+    [
+     "**הַמְרָאָה**",
+     "hamra'á",
+     "take-off"
+    ],
+    [
+     "**נְחִיתָה**",
+     "nekhitá",
+     "landing"
+    ],
+    [
+     "**הֲלוֹךְ וָשׁוֹב**",
+     "halókh vashóv",
+     "return (ticket), round trip"
+    ],
+    [
+     "**לָטוּס**",
+     "latús",
+     "to fly"
+    ],
+    [
+     "**לְהַמְרִיא**",
+     "lehamrí",
+     "to take off"
+    ],
+    [
+     "**לִנְחֹת**",
+     "linkhót",
+     "to land"
+    ],
+    [
+     "**לָאֲרֹז**",
+     "le'eróz",
+     "to pack"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Israel's main airport is נְתַבָּ\"ג** (*Natbag*, Ben Gurion), and expect **בִּטָּחוֹן** 'security' questions before check-in: *מִי אָרַז אֶת הַמִּזְוָדָה?* 'Who packed the case?' When the plane lands, Israelis famously clap. **לָטוּס** is the verb for any flying trip: *אֲנַחְנוּ טָסִים לְיָוָן* 'we're flying to Greece'."
+  },
+  {
+   "type": "vocab",
+   "title": "Travel and the airport",
+   "tag": "vt-travel",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-travel",
+   "n": 10,
+   "words": [
+    "טִיסָה",
+    "מָטוֹס",
+    "נְמַל תְּעוּפָה",
+    "דַּרְכּוֹן",
+    "וִיזָה",
+    "מִזְוָדָה",
+    "כְּבוּדָה",
+    "עֲלִיָּה לַמָּטוֹס",
+    "שַׁעַר",
+    "מְכֵס",
+    "בִּקֹּרֶת גְּבוּלוֹת",
+    "דְּיוּטִי פְרִי",
+    "עִכּוּב",
+    "הַמְרָאָה",
+    "נְחִיתָה",
+    "הֲלוֹךְ וָשׁוֹב",
+    "לָטוּס",
+    "לְהַמְרִיא",
+    "לִנְחֹת",
+    "לָאֲרֹז"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-travel",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-travel",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "טִיסָה",
+  "מָטוֹס",
+  "נְמַל תְּעוּפָה",
+  "דַּרְכּוֹן",
+  "וִיזָה",
+  "מִזְוָדָה",
+  "כְּבוּדָה",
+  "עֲלִיָּה לַמָּטוֹס",
+  "שַׁעַר",
+  "מְכֵס",
+  "בִּקֹּרֶת גְּבוּלוֹת",
+  "דְּיוּטִי פְרִי",
+  "עִכּוּב",
+  "הַמְרָאָה",
+  "נְחִיתָה",
+  "הֲלוֹךְ וָשׁוֹב",
+  "לָטוּס",
+  "לְהַמְרִיא",
+  "לִנְחֹת",
+  "לָאֲרֹז"
+ ]
+}

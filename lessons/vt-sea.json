@@ -1,0 +1,191 @@
+{
+ "he": "יָם וְחוֹף",
+ "title": "Sea and beach",
+ "section": "B1 · Vocabulary themes III",
+ "goal": "Spend a day at the beach and talk about the sea.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Sea and beach",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**גַּל**",
+     "gal",
+     "wave"
+    ],
+    [
+     "**חוֹל**",
+     "khol",
+     "sand"
+    ],
+    [
+     "**מַצִּיל**",
+     "matsíl",
+     "lifeguard"
+    ],
+    [
+     "**דֶּגֶל שָׁחֹר**",
+     "dégel shakhór",
+     "black flag (no swimming)"
+    ],
+    [
+     "**שִׁמְשִׁיָּה**",
+     "shimshiyá",
+     "beach umbrella"
+    ],
+    [
+     "**קְרֶם הֲגָנָה**",
+     "krem haganá",
+     "sunscreen"
+    ],
+    [
+     "**מַטְקוֹת**",
+     "matkót",
+     "matkot (beach paddle game)"
+    ],
+    [
+     "**מֶדוּזָה**",
+     "medúza",
+     "jellyfish"
+    ],
+    [
+     "**צְלִילָה**",
+     "tslilá",
+     "diving"
+    ],
+    [
+     "**גְּלִישָׁה**",
+     "glishá",
+     "surfing"
+    ],
+    [
+     "**שְׁקִיעָה**",
+     "shki'á",
+     "sunset"
+    ],
+    [
+     "**אִי**",
+     "i",
+     "island"
+    ],
+    [
+     "**נָמָל**",
+     "namál",
+     "port, harbour"
+    ],
+    [
+     "**סִירָה**",
+     "sirá",
+     "boat"
+    ],
+    [
+     "**אֳנִיָּה**",
+     "oniyá",
+     "ship"
+    ],
+    [
+     "**לְהִשְׁתַּזֵּף**",
+     "lehishtazéf",
+     "to sunbathe, tan"
+    ],
+    [
+     "**לִצְלֹל**",
+     "litslól",
+     "to dive"
+    ],
+    [
+     "**לִגְלֹשׁ**",
+     "liglósh",
+     "to surf"
+    ],
+    [
+     "**לִטְבֹּעַ**",
+     "litbó'a",
+     "to drown; to sink"
+    ],
+    [
+     "**מָלוּחַ**",
+     "malú'akh",
+     "salty"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The sound of the Israeli beach is מַטְקוֹת:** two wooden paddles and a small rubber ball, hit back and forth for hours along the waterline. Swim only where there's a **מַצִּיל**; a **דֶּגֶל שָׁחֹר** means swimming is forbidden. In early summer, swarms of **מֶדוּזוֹת** arrive on the Mediterranean coast and the news reports them like the weather."
+  },
+  {
+   "type": "vocab",
+   "title": "Sea and beach",
+   "tag": "vt-sea",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-sea",
+   "n": 10,
+   "words": [
+    "גַּל",
+    "חוֹל",
+    "מַצִּיל",
+    "דֶּגֶל שָׁחֹר",
+    "שִׁמְשִׁיָּה",
+    "קְרֶם הֲגָנָה",
+    "מַטְקוֹת",
+    "מֶדוּזָה",
+    "צְלִילָה",
+    "גְּלִישָׁה",
+    "שְׁקִיעָה",
+    "אִי",
+    "נָמָל",
+    "סִירָה",
+    "אֳנִיָּה",
+    "לְהִשְׁתַּזֵּף",
+    "לִצְלֹל",
+    "לִגְלֹשׁ",
+    "לִטְבֹּעַ",
+    "מָלוּחַ"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-sea",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-sea",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "גַּל",
+  "חוֹל",
+  "מַצִּיל",
+  "דֶּגֶל שָׁחֹר",
+  "שִׁמְשִׁיָּה",
+  "קְרֶם הֲגָנָה",
+  "מַטְקוֹת",
+  "מֶדוּזָה",
+  "צְלִילָה",
+  "גְּלִישָׁה",
+  "שְׁקִיעָה",
+  "אִי",
+  "נָמָל",
+  "סִירָה",
+  "אֳנִיָּה",
+  "לְהִשְׁתַּזֵּף",
+  "לִצְלֹל",
+  "לִגְלֹשׁ",
+  "לִטְבֹּעַ",
+  "מָלוּחַ"
+ ]
+}

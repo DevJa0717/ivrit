@@ -1,0 +1,191 @@
+{
+ "he": "לִמּוּדִים",
+ "title": "School and studies",
+ "section": "B1 · Vocabulary themes III",
+ "goal": "Talk about classes, exams and university.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "School and studies",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**כִּתָּה**",
+     "kitá",
+     "class; classroom; grade"
+    ],
+    [
+     "**שִׁעוּר**",
+     "shi'úr",
+     "lesson"
+    ],
+    [
+     "**שִׁעוּרֵי בַּיִת**",
+     "shi'urey báyit",
+     "homework"
+    ],
+    [
+     "**תַּלְמִיד**",
+     "talmíd",
+     "pupil"
+    ],
+    [
+     "**מְנַהֵל**",
+     "menahél",
+     "principal; manager"
+    ],
+    [
+     "**מִקְצוֹעַ**",
+     "miktsó'a",
+     "school subject; profession"
+    ],
+    [
+     "**צִיּוּן**",
+     "tsiyún",
+     "grade, mark"
+    ],
+    [
+     "**תְּעוּדָה**",
+     "te'udá",
+     "report card; certificate"
+    ],
+    [
+     "**הַפְסָקָה**",
+     "hafsaká",
+     "break"
+    ],
+    [
+     "**הַרְצָאָה**",
+     "hartsa'á",
+     "lecture"
+    ],
+    [
+     "**מַרְצֶה**",
+     "martsé",
+     "lecturer"
+    ],
+    [
+     "**סֶמֶסְטֶר**",
+     "seméster",
+     "semester"
+    ],
+    [
+     "**עֲבוֹדָה סֶמִינַרְיוֹנִית**",
+     "avodá seminaryonít",
+     "seminar paper"
+    ],
+    [
+     "**פַּקּוּלְטָה**",
+     "fakúlta",
+     "faculty"
+    ],
+    [
+     "**תּוֹאַר רִאשׁוֹן**",
+     "to'ar rishón",
+     "bachelor's degree"
+    ],
+    [
+     "**לְהִבָּחֵן**",
+     "lehibakhén",
+     "to sit an exam"
+    ],
+    [
+     "**לְהִרָשֵׁם**",
+     "lehirashém",
+     "to register"
+    ],
+    [
+     "**לְהַגִּישׁ**",
+     "lehagísh",
+     "to submit; to serve"
+    ],
+    [
+     "**לְסַיֵּם**",
+     "lesayém",
+     "to finish, graduate"
+    ],
+    [
+     "**לְהִכָּשֵׁל**",
+     "lehikashél",
+     "to fail"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Israeli grades run from 0 to 100,** and 55 or 56 is usually a pass at school, 60 at university. Classes are named by letter: *כִּתָּה א'* first grade to *כִּתָּה יב'* twelfth. **לְהִבָּחֵן** (nif'al) is to sit an exam; **לִבְחֹן** (pa'al) is to examine someone. **לְהַגִּישׁ** is to hand in work, and in a restaurant, to serve food."
+  },
+  {
+   "type": "vocab",
+   "title": "School and studies",
+   "tag": "vt-study",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-study",
+   "n": 10,
+   "words": [
+    "כִּתָּה",
+    "שִׁעוּר",
+    "שִׁעוּרֵי בַּיִת",
+    "תַּלְמִיד",
+    "מְנַהֵל",
+    "מִקְצוֹעַ",
+    "צִיּוּן",
+    "תְּעוּדָה",
+    "הַפְסָקָה",
+    "הַרְצָאָה",
+    "מַרְצֶה",
+    "סֶמֶסְטֶר",
+    "עֲבוֹדָה סֶמִינַרְיוֹנִית",
+    "פַּקּוּלְטָה",
+    "תּוֹאַר רִאשׁוֹן",
+    "לְהִבָּחֵן",
+    "לְהִרָשֵׁם",
+    "לְהַגִּישׁ",
+    "לְסַיֵּם",
+    "לְהִכָּשֵׁל"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-study",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-study",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "כִּתָּה",
+  "שִׁעוּר",
+  "שִׁעוּרֵי בַּיִת",
+  "תַּלְמִיד",
+  "מְנַהֵל",
+  "מִקְצוֹעַ",
+  "צִיּוּן",
+  "תְּעוּדָה",
+  "הַפְסָקָה",
+  "הַרְצָאָה",
+  "מַרְצֶה",
+  "סֶמֶסְטֶר",
+  "עֲבוֹדָה סֶמִינַרְיוֹנִית",
+  "פַּקּוּלְטָה",
+  "תּוֹאַר רִאשׁוֹן",
+  "לְהִבָּחֵן",
+  "לְהִרָשֵׁם",
+  "לְהַגִּישׁ",
+  "לְסַיֵּם",
+  "לְהִכָּשֵׁל"
+ ]
+}

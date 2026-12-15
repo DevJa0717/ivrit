@@ -625,6 +625,48 @@
    ]
   },
   {
+   "label": "B1 · Vocabulary themes III",
+   "title": "Travel, tech, studies, chores, symptoms, the beach",
+   "lessons": [
+    {
+     "id": "vt-travel",
+     "he": "טִיסוֹת וּנְסִיעוֹת",
+     "title": "Travel and the airport",
+     "file": "vt-travel.json"
+    },
+    {
+     "id": "vt-tech",
+     "he": "טֶכְנוֹלוֹגְיָה בְּיוֹם יוֹם",
+     "title": "Everyday technology",
+     "file": "vt-tech.json"
+    },
+    {
+     "id": "vt-study",
+     "he": "לִמּוּדִים",
+     "title": "School and studies",
+     "file": "vt-study.json"
+    },
+    {
+     "id": "vt-chores",
+     "he": "עֲבוֹדוֹת בַּיִת וְתִקּוּנִים",
+     "title": "Housework and repairs",
+     "file": "vt-chores.json"
+    },
+    {
+     "id": "vt-symptoms",
+     "he": "תַּסְמִינִים",
+     "title": "Symptoms and the pharmacy",
+     "file": "vt-symptoms.json"
+    },
+    {
+     "id": "vt-sea",
+     "he": "יָם וְחוֹף",
+     "title": "Sea and beach",
+     "file": "vt-sea.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Dialogues",
    "title": "Complain, apply, deal, celebrate",
    "lessons": [

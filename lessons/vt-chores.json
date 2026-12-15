@@ -1,0 +1,191 @@
+{
+ "he": "עֲבוֹדוֹת בַּיִת וְתִקּוּנִים",
+ "title": "Housework and repairs",
+ "section": "B1 · Vocabulary themes III",
+ "goal": "Talk about chores and things that need fixing.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Housework and repairs",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**כְּבִיסָה**",
+     "kvisá",
+     "laundry"
+    ],
+    [
+     "**כֵּלִים**",
+     "kelím",
+     "dishes"
+    ],
+    [
+     "**מְדִיחַ כֵּלִים**",
+     "medí'akh kelím",
+     "dishwasher"
+    ],
+    [
+     "**שׁוֹאֵב אָבָק**",
+     "sho'év avák",
+     "vacuum cleaner"
+    ],
+    [
+     "**אָבָק**",
+     "avák",
+     "dust"
+    ],
+    [
+     "**זֶבֶל**",
+     "zével",
+     "rubbish"
+    ],
+    [
+     "**פַּח**",
+     "pakh",
+     "bin"
+    ],
+    [
+     "**דְּלִיפָה**",
+     "dlifá",
+     "leak"
+    ],
+    [
+     "**נוּרָה**",
+     "nurá",
+     "light bulb"
+    ],
+    [
+     "**בֶּרֶז**",
+     "bérez",
+     "tap"
+    ],
+    [
+     "**מַבְרֵג**",
+     "mavrég",
+     "screwdriver"
+    ],
+    [
+     "**פַּטִּישׁ**",
+     "patísh",
+     "hammer"
+    ],
+    [
+     "**מַסְמֵר**",
+     "masmér",
+     "nail"
+    ],
+    [
+     "**סְפוֹנְגָּ'ה**",
+     "sponjá",
+     "floor-washing"
+    ],
+    [
+     "**לְכַבֵּס**",
+     "lekhabés",
+     "to do laundry"
+    ],
+    [
+     "**לִשְׁטֹף**",
+     "lishtóf",
+     "to wash (floor, dishes)"
+    ],
+    [
+     "**לְסַדֵּר**",
+     "lesadér",
+     "to tidy, arrange"
+    ],
+    [
+     "**לְתַקֵּן**",
+     "letakén",
+     "to fix, correct"
+    ],
+    [
+     "**לְהַחְלִיף**",
+     "lehakhlíf",
+     "to replace, change"
+    ],
+    [
+     "**לִתְלוֹת**",
+     "litlót",
+     "to hang"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**סְפוֹנְגָּ'ה** is a uniquely Israeli word: washing the stone floor by flooding it with water and pushing it out with a squeegee on a stick, the **מַגָּב**. Israeli flats have tiled floors and drains for exactly this. *לַעֲשׂוֹת סְפוֹנְגָּ'ה* is a Friday ritual before Shabbat in many homes."
+  },
+  {
+   "type": "vocab",
+   "title": "Housework and repairs",
+   "tag": "vt-chores",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-chores",
+   "n": 10,
+   "words": [
+    "כְּבִיסָה",
+    "כֵּלִים",
+    "מְדִיחַ כֵּלִים",
+    "שׁוֹאֵב אָבָק",
+    "אָבָק",
+    "זֶבֶל",
+    "פַּח",
+    "דְּלִיפָה",
+    "נוּרָה",
+    "בֶּרֶז",
+    "מַבְרֵג",
+    "פַּטִּישׁ",
+    "מַסְמֵר",
+    "סְפוֹנְגָּ'ה",
+    "לְכַבֵּס",
+    "לִשְׁטֹף",
+    "לְסַדֵּר",
+    "לְתַקֵּן",
+    "לְהַחְלִיף",
+    "לִתְלוֹת"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-chores",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-chores",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "כְּבִיסָה",
+  "כֵּלִים",
+  "מְדִיחַ כֵּלִים",
+  "שׁוֹאֵב אָבָק",
+  "אָבָק",
+  "זֶבֶל",
+  "פַּח",
+  "דְּלִיפָה",
+  "נוּרָה",
+  "בֶּרֶז",
+  "מַבְרֵג",
+  "פַּטִּישׁ",
+  "מַסְמֵר",
+  "סְפוֹנְגָּ'ה",
+  "לְכַבֵּס",
+  "לִשְׁטֹף",
+  "לְסַדֵּר",
+  "לְתַקֵּן",
+  "לְהַחְלִיף",
+  "לִתְלוֹת"
+ ]
+}

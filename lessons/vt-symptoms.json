@@ -1,0 +1,191 @@
+{
+ "he": "תַּסְמִינִים",
+ "title": "Symptoms and the pharmacy",
+ "section": "B1 · Vocabulary themes III",
+ "goal": "Describe how you feel and get the right medicine.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Symptoms and the pharmacy",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**כְּאֵב רֹאשׁ**",
+     "ke'év rosh",
+     "headache"
+    ],
+    [
+     "**כְּאֵב גָּרוֹן**",
+     "ke'év garón",
+     "sore throat"
+    ],
+    [
+     "**שִׁעוּל**",
+     "shi'úl",
+     "cough"
+    ],
+    [
+     "**נַזֶּלֶת**",
+     "nazélet",
+     "runny nose"
+    ],
+    [
+     "**צִנּוּן**",
+     "tsinún",
+     "cold (illness)"
+    ],
+    [
+     "**שַׁפַּעַת**",
+     "shapá'at",
+     "flu"
+    ],
+    [
+     "**סְחַרְחֹרֶת**",
+     "skharkhóret",
+     "dizziness"
+    ],
+    [
+     "**בְּחִילָה**",
+     "bkhilá",
+     "nausea"
+    ],
+    [
+     "**שִׁלְשׁוּל**",
+     "shilshúl",
+     "diarrhoea"
+    ],
+    [
+     "**פְּרִיחָה**",
+     "prikhá",
+     "rash; blooming"
+    ],
+    [
+     "**אַלֶּרְגְּיָה**",
+     "alérgya",
+     "allergy"
+    ],
+    [
+     "**פֶּצַע**",
+     "pétsa",
+     "wound"
+    ],
+    [
+     "**פְּלַסְטֶר**",
+     "pláster",
+     "plaster, band-aid"
+    ],
+    [
+     "**מַשְׁכֵּךְ כְּאֵבִים**",
+     "mashkhékh ke'evím",
+     "painkiller"
+    ],
+    [
+     "**אַנְטִיבְּיוֹטִיקָה**",
+     "antibiyótika",
+     "antibiotics"
+    ],
+    [
+     "**מַדְחֹם**",
+     "madkhóm",
+     "thermometer"
+    ],
+    [
+     "**לְהִשְׁתַּעֵל**",
+     "lehishta'él",
+     "to cough"
+    ],
+    [
+     "**לְהַקִּיא**",
+     "lehakí",
+     "to vomit"
+    ],
+    [
+     "**לְהֵרָפֵא**",
+     "leherafé",
+     "to recover, heal"
+    ],
+    [
+     "**רְפוּאָה שְׁלֵמָה**",
+     "refu'á shlemá",
+     "get well soon"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Pain is said with the verb כּוֹאֵב and the dative:** *כּוֹאֵב לִי הָרֹאשׁ* 'my head hurts', *כּוֹאֶבֶת לִי הַבֶּטֶן* (בֶּטֶן is feminine). To someone ill you say **רְפוּאָה שְׁלֵמָה**, 'a complete healing'. The everyday painkiller is called by its brand: *אָקָמוֹל*."
+  },
+  {
+   "type": "vocab",
+   "title": "Symptoms and the pharmacy",
+   "tag": "vt-symptoms",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-symptoms",
+   "n": 10,
+   "words": [
+    "כְּאֵב רֹאשׁ",
+    "כְּאֵב גָּרוֹן",
+    "שִׁעוּל",
+    "נַזֶּלֶת",
+    "צִנּוּן",
+    "שַׁפַּעַת",
+    "סְחַרְחֹרֶת",
+    "בְּחִילָה",
+    "שִׁלְשׁוּל",
+    "פְּרִיחָה",
+    "אַלֶּרְגְּיָה",
+    "פֶּצַע",
+    "פְּלַסְטֶר",
+    "מַשְׁכֵּךְ כְּאֵבִים",
+    "אַנְטִיבְּיוֹטִיקָה",
+    "מַדְחֹם",
+    "לְהִשְׁתַּעֵל",
+    "לְהַקִּיא",
+    "לְהֵרָפֵא",
+    "רְפוּאָה שְׁלֵמָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-symptoms",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-symptoms",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "כְּאֵב רֹאשׁ",
+  "כְּאֵב גָּרוֹן",
+  "שִׁעוּל",
+  "נַזֶּלֶת",
+  "צִנּוּן",
+  "שַׁפַּעַת",
+  "סְחַרְחֹרֶת",
+  "בְּחִילָה",
+  "שִׁלְשׁוּל",
+  "פְּרִיחָה",
+  "אַלֶּרְגְּיָה",
+  "פֶּצַע",
+  "פְּלַסְטֶר",
+  "מַשְׁכֵּךְ כְּאֵבִים",
+  "אַנְטִיבְּיוֹטִיקָה",
+  "מַדְחֹם",
+  "לְהִשְׁתַּעֵל",
+  "לְהַקִּיא",
+  "לְהֵרָפֵא",
+  "רְפוּאָה שְׁלֵמָה"
+ ]
+}
