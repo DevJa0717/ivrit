@@ -1034,6 +1034,33 @@
    ]
   },
   {
+   "label": "B2 · Short stories",
+   "title": "Original stories: work, memory, travel",
+   "lessons": [
+    {
+     "id": "story-b2-exit",
+     "he": "הָאֶקְזִיט שֶׁלֹּא הָיָה",
+     "title": "The exit that never was",
+     "file": "story-b2-exit.json",
+     "reading": true
+    },
+    {
+     "id": "story-b2-grandpa",
+     "he": "הָעִבְרִית שֶׁל סַבָּא",
+     "title": "Grandpa's Hebrew",
+     "file": "story-b2-grandpa.json",
+     "reading": true
+    },
+    {
+     "id": "story-b2-eilat",
+     "he": "מִשְׁמֶרֶת לַיְלָה בְּאֵילַת",
+     "title": "Night shift in Eilat",
+     "file": "story-b2-eilat.json",
+     "reading": true
+    }
+   ]
+  },
+  {
    "label": "C1 · Unit 11",
    "title": "The layers of Hebrew",
    "lessons": [

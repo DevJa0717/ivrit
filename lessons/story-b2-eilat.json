@@ -1,0 +1,217 @@
+{
+ "he": "מִשְׁמֶרֶת לַיְלָה בְּאֵילַת",
+ "title": "Night shift in Eilat",
+ "section": "B2 · Short stories",
+ "goal": "A hotel receptionist, a lost guest and a sunrise over the Red Sea.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original story at B2: longer sentences, past and conditional forms, and some literary vocabulary. Read once without stopping, then again with the glosses. Open the English only at the end."
+  },
+  {
+   "type": "reading",
+   "title": "משמרת לילה באילת",
+   "text": "בשלוש לפנות בוקר לובי המלון באילת שקט כמו מדבר. מאיה, פקידת הקבלה, פותרת תשבץ ומחכה שהמשמרת תיגמר. היא בת עשרים ושתיים, חסכה כסף לטיול בדרום אמריקה, ועוד חודשיים היא טסה.\n\nהדלת המסתובבת זזה, ונכנס בחור צעיר עם תרמיל ענקי ועיניים אדומות. \"יש לכם חדר?\" שאל באנגלית. הוא סיפר שהגיע מירדן, שהאוטובוס התקלקל באמצע הערבה ושהוא הלך ברגל מהגבול.\n\nלא היה חדר פנוי. המלון היה מלא בגלל חופשת חנוכה. מאיה ידעה שהנוהל ברור: לשלוח אותו לאכסניה בעיר. אבל היא ראתה כמה הוא עייף, ונזכרה שגם היא תהיה בעוד חודשיים בחורה עם תרמיל בארץ זרה.\n\nהיא הכינה לו קפה, נתנה לו שמיכה מהמחסן והרשתה לו לישון על הספה בלובי עד הבוקר. \"אם המנהל שואל,\" אמרה, \"אתה אורח שמחכה למונית.\"\n\nבשש הוא התעורר, הסתכל מהחלון ונשאר בלי מילים: השמש עלתה מעל הרי אדום וצבעה את הים האדום בוורוד. \"עכשיו אני מבין למה באתי,\" אמר.\n\nלפני שהלך, הוא כתב לה על פתק את הכתובת של משפחתו בפרו. \"כשתגיעי ללימה,\" כתב, \"יש לך ספה.\"",
+   "en": "At three in the morning the lobby of the Eilat hotel is as quiet as the desert. Maya, the receptionist, does a crossword and waits for the shift to end. She's twenty-two, has saved money for a trip to South America, and in two months she flies.\n\nThe revolving door moves, and in comes a young man with a huge backpack and red eyes. 'Do you have a room?' he asked in English. He said he'd come from Jordan, that the bus broke down in the middle of the Arava and that he'd walked from the border.\n\nThere was no free room. The hotel was full because of the Hanukkah holiday. Maya knew the procedure was clear: send him to a hostel in town. But she saw how tired he was, and remembered that in two months she too would be a girl with a backpack in a foreign country.\n\nShe made him coffee, gave him a blanket from the storeroom and let him sleep on the lobby sofa until morning. 'If the manager asks,' she said, 'you're a guest waiting for a taxi.'\n\nAt six he woke, looked out of the window and was left speechless: the sun was rising over the mountains of Edom and colouring the Red Sea pink. 'Now I understand why I came,' he said.\n\nBefore he left, he wrote her the address of his family in Peru on a note. 'When you get to Lima,' he wrote, 'you have a sofa.'",
+   "questions": [
+    {
+     "prompt": "Why was there no room?",
+     "answer": "The hotel was full for the Hanukkah holiday",
+     "options": [
+      "The hotel was full for the Hanukkah holiday",
+      "The hotel was closed",
+      "He had no passport",
+      "Maya didn't want him"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why did Maya break the rules?",
+     "answer": "She'd soon be a backpacker abroad herself",
+     "options": [
+      "She'd soon be a backpacker abroad herself",
+      "The manager told her to",
+      "He paid her",
+      "He was a friend"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did he see at six?",
+     "answer": "Sunrise over the Edom mountains turning the sea pink",
+     "options": [
+      "Sunrise over the Edom mountains turning the sea pink",
+      "A storm",
+      "The bus arriving",
+      "The manager"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does the note offer?",
+     "answer": "A sofa at his family's home in Lima",
+     "options": [
+      "A sofa at his family's home in Lima",
+      "Money",
+      "A job in Peru",
+      "A plane ticket"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "פקידת הקבלה": "receptionist (f.)",
+    "תשבץ": "crossword",
+    "המסתובבת": "revolving",
+    "תרמיל": "backpack",
+    "התקלקל": "broke down",
+    "הערבה": "the Arava (desert valley)",
+    "הנוהל": "the procedure",
+    "לאכסניה": "to a hostel",
+    "המחסן": "the storeroom",
+    "הרשתה": "allowed",
+    "בלי מילים": "speechless",
+    "פתק": "note"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**פקידת הקבלה** means…",
+     "answer": "receptionist (f.)",
+     "options": [
+      "receptionist (f.)",
+      "note",
+      "crossword",
+      "the procedure"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תשבץ** means…",
+     "answer": "crossword",
+     "options": [
+      "crossword",
+      "to a hostel",
+      "allowed",
+      "revolving"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**המסתובבת** means…",
+     "answer": "revolving",
+     "options": [
+      "revolving",
+      "speechless",
+      "note",
+      "to a hostel"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תרמיל** means…",
+     "answer": "backpack",
+     "options": [
+      "backpack",
+      "allowed",
+      "the Arava (desert valley)",
+      "broke down"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**התקלקל** means…",
+     "answer": "broke down",
+     "options": [
+      "broke down",
+      "the storeroom",
+      "speechless",
+      "note"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הערבה** means…",
+     "answer": "the Arava (desert valley)",
+     "options": [
+      "the Arava (desert valley)",
+      "backpack",
+      "allowed",
+      "receptionist (f.)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הנוהל** means…",
+     "answer": "the procedure",
+     "options": [
+      "the procedure",
+      "the Arava (desert valley)",
+      "the storeroom",
+      "broke down"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לאכסניה** means…",
+     "answer": "to a hostel",
+     "options": [
+      "to a hostel",
+      "allowed",
+      "speechless",
+      "the storeroom"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**המחסן** means…",
+     "answer": "the storeroom",
+     "options": [
+      "the storeroom",
+      "backpack",
+      "allowed",
+      "the Arava (desert valley)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הרשתה** means…",
+     "answer": "allowed",
+     "options": [
+      "allowed",
+      "broke down",
+      "note",
+      "to a hostel"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בלי מילים** means…",
+     "answer": "speechless",
+     "options": [
+      "speechless",
+      "revolving",
+      "the storeroom",
+      "the procedure"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פתק** means…",
+     "answer": "note",
+     "options": [
+      "note",
+      "revolving",
+      "crossword",
+      "broke down"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

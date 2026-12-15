@@ -1,0 +1,205 @@
+{
+ "he": "הָעִבְרִית שֶׁל סַבָּא",
+ "title": "Grandpa's Hebrew",
+ "section": "B2 · Short stories",
+ "goal": "A grandson discovers how his grandfather learned Hebrew in a 1950s transit camp.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original story at B2: longer sentences, past and conditional forms, and some literary vocabulary. Read once without stopping, then again with the glosses. Open the English only at the end."
+  },
+  {
+   "type": "reading",
+   "title": "העברית של סבא",
+   "text": "כשהייתי ילד, חשבתי שסבא שלי מדבר עברית מצחיקה. הוא אמר \"אוטו־בוס\" בהפרדה, \"ממתקים\" במקום \"סוכריות\", ותמיד הקפיד על \"אני אלך\" ולא \"אני ילך\", כמו שאמרנו אנחנו. רק כשהתחלתי ללמוד היסטוריה בתיכון הבנתי מאיפה העברית הזאת באה.\n\nסבא עלה מעיראק ב־1951, בגיל שתים־עשרה. המשפחה גרה שנתיים במעברה ליד פרדס חנה: אוהלים, אחר כך פחונים, בוץ בחורף ואבק בקיץ. אביו, שהיה סוחר מכובד בבגדד, עבד בסלילת כבישים. אמו לא למדה עברית אף פעם.\n\nאבל סבא הלך לאולפן ערב שפתחו במעברה, והמורה שלו הייתה חיילת בת תשע־עשרה מירושלים. \"היא לימדה אותנו מהתנ\"ך ומהעיתון,\" סיפר לי. \"ומי שדיבר ערבית בכיתה היה צריך לשיר שיר בעברית מול כולם.\"\n\nשאלתי אותו פעם אם הוא כועס על מה שעבר. הוא שתק רגע. \"כעסתי,\" אמר. \"על הפחונים, על איך שדיברו עלינו, על אבא שלי שאיבד את הכבוד שלו. אבל את העברית אף אחד לא נתן לי. אותה לקחתי בעצמי.\"\n\nהשנה נולדה לי בת. אני מדבר איתה עברית, ולפעמים, בלי לשים לב, אני אומר \"ממתקים\".",
+   "en": "When I was a child I thought my grandfather spoke funny Hebrew. He said 'auto-bus' in two parts, 'mamtakim' instead of 'sukariyot' for sweets, and always insisted on 'ani elekh' and not 'ani yelekh', as we said. Only when I began studying history in high school did I understand where that Hebrew came from.\n\nGrandpa immigrated from Iraq in 1951, aged twelve. The family lived for two years in a transit camp near Pardes Hanna: tents, then tin huts, mud in winter and dust in summer. His father, who had been a respected merchant in Baghdad, worked paving roads. His mother never learned Hebrew.\n\nBut Grandpa went to an evening ulpan they opened in the camp, and his teacher was a nineteen-year-old soldier from Jerusalem. 'She taught us from the Bible and the newspaper,' he told me. 'And whoever spoke Arabic in class had to sing a Hebrew song in front of everyone.'\n\nI once asked him if he was angry about what he went through. He was silent a moment. 'I was angry,' he said. 'About the tin huts, about how they talked about us, about my father who lost his dignity. But nobody gave me Hebrew. That I took myself.'\n\nThis year I had a daughter. I speak Hebrew with her, and sometimes, without noticing, I say 'mamtakim'.",
+   "questions": [
+    {
+     "prompt": "What is a מעברה?",
+     "answer": "A 1950s immigrant transit camp",
+     "options": [
+      "A 1950s immigrant transit camp",
+      "A kibbutz",
+      "An army base",
+      "A school"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who taught Grandpa Hebrew?",
+     "answer": "A young soldier from Jerusalem",
+     "options": [
+      "A young soldier from Jerusalem",
+      "His mother",
+      "A rabbi from Baghdad",
+      "His grandson"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did Grandpa resent?",
+     "answer": "The huts, how people talked about them, his father's lost dignity",
+     "options": [
+      "The huts, how people talked about them, his father's lost dignity",
+      "Learning Hebrew",
+      "Leaving the army",
+      "His teacher"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does the narrator's 'mamtakim' at the end show?",
+     "answer": "Grandpa's Hebrew lives on in him",
+     "options": [
+      "Grandpa's Hebrew lives on in him",
+      "He forgot modern Hebrew",
+      "He speaks Arabic at home",
+      "His daughter corrected him"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "בהפרדה": "separately, split",
+    "הקפיד": "was strict about, insisted on",
+    "מעברה": "transit camp (1950s)",
+    "פחונים": "tin huts",
+    "בוץ": "mud",
+    "סוחר": "merchant",
+    "מכובד": "respected",
+    "בסלילת כבישים": "in road-paving",
+    "התנ\"ך": "the Bible",
+    "שתק": "was silent",
+    "הכבוד": "the dignity, honour"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**בהפרדה** means…",
+     "answer": "separately, split",
+     "options": [
+      "separately, split",
+      "tin huts",
+      "the Bible",
+      "was strict about, insisted on"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הקפיד** means…",
+     "answer": "was strict about, insisted on",
+     "options": [
+      "was strict about, insisted on",
+      "separately, split",
+      "transit camp (1950s)",
+      "was silent"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מעברה** means…",
+     "answer": "transit camp (1950s)",
+     "options": [
+      "transit camp (1950s)",
+      "tin huts",
+      "was silent",
+      "the Bible"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פחונים** means…",
+     "answer": "tin huts",
+     "options": [
+      "tin huts",
+      "separately, split",
+      "in road-paving",
+      "was silent"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בוץ** means…",
+     "answer": "mud",
+     "options": [
+      "mud",
+      "tin huts",
+      "respected",
+      "was strict about, insisted on"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סוחר** means…",
+     "answer": "merchant",
+     "options": [
+      "merchant",
+      "the Bible",
+      "was silent",
+      "transit camp (1950s)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מכובד** means…",
+     "answer": "respected",
+     "options": [
+      "respected",
+      "the dignity, honour",
+      "merchant",
+      "the Bible"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בסלילת כבישים** means…",
+     "answer": "in road-paving",
+     "options": [
+      "in road-paving",
+      "the Bible",
+      "was strict about, insisted on",
+      "the dignity, honour"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**התנ\"ך** means…",
+     "answer": "the Bible",
+     "options": [
+      "the Bible",
+      "separately, split",
+      "respected",
+      "the dignity, honour"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שתק** means…",
+     "answer": "was silent",
+     "options": [
+      "was silent",
+      "in road-paving",
+      "the Bible",
+      "was strict about, insisted on"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הכבוד** means…",
+     "answer": "the dignity, honour",
+     "options": [
+      "the dignity, honour",
+      "the Bible",
+      "mud",
+      "in road-paving"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "he": "הָאֶקְזִיט שֶׁלֹּא הָיָה",
+ "title": "The exit that never was",
+ "section": "B2 · Short stories",
+ "goal": "A start-up founder, a failed deal and what came after.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "An original story at B2: longer sentences, past and conditional forms, and some literary vocabulary. Read once without stopping, then again with the glosses. Open the English only at the end."
+  },
+  {
+   "type": "reading",
+   "title": "האקזיט שלא היה",
+   "text": "שלוש שנים עבד גיא על הסטארט־אפ שלו, אפליקציה שמחברת בין חקלאים קטנים למסעדות. הוא גייס שני שותפים, ארבעה מתכנתים וכמה מיליוני דולרים ממשקיעים שהאמינו בו. בלילות הוא ישן במשרד, ובימי שישי הסביר להוריו, בפעם המאה, מה בדיוק הוא עושה.\n\nבחורף האחרון הגיעה הצעה: חברת מזון אמריקאית גדולה רצתה לקנות את החברה. הסכום היה כזה שגיא לא העז לומר אותו בקול. הוא כבר דמיין את הכותרת בעיתון הכלכלי.\n\nשבועיים לפני החתימה, החברה האמריקאית הודיעה במייל קצר כי \"בעקבות שינויים בסדרי העדיפויות\" היא מושכת את ההצעה. גיא קרא את המייל שלוש פעמים, סגר את המחשב והלך לים.\n\nבחודשים שאחר כך הוא נאלץ לפטר את כל העובדים. אחד המתכנתים, שלא דיבר איתו כמעט שנה, שלח לו הודעה: \"אל תתבייש. כולם פה נכשלו לפחות פעם אחת. זה כמו טירונות.\"\n\nהיום גיא מלמד קורס ליזמים צעירים באוניברסיטה. השיעור הראשון שלו נקרא \"איך להיכשל נכון\". הוא מתחיל אותו תמיד באותו משפט: \"בישראל, כישלון הוא לא סוף הסיפור. הוא קורות החיים.\"",
+   "en": "For three years Guy worked on his start-up, an app connecting small farmers with restaurants. He recruited two partners, four programmers and several million dollars from investors who believed in him. At night he slept in the office, and on Fridays he explained to his parents, for the hundredth time, what exactly he does.\n\nLast winter an offer came: a big American food company wanted to buy the firm. The sum was such that Guy didn't dare say it out loud. He was already imagining the headline in the business paper.\n\nTwo weeks before signing, the American company announced in a short email that 'following changes in priorities' it was withdrawing the offer. Guy read the email three times, shut the computer and went to the sea.\n\nIn the months that followed he had to let all the employees go. One of the programmers, who had barely spoken to him for a year, sent him a message: 'Don't be ashamed. Everyone here has failed at least once. It's like basic training.'\n\nToday Guy teaches a course for young entrepreneurs at the university. His first class is called 'How to fail properly'. He always opens it with the same sentence: 'In Israel, failure isn't the end of the story. It's your CV.'",
+   "questions": [
+    {
+     "prompt": "What did Guy's app do?",
+     "answer": "Connected small farmers with restaurants",
+     "options": [
+      "Connected small farmers with restaurants",
+      "Sold food to Americans",
+      "Helped investors find start-ups",
+      "Taught programming"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Why did the deal fail?",
+     "answer": "The buyer withdrew, citing changed priorities",
+     "options": [
+      "The buyer withdrew, citing changed priorities",
+      "Guy refused the price",
+      "The investors objected",
+      "The app stopped working"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did the programmer compare failure to?",
+     "answer": "Basic training",
+     "options": [
+      "Basic training",
+      "A holiday",
+      "A wedding",
+      "An exam"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the point of Guy's last sentence?",
+     "answer": "Failure is part of your record, not the end",
+     "options": [
+      "Failure is part of your record, not the end",
+      "Failure ends a career",
+      "CVs should hide failures",
+      "Only Israelis fail"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "גייס": "recruited; raised (money)",
+    "שותפים": "partners",
+    "משקיעים": "investors",
+    "העז": "dared",
+    "דמיין": "imagined",
+    "החתימה": "the signing",
+    "סדרי העדיפויות": "priorities",
+    "מושכת": "withdraws",
+    "נאלץ": "was forced",
+    "לפטר": "to fire",
+    "תתבייש": "be ashamed (don't)",
+    "נכשלו": "failed",
+    "ליזמים": "for entrepreneurs",
+    "כישלון": "failure"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**גייס** means…",
+     "answer": "recruited; raised (money)",
+     "options": [
+      "recruited; raised (money)",
+      "imagined",
+      "to fire",
+      "for entrepreneurs"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שותפים** means…",
+     "answer": "partners",
+     "options": [
+      "partners",
+      "dared",
+      "imagined",
+      "for entrepreneurs"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**משקיעים** means…",
+     "answer": "investors",
+     "options": [
+      "investors",
+      "to fire",
+      "the signing",
+      "withdraws"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**העז** means…",
+     "answer": "dared",
+     "options": [
+      "dared",
+      "to fire",
+      "was forced",
+      "failure"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דמיין** means…",
+     "answer": "imagined",
+     "options": [
+      "imagined",
+      "to fire",
+      "failed",
+      "priorities"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**החתימה** means…",
+     "answer": "the signing",
+     "options": [
+      "the signing",
+      "be ashamed (don't)",
+      "failed",
+      "priorities"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סדרי העדיפויות** means…",
+     "answer": "priorities",
+     "options": [
+      "priorities",
+      "withdraws",
+      "imagined",
+      "failure"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מושכת** means…",
+     "answer": "withdraws",
+     "options": [
+      "withdraws",
+      "for entrepreneurs",
+      "recruited; raised (money)",
+      "partners"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נאלץ** means…",
+     "answer": "was forced",
+     "options": [
+      "was forced",
+      "recruited; raised (money)",
+      "to fire",
+      "imagined"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לפטר** means…",
+     "answer": "to fire",
+     "options": [
+      "to fire",
+      "recruited; raised (money)",
+      "withdraws",
+      "failed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תתבייש** means…",
+     "answer": "be ashamed (don't)",
+     "options": [
+      "be ashamed (don't)",
+      "investors",
+      "the signing",
+      "to fire"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נכשלו** means…",
+     "answer": "failed",
+     "options": [
+      "failed",
+      "imagined",
+      "the signing",
+      "withdraws"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**ליזמים** means…",
+     "answer": "for entrepreneurs",
+     "options": [
+      "for entrepreneurs",
+      "failure",
+      "be ashamed (don't)",
+      "dared"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**כישלון** means…",
+     "answer": "failure",
+     "options": [
+      "failure",
+      "for entrepreneurs",
+      "recruited; raised (money)",
+      "withdraws"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}
