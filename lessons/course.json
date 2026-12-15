@@ -369,6 +369,18 @@
      "he": "תֹּאַר הַפֹּעַל וּמִלִּים קְטַנּוֹת",
      "title": "Core adverbs: when, how often, how much",
      "file": "core-adverbs.json"
+    },
+    {
+     "id": "core-nouns-things",
+     "he": "שְׁמוֹת עֶצֶם: חֲפָצִים",
+     "title": "Core nouns 1: things around you",
+     "file": "core-nouns-things.json"
+    },
+    {
+     "id": "core-nouns-ideas",
+     "he": "שְׁמוֹת עֶצֶם: רַעֲיוֹנוֹת",
+     "title": "Core nouns 2: ideas, situations, words",
+     "file": "core-nouns-ideas.json"
     }
    ]
   },

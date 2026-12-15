@@ -12354,6 +12354,838 @@
     "b2",
     "vt-arts"
    ]
+  },
+  {
+   "lemma": "בַּקְבּוּק",
+   "plain": "בקבוק",
+   "translit": "bakbúk",
+   "gloss": "bottle",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1008,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "צַלַּחַת",
+   "plain": "צלחת",
+   "translit": "tsalákhat",
+   "gloss": "plate",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1009,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "כַּף",
+   "plain": "כף",
+   "translit": "kaf",
+   "gloss": "spoon",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1010,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "כַּפִּית",
+   "plain": "כפית",
+   "translit": "kapít",
+   "gloss": "teaspoon",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1011,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַזְלֵג",
+   "plain": "מזלג",
+   "translit": "mazlég",
+   "gloss": "fork",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1012,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "סַכִּין",
+   "plain": "סכין",
+   "translit": "sakín",
+   "gloss": "knife",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1013,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "נְיָר",
+   "plain": "נייר",
+   "translit": "neyár",
+   "gloss": "paper",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1014,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "עֵט",
+   "plain": "עט",
+   "translit": "et",
+   "gloss": "pen",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1015,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "עִפָּרוֹן",
+   "plain": "עיפרון",
+   "translit": "iparón",
+   "gloss": "pencil",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1016,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַחְבֶּרֶת",
+   "plain": "מחברת",
+   "translit": "makhbéret",
+   "gloss": "notebook",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1017,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "שָׁעוֹן",
+   "plain": "שעון",
+   "translit": "sha'ón",
+   "gloss": "clock, watch",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1018,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַחְשֵׁב",
+   "plain": "מחשב",
+   "translit": "makhshév",
+   "gloss": "computer",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1019,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מָסָךְ",
+   "plain": "מסך",
+   "translit": "masákh",
+   "gloss": "screen",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1020,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַתָּנָה",
+   "plain": "מתנה",
+   "translit": "mataná",
+   "gloss": "gift",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1021,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "תְּמוּנָה",
+   "plain": "תמונה",
+   "translit": "tmuná",
+   "gloss": "picture, photo",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1022,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "קִיר",
+   "plain": "קיר",
+   "translit": "kir",
+   "gloss": "wall",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1023,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "רִצְפָּה",
+   "plain": "רצפה",
+   "translit": "ritspá",
+   "gloss": "floor",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1024,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "תִּקְרָה",
+   "plain": "תקרה",
+   "translit": "tikrá",
+   "gloss": "ceiling",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1025,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "גַּג",
+   "plain": "גג",
+   "translit": "gag",
+   "gloss": "roof",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1026,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "גִּנָּה",
+   "plain": "גינה",
+   "translit": "giná",
+   "gloss": "garden; small park",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1027,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "חֲבִילָה",
+   "plain": "חבילה",
+   "translit": "khavilá",
+   "gloss": "parcel, package",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1028,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "דֹּאַר",
+   "plain": "דואר",
+   "translit": "dó'ar",
+   "gloss": "post, mail",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1029,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מִטְרִיָּה",
+   "plain": "מטרייה",
+   "translit": "mitriyá",
+   "gloss": "umbrella",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1030,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "אַרְנָק",
+   "plain": "ארנק",
+   "translit": "arnák",
+   "gloss": "wallet, purse",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1031,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַפָּה",
+   "plain": "מפה",
+   "translit": "mapá",
+   "gloss": "map; tablecloth",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1032,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "כָּרִית",
+   "plain": "כרית",
+   "translit": "karít",
+   "gloss": "pillow, cushion",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1033,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "שְׂמִיכָה",
+   "plain": "שמיכה",
+   "translit": "smikhá",
+   "gloss": "blanket",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1034,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַגֶּבֶת",
+   "plain": "מגבת",
+   "translit": "magévet",
+   "gloss": "towel",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1035,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "סַבּוֹן",
+   "plain": "סבון",
+   "translit": "sabón",
+   "gloss": "soap",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1036,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "מַפְתֵּחַ",
+   "plain": "מפתח",
+   "translit": "mafté'akh",
+   "gloss": "key",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1037,
+   "tags": [
+    "a2",
+    "core-nouns-things"
+   ]
+  },
+  {
+   "lemma": "דָּבָר",
+   "plain": "דבר",
+   "translit": "davár",
+   "gloss": "thing; word",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1038,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "אָדָם",
+   "plain": "אדם",
+   "translit": "adám",
+   "gloss": "person, human being",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1039,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "עוֹלָם",
+   "plain": "עולם",
+   "translit": "olám",
+   "gloss": "world",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1040,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "חַיִּים",
+   "plain": "חיים",
+   "translit": "khayím",
+   "gloss": "life",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1041,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "מִלָּה",
+   "plain": "מילה",
+   "translit": "milá",
+   "gloss": "word",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1042,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "שְׁאֵלָה",
+   "plain": "שאלה",
+   "translit": "she'elá",
+   "gloss": "question",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1043,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "תְּשׁוּבָה",
+   "plain": "תשובה",
+   "translit": "tshuvá",
+   "gloss": "answer",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1044,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "דֶּרֶךְ",
+   "plain": "דרך",
+   "translit": "dérekh",
+   "gloss": "way, road",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1045,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "צַד",
+   "plain": "צד",
+   "translit": "tsad",
+   "gloss": "side",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1046,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "חֵלֶק",
+   "plain": "חלק",
+   "translit": "khélek",
+   "gloss": "part",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1047,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "סוֹף",
+   "plain": "סוף",
+   "translit": "sof",
+   "gloss": "end",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1048,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "הַתְחָלָה",
+   "plain": "התחלה",
+   "translit": "hatkhalá",
+   "gloss": "beginning",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1049,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "סִבָּה",
+   "plain": "סיבה",
+   "translit": "sibá",
+   "gloss": "reason",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1050,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "רַעְיוֹן",
+   "plain": "רעיון",
+   "translit": "ra'yón",
+   "gloss": "idea",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1051,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "סִפּוּר",
+   "plain": "סיפור",
+   "translit": "sipúr",
+   "gloss": "story",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1052,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "מַצָּב",
+   "plain": "מצב",
+   "translit": "matsáv",
+   "gloss": "situation, state",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1053,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "עִנְיָן",
+   "plain": "עניין",
+   "translit": "inyán",
+   "gloss": "matter, affair; interest",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1054,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "אֶפְשָׁרוּת",
+   "plain": "אפשרות",
+   "translit": "efsharút",
+   "gloss": "possibility, option",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1055,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "הַחְלָטָה",
+   "plain": "החלטה",
+   "translit": "hakhlatá",
+   "gloss": "decision",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1056,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "תָּכְנִית",
+   "plain": "תוכנית",
+   "translit": "tokhnít",
+   "gloss": "plan; programme",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1057,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "הַצְלָחָה",
+   "plain": "הצלחה",
+   "translit": "hatslakhá",
+   "gloss": "success",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1058,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "טָעוּת",
+   "plain": "טעות",
+   "translit": "ta'út",
+   "gloss": "mistake",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1059,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "עֶזְרָה",
+   "plain": "עזרה",
+   "translit": "ezrá",
+   "gloss": "help",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1060,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "שָׂפָה",
+   "plain": "שפה",
+   "translit": "safá",
+   "gloss": "language; lip; edge",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1061,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "אוֹת",
+   "plain": "אות",
+   "translit": "ot",
+   "gloss": "letter (of alphabet); sign",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1062,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "פַּעַם",
+   "plain": "פעם",
+   "translit": "pá'am",
+   "gloss": "time (occasion); once",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1063,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "מִקְרֶה",
+   "plain": "מקרה",
+   "translit": "mikré",
+   "gloss": "case, incident",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1064,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "כֹּחַ",
+   "plain": "כוח",
+   "translit": "kó'akh",
+   "gloss": "strength, power",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1065,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "אֱמֶת",
+   "plain": "אמת",
+   "translit": "emét",
+   "gloss": "truth",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1066,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "שֶׁקֶר",
+   "plain": "שקר",
+   "translit": "shéker",
+   "gloss": "lie",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1067,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "חֲלוֹם",
+   "plain": "חלום",
+   "translit": "khalóm",
+   "gloss": "dream",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1068,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "זִכָּרוֹן",
+   "plain": "זיכרון",
+   "translit": "zikarón",
+   "gloss": "memory",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1069,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "דֵּעָה",
+   "plain": "דעה",
+   "translit": "de'á",
+   "gloss": "opinion",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1070,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "תִּקְוָה",
+   "plain": "תקווה",
+   "translit": "tikvá",
+   "gloss": "hope",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1071,
+   "tags": [
+    "a2",
+    "core-nouns-ideas"
+   ]
   }
  ]
 }

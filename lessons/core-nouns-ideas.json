@@ -1,0 +1,289 @@
+{
+ "he": "שְׁמוֹת עֶצֶם: רַעֲיוֹנוֹת",
+ "title": "Core nouns 2: ideas, situations, words",
+ "section": "A2 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core nouns 2",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**דָּבָר**",
+     "davár",
+     "thing; word (m)"
+    ],
+    [
+     "**אָדָם**",
+     "adám",
+     "person, human being (m)"
+    ],
+    [
+     "**עוֹלָם**",
+     "olám",
+     "world (m)"
+    ],
+    [
+     "**חַיִּים**",
+     "khayím",
+     "life (pl)"
+    ],
+    [
+     "**מִלָּה**",
+     "milá",
+     "word (f)"
+    ],
+    [
+     "**שְׁאֵלָה**",
+     "she'elá",
+     "question (f)"
+    ],
+    [
+     "**תְּשׁוּבָה**",
+     "tshuvá",
+     "answer (f)"
+    ],
+    [
+     "**דֶּרֶךְ**",
+     "dérekh",
+     "way, road (f)"
+    ],
+    [
+     "**צַד**",
+     "tsad",
+     "side (m)"
+    ],
+    [
+     "**חֵלֶק**",
+     "khélek",
+     "part (m)"
+    ],
+    [
+     "**סוֹף**",
+     "sof",
+     "end (m)"
+    ],
+    [
+     "**הַתְחָלָה**",
+     "hatkhalá",
+     "beginning (f)"
+    ],
+    [
+     "**סִבָּה**",
+     "sibá",
+     "reason (f)"
+    ],
+    [
+     "**רַעְיוֹן**",
+     "ra'yón",
+     "idea (m)"
+    ],
+    [
+     "**סִפּוּר**",
+     "sipúr",
+     "story (m)"
+    ],
+    [
+     "**מַצָּב**",
+     "matsáv",
+     "situation, state (m)"
+    ],
+    [
+     "**עִנְיָן**",
+     "inyán",
+     "matter, affair; interest (m)"
+    ],
+    [
+     "**אֶפְשָׁרוּת**",
+     "efsharút",
+     "possibility, option (f)"
+    ],
+    [
+     "**הַחְלָטָה**",
+     "hakhlatá",
+     "decision (f)"
+    ],
+    [
+     "**תָּכְנִית**",
+     "tokhnít",
+     "plan; programme (f)"
+    ],
+    [
+     "**הַצְלָחָה**",
+     "hatslakhá",
+     "success (f)"
+    ],
+    [
+     "**טָעוּת**",
+     "ta'út",
+     "mistake (f)"
+    ],
+    [
+     "**עֶזְרָה**",
+     "ezrá",
+     "help (f)"
+    ],
+    [
+     "**שָׂפָה**",
+     "safá",
+     "language; lip; edge (f)"
+    ],
+    [
+     "**אוֹת**",
+     "ot",
+     "letter (of alphabet); sign (f)"
+    ],
+    [
+     "**פַּעַם**",
+     "pá'am",
+     "time (occasion); once (f)"
+    ],
+    [
+     "**מִקְרֶה**",
+     "mikré",
+     "case, incident (m)"
+    ],
+    [
+     "**כֹּחַ**",
+     "kó'akh",
+     "strength, power (m)"
+    ],
+    [
+     "**אֱמֶת**",
+     "emét",
+     "truth (f)"
+    ],
+    [
+     "**שֶׁקֶר**",
+     "shéker",
+     "lie (m)"
+    ],
+    [
+     "**חֲלוֹם**",
+     "khalóm",
+     "dream (m)"
+    ],
+    [
+     "**זִכָּרוֹן**",
+     "zikarón",
+     "memory (m)"
+    ],
+    [
+     "**דֵּעָה**",
+     "de'á",
+     "opinion (f)"
+    ],
+    [
+     "**תִּקְוָה**",
+     "tikvá",
+     "hope (f)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Some of the most common nouns break the rules:** **דֶּרֶךְ** is feminine (*דֶּרֶךְ אֲרֻכָּה*), **חַיִּים** is always plural (*הַחַיִּים יָפִים*), and **פַּעַם** is feminine (*פַּעַם אַחַת, שְׁתֵּי פְּעָמִים*). **דָּבָר** means both 'thing' and 'word', the way *דִּבְרֵי הַיָּמִים* 'Chronicles' is literally 'the words of the days'. **מִלָּה בְּמִלָּה** is word for word."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-nouns-ideas",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "דָּבָר",
+    "אָדָם",
+    "עוֹלָם",
+    "חַיִּים",
+    "מִלָּה",
+    "שְׁאֵלָה",
+    "תְּשׁוּבָה",
+    "דֶּרֶךְ",
+    "צַד",
+    "חֵלֶק",
+    "סוֹף",
+    "הַתְחָלָה",
+    "סִבָּה",
+    "רַעְיוֹן",
+    "סִפּוּר",
+    "מַצָּב",
+    "עִנְיָן",
+    "אֶפְשָׁרוּת",
+    "הַחְלָטָה",
+    "תָּכְנִית",
+    "הַצְלָחָה",
+    "טָעוּת",
+    "עֶזְרָה",
+    "שָׂפָה",
+    "אוֹת",
+    "פַּעַם",
+    "מִקְרֶה",
+    "כֹּחַ",
+    "אֱמֶת",
+    "שֶׁקֶר",
+    "חֲלוֹם",
+    "זִכָּרוֹן",
+    "דֵּעָה",
+    "תִּקְוָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-nouns-ideas",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-nouns-ideas",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "דָּבָר",
+  "אָדָם",
+  "עוֹלָם",
+  "חַיִּים",
+  "מִלָּה",
+  "שְׁאֵלָה",
+  "תְּשׁוּבָה",
+  "דֶּרֶךְ",
+  "צַד",
+  "חֵלֶק",
+  "סוֹף",
+  "הַתְחָלָה",
+  "סִבָּה",
+  "רַעְיוֹן",
+  "סִפּוּר",
+  "מַצָּב",
+  "עִנְיָן",
+  "אֶפְשָׁרוּת",
+  "הַחְלָטָה",
+  "תָּכְנִית",
+  "הַצְלָחָה",
+  "טָעוּת",
+  "עֶזְרָה",
+  "שָׂפָה",
+  "אוֹת",
+  "פַּעַם",
+  "מִקְרֶה",
+  "כֹּחַ",
+  "אֱמֶת",
+  "שֶׁקֶר",
+  "חֲלוֹם",
+  "זִכָּרוֹן",
+  "דֵּעָה",
+  "תִּקְוָה"
+ ]
+}

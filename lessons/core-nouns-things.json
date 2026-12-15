@@ -1,0 +1,261 @@
+{
+ "he": "שְׁמוֹת עֶצֶם: חֲפָצִים",
+ "title": "Core nouns 1: things around you",
+ "section": "A2 · Core vocabulary",
+ "goal": "Add thirty high-frequency words to your active vocabulary.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Core nouns 1",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**בַּקְבּוּק**",
+     "bakbúk",
+     "bottle (m)"
+    ],
+    [
+     "**צַלַּחַת**",
+     "tsalákhat",
+     "plate (f)"
+    ],
+    [
+     "**כַּף**",
+     "kaf",
+     "spoon (f)"
+    ],
+    [
+     "**כַּפִּית**",
+     "kapít",
+     "teaspoon (f)"
+    ],
+    [
+     "**מַזְלֵג**",
+     "mazlég",
+     "fork (m)"
+    ],
+    [
+     "**סַכִּין**",
+     "sakín",
+     "knife (f)"
+    ],
+    [
+     "**נְיָר**",
+     "neyár",
+     "paper (m)"
+    ],
+    [
+     "**עֵט**",
+     "et",
+     "pen (m)"
+    ],
+    [
+     "**עִפָּרוֹן**",
+     "iparón",
+     "pencil (m)"
+    ],
+    [
+     "**מַחְבֶּרֶת**",
+     "makhbéret",
+     "notebook (f)"
+    ],
+    [
+     "**שָׁעוֹן**",
+     "sha'ón",
+     "clock, watch (m)"
+    ],
+    [
+     "**מַחְשֵׁב**",
+     "makhshév",
+     "computer (m)"
+    ],
+    [
+     "**מָסָךְ**",
+     "masákh",
+     "screen (m)"
+    ],
+    [
+     "**מַתָּנָה**",
+     "mataná",
+     "gift (f)"
+    ],
+    [
+     "**תְּמוּנָה**",
+     "tmuná",
+     "picture, photo (f)"
+    ],
+    [
+     "**קִיר**",
+     "kir",
+     "wall (m)"
+    ],
+    [
+     "**רִצְפָּה**",
+     "ritspá",
+     "floor (f)"
+    ],
+    [
+     "**תִּקְרָה**",
+     "tikrá",
+     "ceiling (f)"
+    ],
+    [
+     "**גַּג**",
+     "gag",
+     "roof (m)"
+    ],
+    [
+     "**גִּנָּה**",
+     "giná",
+     "garden; small park (f)"
+    ],
+    [
+     "**חֲבִילָה**",
+     "khavilá",
+     "parcel, package (f)"
+    ],
+    [
+     "**דֹּאַר**",
+     "dó'ar",
+     "post, mail (m)"
+    ],
+    [
+     "**מִטְרִיָּה**",
+     "mitriyá",
+     "umbrella (f)"
+    ],
+    [
+     "**אַרְנָק**",
+     "arnák",
+     "wallet, purse (m)"
+    ],
+    [
+     "**מַפָּה**",
+     "mapá",
+     "map; tablecloth (f)"
+    ],
+    [
+     "**כָּרִית**",
+     "karít",
+     "pillow, cushion (f)"
+    ],
+    [
+     "**שְׂמִיכָה**",
+     "smikhá",
+     "blanket (f)"
+    ],
+    [
+     "**מַגֶּבֶת**",
+     "magévet",
+     "towel (f)"
+    ],
+    [
+     "**סַבּוֹן**",
+     "sabón",
+     "soap (m)"
+    ],
+    [
+     "**מַפְתֵּחַ**",
+     "mafté'akh",
+     "key (m)"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Kitchen gender traps:** **כַּף** and **סַכִּין** are feminine though they have no feminine ending (*סַכִּין חַדָּה* 'a sharp knife'), while **מַזְלֵג** is masculine. **מַפָּה** is both a map and a tablecloth. **מַפְתֵּחַ** 'key' and *מְפַתֵּחַ* 'developer' are spelled the same unpointed, **מפתח**: context decides."
+  },
+  {
+   "type": "vocab",
+   "title": "Tap to hear",
+   "tag": "core-nouns-things",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "n": 12,
+   "new": 8,
+   "words": [
+    "בַּקְבּוּק",
+    "צַלַּחַת",
+    "כַּף",
+    "כַּפִּית",
+    "מַזְלֵג",
+    "סַכִּין",
+    "נְיָר",
+    "עֵט",
+    "עִפָּרוֹן",
+    "מַחְבֶּרֶת",
+    "שָׁעוֹן",
+    "מַחְשֵׁב",
+    "מָסָךְ",
+    "מַתָּנָה",
+    "תְּמוּנָה",
+    "קִיר",
+    "רִצְפָּה",
+    "תִּקְרָה",
+    "גַּג",
+    "גִּנָּה",
+    "חֲבִילָה",
+    "דֹּאַר",
+    "מִטְרִיָּה",
+    "אַרְנָק",
+    "מַפָּה",
+    "כָּרִית",
+    "שְׂמִיכָה",
+    "מַגֶּבֶת",
+    "סַבּוֹן",
+    "מַפְתֵּחַ"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "core-nouns-things",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "core-nouns-things",
+   "n": 5
+  }
+ ],
+ "vocab": [
+  "בַּקְבּוּק",
+  "צַלַּחַת",
+  "כַּף",
+  "כַּפִּית",
+  "מַזְלֵג",
+  "סַכִּין",
+  "נְיָר",
+  "עֵט",
+  "עִפָּרוֹן",
+  "מַחְבֶּרֶת",
+  "שָׁעוֹן",
+  "מַחְשֵׁב",
+  "מָסָךְ",
+  "מַתָּנָה",
+  "תְּמוּנָה",
+  "קִיר",
+  "רִצְפָּה",
+  "תִּקְרָה",
+  "גַּג",
+  "גִּנָּה",
+  "חֲבִילָה",
+  "דֹּאַר",
+  "מִטְרִיָּה",
+  "אַרְנָק",
+  "מַפָּה",
+  "כָּרִית",
+  "שְׂמִיכָה",
+  "מַגֶּבֶת",
+  "סַבּוֹן",
+  "מַפְתֵּחַ"
+ ]
+}
