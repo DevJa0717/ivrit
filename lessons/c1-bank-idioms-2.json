@@ -1,0 +1,614 @@
+{
+ "he": "נִיבִים (2)",
+ "title": "Idiom bank 2: לֹא בַּצַּלַּחַת שֶׁלּוֹ, עוֹלֶה עַל הָעֲצַבִּים, מֵהַצַּד",
+ "section": "C1 · Phrase bank",
+ "goal": "Add fifteen more everyday idioms to your active Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Read the table once, out loud. Practice then asks for the meaning, then has you complete the phrase, then has you pick the phrase that fits an English situation. Examples are unpointed, as you'd meet them in a newspaper or a WhatsApp chat."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**לֹא בַּצַּלַּחַת שֶׁלּוֹ**",
+     "out of sorts, not himself",
+     "not in his plate",
+     "*היום הוא לא בצלחת שלו, תעזבי אותו.* He's not himself today, leave him be."
+    ],
+    [
+     "**לַעֲלוֹת עַל הָעֲצַבִּים**",
+     "to get on someone's nerves",
+     "to climb on the nerves",
+     "*הרעש הזה עולה לי על העצבים.* That noise gets on my nerves."
+    ],
+    [
+     "**לַעֲמֹד מִן הַצַּד**",
+     "to stand by, not get involved",
+     "to stand from the side",
+     "*אי אפשר לעמוד מן הצד כשזה קורה.* You can't stand by when this happens."
+    ],
+    [
+     "**לִהְיוֹת בַּסֶּרֶט**",
+     "to be living in a fantasy",
+     "to be in the film",
+     "*אם אתה חושב שהוא יחזיר את הכסף, אתה בסרט.* If you think he'll pay it back, you're dreaming."
+    ],
+    [
+     "**לְהוֹצִיא מֵהֶקְשֵׁר**",
+     "to take (words) out of context",
+     "to take out of context",
+     "*הציטוט הוצא מהקשרו.* The quote was taken out of context."
+    ],
+    [
+     "**לִקְפֹּץ מֵעַל הַפּוּפִּיק**",
+     "to overreach, bite off more than one can chew",
+     "to jump above the navel",
+     "*הוא קופץ מעל הפופיק עם הפרויקט הזה.* He's biting off more than he can chew."
+    ],
+    [
+     "**לָשִׂים אֶת הָאֶצְבַּע עַל**",
+     "to put one's finger on, pin down",
+     "to put the finger on",
+     "*משהו מוזר, אבל אני לא מצליח לשים את האצבע על זה.* Something's off but I can't put my finger on it."
+    ],
+    [
+     "**לַחְתֹּךְ אֶת חֶבֶל הַטַּבּוּר**",
+     "to cut the cord, become independent",
+     "to cut the umbilical cord",
+     "*הגיע הזמן לחתוך את חבל הטבור ולעבור דירה.* Time to cut the cord and move out."
+    ],
+    [
+     "**לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח**",
+     "to act too late",
+     "to lock the stable after the horse ran",
+     "*עכשיו הם מוסיפים מצלמות? נעלו את האורווה אחרי שהסוס ברח.* Cameras now? Too little, too late."
+    ],
+    [
+     "**לַהֲפֹךְ כָּל אֶבֶן**",
+     "to leave no stone unturned",
+     "to turn every stone",
+     "*המשטרה הפכה כל אבן.* The police left no stone unturned."
+    ],
+    [
+     "**בְּלִי כְּפָפוֹת**",
+     "bluntly, no holds barred",
+     "without gloves",
+     "*היא דיברה איתו בלי כפפות.* She spoke to him bluntly."
+    ],
+    [
+     "**לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן**",
+     "to lay one's cards on the table",
+     "to put the cards on the table",
+     "*בוא נשים את הקלפים על השולחן.* Let's lay our cards on the table."
+    ],
+    [
+     "**מִתַּחַת לָרַדָּאר**",
+     "under the radar",
+     "under the radar",
+     "*השינוי עבר מתחת לרדאר.* The change slipped under the radar."
+    ],
+    [
+     "**לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים**",
+     "to throw a spanner in the works",
+     "to put sticks in the wheels",
+     "*העירייה שמה לנו מקלות בגלגלים.* City hall keeps throwing spanners in the works."
+    ],
+    [
+     "**עַל קְצֵה הַמַּזְלֵג**",
+     "in a nutshell, briefly",
+     "on the tip of the fork",
+     "*אסביר את זה על קצה המזלג.* I'll explain it in a nutshell."
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**לֹא בַּצַּלַּחַת שֶׁלּוֹ** means…",
+     "answer": "out of sorts, not himself",
+     "options": [
+      "out of sorts, not himself",
+      "in a nutshell, briefly",
+      "to stand by, not get involved",
+      "to get on someone's nerves"
+     ],
+     "why": "Literally 'not in his plate'. היום הוא לא בצלחת שלו, תעזבי אותו. *He's not himself today, leave him be.*"
+    },
+    {
+     "prompt": "**לַעֲלוֹת עַל הָעֲצַבִּים** means…",
+     "answer": "to get on someone's nerves",
+     "options": [
+      "to get on someone's nerves",
+      "bluntly, no holds barred",
+      "in a nutshell, briefly",
+      "out of sorts, not himself"
+     ],
+     "why": "Literally 'to climb on the nerves'. הרעש הזה עולה לי על העצבים. *That noise gets on my nerves.*"
+    },
+    {
+     "prompt": "**לַעֲמֹד מִן הַצַּד** means…",
+     "answer": "to stand by, not get involved",
+     "options": [
+      "to stand by, not get involved",
+      "to cut the cord, become independent",
+      "under the radar",
+      "bluntly, no holds barred"
+     ],
+     "why": "Literally 'to stand from the side'. אי אפשר לעמוד מן הצד כשזה קורה. *You can't stand by when this happens.*"
+    },
+    {
+     "prompt": "**לִהְיוֹת בַּסֶּרֶט** means…",
+     "answer": "to be living in a fantasy",
+     "options": [
+      "to be living in a fantasy",
+      "to put one's finger on, pin down",
+      "to leave no stone unturned",
+      "to overreach, bite off more than one can chew"
+     ],
+     "why": "Literally 'to be in the film'. אם אתה חושב שהוא יחזיר את הכסף, אתה בסרט. *If you think he'll pay it back, you're dreaming.*"
+    },
+    {
+     "prompt": "**לְהוֹצִיא מֵהֶקְשֵׁר** means…",
+     "answer": "to take (words) out of context",
+     "options": [
+      "to take (words) out of context",
+      "to leave no stone unturned",
+      "to be living in a fantasy",
+      "out of sorts, not himself"
+     ],
+     "why": "Literally 'to take out of context'. הציטוט הוצא מהקשרו. *The quote was taken out of context.*"
+    },
+    {
+     "prompt": "**לִקְפֹּץ מֵעַל הַפּוּפִּיק** means…",
+     "answer": "to overreach, bite off more than one can chew",
+     "options": [
+      "to overreach, bite off more than one can chew",
+      "to take (words) out of context",
+      "out of sorts, not himself",
+      "to get on someone's nerves"
+     ],
+     "why": "Literally 'to jump above the navel'. הוא קופץ מעל הפופיק עם הפרויקט הזה. *He's biting off more than he can chew.*"
+    },
+    {
+     "prompt": "**לָשִׂים אֶת הָאֶצְבַּע עַל** means…",
+     "answer": "to put one's finger on, pin down",
+     "options": [
+      "to put one's finger on, pin down",
+      "to get on someone's nerves",
+      "bluntly, no holds barred",
+      "to leave no stone unturned"
+     ],
+     "why": "Literally 'to put the finger on'. משהו מוזר, אבל אני לא מצליח לשים את האצבע על זה. *Something's off but I can't put my finger on it.*"
+    },
+    {
+     "prompt": "**לַחְתֹּךְ אֶת חֶבֶל הַטַּבּוּר** means…",
+     "answer": "to cut the cord, become independent",
+     "options": [
+      "to cut the cord, become independent",
+      "out of sorts, not himself",
+      "to be living in a fantasy",
+      "to put one's finger on, pin down"
+     ],
+     "why": "Literally 'to cut the umbilical cord'. הגיע הזמן לחתוך את חבל הטבור ולעבור דירה. *Time to cut the cord and move out.*"
+    },
+    {
+     "prompt": "**לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח** means…",
+     "answer": "to act too late",
+     "options": [
+      "to act too late",
+      "to take (words) out of context",
+      "bluntly, no holds barred",
+      "in a nutshell, briefly"
+     ],
+     "why": "Literally 'to lock the stable after the horse ran'. עכשיו הם מוסיפים מצלמות? נעלו את האורווה אחרי שהסוס ברח. *Cameras now? Too little, too late.*"
+    },
+    {
+     "prompt": "**לַהֲפֹךְ כָּל אֶבֶן** means…",
+     "answer": "to leave no stone unturned",
+     "options": [
+      "to leave no stone unturned",
+      "to stand by, not get involved",
+      "under the radar",
+      "out of sorts, not himself"
+     ],
+     "why": "Literally 'to turn every stone'. המשטרה הפכה כל אבן. *The police left no stone unturned.*"
+    },
+    {
+     "prompt": "**בְּלִי כְּפָפוֹת** means…",
+     "answer": "bluntly, no holds barred",
+     "options": [
+      "bluntly, no holds barred",
+      "in a nutshell, briefly",
+      "to overreach, bite off more than one can chew",
+      "to throw a spanner in the works"
+     ],
+     "why": "Literally 'without gloves'. היא דיברה איתו בלי כפפות. *She spoke to him bluntly.*"
+    },
+    {
+     "prompt": "**לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן** means…",
+     "answer": "to lay one's cards on the table",
+     "options": [
+      "to lay one's cards on the table",
+      "to overreach, bite off more than one can chew",
+      "to stand by, not get involved",
+      "to put one's finger on, pin down"
+     ],
+     "why": "Literally 'to put the cards on the table'. בוא נשים את הקלפים על השולחן. *Let's lay our cards on the table.*"
+    },
+    {
+     "prompt": "**מִתַּחַת לָרַדָּאר** means…",
+     "answer": "under the radar",
+     "options": [
+      "under the radar",
+      "to put one's finger on, pin down",
+      "to cut the cord, become independent",
+      "to act too late"
+     ],
+     "why": "Literally 'under the radar'. השינוי עבר מתחת לרדאר. *The change slipped under the radar.*"
+    },
+    {
+     "prompt": "**לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים** means…",
+     "answer": "to throw a spanner in the works",
+     "options": [
+      "to throw a spanner in the works",
+      "to put one's finger on, pin down",
+      "bluntly, no holds barred",
+      "to leave no stone unturned"
+     ],
+     "why": "Literally 'to put sticks in the wheels'. העירייה שמה לנו מקלות בגלגלים. *City hall keeps throwing spanners in the works.*"
+    },
+    {
+     "prompt": "**עַל קְצֵה הַמַּזְלֵג** means…",
+     "answer": "in a nutshell, briefly",
+     "options": [
+      "in a nutshell, briefly",
+      "bluntly, no holds barred",
+      "to act too late",
+      "to get on someone's nerves"
+     ],
+     "why": "Literally 'on the tip of the fork'. אסביר את זה על קצה המזלג. *I'll explain it in a nutshell.*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **לֹא ___ שֶׁלּוֹ** (out of sorts, not himself)",
+     "answer": "בַּצַּלַּחַת",
+     "options": [
+      "בַּצַּלַּחַת",
+      "כְּפָפוֹת",
+      "מַקְלוֹת",
+      "אֶבֶן"
+     ],
+     "why": "לֹא בַּצַּלַּחַת שֶׁלּוֹ"
+    },
+    {
+     "prompt": "Complete: **לַעֲלוֹת עַל ___** (to get on someone's nerves)",
+     "answer": "הָעֲצַבִּים",
+     "options": [
+      "הָעֲצַבִּים",
+      "הַפּוּפִּיק",
+      "הַטַּבּוּר",
+      "הַקְּלָפִים"
+     ],
+     "why": "לַעֲלוֹת עַל הָעֲצַבִּים"
+    },
+    {
+     "prompt": "Complete: **לַעֲמֹד מִן ___** (to stand by, not get involved)",
+     "answer": "הַצַּד",
+     "options": [
+      "הַצַּד",
+      "לָרַדָּאר",
+      "הַמַּזְלֵג",
+      "מֵהֶקְשֵׁר"
+     ],
+     "why": "לַעֲמֹד מִן הַצַּד"
+    },
+    {
+     "prompt": "Complete: **לִהְיוֹת ___** (to be living in a fantasy)",
+     "answer": "בַּסֶּרֶט",
+     "options": [
+      "בַּסֶּרֶט",
+      "הַפּוּפִּיק",
+      "הַטַּבּוּר",
+      "הַמַּזְלֵג"
+     ],
+     "why": "לִהְיוֹת בַּסֶּרֶט"
+    },
+    {
+     "prompt": "Complete: **לְהוֹצִיא ___** (to take (words) out of context)",
+     "answer": "מֵהֶקְשֵׁר",
+     "options": [
+      "מֵהֶקְשֵׁר",
+      "אֶבֶן",
+      "הַפּוּפִּיק",
+      "הַמַּזְלֵג"
+     ],
+     "why": "לְהוֹצִיא מֵהֶקְשֵׁר"
+    },
+    {
+     "prompt": "Complete: **לִקְפֹּץ מֵעַל ___** (to overreach, bite off more than one can chew)",
+     "answer": "הַפּוּפִּיק",
+     "options": [
+      "הַפּוּפִּיק",
+      "הָאֶצְבַּע",
+      "בַּצַּלַּחַת",
+      "הַטַּבּוּר"
+     ],
+     "why": "לִקְפֹּץ מֵעַל הַפּוּפִּיק"
+    },
+    {
+     "prompt": "Complete: **לָשִׂים אֶת ___ עַל** (to put one's finger on, pin down)",
+     "answer": "הָאֶצְבַּע",
+     "options": [
+      "הָאֶצְבַּע",
+      "כְּפָפוֹת",
+      "הַפּוּפִּיק",
+      "בַּצַּלַּחַת"
+     ],
+     "why": "לָשִׂים אֶת הָאֶצְבַּע עַל"
+    },
+    {
+     "prompt": "Complete: **לַחְתֹּךְ אֶת חֶבֶל ___** (to cut the cord, become independent)",
+     "answer": "הַטַּבּוּר",
+     "options": [
+      "הַטַּבּוּר",
+      "הָאֶצְבַּע",
+      "כְּפָפוֹת",
+      "מַקְלוֹת"
+     ],
+     "why": "לַחְתֹּךְ אֶת חֶבֶל הַטַּבּוּר"
+    },
+    {
+     "prompt": "Complete: **לִנְעֹל אֶת ___ אַחֲרֵי שֶׁהַסּוּס בָּרַח** (to act too late)",
+     "answer": "הָאֻרְוָה",
+     "options": [
+      "הָאֻרְוָה",
+      "הַקְּלָפִים",
+      "הַצַּד",
+      "בַּצַּלַּחַת"
+     ],
+     "why": "לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח"
+    },
+    {
+     "prompt": "Complete: **לַהֲפֹךְ כָּל ___** (to leave no stone unturned)",
+     "answer": "אֶבֶן",
+     "options": [
+      "אֶבֶן",
+      "הַקְּלָפִים",
+      "הַמַּזְלֵג",
+      "הַפּוּפִּיק"
+     ],
+     "why": "לַהֲפֹךְ כָּל אֶבֶן"
+    },
+    {
+     "prompt": "Complete: **בְּלִי ___** (bluntly, no holds barred)",
+     "answer": "כְּפָפוֹת",
+     "options": [
+      "כְּפָפוֹת",
+      "הַטַּבּוּר",
+      "הַפּוּפִּיק",
+      "הַקְּלָפִים"
+     ],
+     "why": "בְּלִי כְּפָפוֹת"
+    },
+    {
+     "prompt": "Complete: **לָשִׂים אֶת ___ עַל הַשֻּׁלְחָן** (to lay one's cards on the table)",
+     "answer": "הַקְּלָפִים",
+     "options": [
+      "הַקְּלָפִים",
+      "הַפּוּפִּיק",
+      "אֶבֶן",
+      "לָרַדָּאר"
+     ],
+     "why": "לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן"
+    },
+    {
+     "prompt": "Complete: **מִתַּחַת ___** (under the radar)",
+     "answer": "לָרַדָּאר",
+     "options": [
+      "לָרַדָּאר",
+      "מֵהֶקְשֵׁר",
+      "הַקְּלָפִים",
+      "הַטַּבּוּר"
+     ],
+     "why": "מִתַּחַת לָרַדָּאר"
+    },
+    {
+     "prompt": "Complete: **לָשִׂים ___ בַּגַּלְגַּלִּים** (to throw a spanner in the works)",
+     "answer": "מַקְלוֹת",
+     "options": [
+      "מַקְלוֹת",
+      "בַּצַּלַּחַת",
+      "אֶבֶן",
+      "הַמַּזְלֵג"
+     ],
+     "why": "לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים"
+    },
+    {
+     "prompt": "Complete: **עַל קְצֵה ___** (in a nutshell, briefly)",
+     "answer": "הַמַּזְלֵג",
+     "options": [
+      "הַמַּזְלֵג",
+      "כְּפָפוֹת",
+      "בַּצַּלַּחַת",
+      "הַפּוּפִּיק"
+     ],
+     "why": "עַל קְצֵה הַמַּזְלֵג"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *He's not himself today, leave him be.*",
+     "answer": "לֹא בַּצַּלַּחַת שֶׁלּוֹ",
+     "options": [
+      "לֹא בַּצַּלַּחַת שֶׁלּוֹ",
+      "לִקְפֹּץ מֵעַל הַפּוּפִּיק",
+      "לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן"
+     ],
+     "why": "היום הוא לא בצלחת שלו, תעזבי אותו."
+    },
+    {
+     "prompt": "Which fits? *That noise gets on my nerves.*",
+     "answer": "לַעֲלוֹת עַל הָעֲצַבִּים",
+     "options": [
+      "לַעֲלוֹת עַל הָעֲצַבִּים",
+      "לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח",
+      "לִקְפֹּץ מֵעַל הַפּוּפִּיק"
+     ],
+     "why": "הרעש הזה עולה לי על העצבים."
+    },
+    {
+     "prompt": "Which fits? *You can't stand by when this happens.*",
+     "answer": "לַעֲמֹד מִן הַצַּד",
+     "options": [
+      "לַעֲמֹד מִן הַצַּד",
+      "בְּלִי כְּפָפוֹת",
+      "עַל קְצֵה הַמַּזְלֵג"
+     ],
+     "why": "אי אפשר לעמוד מן הצד כשזה קורה."
+    },
+    {
+     "prompt": "Which fits? *If you think he'll pay it back, you're dreaming.*",
+     "answer": "לִהְיוֹת בַּסֶּרֶט",
+     "options": [
+      "לִהְיוֹת בַּסֶּרֶט",
+      "לָשִׂים אֶת הָאֶצְבַּע עַל",
+      "לַעֲמֹד מִן הַצַּד"
+     ],
+     "why": "אם אתה חושב שהוא יחזיר את הכסף, אתה בסרט."
+    },
+    {
+     "prompt": "Which fits? *The quote was taken out of context.*",
+     "answer": "לְהוֹצִיא מֵהֶקְשֵׁר",
+     "options": [
+      "לְהוֹצִיא מֵהֶקְשֵׁר",
+      "לָשִׂים אֶת הָאֶצְבַּע עַל",
+      "לַעֲמֹד מִן הַצַּד"
+     ],
+     "why": "הציטוט הוצא מהקשרו."
+    },
+    {
+     "prompt": "Which fits? *He's biting off more than he can chew.*",
+     "answer": "לִקְפֹּץ מֵעַל הַפּוּפִּיק",
+     "options": [
+      "לִקְפֹּץ מֵעַל הַפּוּפִּיק",
+      "לָשִׂים אֶת הָאֶצְבַּע עַל",
+      "לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים"
+     ],
+     "why": "הוא קופץ מעל הפופיק עם הפרויקט הזה."
+    },
+    {
+     "prompt": "Which fits? *Something's off but I can't put my finger on it.*",
+     "answer": "לָשִׂים אֶת הָאֶצְבַּע עַל",
+     "options": [
+      "לָשִׂים אֶת הָאֶצְבַּע עַל",
+      "לִקְפֹּץ מֵעַל הַפּוּפִּיק",
+      "בְּלִי כְּפָפוֹת"
+     ],
+     "why": "משהו מוזר, אבל אני לא מצליח לשים את האצבע על זה."
+    },
+    {
+     "prompt": "Which fits? *Time to cut the cord and move out.*",
+     "answer": "לַחְתֹּךְ אֶת חֶבֶל הַטַּבּוּר",
+     "options": [
+      "לַחְתֹּךְ אֶת חֶבֶל הַטַּבּוּר",
+      "לְהוֹצִיא מֵהֶקְשֵׁר",
+      "עַל קְצֵה הַמַּזְלֵג"
+     ],
+     "why": "הגיע הזמן לחתוך את חבל הטבור ולעבור דירה."
+    },
+    {
+     "prompt": "Which fits? *Cameras now? Too little, too late.*",
+     "answer": "לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח",
+     "options": [
+      "לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח",
+      "לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים",
+      "לָשִׂים אֶת הָאֶצְבַּע עַל"
+     ],
+     "why": "עכשיו הם מוסיפים מצלמות? נעלו את האורווה אחרי שהסוס ברח."
+    },
+    {
+     "prompt": "Which fits? *The police left no stone unturned.*",
+     "answer": "לַהֲפֹךְ כָּל אֶבֶן",
+     "options": [
+      "לַהֲפֹךְ כָּל אֶבֶן",
+      "לַעֲלוֹת עַל הָעֲצַבִּים",
+      "לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים"
+     ],
+     "why": "המשטרה הפכה כל אבן."
+    },
+    {
+     "prompt": "Which fits? *She spoke to him bluntly.*",
+     "answer": "בְּלִי כְּפָפוֹת",
+     "options": [
+      "בְּלִי כְּפָפוֹת",
+      "עַל קְצֵה הַמַּזְלֵג",
+      "לֹא בַּצַּלַּחַת שֶׁלּוֹ"
+     ],
+     "why": "היא דיברה איתו בלי כפפות."
+    },
+    {
+     "prompt": "Which fits? *Let's lay our cards on the table.*",
+     "answer": "לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן",
+     "options": [
+      "לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן",
+      "לַהֲפֹךְ כָּל אֶבֶן",
+      "בְּלִי כְּפָפוֹת"
+     ],
+     "why": "בוא נשים את הקלפים על השולחן."
+    },
+    {
+     "prompt": "Which fits? *The change slipped under the radar.*",
+     "answer": "מִתַּחַת לָרַדָּאר",
+     "options": [
+      "מִתַּחַת לָרַדָּאר",
+      "לָשִׂים אֶת הַקְּלָפִים עַל הַשֻּׁלְחָן",
+      "לַעֲמֹד מִן הַצַּד"
+     ],
+     "why": "השינוי עבר מתחת לרדאר."
+    },
+    {
+     "prompt": "Which fits? *City hall keeps throwing spanners in the works.*",
+     "answer": "לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים",
+     "options": [
+      "לָשִׂים מַקְלוֹת בַּגַּלְגַּלִּים",
+      "לְהוֹצִיא מֵהֶקְשֵׁר",
+      "לִנְעֹל אֶת הָאֻרְוָה אַחֲרֵי שֶׁהַסּוּס בָּרַח"
+     ],
+     "why": "העירייה שמה לנו מקלות בגלגלים."
+    },
+    {
+     "prompt": "Which fits? *I'll explain it in a nutshell.*",
+     "answer": "עַל קְצֵה הַמַּזְלֵג",
+     "options": [
+      "עַל קְצֵה הַמַּזְלֵג",
+      "לִהְיוֹת בַּסֶּרֶט",
+      "בְּלִי כְּפָפוֹת"
+     ],
+     "why": "אסביר את זה על קצה המזלג."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "he": "מִלּוֹת קִשּׁוּר",
+ "title": "Connector bank: יֶתֶר עַל כֵּן, לְעֻמַּת זֹאת, אַף עַל פִּי כֵן",
+ "section": "C1 · Phrase bank",
+ "goal": "Link sentences in written Hebrew with fifteen connectors.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Connectors carry an argument from one sentence to the next. In speech you can manage with *אֲבָל, כִּי, אָז*; in an essay or a formal email you need the set below. **אוּלָם** and **בְּרַם** are bookish; **לְעֻמַּת זֹאת** and **יֶתֶר עַל כֵּן** are standard in any written register. Read the table once, out loud. Practice then asks for the meaning, then has you complete the phrase, then has you pick the phrase that fits an English situation. Examples are unpointed, as you'd meet them in a newspaper or a WhatsApp chat."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**יֶתֶר עַל כֵּן**",
+     "moreover, furthermore",
+     "more than that",
+     "*התוכנית יקרה. יתר על כן, היא לא תעבוד.* The plan is expensive. Moreover, it won't work."
+    ],
+    [
+     "**לְעֻמַּת זֹאת**",
+     "on the other hand, by contrast",
+     "in comparison to this",
+     "*הצפון ירוק. לעומת זאת, הדרום מדברי.* The north is green. The south, by contrast, is desert."
+    ],
+    [
+     "**אַף עַל פִּי כֵן**",
+     "nevertheless",
+     "even so",
+     "*היה קשה. אף על פי כן, הצלחנו.* It was hard. Nevertheless, we succeeded."
+    ],
+    [
+     "**לְפִיכָךְ**",
+     "therefore, consequently",
+     "according to this",
+     "*המחירים עלו; לפיכך הביקוש ירד.* Prices rose; consequently demand fell."
+    ],
+    [
+     "**מִכָּאן שֶׁ־**",
+     "hence, it follows that",
+     "from here that",
+     "*מכאן שהטענה אינה נכונה.* It follows that the claim is wrong."
+    ],
+    [
+     "**בְּנוֹסָף לְכָךְ**",
+     "in addition",
+     "in addition to that",
+     "*בנוסף לכך, יש לשקול את העלויות.* In addition, the costs must be weighed."
+    ],
+    [
+     "**אֲפִלּוּ**",
+     "even",
+     "even",
+     "*אפילו המומחים הופתעו.* Even the experts were surprised."
+    ],
+    [
+     "**אוּלָם**",
+     "however (formal)",
+     "however",
+     "*המטרה ראויה. אולם הדרך שגויה.* The aim is worthy. The method, however, is wrong."
+    ],
+    [
+     "**בְּרַם**",
+     "but, however (literary)",
+     "but",
+     "*ברם, יש לזכור שהנתונים חלקיים.* However, the data are partial."
+    ],
+    [
+     "**לְמַרְבֵּה הַצַּעַר**",
+     "unfortunately",
+     "to the increase of the sorrow",
+     "*למרבה הצער, הפרויקט בוטל.* Unfortunately, the project was cancelled."
+    ],
+    [
+     "**לְמַרְבֵּה הַמַּזָּל**",
+     "fortunately",
+     "to the increase of the luck",
+     "*למרבה המזל, איש לא נפגע.* Fortunately, nobody was hurt."
+    ],
+    [
+     "**דְּהַיְנוּ**",
+     "that is to say, i.e.",
+     "that is",
+     "*מחצית מהמשתתפים, דהיינו חמישים איש,* Half the participants, i.e. fifty people,"
+    ],
+    [
+     "**כְּלוֹמַר**",
+     "that is, in other words",
+     "as if to say",
+     "*הוא סטודנט נצחי, כלומר הוא לא מסיים אף פעם.* He's an eternal student, in other words he never finishes."
+    ],
+    [
+     "**לְסִכּוּם**",
+     "to sum up",
+     "for summary",
+     "*לסיכום, היתרונות עולים על החסרונות.* To sum up, the advantages outweigh the drawbacks."
+    ],
+    [
+     "**מִצַּד אֶחָד... מִצַּד שֵׁנִי**",
+     "on the one hand... on the other",
+     "from one side... from a second side",
+     "*מצד אחד זה זול, מצד שני זה רחוק.* On the one hand it's cheap, on the other it's far."
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**יֶתֶר עַל כֵּן** means…",
+     "answer": "moreover, furthermore",
+     "options": [
+      "moreover, furthermore",
+      "that is to say, i.e.",
+      "unfortunately",
+      "however (formal)"
+     ],
+     "why": "Literally 'more than that'. התוכנית יקרה. יתר על כן, היא לא תעבוד. *The plan is expensive. Moreover, it won't work.*"
+    },
+    {
+     "prompt": "**לְעֻמַּת זֹאת** means…",
+     "answer": "on the other hand, by contrast",
+     "options": [
+      "on the other hand, by contrast",
+      "that is to say, i.e.",
+      "nevertheless",
+      "that is, in other words"
+     ],
+     "why": "Literally 'in comparison to this'. הצפון ירוק. לעומת זאת, הדרום מדברי. *The north is green. The south, by contrast, is desert.*"
+    },
+    {
+     "prompt": "**אַף עַל פִּי כֵן** means…",
+     "answer": "nevertheless",
+     "options": [
+      "nevertheless",
+      "even",
+      "fortunately",
+      "unfortunately"
+     ],
+     "why": "Literally 'even so'. היה קשה. אף על פי כן, הצלחנו. *It was hard. Nevertheless, we succeeded.*"
+    },
+    {
+     "prompt": "**לְפִיכָךְ** means…",
+     "answer": "therefore, consequently",
+     "options": [
+      "therefore, consequently",
+      "on the other hand, by contrast",
+      "to sum up",
+      "fortunately"
+     ],
+     "why": "Literally 'according to this'. המחירים עלו; לפיכך הביקוש ירד. *Prices rose; consequently demand fell.*"
+    },
+    {
+     "prompt": "**מִכָּאן שֶׁ־** means…",
+     "answer": "hence, it follows that",
+     "options": [
+      "hence, it follows that",
+      "that is, in other words",
+      "moreover, furthermore",
+      "but, however (literary)"
+     ],
+     "why": "Literally 'from here that'. מכאן שהטענה אינה נכונה. *It follows that the claim is wrong.*"
+    },
+    {
+     "prompt": "**בְּנוֹסָף לְכָךְ** means…",
+     "answer": "in addition",
+     "options": [
+      "in addition",
+      "nevertheless",
+      "therefore, consequently",
+      "however (formal)"
+     ],
+     "why": "Literally 'in addition to that'. בנוסף לכך, יש לשקול את העלויות. *In addition, the costs must be weighed.*"
+    },
+    {
+     "prompt": "**אֲפִלּוּ** means…",
+     "answer": "even",
+     "options": [
+      "even",
+      "moreover, furthermore",
+      "unfortunately",
+      "on the other hand, by contrast"
+     ],
+     "why": "Literally 'even'. אפילו המומחים הופתעו. *Even the experts were surprised.*"
+    },
+    {
+     "prompt": "**אוּלָם** means…",
+     "answer": "however (formal)",
+     "options": [
+      "however (formal)",
+      "fortunately",
+      "on the other hand, by contrast",
+      "that is to say, i.e."
+     ],
+     "why": "Literally 'however'. המטרה ראויה. אולם הדרך שגויה. *The aim is worthy. The method, however, is wrong.*"
+    },
+    {
+     "prompt": "**בְּרַם** means…",
+     "answer": "but, however (literary)",
+     "options": [
+      "but, however (literary)",
+      "even",
+      "nevertheless",
+      "moreover, furthermore"
+     ],
+     "why": "Literally 'but'. ברם, יש לזכור שהנתונים חלקיים. *However, the data are partial.*"
+    },
+    {
+     "prompt": "**לְמַרְבֵּה הַצַּעַר** means…",
+     "answer": "unfortunately",
+     "options": [
+      "unfortunately",
+      "in addition",
+      "on the other hand, by contrast",
+      "moreover, furthermore"
+     ],
+     "why": "Literally 'to the increase of the sorrow'. למרבה הצער, הפרויקט בוטל. *Unfortunately, the project was cancelled.*"
+    },
+    {
+     "prompt": "**לְמַרְבֵּה הַמַּזָּל** means…",
+     "answer": "fortunately",
+     "options": [
+      "fortunately",
+      "on the one hand... on the other",
+      "on the other hand, by contrast",
+      "that is to say, i.e."
+     ],
+     "why": "Literally 'to the increase of the luck'. למרבה המזל, איש לא נפגע. *Fortunately, nobody was hurt.*"
+    },
+    {
+     "prompt": "**דְּהַיְנוּ** means…",
+     "answer": "that is to say, i.e.",
+     "options": [
+      "that is to say, i.e.",
+      "however (formal)",
+      "that is, in other words",
+      "hence, it follows that"
+     ],
+     "why": "Literally 'that is'. מחצית מהמשתתפים, דהיינו חמישים איש, *Half the participants, i.e. fifty people,*"
+    },
+    {
+     "prompt": "**כְּלוֹמַר** means…",
+     "answer": "that is, in other words",
+     "options": [
+      "that is, in other words",
+      "unfortunately",
+      "hence, it follows that",
+      "on the other hand, by contrast"
+     ],
+     "why": "Literally 'as if to say'. הוא סטודנט נצחי, כלומר הוא לא מסיים אף פעם. *He's an eternal student, in other words he never finishes.*"
+    },
+    {
+     "prompt": "**לְסִכּוּם** means…",
+     "answer": "to sum up",
+     "options": [
+      "to sum up",
+      "moreover, furthermore",
+      "that is, in other words",
+      "unfortunately"
+     ],
+     "why": "Literally 'for summary'. לסיכום, היתרונות עולים על החסרונות. *To sum up, the advantages outweigh the drawbacks.*"
+    },
+    {
+     "prompt": "**מִצַּד אֶחָד... מִצַּד שֵׁנִי** means…",
+     "answer": "on the one hand... on the other",
+     "options": [
+      "on the one hand... on the other",
+      "but, however (literary)",
+      "to sum up",
+      "that is to say, i.e."
+     ],
+     "why": "Literally 'from one side... from a second side'. מצד אחד זה זול, מצד שני זה רחוק. *On the one hand it's cheap, on the other it's far.*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **___ עַל כֵּן** (moreover, furthermore)",
+     "answer": "יֶתֶר",
+     "options": [
+      "יֶתֶר",
+      "מִכָּאן",
+      "כֵן",
+      "הַצַּעַר"
+     ],
+     "why": "יֶתֶר עַל כֵּן"
+    },
+    {
+     "prompt": "Complete: **___ זֹאת** (on the other hand, by contrast)",
+     "answer": "לְעֻמַּת",
+     "options": [
+      "לְעֻמַּת",
+      "כְּלוֹמַר",
+      "כֵן",
+      "הַצַּעַר"
+     ],
+     "why": "לְעֻמַּת זֹאת"
+    },
+    {
+     "prompt": "Complete: **אַף עַל פִּי ___** (nevertheless)",
+     "answer": "כֵן",
+     "options": [
+      "כֵן",
+      "יֶתֶר",
+      "הַצַּעַר",
+      "אֲפִלּוּ"
+     ],
+     "why": "אַף עַל פִּי כֵן"
+    },
+    {
+     "prompt": "Complete: **___** (therefore, consequently)",
+     "answer": "לְפִיכָךְ",
+     "options": [
+      "לְפִיכָךְ",
+      "שֵׁנִי",
+      "הַמַּזָּל",
+      "כֵן"
+     ],
+     "why": "לְפִיכָךְ"
+    },
+    {
+     "prompt": "Complete: **___ שֶׁ־** (hence, it follows that)",
+     "answer": "מִכָּאן",
+     "options": [
+      "מִכָּאן",
+      "שֵׁנִי",
+      "לְעֻמַּת",
+      "לְפִיכָךְ"
+     ],
+     "why": "מִכָּאן שֶׁ־"
+    },
+    {
+     "prompt": "Complete: **___ לְכָךְ** (in addition)",
+     "answer": "בְּנוֹסָף",
+     "options": [
+      "בְּנוֹסָף",
+      "כֵן",
+      "דְּהַיְנוּ",
+      "לְפִיכָךְ"
+     ],
+     "why": "בְּנוֹסָף לְכָךְ"
+    },
+    {
+     "prompt": "Complete: **___** (even)",
+     "answer": "אֲפִלּוּ",
+     "options": [
+      "אֲפִלּוּ",
+      "בְּרַם",
+      "הַמַּזָּל",
+      "כְּלוֹמַר"
+     ],
+     "why": "אֲפִלּוּ"
+    },
+    {
+     "prompt": "Complete: **___** (however (formal))",
+     "answer": "אוּלָם",
+     "options": [
+      "אוּלָם",
+      "לְסִכּוּם",
+      "אֲפִלּוּ",
+      "מִכָּאן"
+     ],
+     "why": "אוּלָם"
+    },
+    {
+     "prompt": "Complete: **___** (but, however (literary))",
+     "answer": "בְּרַם",
+     "options": [
+      "בְּרַם",
+      "בְּנוֹסָף",
+      "הַמַּזָּל",
+      "אֲפִלּוּ"
+     ],
+     "why": "בְּרַם"
+    },
+    {
+     "prompt": "Complete: **לְמַרְבֵּה ___** (unfortunately)",
+     "answer": "הַצַּעַר",
+     "options": [
+      "הַצַּעַר",
+      "בְּנוֹסָף",
+      "בְּרַם",
+      "אֲפִלּוּ"
+     ],
+     "why": "לְמַרְבֵּה הַצַּעַר"
+    },
+    {
+     "prompt": "Complete: **לְמַרְבֵּה ___** (fortunately)",
+     "answer": "הַמַּזָּל",
+     "options": [
+      "הַמַּזָּל",
+      "לְעֻמַּת",
+      "אֲפִלּוּ",
+      "בְּרַם"
+     ],
+     "why": "לְמַרְבֵּה הַמַּזָּל"
+    },
+    {
+     "prompt": "Complete: **___** (that is to say, i.e.)",
+     "answer": "דְּהַיְנוּ",
+     "options": [
+      "דְּהַיְנוּ",
+      "לְפִיכָךְ",
+      "אֲפִלּוּ",
+      "כְּלוֹמַר"
+     ],
+     "why": "דְּהַיְנוּ"
+    },
+    {
+     "prompt": "Complete: **___** (that is, in other words)",
+     "answer": "כְּלוֹמַר",
+     "options": [
+      "כְּלוֹמַר",
+      "כֵן",
+      "אֲפִלּוּ",
+      "דְּהַיְנוּ"
+     ],
+     "why": "כְּלוֹמַר"
+    },
+    {
+     "prompt": "Complete: **___** (to sum up)",
+     "answer": "לְסִכּוּם",
+     "options": [
+      "לְסִכּוּם",
+      "הַצַּעַר",
+      "כְּלוֹמַר",
+      "שֵׁנִי"
+     ],
+     "why": "לְסִכּוּם"
+    },
+    {
+     "prompt": "Complete: **מִצַּד אֶחָד... מִצַּד ___** (on the one hand... on the other)",
+     "answer": "שֵׁנִי",
+     "options": [
+      "שֵׁנִי",
+      "הַמַּזָּל",
+      "בְּרַם",
+      "לְסִכּוּם"
+     ],
+     "why": "מִצַּד אֶחָד... מִצַּד שֵׁנִי"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *The plan is expensive. Moreover, it won't work.*",
+     "answer": "יֶתֶר עַל כֵּן",
+     "options": [
+      "יֶתֶר עַל כֵּן",
+      "בְּרַם",
+      "לְפִיכָךְ"
+     ],
+     "why": "התוכנית יקרה. יתר על כן, היא לא תעבוד."
+    },
+    {
+     "prompt": "Which fits? *The north is green. The south, by contrast, is desert.*",
+     "answer": "לְעֻמַּת זֹאת",
+     "options": [
+      "לְעֻמַּת זֹאת",
+      "דְּהַיְנוּ",
+      "אוּלָם"
+     ],
+     "why": "הצפון ירוק. לעומת זאת, הדרום מדברי."
+    },
+    {
+     "prompt": "Which fits? *It was hard. Nevertheless, we succeeded.*",
+     "answer": "אַף עַל פִּי כֵן",
+     "options": [
+      "אַף עַל פִּי כֵן",
+      "לְפִיכָךְ",
+      "מִצַּד אֶחָד... מִצַּד שֵׁנִי"
+     ],
+     "why": "היה קשה. אף על פי כן, הצלחנו."
+    },
+    {
+     "prompt": "Which fits? *Prices rose; consequently demand fell.*",
+     "answer": "לְפִיכָךְ",
+     "options": [
+      "לְפִיכָךְ",
+      "לְעֻמַּת זֹאת",
+      "בְּרַם"
+     ],
+     "why": "המחירים עלו; לפיכך הביקוש ירד."
+    },
+    {
+     "prompt": "Which fits? *It follows that the claim is wrong.*",
+     "answer": "מִכָּאן שֶׁ־",
+     "options": [
+      "מִכָּאן שֶׁ־",
+      "כְּלוֹמַר",
+      "בְּרַם"
+     ],
+     "why": "מכאן שהטענה אינה נכונה."
+    },
+    {
+     "prompt": "Which fits? *In addition, the costs must be weighed.*",
+     "answer": "בְּנוֹסָף לְכָךְ",
+     "options": [
+      "בְּנוֹסָף לְכָךְ",
+      "כְּלוֹמַר",
+      "לְמַרְבֵּה הַצַּעַר"
+     ],
+     "why": "בנוסף לכך, יש לשקול את העלויות."
+    },
+    {
+     "prompt": "Which fits? *Even the experts were surprised.*",
+     "answer": "אֲפִלּוּ",
+     "options": [
+      "אֲפִלּוּ",
+      "בְּרַם",
+      "לְמַרְבֵּה הַמַּזָּל"
+     ],
+     "why": "אפילו המומחים הופתעו."
+    },
+    {
+     "prompt": "Which fits? *The aim is worthy. The method, however, is wrong.*",
+     "answer": "אוּלָם",
+     "options": [
+      "אוּלָם",
+      "כְּלוֹמַר",
+      "אַף עַל פִּי כֵן"
+     ],
+     "why": "המטרה ראויה. אולם הדרך שגויה."
+    },
+    {
+     "prompt": "Which fits? *However, the data are partial.*",
+     "answer": "בְּרַם",
+     "options": [
+      "בְּרַם",
+      "אַף עַל פִּי כֵן",
+      "מִכָּאן שֶׁ־"
+     ],
+     "why": "ברם, יש לזכור שהנתונים חלקיים."
+    },
+    {
+     "prompt": "Which fits? *Unfortunately, the project was cancelled.*",
+     "answer": "לְמַרְבֵּה הַצַּעַר",
+     "options": [
+      "לְמַרְבֵּה הַצַּעַר",
+      "לְסִכּוּם",
+      "לְפִיכָךְ"
+     ],
+     "why": "למרבה הצער, הפרויקט בוטל."
+    },
+    {
+     "prompt": "Which fits? *Fortunately, nobody was hurt.*",
+     "answer": "לְמַרְבֵּה הַמַּזָּל",
+     "options": [
+      "לְמַרְבֵּה הַמַּזָּל",
+      "אַף עַל פִּי כֵן",
+      "לְמַרְבֵּה הַצַּעַר"
+     ],
+     "why": "למרבה המזל, איש לא נפגע."
+    },
+    {
+     "prompt": "Which fits? *Half the participants, i.e. fifty people,*",
+     "answer": "דְּהַיְנוּ",
+     "options": [
+      "דְּהַיְנוּ",
+      "בְּרַם",
+      "בְּנוֹסָף לְכָךְ"
+     ],
+     "why": "מחצית מהמשתתפים, דהיינו חמישים איש,"
+    },
+    {
+     "prompt": "Which fits? *He's an eternal student, in other words he never finishes.*",
+     "answer": "כְּלוֹמַר",
+     "options": [
+      "כְּלוֹמַר",
+      "לְפִיכָךְ",
+      "דְּהַיְנוּ"
+     ],
+     "why": "הוא סטודנט נצחי, כלומר הוא לא מסיים אף פעם."
+    },
+    {
+     "prompt": "Which fits? *To sum up, the advantages outweigh the drawbacks.*",
+     "answer": "לְסִכּוּם",
+     "options": [
+      "לְסִכּוּם",
+      "בְּרַם",
+      "כְּלוֹמַר"
+     ],
+     "why": "לסיכום, היתרונות עולים על החסרונות."
+    },
+    {
+     "prompt": "Which fits? *On the one hand it's cheap, on the other it's far.*",
+     "answer": "מִצַּד אֶחָד... מִצַּד שֵׁנִי",
+     "options": [
+      "מִצַּד אֶחָד... מִצַּד שֵׁנִי",
+      "מִכָּאן שֶׁ־",
+      "לְמַרְבֵּה הַמַּזָּל"
+     ],
+     "why": "מצד אחד זה זול, מצד שני זה רחוק."
+    }
+   ]
+  }
+ ]
+}

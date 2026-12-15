@@ -1,0 +1,614 @@
+{
+ "he": "נִיבִים (3)",
+ "title": "Idiom bank 3: חוֹזֵר כְּמוֹ בּוּמֵרַנְג, שׁוֹבֵר שִׁיאִים, שׁוֹפֵךְ אֶת הַלֵּב",
+ "section": "C1 · Phrase bank",
+ "goal": "Add fifteen more everyday idioms to your active Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Read the table once, out loud. Practice then asks for the meaning, then has you complete the phrase, then has you pick the phrase that fits an English situation. Examples are unpointed, as you'd meet them in a newspaper or a WhatsApp chat."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**לַחֲזֹר כְּמוֹ בּוּמֵרַנְג**",
+     "to come back to bite you",
+     "to come back like a boomerang",
+     "*השקר הזה יחזור אליך כמו בומרנג.* That lie will come back to bite you."
+    ],
+    [
+     "**לִשְׁבֹּר שִׂיא**",
+     "to break a record",
+     "to break a record",
+     "*המכירות שברו שיא השנה.* Sales broke a record this year."
+    ],
+    [
+     "**לִשְׁפֹּךְ אֶת הַלֵּב**",
+     "to pour one's heart out",
+     "to pour out the heart",
+     "*ישבנו עד הבוקר והיא שפכה את הלב.* We sat till morning and she poured her heart out."
+    ],
+    [
+     "**מִכָּל הַלֵּב**",
+     "wholeheartedly",
+     "from all the heart",
+     "*אני מאחל לך הצלחה מכל הלב.* I wish you success with all my heart."
+    ],
+    [
+     "**לָשִׂים לֵב**",
+     "to notice, pay attention",
+     "to put heart",
+     "*שמת לב שהוא לא הגיע?* Did you notice he didn't come?"
+    ],
+    [
+     "**בֵּין הַפַּטִּישׁ לַסַּדָּן**",
+     "between a rock and a hard place",
+     "between the hammer and the anvil",
+     "*אני תקוע בין הפטיש לסדן.* I'm stuck between a rock and a hard place."
+    ],
+    [
+     "**שֶׁמֶן עַל הַמְּדוּרָה**",
+     "fuel on the fire",
+     "oil on the bonfire",
+     "*ההודעה שלו רק הוסיפה שמן על המדורה.* His statement only added fuel to the fire."
+    ],
+    [
+     "**לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק**",
+     "to keep one's finger on the pulse",
+     "to have the hand on the pulse",
+     "*העורכת תמיד עם היד על הדופק.* The editor always has her finger on the pulse."
+    ],
+    [
+     "**לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים**",
+     "can't see the wood for the trees",
+     "not to see the forest for the trees",
+     "*אתה לא רואה את היער מרוב עצים.* You can't see the wood for the trees."
+    ],
+    [
+     "**לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים**",
+     "to see through rose-tinted glasses",
+     "to see through pink glasses",
+     "*היא רואה את העבר דרך משקפיים ורודים.* She sees the past through rose-tinted glasses."
+    ],
+    [
+     "**לְגַלְגֵּל עֵינַיִם**",
+     "to roll one's eyes",
+     "to roll eyes",
+     "*כל פעם שהוא מדבר, היא מגלגלת עיניים.* Every time he talks she rolls her eyes."
+    ],
+    [
+     "**לָצֵאת מֵהָאָרוֹן**",
+     "to come out (as gay)",
+     "to come out of the closet",
+     "*הוא יצא מהארון בגיל עשרים.* He came out at twenty."
+    ],
+    [
+     "**לְהַרְגִּישׁ עַל בְּשָׂרוֹ**",
+     "to experience first-hand",
+     "to feel on one's flesh",
+     "*הם הרגישו את המשבר על בשרם.* They felt the crisis first-hand."
+    ],
+    [
+     "**לֹא שָׁוֶה אֶת הַנְּיָר**",
+     "not worth the paper it's written on",
+     "not worth the paper",
+     "*ההבטחות שלו לא שוות את הנייר.* His promises aren't worth the paper they're written on."
+    ],
+    [
+     "**אֵין עַל מָה לְדַבֵּר**",
+     "no question about it; it's out of the question",
+     "there's nothing to talk about",
+     "*לבוא איתך? אין על מה לדבר!* Come with you? Of course!"
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**לַחֲזֹר כְּמוֹ בּוּמֵרַנְג** means…",
+     "answer": "to come back to bite you",
+     "options": [
+      "to come back to bite you",
+      "not worth the paper it's written on",
+      "between a rock and a hard place",
+      "to notice, pay attention"
+     ],
+     "why": "Literally 'to come back like a boomerang'. השקר הזה יחזור אליך כמו בומרנג. *That lie will come back to bite you.*"
+    },
+    {
+     "prompt": "**לִשְׁבֹּר שִׂיא** means…",
+     "answer": "to break a record",
+     "options": [
+      "to break a record",
+      "fuel on the fire",
+      "wholeheartedly",
+      "to come out (as gay)"
+     ],
+     "why": "Literally 'to break a record'. המכירות שברו שיא השנה. *Sales broke a record this year.*"
+    },
+    {
+     "prompt": "**לִשְׁפֹּךְ אֶת הַלֵּב** means…",
+     "answer": "to pour one's heart out",
+     "options": [
+      "to pour one's heart out",
+      "to keep one's finger on the pulse",
+      "to come out (as gay)",
+      "to experience first-hand"
+     ],
+     "why": "Literally 'to pour out the heart'. ישבנו עד הבוקר והיא שפכה את הלב. *We sat till morning and she poured her heart out.*"
+    },
+    {
+     "prompt": "**מִכָּל הַלֵּב** means…",
+     "answer": "wholeheartedly",
+     "options": [
+      "wholeheartedly",
+      "to break a record",
+      "no question about it; it's out of the question",
+      "to roll one's eyes"
+     ],
+     "why": "Literally 'from all the heart'. אני מאחל לך הצלחה מכל הלב. *I wish you success with all my heart.*"
+    },
+    {
+     "prompt": "**לָשִׂים לֵב** means…",
+     "answer": "to notice, pay attention",
+     "options": [
+      "to notice, pay attention",
+      "fuel on the fire",
+      "no question about it; it's out of the question",
+      "to come out (as gay)"
+     ],
+     "why": "Literally 'to put heart'. שמת לב שהוא לא הגיע? *Did you notice he didn't come?*"
+    },
+    {
+     "prompt": "**בֵּין הַפַּטִּישׁ לַסַּדָּן** means…",
+     "answer": "between a rock and a hard place",
+     "options": [
+      "between a rock and a hard place",
+      "no question about it; it's out of the question",
+      "wholeheartedly",
+      "can't see the wood for the trees"
+     ],
+     "why": "Literally 'between the hammer and the anvil'. אני תקוע בין הפטיש לסדן. *I'm stuck between a rock and a hard place.*"
+    },
+    {
+     "prompt": "**שֶׁמֶן עַל הַמְּדוּרָה** means…",
+     "answer": "fuel on the fire",
+     "options": [
+      "fuel on the fire",
+      "not worth the paper it's written on",
+      "to pour one's heart out",
+      "to break a record"
+     ],
+     "why": "Literally 'oil on the bonfire'. ההודעה שלו רק הוסיפה שמן על המדורה. *His statement only added fuel to the fire.*"
+    },
+    {
+     "prompt": "**לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק** means…",
+     "answer": "to keep one's finger on the pulse",
+     "options": [
+      "to keep one's finger on the pulse",
+      "between a rock and a hard place",
+      "to experience first-hand",
+      "to come out (as gay)"
+     ],
+     "why": "Literally 'to have the hand on the pulse'. העורכת תמיד עם היד על הדופק. *The editor always has her finger on the pulse.*"
+    },
+    {
+     "prompt": "**לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים** means…",
+     "answer": "can't see the wood for the trees",
+     "options": [
+      "can't see the wood for the trees",
+      "wholeheartedly",
+      "to roll one's eyes",
+      "to keep one's finger on the pulse"
+     ],
+     "why": "Literally 'not to see the forest for the trees'. אתה לא רואה את היער מרוב עצים. *You can't see the wood for the trees.*"
+    },
+    {
+     "prompt": "**לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים** means…",
+     "answer": "to see through rose-tinted glasses",
+     "options": [
+      "to see through rose-tinted glasses",
+      "to notice, pay attention",
+      "wholeheartedly",
+      "to break a record"
+     ],
+     "why": "Literally 'to see through pink glasses'. היא רואה את העבר דרך משקפיים ורודים. *She sees the past through rose-tinted glasses.*"
+    },
+    {
+     "prompt": "**לְגַלְגֵּל עֵינַיִם** means…",
+     "answer": "to roll one's eyes",
+     "options": [
+      "to roll one's eyes",
+      "to come back to bite you",
+      "can't see the wood for the trees",
+      "wholeheartedly"
+     ],
+     "why": "Literally 'to roll eyes'. כל פעם שהוא מדבר, היא מגלגלת עיניים. *Every time he talks she rolls her eyes.*"
+    },
+    {
+     "prompt": "**לָצֵאת מֵהָאָרוֹן** means…",
+     "answer": "to come out (as gay)",
+     "options": [
+      "to come out (as gay)",
+      "between a rock and a hard place",
+      "not worth the paper it's written on",
+      "to see through rose-tinted glasses"
+     ],
+     "why": "Literally 'to come out of the closet'. הוא יצא מהארון בגיל עשרים. *He came out at twenty.*"
+    },
+    {
+     "prompt": "**לְהַרְגִּישׁ עַל בְּשָׂרוֹ** means…",
+     "answer": "to experience first-hand",
+     "options": [
+      "to experience first-hand",
+      "to pour one's heart out",
+      "to notice, pay attention",
+      "between a rock and a hard place"
+     ],
+     "why": "Literally 'to feel on one's flesh'. הם הרגישו את המשבר על בשרם. *They felt the crisis first-hand.*"
+    },
+    {
+     "prompt": "**לֹא שָׁוֶה אֶת הַנְּיָר** means…",
+     "answer": "not worth the paper it's written on",
+     "options": [
+      "not worth the paper it's written on",
+      "to experience first-hand",
+      "to roll one's eyes",
+      "to break a record"
+     ],
+     "why": "Literally 'not worth the paper'. ההבטחות שלו לא שוות את הנייר. *His promises aren't worth the paper they're written on.*"
+    },
+    {
+     "prompt": "**אֵין עַל מָה לְדַבֵּר** means…",
+     "answer": "no question about it; it's out of the question",
+     "options": [
+      "no question about it; it's out of the question",
+      "to experience first-hand",
+      "to see through rose-tinted glasses",
+      "between a rock and a hard place"
+     ],
+     "why": "Literally 'there's nothing to talk about'. לבוא איתך? אין על מה לדבר! *Come with you? Of course!*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **לַחֲזֹר כְּמוֹ ___** (to come back to bite you)",
+     "answer": "בּוּמֵרַנְג",
+     "options": [
+      "בּוּמֵרַנְג",
+      "עֵינַיִם",
+      "הַלֵּב",
+      "הַדֹּפֶק"
+     ],
+     "why": "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג"
+    },
+    {
+     "prompt": "Complete: **לִשְׁבֹּר ___** (to break a record)",
+     "answer": "שִׂיא",
+     "options": [
+      "שִׂיא",
+      "הַפַּטִּישׁ",
+      "וְרֻדִּים",
+      "לְדַבֵּר"
+     ],
+     "why": "לִשְׁבֹּר שִׂיא"
+    },
+    {
+     "prompt": "Complete: **לִשְׁפֹּךְ אֶת ___** (to pour one's heart out)",
+     "answer": "הַלֵּב",
+     "options": [
+      "הַלֵּב",
+      "וְרֻדִּים",
+      "הַדֹּפֶק",
+      "בְּשָׂרוֹ"
+     ],
+     "why": "לִשְׁפֹּךְ אֶת הַלֵּב"
+    },
+    {
+     "prompt": "Complete: **מִכָּל ___** (wholeheartedly)",
+     "answer": "הַלֵּב",
+     "options": [
+      "הַלֵּב",
+      "הַיַּעַר",
+      "הַמְּדוּרָה",
+      "לְדַבֵּר"
+     ],
+     "why": "מִכָּל הַלֵּב"
+    },
+    {
+     "prompt": "Complete: **לָשִׂים ___** (to notice, pay attention)",
+     "answer": "לֵב",
+     "options": [
+      "לֵב",
+      "עֵינַיִם",
+      "הַדֹּפֶק",
+      "בּוּמֵרַנְג"
+     ],
+     "why": "לָשִׂים לֵב"
+    },
+    {
+     "prompt": "Complete: **בֵּין ___ לַסַּדָּן** (between a rock and a hard place)",
+     "answer": "הַפַּטִּישׁ",
+     "options": [
+      "הַפַּטִּישׁ",
+      "הַדֹּפֶק",
+      "הַלֵּב",
+      "הַלֵּב"
+     ],
+     "why": "בֵּין הַפַּטִּישׁ לַסַּדָּן"
+    },
+    {
+     "prompt": "Complete: **שֶׁמֶן עַל ___** (fuel on the fire)",
+     "answer": "הַמְּדוּרָה",
+     "options": [
+      "הַמְּדוּרָה",
+      "בּוּמֵרַנְג",
+      "הַיַּעַר",
+      "עֵינַיִם"
+     ],
+     "why": "שֶׁמֶן עַל הַמְּדוּרָה"
+    },
+    {
+     "prompt": "Complete: **לִהְיוֹת עִם הַיָּד עַל ___** (to keep one's finger on the pulse)",
+     "answer": "הַדֹּפֶק",
+     "options": [
+      "הַדֹּפֶק",
+      "וְרֻדִּים",
+      "הַמְּדוּרָה",
+      "לְדַבֵּר"
+     ],
+     "why": "לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק"
+    },
+    {
+     "prompt": "Complete: **לֹא לִרְאוֹת אֶת ___ מֵרֹב עֵצִים** (can't see the wood for the trees)",
+     "answer": "הַיַּעַר",
+     "options": [
+      "הַיַּעַר",
+      "בְּשָׂרוֹ",
+      "הַלֵּב",
+      "בּוּמֵרַנְג"
+     ],
+     "why": "לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים"
+    },
+    {
+     "prompt": "Complete: **לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם ___** (to see through rose-tinted glasses)",
+     "answer": "וְרֻדִּים",
+     "options": [
+      "וְרֻדִּים",
+      "בְּשָׂרוֹ",
+      "הַדֹּפֶק",
+      "הָאָרוֹן"
+     ],
+     "why": "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים"
+    },
+    {
+     "prompt": "Complete: **לְגַלְגֵּל ___** (to roll one's eyes)",
+     "answer": "עֵינַיִם",
+     "options": [
+      "עֵינַיִם",
+      "בְּשָׂרוֹ",
+      "הַיַּעַר",
+      "לֵב"
+     ],
+     "why": "לְגַלְגֵּל עֵינַיִם"
+    },
+    {
+     "prompt": "Complete: **לָצֵאת מֵ___** (to come out (as gay))",
+     "answer": "הָאָרוֹן",
+     "options": [
+      "הָאָרוֹן",
+      "הַיַּעַר",
+      "הַפַּטִּישׁ",
+      "הַלֵּב"
+     ],
+     "why": "לָצֵאת מֵהָאָרוֹן"
+    },
+    {
+     "prompt": "Complete: **לְהַרְגִּישׁ עַל ___** (to experience first-hand)",
+     "answer": "בְּשָׂרוֹ",
+     "options": [
+      "בְּשָׂרוֹ",
+      "לְדַבֵּר",
+      "שִׂיא",
+      "וְרֻדִּים"
+     ],
+     "why": "לְהַרְגִּישׁ עַל בְּשָׂרוֹ"
+    },
+    {
+     "prompt": "Complete: **לֹא שָׁוֶה אֶת ___** (not worth the paper it's written on)",
+     "answer": "הַנְּיָר",
+     "options": [
+      "הַנְּיָר",
+      "לֵב",
+      "שִׂיא",
+      "הַלֵּב"
+     ],
+     "why": "לֹא שָׁוֶה אֶת הַנְּיָר"
+    },
+    {
+     "prompt": "Complete: **אֵין עַל מָה ___** (no question about it; it's out of the question)",
+     "answer": "לְדַבֵּר",
+     "options": [
+      "לְדַבֵּר",
+      "בּוּמֵרַנְג",
+      "הַנְּיָר",
+      "הָאָרוֹן"
+     ],
+     "why": "אֵין עַל מָה לְדַבֵּר"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *That lie will come back to bite you.*",
+     "answer": "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג",
+     "options": [
+      "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג",
+      "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים",
+      "לָשִׂים לֵב"
+     ],
+     "why": "השקר הזה יחזור אליך כמו בומרנג."
+    },
+    {
+     "prompt": "Which fits? *Sales broke a record this year.*",
+     "answer": "לִשְׁבֹּר שִׂיא",
+     "options": [
+      "לִשְׁבֹּר שִׂיא",
+      "לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק",
+      "לְגַלְגֵּל עֵינַיִם"
+     ],
+     "why": "המכירות שברו שיא השנה."
+    },
+    {
+     "prompt": "Which fits? *We sat till morning and she poured her heart out.*",
+     "answer": "לִשְׁפֹּךְ אֶת הַלֵּב",
+     "options": [
+      "לִשְׁפֹּךְ אֶת הַלֵּב",
+      "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג",
+      "אֵין עַל מָה לְדַבֵּר"
+     ],
+     "why": "ישבנו עד הבוקר והיא שפכה את הלב."
+    },
+    {
+     "prompt": "Which fits? *I wish you success with all my heart.*",
+     "answer": "מִכָּל הַלֵּב",
+     "options": [
+      "מִכָּל הַלֵּב",
+      "לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים",
+      "לְהַרְגִּישׁ עַל בְּשָׂרוֹ"
+     ],
+     "why": "אני מאחל לך הצלחה מכל הלב."
+    },
+    {
+     "prompt": "Which fits? *Did you notice he didn't come?*",
+     "answer": "לָשִׂים לֵב",
+     "options": [
+      "לָשִׂים לֵב",
+      "לִשְׁבֹּר שִׂיא",
+      "לִשְׁפֹּךְ אֶת הַלֵּב"
+     ],
+     "why": "שמת לב שהוא לא הגיע?"
+    },
+    {
+     "prompt": "Which fits? *I'm stuck between a rock and a hard place.*",
+     "answer": "בֵּין הַפַּטִּישׁ לַסַּדָּן",
+     "options": [
+      "בֵּין הַפַּטִּישׁ לַסַּדָּן",
+      "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים",
+      "לָשִׂים לֵב"
+     ],
+     "why": "אני תקוע בין הפטיש לסדן."
+    },
+    {
+     "prompt": "Which fits? *His statement only added fuel to the fire.*",
+     "answer": "שֶׁמֶן עַל הַמְּדוּרָה",
+     "options": [
+      "שֶׁמֶן עַל הַמְּדוּרָה",
+      "מִכָּל הַלֵּב",
+      "לָצֵאת מֵהָאָרוֹן"
+     ],
+     "why": "ההודעה שלו רק הוסיפה שמן על המדורה."
+    },
+    {
+     "prompt": "Which fits? *The editor always has her finger on the pulse.*",
+     "answer": "לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק",
+     "options": [
+      "לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק",
+      "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג",
+      "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים"
+     ],
+     "why": "העורכת תמיד עם היד על הדופק."
+    },
+    {
+     "prompt": "Which fits? *You can't see the wood for the trees.*",
+     "answer": "לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים",
+     "options": [
+      "לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים",
+      "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים",
+      "שֶׁמֶן עַל הַמְּדוּרָה"
+     ],
+     "why": "אתה לא רואה את היער מרוב עצים."
+    },
+    {
+     "prompt": "Which fits? *She sees the past through rose-tinted glasses.*",
+     "answer": "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים",
+     "options": [
+      "לִרְאוֹת דֶּרֶךְ מִשְׁקָפַיִם וְרֻדִּים",
+      "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג",
+      "לְגַלְגֵּל עֵינַיִם"
+     ],
+     "why": "היא רואה את העבר דרך משקפיים ורודים."
+    },
+    {
+     "prompt": "Which fits? *Every time he talks she rolls her eyes.*",
+     "answer": "לְגַלְגֵּל עֵינַיִם",
+     "options": [
+      "לְגַלְגֵּל עֵינַיִם",
+      "לִשְׁבֹּר שִׂיא",
+      "בֵּין הַפַּטִּישׁ לַסַּדָּן"
+     ],
+     "why": "כל פעם שהוא מדבר, היא מגלגלת עיניים."
+    },
+    {
+     "prompt": "Which fits? *He came out at twenty.*",
+     "answer": "לָצֵאת מֵהָאָרוֹן",
+     "options": [
+      "לָצֵאת מֵהָאָרוֹן",
+      "לִשְׁפֹּךְ אֶת הַלֵּב",
+      "לָשִׂים לֵב"
+     ],
+     "why": "הוא יצא מהארון בגיל עשרים."
+    },
+    {
+     "prompt": "Which fits? *They felt the crisis first-hand.*",
+     "answer": "לְהַרְגִּישׁ עַל בְּשָׂרוֹ",
+     "options": [
+      "לְהַרְגִּישׁ עַל בְּשָׂרוֹ",
+      "אֵין עַל מָה לְדַבֵּר",
+      "לֹא לִרְאוֹת אֶת הַיַּעַר מֵרֹב עֵצִים"
+     ],
+     "why": "הם הרגישו את המשבר על בשרם."
+    },
+    {
+     "prompt": "Which fits? *His promises aren't worth the paper they're written on.*",
+     "answer": "לֹא שָׁוֶה אֶת הַנְּיָר",
+     "options": [
+      "לֹא שָׁוֶה אֶת הַנְּיָר",
+      "לִהְיוֹת עִם הַיָּד עַל הַדֹּפֶק",
+      "לְהַרְגִּישׁ עַל בְּשָׂרוֹ"
+     ],
+     "why": "ההבטחות שלו לא שוות את הנייר."
+    },
+    {
+     "prompt": "Which fits? *Come with you? Of course!*",
+     "answer": "אֵין עַל מָה לְדַבֵּר",
+     "options": [
+      "אֵין עַל מָה לְדַבֵּר",
+      "לְהַרְגִּישׁ עַל בְּשָׂרוֹ",
+      "לַחֲזֹר כְּמוֹ בּוּמֵרַנְג"
+     ],
+     "why": "לבוא איתך? אין על מה לדבר!"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "he": "פִּתְגָּמִים",
+ "title": "Proverb bank: from Pirkei Avot to the street",
+ "section": "C1 · Phrase bank",
+ "goal": "Recognise and use fifteen proverbs, many of them two thousand years old.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Proverbs travel in Hebrew from the Mishnah and Talmud to the evening news almost unchanged. Several here are still quoted with their source; the source is in brackets. Read the table once, out loud. Practice then asks for the meaning, then has you complete the phrase, then has you pick the phrase that fits an English situation. Examples are unpointed, as you'd meet them in a newspaper or a WhatsApp chat."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ**",
+     "don't judge a book by its cover (Pirkei Avot 4:20)",
+     "don't look at the jug but at what is in it",
+     "*אל תסתכל בקנקן, הוא אולי לא נראה מרשים אבל הוא גאון.* Don't judge by appearances; he may not look impressive but he's a genius."
+    ],
+    [
+     "**מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם**",
+     "speech is silver, silence is golden (Talmud, Megillah 18a)",
+     "a word for a sela, silence for two",
+     "*עדיף לא לענות לו. מילה בסלע, שתיקה בשתיים.* Better not to answer him. Silence is golden."
+    ],
+    [
+     "**אֵין בְּרֵרָה**",
+     "there's no alternative (a national motto)",
+     "there is no choice",
+     "*לא רציתי לעבוד בשבת, אבל אין ברירה.* I didn't want to work on Saturday, but there's no choice."
+    ],
+    [
+     "**כָּל הַהַתְחָלוֹת קָשׁוֹת**",
+     "all beginnings are hard (after Rashi on Exodus 19:5)",
+     "all beginnings are hard",
+     "*השבוע הראשון באולפן קשה, אבל כל ההתחלות קשות.* The first week at ulpan is hard, but all beginnings are."
+    ],
+    [
+     "**אֵין עָשָׁן בְּלִי אֵשׁ**",
+     "no smoke without fire",
+     "there's no smoke without fire",
+     "*כולם מדברים על זה, ואין עשן בלי אש.* Everyone's talking about it, and there's no smoke without fire."
+    ],
+    [
+     "**הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל**",
+     "the more you have, the more you want",
+     "appetite comes while eating",
+     "*התחלתי עם קורס אחד ועכשיו אני בתואר. התיאבון בא בזמן האוכל.* I started with one course and now I'm doing a degree."
+    ],
+    [
+     "**מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת**",
+     "you reap what you sow (Talmud, Avodah Zarah 3a)",
+     "whoever toiled on Shabbat eve will eat on Shabbat",
+     "*למדת כל השנה, עכשיו תיהנה מהציון. מי שטרח בערב שבת יאכל בשבת.* You studied all year; now enjoy the grade."
+    ],
+    [
+     "**אִם אֵין אֲנִי לִי, מִי לִי**",
+     "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)",
+     "if I am not for me, who is for me",
+     "*תבקש העלאה. אם אין אני לי, מי לי?* Ask for a raise. If you don't, who will?"
+    ],
+    [
+     "**אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים**",
+     "hindsight is 20/20",
+     "after the deed everyone is wise",
+     "*קל לבקר עכשיו. אחרי המעשה כולם חכמים.* It's easy to criticise now. Hindsight is 20/20."
+    ],
+    [
+     "**עַל טַעַם וָרֵיחַ אֵין לְהִתְוַכֵּחַ**",
+     "there's no accounting for taste",
+     "about taste and smell there's no arguing",
+     "*אתה אוהב אננס על פיצה? על טעם וריח אין להתווכח.* You like pineapple on pizza? No accounting for taste."
+    ],
+    [
+     "**דֶּרֶךְ אֶרֶץ קָדְמָה לַתּוֹרָה**",
+     "courtesy comes first",
+     "manners came before the Torah",
+     "*קודם תגיד שלום. דרך ארץ קדמה לתורה.* Say hello first. Manners come first."
+    ],
+    [
+     "**יֵשׁ גְּבוּל לְכָל תַּעֲלוּל**",
+     "enough is enough",
+     "there's a limit to every prank",
+     "*איחרת שלוש פעמים השבוע? יש גבול לכל תעלול.* Late three times this week? Enough is enough."
+    ],
+    [
+     "**סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה**",
+     "think before you act; plan ahead (Lekha Dodi)",
+     "the end of the deed is in the thought first",
+     "*לפני שנפתח עסק, נכתוב תוכנית. סוף מעשה במחשבה תחילה.* Before opening a business we'll write a plan."
+    ],
+    [
+     "**מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר**",
+     "in vino veritas",
+     "what is in the sober man's heart is in the drunk's mouth",
+     "*אחרי שתי כוסות הוא אמר מה הוא חושב. מה שבלב של הפיכח, בפה של השיכור.* After two glasses he said what he thinks."
+    ],
+    [
+     "**אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן**",
+     "where there's a will there's a way (after the Zohar)",
+     "nothing stands before the will",
+     "*תלמד עברית בשנה? אין דבר העומד בפני הרצון.* Learn Hebrew in a year? Where there's a will there's a way."
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ** means…",
+     "answer": "don't judge a book by its cover (Pirkei Avot 4:20)",
+     "options": [
+      "don't judge a book by its cover (Pirkei Avot 4:20)",
+      "you reap what you sow (Talmud, Avodah Zarah 3a)",
+      "no smoke without fire",
+      "in vino veritas"
+     ],
+     "why": "Literally 'don't look at the jug but at what is in it'. אל תסתכל בקנקן, הוא אולי לא נראה מרשים אבל הוא גאון. *Don't judge by appearances; he may not look impressive but he's a genius.*"
+    },
+    {
+     "prompt": "**מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם** means…",
+     "answer": "speech is silver, silence is golden (Talmud, Megillah 18a)",
+     "options": [
+      "speech is silver, silence is golden (Talmud, Megillah 18a)",
+      "there's no alternative (a national motto)",
+      "there's no accounting for taste",
+      "where there's a will there's a way (after the Zohar)"
+     ],
+     "why": "Literally 'a word for a sela, silence for two'. עדיף לא לענות לו. מילה בסלע, שתיקה בשתיים. *Better not to answer him. Silence is golden.*"
+    },
+    {
+     "prompt": "**אֵין בְּרֵרָה** means…",
+     "answer": "there's no alternative (a national motto)",
+     "options": [
+      "there's no alternative (a national motto)",
+      "all beginnings are hard (after Rashi on Exodus 19:5)",
+      "no smoke without fire",
+      "the more you have, the more you want"
+     ],
+     "why": "Literally 'there is no choice'. לא רציתי לעבוד בשבת, אבל אין ברירה. *I didn't want to work on Saturday, but there's no choice.*"
+    },
+    {
+     "prompt": "**כָּל הַהַתְחָלוֹת קָשׁוֹת** means…",
+     "answer": "all beginnings are hard (after Rashi on Exodus 19:5)",
+     "options": [
+      "all beginnings are hard (after Rashi on Exodus 19:5)",
+      "in vino veritas",
+      "there's no alternative (a national motto)",
+      "don't judge a book by its cover (Pirkei Avot 4:20)"
+     ],
+     "why": "Literally 'all beginnings are hard'. השבוע הראשון באולפן קשה, אבל כל ההתחלות קשות. *The first week at ulpan is hard, but all beginnings are.*"
+    },
+    {
+     "prompt": "**אֵין עָשָׁן בְּלִי אֵשׁ** means…",
+     "answer": "no smoke without fire",
+     "options": [
+      "no smoke without fire",
+      "hindsight is 20/20",
+      "enough is enough",
+      "courtesy comes first"
+     ],
+     "why": "Literally 'there's no smoke without fire'. כולם מדברים על זה, ואין עשן בלי אש. *Everyone's talking about it, and there's no smoke without fire.*"
+    },
+    {
+     "prompt": "**הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל** means…",
+     "answer": "the more you have, the more you want",
+     "options": [
+      "the more you have, the more you want",
+      "where there's a will there's a way (after the Zohar)",
+      "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)",
+      "don't judge a book by its cover (Pirkei Avot 4:20)"
+     ],
+     "why": "Literally 'appetite comes while eating'. התחלתי עם קורס אחד ועכשיו אני בתואר. התיאבון בא בזמן האוכל. *I started with one course and now I'm doing a degree.*"
+    },
+    {
+     "prompt": "**מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת** means…",
+     "answer": "you reap what you sow (Talmud, Avodah Zarah 3a)",
+     "options": [
+      "you reap what you sow (Talmud, Avodah Zarah 3a)",
+      "in vino veritas",
+      "no smoke without fire",
+      "all beginnings are hard (after Rashi on Exodus 19:5)"
+     ],
+     "why": "Literally 'whoever toiled on Shabbat eve will eat on Shabbat'. למדת כל השנה, עכשיו תיהנה מהציון. מי שטרח בערב שבת יאכל בשבת. *You studied all year; now enjoy the grade.*"
+    },
+    {
+     "prompt": "**אִם אֵין אֲנִי לִי, מִי לִי** means…",
+     "answer": "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)",
+     "options": [
+      "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)",
+      "no smoke without fire",
+      "courtesy comes first",
+      "there's no accounting for taste"
+     ],
+     "why": "Literally 'if I am not for me, who is for me'. תבקש העלאה. אם אין אני לי, מי לי? *Ask for a raise. If you don't, who will?*"
+    },
+    {
+     "prompt": "**אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים** means…",
+     "answer": "hindsight is 20/20",
+     "options": [
+      "hindsight is 20/20",
+      "there's no accounting for taste",
+      "you reap what you sow (Talmud, Avodah Zarah 3a)",
+      "don't judge a book by its cover (Pirkei Avot 4:20)"
+     ],
+     "why": "Literally 'after the deed everyone is wise'. קל לבקר עכשיו. אחרי המעשה כולם חכמים. *It's easy to criticise now. Hindsight is 20/20.*"
+    },
+    {
+     "prompt": "**עַל טַעַם וָרֵיחַ אֵין לְהִתְוַכֵּחַ** means…",
+     "answer": "there's no accounting for taste",
+     "options": [
+      "there's no accounting for taste",
+      "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)",
+      "the more you have, the more you want",
+      "don't judge a book by its cover (Pirkei Avot 4:20)"
+     ],
+     "why": "Literally 'about taste and smell there's no arguing'. אתה אוהב אננס על פיצה? על טעם וריח אין להתווכח. *You like pineapple on pizza? No accounting for taste.*"
+    },
+    {
+     "prompt": "**דֶּרֶךְ אֶרֶץ קָדְמָה לַתּוֹרָה** means…",
+     "answer": "courtesy comes first",
+     "options": [
+      "courtesy comes first",
+      "where there's a will there's a way (after the Zohar)",
+      "don't judge a book by its cover (Pirkei Avot 4:20)",
+      "there's no alternative (a national motto)"
+     ],
+     "why": "Literally 'manners came before the Torah'. קודם תגיד שלום. דרך ארץ קדמה לתורה. *Say hello first. Manners come first.*"
+    },
+    {
+     "prompt": "**יֵשׁ גְּבוּל לְכָל תַּעֲלוּל** means…",
+     "answer": "enough is enough",
+     "options": [
+      "enough is enough",
+      "don't judge a book by its cover (Pirkei Avot 4:20)",
+      "speech is silver, silence is golden (Talmud, Megillah 18a)",
+      "where there's a will there's a way (after the Zohar)"
+     ],
+     "why": "Literally 'there's a limit to every prank'. איחרת שלוש פעמים השבוע? יש גבול לכל תעלול. *Late three times this week? Enough is enough.*"
+    },
+    {
+     "prompt": "**סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה** means…",
+     "answer": "think before you act; plan ahead (Lekha Dodi)",
+     "options": [
+      "think before you act; plan ahead (Lekha Dodi)",
+      "speech is silver, silence is golden (Talmud, Megillah 18a)",
+      "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)",
+      "don't judge a book by its cover (Pirkei Avot 4:20)"
+     ],
+     "why": "Literally 'the end of the deed is in the thought first'. לפני שנפתח עסק, נכתוב תוכנית. סוף מעשה במחשבה תחילה. *Before opening a business we'll write a plan.*"
+    },
+    {
+     "prompt": "**מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר** means…",
+     "answer": "in vino veritas",
+     "options": [
+      "in vino veritas",
+      "where there's a will there's a way (after the Zohar)",
+      "enough is enough",
+      "speech is silver, silence is golden (Talmud, Megillah 18a)"
+     ],
+     "why": "Literally 'what is in the sober man's heart is in the drunk's mouth'. אחרי שתי כוסות הוא אמר מה הוא חושב. מה שבלב של הפיכח, בפה של השיכור. *After two glasses he said what he thinks.*"
+    },
+    {
+     "prompt": "**אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן** means…",
+     "answer": "where there's a will there's a way (after the Zohar)",
+     "options": [
+      "where there's a will there's a way (after the Zohar)",
+      "hindsight is 20/20",
+      "in vino veritas",
+      "if you don't stand up for yourself, no one will (Hillel, Avot 1:14)"
+     ],
+     "why": "Literally 'nothing stands before the will'. תלמד עברית בשנה? אין דבר העומד בפני הרצון. *Learn Hebrew in a year? Where there's a will there's a way.*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **אַל תִּסְתַּכֵּל ___ אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ** (don't judge a book by its cover (Pirkei Avot 4:20))",
+     "answer": "בַּקַּנְקַן",
+     "options": [
+      "בַּקַּנְקַן",
+      "שַׁבָּת",
+      "הַהַתְחָלוֹת",
+      "הָרָצוֹן"
+     ],
+     "why": "אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ"
+    },
+    {
+     "prompt": "Complete: **מִלָּה בְּסֶלַע, ___ בִּשְׁתַּיִם** (speech is silver, silence is golden (Talmud, Megillah 18a))",
+     "answer": "שְׁתִיקָה",
+     "options": [
+      "שְׁתִיקָה",
+      "בְּרֵרָה",
+      "שַׁבָּת",
+      "לִי"
+     ],
+     "why": "מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם"
+    },
+    {
+     "prompt": "Complete: **אֵין ___** (there's no alternative (a national motto))",
+     "answer": "בְּרֵרָה",
+     "options": [
+      "בְּרֵרָה",
+      "תַּעֲלוּל",
+      "לִי",
+      "אֶרֶץ"
+     ],
+     "why": "אֵין בְּרֵרָה"
+    },
+    {
+     "prompt": "Complete: **כָּל ___ קָשׁוֹת** (all beginnings are hard (after Rashi on Exodus 19:5))",
+     "answer": "הַהַתְחָלוֹת",
+     "options": [
+      "הַהַתְחָלוֹת",
+      "הַתֵּאָבוֹן",
+      "שַׁבָּת",
+      "הָרָצוֹן"
+     ],
+     "why": "כָּל הַהַתְחָלוֹת קָשׁוֹת"
+    },
+    {
+     "prompt": "Complete: **אֵין עָשָׁן בְּלִי ___** (no smoke without fire)",
+     "answer": "אֵשׁ",
+     "options": [
+      "אֵשׁ",
+      "הַהַתְחָלוֹת",
+      "שַׁבָּת",
+      "לִי"
+     ],
+     "why": "אֵין עָשָׁן בְּלִי אֵשׁ"
+    },
+    {
+     "prompt": "Complete: **___ בָּא בִּזְמַן הָאֹכֶל** (the more you have, the more you want)",
+     "answer": "הַתֵּאָבוֹן",
+     "options": [
+      "הַתֵּאָבוֹן",
+      "שְׁתִיקָה",
+      "בְּרֵרָה",
+      "וָרֵיחַ"
+     ],
+     "why": "הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל"
+    },
+    {
+     "prompt": "Complete: **מִי שֶׁטָּרַח בְּעֶרֶב ___ יֹאכַל בְּשַׁבָּת** (you reap what you sow (Talmud, Avodah Zarah 3a))",
+     "answer": "שַׁבָּת",
+     "options": [
+      "שַׁבָּת",
+      "בַּקַּנְקַן",
+      "בְּמַחֲשָׁבָה",
+      "הַשִּׁכּוֹר"
+     ],
+     "why": "מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת"
+    },
+    {
+     "prompt": "Complete: **אִם אֵין אֲנִי ___, מִי לִי** (if you don't stand up for yourself, no one will (Hillel, Avot 1:14))",
+     "answer": "לִי",
+     "options": [
+      "לִי",
+      "שַׁבָּת",
+      "הַשִּׁכּוֹר",
+      "שְׁתִיקָה"
+     ],
+     "why": "אִם אֵין אֲנִי לִי, מִי לִי"
+    },
+    {
+     "prompt": "Complete: **אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם ___** (hindsight is 20/20)",
+     "answer": "חֲכָמִים",
+     "options": [
+      "חֲכָמִים",
+      "אֶרֶץ",
+      "בְּרֵרָה",
+      "בַּקַּנְקַן"
+     ],
+     "why": "אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים"
+    },
+    {
+     "prompt": "Complete: **עַל טַעַם ___ אֵין לְהִתְוַכֵּחַ** (there's no accounting for taste)",
+     "answer": "וָרֵיחַ",
+     "options": [
+      "וָרֵיחַ",
+      "הַתֵּאָבוֹן",
+      "לִי",
+      "אֶרֶץ"
+     ],
+     "why": "עַל טַעַם וָרֵיחַ אֵין לְהִתְוַכֵּחַ"
+    },
+    {
+     "prompt": "Complete: **דֶּרֶךְ ___ קָדְמָה לַתּוֹרָה** (courtesy comes first)",
+     "answer": "אֶרֶץ",
+     "options": [
+      "אֶרֶץ",
+      "תַּעֲלוּל",
+      "הַשִּׁכּוֹר",
+      "חֲכָמִים"
+     ],
+     "why": "דֶּרֶךְ אֶרֶץ קָדְמָה לַתּוֹרָה"
+    },
+    {
+     "prompt": "Complete: **יֵשׁ גְּבוּל לְכָל ___** (enough is enough)",
+     "answer": "תַּעֲלוּל",
+     "options": [
+      "תַּעֲלוּל",
+      "שַׁבָּת",
+      "אֶרֶץ",
+      "בַּקַּנְקַן"
+     ],
+     "why": "יֵשׁ גְּבוּל לְכָל תַּעֲלוּל"
+    },
+    {
+     "prompt": "Complete: **סוֹף מַעֲשֶׂה ___ תְּחִלָּה** (think before you act; plan ahead (Lekha Dodi))",
+     "answer": "בְּמַחֲשָׁבָה",
+     "options": [
+      "בְּמַחֲשָׁבָה",
+      "וָרֵיחַ",
+      "שַׁבָּת",
+      "בַּקַּנְקַן"
+     ],
+     "why": "סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה"
+    },
+    {
+     "prompt": "Complete: **מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל ___** (in vino veritas)",
+     "answer": "הַשִּׁכּוֹר",
+     "options": [
+      "הַשִּׁכּוֹר",
+      "הַתֵּאָבוֹן",
+      "אֶרֶץ",
+      "לִי"
+     ],
+     "why": "מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר"
+    },
+    {
+     "prompt": "Complete: **אֵין דָּבָר הָעוֹמֵד בִּפְנֵי ___** (where there's a will there's a way (after the Zohar))",
+     "answer": "הָרָצוֹן",
+     "options": [
+      "הָרָצוֹן",
+      "בְּמַחֲשָׁבָה",
+      "תַּעֲלוּל",
+      "הַתֵּאָבוֹן"
+     ],
+     "why": "אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *Don't judge by appearances; he may not look impressive but he's a genius.*",
+     "answer": "אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ",
+     "options": [
+      "אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ",
+      "אִם אֵין אֲנִי לִי, מִי לִי",
+      "סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה"
+     ],
+     "why": "אל תסתכל בקנקן, הוא אולי לא נראה מרשים אבל הוא גאון."
+    },
+    {
+     "prompt": "Which fits? *Better not to answer him. Silence is golden.*",
+     "answer": "מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם",
+     "options": [
+      "מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם",
+      "אִם אֵין אֲנִי לִי, מִי לִי",
+      "אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים"
+     ],
+     "why": "עדיף לא לענות לו. מילה בסלע, שתיקה בשתיים."
+    },
+    {
+     "prompt": "Which fits? *I didn't want to work on Saturday, but there's no choice.*",
+     "answer": "אֵין בְּרֵרָה",
+     "options": [
+      "אֵין בְּרֵרָה",
+      "אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ",
+      "אֵין עָשָׁן בְּלִי אֵשׁ"
+     ],
+     "why": "לא רציתי לעבוד בשבת, אבל אין ברירה."
+    },
+    {
+     "prompt": "Which fits? *The first week at ulpan is hard, but all beginnings are.*",
+     "answer": "כָּל הַהַתְחָלוֹת קָשׁוֹת",
+     "options": [
+      "כָּל הַהַתְחָלוֹת קָשׁוֹת",
+      "אֵין עָשָׁן בְּלִי אֵשׁ",
+      "עַל טַעַם וָרֵיחַ אֵין לְהִתְוַכֵּחַ"
+     ],
+     "why": "השבוע הראשון באולפן קשה, אבל כל ההתחלות קשות."
+    },
+    {
+     "prompt": "Which fits? *Everyone's talking about it, and there's no smoke without fire.*",
+     "answer": "אֵין עָשָׁן בְּלִי אֵשׁ",
+     "options": [
+      "אֵין עָשָׁן בְּלִי אֵשׁ",
+      "הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל",
+      "סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה"
+     ],
+     "why": "כולם מדברים על זה, ואין עשן בלי אש."
+    },
+    {
+     "prompt": "Which fits? *I started with one course and now I'm doing a degree.*",
+     "answer": "הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל",
+     "options": [
+      "הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל",
+      "דֶּרֶךְ אֶרֶץ קָדְמָה לַתּוֹרָה",
+      "מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם"
+     ],
+     "why": "התחלתי עם קורס אחד ועכשיו אני בתואר. התיאבון בא בזמן האוכל."
+    },
+    {
+     "prompt": "Which fits? *You studied all year; now enjoy the grade.*",
+     "answer": "מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת",
+     "options": [
+      "מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת",
+      "מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר",
+      "אִם אֵין אֲנִי לִי, מִי לִי"
+     ],
+     "why": "למדת כל השנה, עכשיו תיהנה מהציון. מי שטרח בערב שבת יאכל בשבת."
+    },
+    {
+     "prompt": "Which fits? *Ask for a raise. If you don't, who will?*",
+     "answer": "אִם אֵין אֲנִי לִי, מִי לִי",
+     "options": [
+      "אִם אֵין אֲנִי לִי, מִי לִי",
+      "כָּל הַהַתְחָלוֹת קָשׁוֹת",
+      "מִי שֶׁטָּרַח בְּעֶרֶב שַׁבָּת יֹאכַל בְּשַׁבָּת"
+     ],
+     "why": "תבקש העלאה. אם אין אני לי, מי לי?"
+    },
+    {
+     "prompt": "Which fits? *It's easy to criticise now. Hindsight is 20/20.*",
+     "answer": "אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים",
+     "options": [
+      "אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים",
+      "אֵין בְּרֵרָה",
+      "אַל תִּסְתַּכֵּל בַּקַּנְקַן אֶלָּא בְּמָה שֶּׁיֵּשׁ בּוֹ"
+     ],
+     "why": "קל לבקר עכשיו. אחרי המעשה כולם חכמים."
+    },
+    {
+     "prompt": "Which fits? *You like pineapple on pizza? No accounting for taste.*",
+     "answer": "עַל טַעַם וָרֵיחַ אֵין לְהִתְוַכֵּחַ",
+     "options": [
+      "עַל טַעַם וָרֵיחַ אֵין לְהִתְוַכֵּחַ",
+      "הַתֵּאָבוֹן בָּא בִּזְמַן הָאֹכֶל",
+      "אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן"
+     ],
+     "why": "אתה אוהב אננס על פיצה? על טעם וריח אין להתווכח."
+    },
+    {
+     "prompt": "Which fits? *Say hello first. Manners come first.*",
+     "answer": "דֶּרֶךְ אֶרֶץ קָדְמָה לַתּוֹרָה",
+     "options": [
+      "דֶּרֶךְ אֶרֶץ קָדְמָה לַתּוֹרָה",
+      "אַחֲרֵי הַמַּעֲשֶׂה כֻּלָּם חֲכָמִים",
+      "מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר"
+     ],
+     "why": "קודם תגיד שלום. דרך ארץ קדמה לתורה."
+    },
+    {
+     "prompt": "Which fits? *Late three times this week? Enough is enough.*",
+     "answer": "יֵשׁ גְּבוּל לְכָל תַּעֲלוּל",
+     "options": [
+      "יֵשׁ גְּבוּל לְכָל תַּעֲלוּל",
+      "אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן",
+      "אֵין עָשָׁן בְּלִי אֵשׁ"
+     ],
+     "why": "איחרת שלוש פעמים השבוע? יש גבול לכל תעלול."
+    },
+    {
+     "prompt": "Which fits? *Before opening a business we'll write a plan.*",
+     "answer": "סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה",
+     "options": [
+      "סוֹף מַעֲשֶׂה בְּמַחֲשָׁבָה תְּחִלָּה",
+      "מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם",
+      "אִם אֵין אֲנִי לִי, מִי לִי"
+     ],
+     "why": "לפני שנפתח עסק, נכתוב תוכנית. סוף מעשה במחשבה תחילה."
+    },
+    {
+     "prompt": "Which fits? *After two glasses he said what he thinks.*",
+     "answer": "מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר",
+     "options": [
+      "מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר",
+      "יֵשׁ גְּבוּל לְכָל תַּעֲלוּל",
+      "מִלָּה בְּסֶלַע, שְׁתִיקָה בִּשְׁתַּיִם"
+     ],
+     "why": "אחרי שתי כוסות הוא אמר מה הוא חושב. מה שבלב של הפיכח, בפה של השיכור."
+    },
+    {
+     "prompt": "Which fits? *Learn Hebrew in a year? Where there's a will there's a way.*",
+     "answer": "אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן",
+     "options": [
+      "אֵין דָּבָר הָעוֹמֵד בִּפְנֵי הָרָצוֹן",
+      "מַה שֶּׁבַּלֵּב שֶׁל הַפִּכֵּחַ, בַּפֶּה שֶׁל הַשִּׁכּוֹר",
+      "יֵשׁ גְּבוּל לְכָל תַּעֲלוּל"
+     ],
+     "why": "תלמד עברית בשנה? אין דבר העומד בפני הרצון."
+    }
+   ]
+  }
+ ]
+}

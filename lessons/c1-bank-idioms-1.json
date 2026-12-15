@@ -1,0 +1,614 @@
+{
+ "he": "נִיבִים (1)",
+ "title": "Idiom bank 1: שָׂם פַּס, עוֹשֶׂה עֵינַיִם, נוֹפֵל בֵּין הַכִּסְאוֹת",
+ "section": "C1 · Phrase bank",
+ "goal": "Add fifteen more everyday idioms to your active Hebrew.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Read the table once, out loud. Practice then asks for the meaning, then has you complete the phrase, then has you pick the phrase that fits an English situation. Examples are unpointed, as you'd meet them in a newspaper or a WhatsApp chat."
+  },
+  {
+   "type": "table",
+   "title": "15 phrases",
+   "head": [
+    "Hebrew",
+    "Meaning",
+    "Literally",
+    "Example"
+   ],
+   "rows": [
+    [
+     "**לָשִׂים פַּס עַל**",
+     "to ignore, not give a damn about",
+     "to put a stripe on",
+     "*הוא שם פס על כל מה שאמרתי.* He ignored everything I said."
+    ],
+    [
+     "**לַעֲשׂוֹת עֵינַיִם**",
+     "to flirt; to look longingly at",
+     "to make eyes",
+     "*ראיתי שהוא עושה לה עיניים כל הערב.* I saw him making eyes at her all evening."
+    ],
+    [
+     "**לִפֹּל בֵּין הַכִּסְאוֹת**",
+     "to fall through the cracks",
+     "to fall between the chairs",
+     "*הבקשה שלי נפלה בין הכיסאות.* My request fell through the cracks."
+    ],
+    [
+     "**לְהוֹרִיד אֶת הַכּוֹבַע**",
+     "to take one's hat off to someone",
+     "to take off the hat",
+     "*מוריד בפניך את הכובע, עבודה מדהימה.* Hats off to you, amazing work."
+    ],
+    [
+     "**לָלֶכֶת עַל בֵּיצִים**",
+     "to tread carefully",
+     "to walk on eggs",
+     "*עם הבוס החדש כולם הולכים על ביצים.* Everyone's walking on eggshells with the new boss."
+    ],
+    [
+     "**לָתֵת בָּרֹאשׁ**",
+     "to go all out; to tell someone off",
+     "to give in the head",
+     "*בחזרה האחרונה נתנו בראש.* At the last rehearsal we gave it everything."
+    ],
+    [
+     "**לִמְרֹחַ**",
+     "to string along, keep putting off",
+     "to smear",
+     "*הקבלן מורח אותנו כבר חודש.* The contractor has been stringing us along for a month."
+    ],
+    [
+     "**לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר**",
+     "to bang one's head against a wall, be stubborn",
+     "to go with your head into the wall",
+     "*אין טעם ללכת עם הראש בקיר, תוותר.* No point being stubborn about it, let it go."
+    ],
+    [
+     "**לִהְיוֹת עַל הַגַּל**",
+     "to be riding high, in fashion",
+     "to be on the wave",
+     "*הלהקה הזאת על הגל עכשיו.* This band is riding high right now."
+    ],
+    [
+     "**לֶאֱכֹל אֶת הַלֵּב**",
+     "to eat one's heart out, regret",
+     "to eat the heart",
+     "*אכלתי את הלב שלא קניתי את הדירה.* I'm kicking myself that I didn't buy the flat."
+    ],
+    [
+     "**לְהַכְנִיס לְכִיס הַקָּטָן**",
+     "to outclass easily",
+     "to put in the small pocket",
+     "*היא מכניסה את כולם לכיס הקטן.* She runs rings round all of them."
+    ],
+    [
+     "**לִפְתֹּחַ דַּף חָדָשׁ**",
+     "to turn over a new leaf, make a fresh start",
+     "to open a new page",
+     "*אחרי הפרידה היא החליטה לפתוח דף חדש.* After the break-up she decided to make a fresh start."
+    ],
+    [
+     "**לִקְנוֹת חָתוּל בְּשַׂק**",
+     "to buy a pig in a poke",
+     "to buy a cat in a sack",
+     "*אל תקנה חתול בשק, תבדוק את הרכב קודם.* Don't buy blind, check the car first."
+    ],
+    [
+     "**מִתַּחַת לָאַף**",
+     "right under someone's nose",
+     "from under the nose",
+     "*גנבו לו את הרעיון מתחת לאף.* They stole his idea right under his nose."
+    ],
+    [
+     "**לִשְׁבֹּר אֶת הַקֶּרַח**",
+     "to break the ice",
+     "to break the ice",
+     "*הבדיחה שלו שברה את הקרח.* His joke broke the ice."
+    ]
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "n": 8,
+   "items": [
+    {
+     "prompt": "**לָשִׂים פַּס עַל** means…",
+     "answer": "to ignore, not give a damn about",
+     "options": [
+      "to ignore, not give a damn about",
+      "to tread carefully",
+      "to outclass easily",
+      "to eat one's heart out, regret"
+     ],
+     "why": "Literally 'to put a stripe on'. הוא שם פס על כל מה שאמרתי. *He ignored everything I said.*"
+    },
+    {
+     "prompt": "**לַעֲשׂוֹת עֵינַיִם** means…",
+     "answer": "to flirt; to look longingly at",
+     "options": [
+      "to flirt; to look longingly at",
+      "to take one's hat off to someone",
+      "to string along, keep putting off",
+      "to outclass easily"
+     ],
+     "why": "Literally 'to make eyes'. ראיתי שהוא עושה לה עיניים כל הערב. *I saw him making eyes at her all evening.*"
+    },
+    {
+     "prompt": "**לִפֹּל בֵּין הַכִּסְאוֹת** means…",
+     "answer": "to fall through the cracks",
+     "options": [
+      "to fall through the cracks",
+      "to be riding high, in fashion",
+      "to turn over a new leaf, make a fresh start",
+      "to outclass easily"
+     ],
+     "why": "Literally 'to fall between the chairs'. הבקשה שלי נפלה בין הכיסאות. *My request fell through the cracks.*"
+    },
+    {
+     "prompt": "**לְהוֹרִיד אֶת הַכּוֹבַע** means…",
+     "answer": "to take one's hat off to someone",
+     "options": [
+      "to take one's hat off to someone",
+      "to flirt; to look longingly at",
+      "to outclass easily",
+      "to ignore, not give a damn about"
+     ],
+     "why": "Literally 'to take off the hat'. מוריד בפניך את הכובע, עבודה מדהימה. *Hats off to you, amazing work.*"
+    },
+    {
+     "prompt": "**לָלֶכֶת עַל בֵּיצִים** means…",
+     "answer": "to tread carefully",
+     "options": [
+      "to tread carefully",
+      "to break the ice",
+      "to be riding high, in fashion",
+      "to go all out; to tell someone off"
+     ],
+     "why": "Literally 'to walk on eggs'. עם הבוס החדש כולם הולכים על ביצים. *Everyone's walking on eggshells with the new boss.*"
+    },
+    {
+     "prompt": "**לָתֵת בָּרֹאשׁ** means…",
+     "answer": "to go all out; to tell someone off",
+     "options": [
+      "to go all out; to tell someone off",
+      "to eat one's heart out, regret",
+      "to take one's hat off to someone",
+      "right under someone's nose"
+     ],
+     "why": "Literally 'to give in the head'. בחזרה האחרונה נתנו בראש. *At the last rehearsal we gave it everything.*"
+    },
+    {
+     "prompt": "**לִמְרֹחַ** means…",
+     "answer": "to string along, keep putting off",
+     "options": [
+      "to string along, keep putting off",
+      "to buy a pig in a poke",
+      "to be riding high, in fashion",
+      "to eat one's heart out, regret"
+     ],
+     "why": "Literally 'to smear'. הקבלן מורח אותנו כבר חודש. *The contractor has been stringing us along for a month.*"
+    },
+    {
+     "prompt": "**לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר** means…",
+     "answer": "to bang one's head against a wall, be stubborn",
+     "options": [
+      "to bang one's head against a wall, be stubborn",
+      "to break the ice",
+      "to eat one's heart out, regret",
+      "to be riding high, in fashion"
+     ],
+     "why": "Literally 'to go with your head into the wall'. אין טעם ללכת עם הראש בקיר, תוותר. *No point being stubborn about it, let it go.*"
+    },
+    {
+     "prompt": "**לִהְיוֹת עַל הַגַּל** means…",
+     "answer": "to be riding high, in fashion",
+     "options": [
+      "to be riding high, in fashion",
+      "to string along, keep putting off",
+      "to turn over a new leaf, make a fresh start",
+      "to fall through the cracks"
+     ],
+     "why": "Literally 'to be on the wave'. הלהקה הזאת על הגל עכשיו. *This band is riding high right now.*"
+    },
+    {
+     "prompt": "**לֶאֱכֹל אֶת הַלֵּב** means…",
+     "answer": "to eat one's heart out, regret",
+     "options": [
+      "to eat one's heart out, regret",
+      "to take one's hat off to someone",
+      "to turn over a new leaf, make a fresh start",
+      "to fall through the cracks"
+     ],
+     "why": "Literally 'to eat the heart'. אכלתי את הלב שלא קניתי את הדירה. *I'm kicking myself that I didn't buy the flat.*"
+    },
+    {
+     "prompt": "**לְהַכְנִיס לְכִיס הַקָּטָן** means…",
+     "answer": "to outclass easily",
+     "options": [
+      "to outclass easily",
+      "to break the ice",
+      "to be riding high, in fashion",
+      "to string along, keep putting off"
+     ],
+     "why": "Literally 'to put in the small pocket'. היא מכניסה את כולם לכיס הקטן. *She runs rings round all of them.*"
+    },
+    {
+     "prompt": "**לִפְתֹּחַ דַּף חָדָשׁ** means…",
+     "answer": "to turn over a new leaf, make a fresh start",
+     "options": [
+      "to turn over a new leaf, make a fresh start",
+      "to buy a pig in a poke",
+      "to ignore, not give a damn about",
+      "to outclass easily"
+     ],
+     "why": "Literally 'to open a new page'. אחרי הפרידה היא החליטה לפתוח דף חדש. *After the break-up she decided to make a fresh start.*"
+    },
+    {
+     "prompt": "**לִקְנוֹת חָתוּל בְּשַׂק** means…",
+     "answer": "to buy a pig in a poke",
+     "options": [
+      "to buy a pig in a poke",
+      "right under someone's nose",
+      "to flirt; to look longingly at",
+      "to fall through the cracks"
+     ],
+     "why": "Literally 'to buy a cat in a sack'. אל תקנה חתול בשק, תבדוק את הרכב קודם. *Don't buy blind, check the car first.*"
+    },
+    {
+     "prompt": "**מִתַּחַת לָאַף** means…",
+     "answer": "right under someone's nose",
+     "options": [
+      "right under someone's nose",
+      "to buy a pig in a poke",
+      "to eat one's heart out, regret",
+      "to ignore, not give a damn about"
+     ],
+     "why": "Literally 'from under the nose'. גנבו לו את הרעיון מתחת לאף. *They stole his idea right under his nose.*"
+    },
+    {
+     "prompt": "**לִשְׁבֹּר אֶת הַקֶּרַח** means…",
+     "answer": "to break the ice",
+     "options": [
+      "to break the ice",
+      "to tread carefully",
+      "to buy a pig in a poke",
+      "to ignore, not give a damn about"
+     ],
+     "why": "Literally 'to break the ice'. הבדיחה שלו שברה את הקרח. *His joke broke the ice.*"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Complete: **לָשִׂים ___ עַל** (to ignore, not give a damn about)",
+     "answer": "פַּס",
+     "options": [
+      "פַּס",
+      "הַקֶּרַח",
+      "בָּרֹאשׁ",
+      "הַגַּל"
+     ],
+     "why": "לָשִׂים פַּס עַל"
+    },
+    {
+     "prompt": "Complete: **לַעֲשׂוֹת ___** (to flirt; to look longingly at)",
+     "answer": "עֵינַיִם",
+     "options": [
+      "עֵינַיִם",
+      "לְכִיס",
+      "חָתוּל",
+      "בַּקִּיר"
+     ],
+     "why": "לַעֲשׂוֹת עֵינַיִם"
+    },
+    {
+     "prompt": "Complete: **לִפֹּל בֵּין ___** (to fall through the cracks)",
+     "answer": "הַכִּסְאוֹת",
+     "options": [
+      "הַכִּסְאוֹת",
+      "חָתוּל",
+      "לָאַף",
+      "בַּקִּיר"
+     ],
+     "why": "לִפֹּל בֵּין הַכִּסְאוֹת"
+    },
+    {
+     "prompt": "Complete: **לְהוֹרִיד אֶת ___** (to take one's hat off to someone)",
+     "answer": "הַכּוֹבַע",
+     "options": [
+      "הַכּוֹבַע",
+      "בַּקִּיר",
+      "חָתוּל",
+      "לְכִיס"
+     ],
+     "why": "לְהוֹרִיד אֶת הַכּוֹבַע"
+    },
+    {
+     "prompt": "Complete: **לָלֶכֶת עַל ___** (to tread carefully)",
+     "answer": "בֵּיצִים",
+     "options": [
+      "בֵּיצִים",
+      "הַגַּל",
+      "הַכִּסְאוֹת",
+      "לִמְרֹחַ"
+     ],
+     "why": "לָלֶכֶת עַל בֵּיצִים"
+    },
+    {
+     "prompt": "Complete: **לָתֵת ___** (to go all out; to tell someone off)",
+     "answer": "בָּרֹאשׁ",
+     "options": [
+      "בָּרֹאשׁ",
+      "עֵינַיִם",
+      "פַּס",
+      "הַכִּסְאוֹת"
+     ],
+     "why": "לָתֵת בָּרֹאשׁ"
+    },
+    {
+     "prompt": "Complete: **___** (to string along, keep putting off)",
+     "answer": "לִמְרֹחַ",
+     "options": [
+      "לִמְרֹחַ",
+      "הַגַּל",
+      "הַכּוֹבַע",
+      "בֵּיצִים"
+     ],
+     "why": "לִמְרֹחַ"
+    },
+    {
+     "prompt": "Complete: **לָלֶכֶת עִם הָרֹאשׁ ___** (to bang one's head against a wall, be stubborn)",
+     "answer": "בַּקִּיר",
+     "options": [
+      "בַּקִּיר",
+      "דַּף",
+      "לִמְרֹחַ",
+      "הַקֶּרַח"
+     ],
+     "why": "לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר"
+    },
+    {
+     "prompt": "Complete: **לִהְיוֹת עַל ___** (to be riding high, in fashion)",
+     "answer": "הַגַּל",
+     "options": [
+      "הַגַּל",
+      "הַקֶּרַח",
+      "בֵּיצִים",
+      "לִמְרֹחַ"
+     ],
+     "why": "לִהְיוֹת עַל הַגַּל"
+    },
+    {
+     "prompt": "Complete: **לֶאֱכֹל אֶת ___** (to eat one's heart out, regret)",
+     "answer": "הַלֵּב",
+     "options": [
+      "הַלֵּב",
+      "הַגַּל",
+      "לִמְרֹחַ",
+      "לְכִיס"
+     ],
+     "why": "לֶאֱכֹל אֶת הַלֵּב"
+    },
+    {
+     "prompt": "Complete: **לְהַכְנִיס ___ הַקָּטָן** (to outclass easily)",
+     "answer": "לְכִיס",
+     "options": [
+      "לְכִיס",
+      "בָּרֹאשׁ",
+      "הַגַּל",
+      "הַלֵּב"
+     ],
+     "why": "לְהַכְנִיס לְכִיס הַקָּטָן"
+    },
+    {
+     "prompt": "Complete: **לִפְתֹּחַ ___ חָדָשׁ** (to turn over a new leaf, make a fresh start)",
+     "answer": "דַּף",
+     "options": [
+      "דַּף",
+      "לִמְרֹחַ",
+      "הַלֵּב",
+      "הַכּוֹבַע"
+     ],
+     "why": "לִפְתֹּחַ דַּף חָדָשׁ"
+    },
+    {
+     "prompt": "Complete: **לִקְנוֹת ___ בְּשַׂק** (to buy a pig in a poke)",
+     "answer": "חָתוּל",
+     "options": [
+      "חָתוּל",
+      "בָּרֹאשׁ",
+      "לְכִיס",
+      "פַּס"
+     ],
+     "why": "לִקְנוֹת חָתוּל בְּשַׂק"
+    },
+    {
+     "prompt": "Complete: **מִתַּחַת ___** (right under someone's nose)",
+     "answer": "לָאַף",
+     "options": [
+      "לָאַף",
+      "הַקֶּרַח",
+      "בֵּיצִים",
+      "הַלֵּב"
+     ],
+     "why": "מִתַּחַת לָאַף"
+    },
+    {
+     "prompt": "Complete: **לִשְׁבֹּר אֶת ___** (to break the ice)",
+     "answer": "הַקֶּרַח",
+     "options": [
+      "הַקֶּרַח",
+      "לְכִיס",
+      "דַּף",
+      "הַכִּסְאוֹת"
+     ],
+     "why": "לִשְׁבֹּר אֶת הַקֶּרַח"
+    }
+   ]
+  },
+  {
+   "gen": "mc",
+   "n": 6,
+   "items": [
+    {
+     "prompt": "Which fits? *He ignored everything I said.*",
+     "answer": "לָשִׂים פַּס עַל",
+     "options": [
+      "לָשִׂים פַּס עַל",
+      "לִקְנוֹת חָתוּל בְּשַׂק",
+      "לִמְרֹחַ"
+     ],
+     "why": "הוא שם פס על כל מה שאמרתי."
+    },
+    {
+     "prompt": "Which fits? *I saw him making eyes at her all evening.*",
+     "answer": "לַעֲשׂוֹת עֵינַיִם",
+     "options": [
+      "לַעֲשׂוֹת עֵינַיִם",
+      "לֶאֱכֹל אֶת הַלֵּב",
+      "לְהַכְנִיס לְכִיס הַקָּטָן"
+     ],
+     "why": "ראיתי שהוא עושה לה עיניים כל הערב."
+    },
+    {
+     "prompt": "Which fits? *My request fell through the cracks.*",
+     "answer": "לִפֹּל בֵּין הַכִּסְאוֹת",
+     "options": [
+      "לִפֹּל בֵּין הַכִּסְאוֹת",
+      "לְהַכְנִיס לְכִיס הַקָּטָן",
+      "לַעֲשׂוֹת עֵינַיִם"
+     ],
+     "why": "הבקשה שלי נפלה בין הכיסאות."
+    },
+    {
+     "prompt": "Which fits? *Hats off to you, amazing work.*",
+     "answer": "לְהוֹרִיד אֶת הַכּוֹבַע",
+     "options": [
+      "לְהוֹרִיד אֶת הַכּוֹבַע",
+      "לִקְנוֹת חָתוּל בְּשַׂק",
+      "לִפְתֹּחַ דַּף חָדָשׁ"
+     ],
+     "why": "מוריד בפניך את הכובע, עבודה מדהימה."
+    },
+    {
+     "prompt": "Which fits? *Everyone's walking on eggshells with the new boss.*",
+     "answer": "לָלֶכֶת עַל בֵּיצִים",
+     "options": [
+      "לָלֶכֶת עַל בֵּיצִים",
+      "לְהוֹרִיד אֶת הַכּוֹבַע",
+      "לִפְתֹּחַ דַּף חָדָשׁ"
+     ],
+     "why": "עם הבוס החדש כולם הולכים על ביצים."
+    },
+    {
+     "prompt": "Which fits? *At the last rehearsal we gave it everything.*",
+     "answer": "לָתֵת בָּרֹאשׁ",
+     "options": [
+      "לָתֵת בָּרֹאשׁ",
+      "לִשְׁבֹּר אֶת הַקֶּרַח",
+      "לְהַכְנִיס לְכִיס הַקָּטָן"
+     ],
+     "why": "בחזרה האחרונה נתנו בראש."
+    },
+    {
+     "prompt": "Which fits? *The contractor has been stringing us along for a month.*",
+     "answer": "לִמְרֹחַ",
+     "options": [
+      "לִמְרֹחַ",
+      "לָלֶכֶת עַל בֵּיצִים",
+      "לִשְׁבֹּר אֶת הַקֶּרַח"
+     ],
+     "why": "הקבלן מורח אותנו כבר חודש."
+    },
+    {
+     "prompt": "Which fits? *No point being stubborn about it, let it go.*",
+     "answer": "לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר",
+     "options": [
+      "לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר",
+      "לַעֲשׂוֹת עֵינַיִם",
+      "לִשְׁבֹּר אֶת הַקֶּרַח"
+     ],
+     "why": "אין טעם ללכת עם הראש בקיר, תוותר."
+    },
+    {
+     "prompt": "Which fits? *This band is riding high right now.*",
+     "answer": "לִהְיוֹת עַל הַגַּל",
+     "options": [
+      "לִהְיוֹת עַל הַגַּל",
+      "לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר",
+      "לִפְתֹּחַ דַּף חָדָשׁ"
+     ],
+     "why": "הלהקה הזאת על הגל עכשיו."
+    },
+    {
+     "prompt": "Which fits? *I'm kicking myself that I didn't buy the flat.*",
+     "answer": "לֶאֱכֹל אֶת הַלֵּב",
+     "options": [
+      "לֶאֱכֹל אֶת הַלֵּב",
+      "לָלֶכֶת עִם הָרֹאשׁ בַּקִּיר",
+      "לַעֲשׂוֹת עֵינַיִם"
+     ],
+     "why": "אכלתי את הלב שלא קניתי את הדירה."
+    },
+    {
+     "prompt": "Which fits? *She runs rings round all of them.*",
+     "answer": "לְהַכְנִיס לְכִיס הַקָּטָן",
+     "options": [
+      "לְהַכְנִיס לְכִיס הַקָּטָן",
+      "לָתֵת בָּרֹאשׁ",
+      "מִתַּחַת לָאַף"
+     ],
+     "why": "היא מכניסה את כולם לכיס הקטן."
+    },
+    {
+     "prompt": "Which fits? *After the break-up she decided to make a fresh start.*",
+     "answer": "לִפְתֹּחַ דַּף חָדָשׁ",
+     "options": [
+      "לִפְתֹּחַ דַּף חָדָשׁ",
+      "לַעֲשׂוֹת עֵינַיִם",
+      "לִמְרֹחַ"
+     ],
+     "why": "אחרי הפרידה היא החליטה לפתוח דף חדש."
+    },
+    {
+     "prompt": "Which fits? *Don't buy blind, check the car first.*",
+     "answer": "לִקְנוֹת חָתוּל בְּשַׂק",
+     "options": [
+      "לִקְנוֹת חָתוּל בְּשַׂק",
+      "לִפֹּל בֵּין הַכִּסְאוֹת",
+      "לָשִׂים פַּס עַל"
+     ],
+     "why": "אל תקנה חתול בשק, תבדוק את הרכב קודם."
+    },
+    {
+     "prompt": "Which fits? *They stole his idea right under his nose.*",
+     "answer": "מִתַּחַת לָאַף",
+     "options": [
+      "מִתַּחַת לָאַף",
+      "לָלֶכֶת עַל בֵּיצִים",
+      "לִמְרֹחַ"
+     ],
+     "why": "גנבו לו את הרעיון מתחת לאף."
+    },
+    {
+     "prompt": "Which fits? *His joke broke the ice.*",
+     "answer": "לִשְׁבֹּר אֶת הַקֶּרַח",
+     "options": [
+      "לִשְׁבֹּר אֶת הַקֶּרַח",
+      "לִקְנוֹת חָתוּל בְּשַׂק",
+      "לִמְרֹחַ"
+     ],
+     "why": "הבדיחה שלו שברה את הקרח."
+    }
+   ]
+  }
+ ]
+}

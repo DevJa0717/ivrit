@@ -866,6 +866,42 @@
    ]
   },
   {
+   "label": "C1 · Unit 15",
+   "title": "Phrase bank",
+   "lessons": [
+    {
+     "id": "c1-bank-idioms-1",
+     "he": "נִיבִים (1)",
+     "title": "Idiom bank 1: שָׂם פַּס, עוֹשֶׂה עֵינַיִם, נוֹפֵל בֵּין הַכִּסְאוֹת",
+     "file": "c1-bank-idioms-1.json"
+    },
+    {
+     "id": "c1-bank-idioms-2",
+     "he": "נִיבִים (2)",
+     "title": "Idiom bank 2: לֹא בַּצַּלַּחַת שֶׁלּוֹ, עוֹלֶה עַל הָעֲצַבִּים, מֵהַצַּד",
+     "file": "c1-bank-idioms-2.json"
+    },
+    {
+     "id": "c1-bank-idioms-3",
+     "he": "נִיבִים (3)",
+     "title": "Idiom bank 3: חוֹזֵר כְּמוֹ בּוּמֵרַנְג, שׁוֹבֵר שִׁיאִים, שׁוֹפֵךְ אֶת הַלֵּב",
+     "file": "c1-bank-idioms-3.json"
+    },
+    {
+     "id": "c1-bank-proverbs",
+     "he": "פִּתְגָּמִים",
+     "title": "Proverb bank: from Pirkei Avot to the street",
+     "file": "c1-bank-proverbs.json"
+    },
+    {
+     "id": "c1-bank-connectors",
+     "he": "מִלּוֹת קִשּׁוּר",
+     "title": "Connector bank: יֶתֶר עַל כֵּן, לְעֻמַּת זֹאת, אַף עַל פִּי כֵן",
+     "file": "c1-bank-connectors.json"
+    }
+   ]
+  },
+  {
    "label": "Colloquial · Unit 1",
    "title": "How Israelis really talk",
    "lessons": [
