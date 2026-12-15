@@ -1,0 +1,191 @@
+{
+ "he": "בַּסּוּפֶּר",
+ "title": "At the supermarket",
+ "section": "B1 · Vocabulary themes IV",
+ "goal": "Buy groceries and household goods.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "At the supermarket",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**עֲגָלָה**",
+     "agalá",
+     "trolley; cart"
+    ],
+    [
+     "**סַל**",
+     "sal",
+     "basket"
+    ],
+    [
+     "**מַדָּף**",
+     "madáf",
+     "shelf"
+    ],
+    [
+     "**קֻפָּה**",
+     "kupá",
+     "till, checkout"
+    ],
+    [
+     "**מִבְצָע**",
+     "mivtsá",
+     "special offer; operation"
+    ],
+    [
+     "**גְּבִינָה**",
+     "gviná",
+     "cheese"
+    ],
+    [
+     "**קוֹטֶג'**",
+     "kótej",
+     "cottage cheese"
+    ],
+    [
+     "**יֹגוּרְט**",
+     "yógurt",
+     "yoghurt"
+    ],
+    [
+     "**חֶמְאָה**",
+     "khem'á",
+     "butter"
+    ],
+    [
+     "**קֶמַח**",
+     "kémakh",
+     "flour"
+    ],
+    [
+     "**פַּסְטָה**",
+     "pásta",
+     "pasta"
+    ],
+    [
+     "**שִׁמּוּרִים**",
+     "shimurím",
+     "tinned food"
+    ],
+    [
+     "**מַשְׁקָאוֹת**",
+     "mashka'ót",
+     "drinks"
+    ],
+    [
+     "**חֲטִיפִים**",
+     "khatifím",
+     "snacks"
+    ],
+    [
+     "**בַּמְבָּה**",
+     "bámba",
+     "Bamba (peanut snack)"
+    ],
+    [
+     "**נְיַר טוּאָלֶט**",
+     "neyár tu'alét",
+     "toilet paper"
+    ],
+    [
+     "**אַבְקַת כְּבִיסָה**",
+     "avkát kvisá",
+     "washing powder"
+    ],
+    [
+     "**תַּאֲרִיךְ תְּפוּגָה**",
+     "ta'arikh tfugá",
+     "expiry date"
+    ],
+    [
+     "**טָרִי**",
+     "tarí",
+     "fresh"
+    ],
+    [
+     "**קָפוּא**",
+     "kafú",
+     "frozen"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Two items will tell you you're in Israel:** **בַּמְבָּה**, the peanut puffs every baby eats, and **קוֹטֶג'**, whose price is regulated after the 2011 boycott. *מִבְצָע* means a special offer (*1+1*, 'buy one get one free') but also a military operation, and the news uses both on the same page. Shops close early on Friday, so Thursday night is the big shop."
+  },
+  {
+   "type": "vocab",
+   "title": "At the supermarket",
+   "tag": "vt-supermarket",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-supermarket",
+   "n": 10,
+   "words": [
+    "עֲגָלָה",
+    "סַל",
+    "מַדָּף",
+    "קֻפָּה",
+    "מִבְצָע",
+    "גְּבִינָה",
+    "קוֹטֶג'",
+    "יֹגוּרְט",
+    "חֶמְאָה",
+    "קֶמַח",
+    "פַּסְטָה",
+    "שִׁמּוּרִים",
+    "מַשְׁקָאוֹת",
+    "חֲטִיפִים",
+    "בַּמְבָּה",
+    "נְיַר טוּאָלֶט",
+    "אַבְקַת כְּבִיסָה",
+    "תַּאֲרִיךְ תְּפוּגָה",
+    "טָרִי",
+    "קָפוּא"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-supermarket",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-supermarket",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "עֲגָלָה",
+  "סַל",
+  "מַדָּף",
+  "קֻפָּה",
+  "מִבְצָע",
+  "גְּבִינָה",
+  "קוֹטֶג'",
+  "יֹגוּרְט",
+  "חֶמְאָה",
+  "קֶמַח",
+  "פַּסְטָה",
+  "שִׁמּוּרִים",
+  "מַשְׁקָאוֹת",
+  "חֲטִיפִים",
+  "בַּמְבָּה",
+  "נְיַר טוּאָלֶט",
+  "אַבְקַת כְּבִיסָה",
+  "תַּאֲרִיךְ תְּפוּגָה",
+  "טָרִי",
+  "קָפוּא"
+ ]
+}

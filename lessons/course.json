@@ -685,6 +685,36 @@
    ]
   },
   {
+   "label": "B1 · Vocabulary themes IV",
+   "title": "Office, relationships, landscape, supermarket",
+   "lessons": [
+    {
+     "id": "vt-office",
+     "he": "בַּמִּשְׂרָד",
+     "title": "At the office",
+     "file": "vt-office.json"
+    },
+    {
+     "id": "vt-family2",
+     "he": "מִשְׁפָּחָה וּזְוּגִיּוּת",
+     "title": "Family and relationships",
+     "file": "vt-family2.json"
+    },
+    {
+     "id": "vt-landscape",
+     "he": "נוֹף וְצְמָחִים",
+     "title": "Landscape and plants",
+     "file": "vt-landscape.json"
+    },
+    {
+     "id": "vt-supermarket",
+     "he": "בַּסּוּפֶּר",
+     "title": "At the supermarket",
+     "file": "vt-supermarket.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Core vocabulary",
    "title": "More everyday verbs and adjectives",
    "lessons": [

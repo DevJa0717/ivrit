@@ -1,0 +1,191 @@
+{
+ "he": "נוֹף וְצְמָחִים",
+ "title": "Landscape and plants",
+ "section": "B1 · Vocabulary themes IV",
+ "goal": "Describe the land: hills, desert, trees and flowers.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Landscape and plants",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**נוֹף**",
+     "nof",
+     "landscape, view"
+    ],
+    [
+     "**גִּבְעָה**",
+     "giv'á",
+     "hill"
+    ],
+    [
+     "**מִדְבָּר**",
+     "midbár",
+     "desert"
+    ],
+    [
+     "**מַכְתֵּשׁ**",
+     "makhtésh",
+     "crater (erosion cirque)"
+    ],
+    [
+     "**מְעָרָה**",
+     "me'ará",
+     "cave"
+    ],
+    [
+     "**מַעְיָן**",
+     "ma'yán",
+     "spring"
+    ],
+    [
+     "**מַפַּל מַיִם**",
+     "mapál máyim",
+     "waterfall"
+    ],
+    [
+     "**אֲגַם**",
+     "agám",
+     "lake"
+    ],
+    [
+     "**חוֹרֶשׁ**",
+     "khóresh",
+     "woodland, scrub"
+    ],
+    [
+     "**יַעַר**",
+     "yá'ar",
+     "forest"
+    ],
+    [
+     "**שָׂדֶה**",
+     "sadé",
+     "field"
+    ],
+    [
+     "**פַּרְדֵּס**",
+     "pardés",
+     "citrus grove"
+    ],
+    [
+     "**כֶּרֶם**",
+     "kérem",
+     "vineyard"
+    ],
+    [
+     "**עֵץ זַיִת**",
+     "ets záyit",
+     "olive tree"
+    ],
+    [
+     "**אֹרֶן**",
+     "óren",
+     "pine"
+    ],
+    [
+     "**צַבָּר**",
+     "tsabár",
+     "prickly pear"
+    ],
+    [
+     "**כַּלָּנִית**",
+     "kalanít",
+     "anemone"
+    ],
+    [
+     "**דֶּשֶׁא**",
+     "déshe",
+     "grass, lawn"
+    ],
+    [
+     "**שֹׁרֶשׁ**",
+     "shóresh",
+     "root"
+    ],
+    [
+     "**עָלֶה**",
+     "alé",
+     "leaf"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The מַכְתֵּשׁ is Israel's gift to geology:** the Ramon, Gadol and Katan craters in the Negev are erosion cirques, not impact craters, and *makhtesh* is now the international term for the type. In winter the south fills with red **כַּלָּנִיּוֹת** (anemones), and the festival *דָּרוֹמָה אָדֹם* 'Red South' celebrates them. The **צַבָּר**, prickly outside and sweet inside, gave its name to native-born Israelis."
+  },
+  {
+   "type": "vocab",
+   "title": "Landscape and plants",
+   "tag": "vt-landscape",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-landscape",
+   "n": 10,
+   "words": [
+    "נוֹף",
+    "גִּבְעָה",
+    "מִדְבָּר",
+    "מַכְתֵּשׁ",
+    "מְעָרָה",
+    "מַעְיָן",
+    "מַפַּל מַיִם",
+    "אֲגַם",
+    "חוֹרֶשׁ",
+    "יַעַר",
+    "שָׂדֶה",
+    "פַּרְדֵּס",
+    "כֶּרֶם",
+    "עֵץ זַיִת",
+    "אֹרֶן",
+    "צַבָּר",
+    "כַּלָּנִית",
+    "דֶּשֶׁא",
+    "שֹׁרֶשׁ",
+    "עָלֶה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-landscape",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-landscape",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "נוֹף",
+  "גִּבְעָה",
+  "מִדְבָּר",
+  "מַכְתֵּשׁ",
+  "מְעָרָה",
+  "מַעְיָן",
+  "מַפַּל מַיִם",
+  "אֲגַם",
+  "חוֹרֶשׁ",
+  "יַעַר",
+  "שָׂדֶה",
+  "פַּרְדֵּס",
+  "כֶּרֶם",
+  "עֵץ זַיִת",
+  "אֹרֶן",
+  "צַבָּר",
+  "כַּלָּנִית",
+  "דֶּשֶׁא",
+  "שֹׁרֶשׁ",
+  "עָלֶה"
+ ]
+}

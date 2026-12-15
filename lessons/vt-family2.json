@@ -1,0 +1,191 @@
+{
+ "he": "מִשְׁפָּחָה וּזְוּגִיּוּת",
+ "title": "Family and relationships",
+ "section": "B1 · Vocabulary themes IV",
+ "goal": "Talk about partners, weddings, in-laws and family events.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Family and relationships",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**זוּגִיּוּת**",
+     "zugiyút",
+     "relationship (couple)"
+    ],
+    [
+     "**בֶּן זוּג**",
+     "ben zug",
+     "partner (m)"
+    ],
+    [
+     "**בַּת זוּג**",
+     "bat zug",
+     "partner (f)"
+    ],
+    [
+     "**חָבֵר**",
+     "khavér",
+     "boyfriend; friend"
+    ],
+    [
+     "**אֵרוּסִין**",
+     "erusín",
+     "engagement"
+    ],
+    [
+     "**חֲתֻנָּה**",
+     "khatuná",
+     "wedding"
+    ],
+    [
+     "**כַּלָּה**",
+     "kalá",
+     "bride; daughter-in-law"
+    ],
+    [
+     "**חָתָן**",
+     "khatán",
+     "groom; son-in-law"
+    ],
+    [
+     "**גֵּרוּשִׁין**",
+     "gerushín",
+     "divorce"
+    ],
+    [
+     "**גָּרוּשׁ**",
+     "garúsh",
+     "divorced"
+    ],
+    [
+     "**רַוָּק**",
+     "ravák",
+     "single, unmarried"
+    ],
+    [
+     "**נָשׂוּי**",
+     "nasúy",
+     "married"
+    ],
+    [
+     "**אַלְמָן**",
+     "almán",
+     "widower"
+    ],
+    [
+     "**חָמוֹת**",
+     "khamót",
+     "mother-in-law"
+    ],
+    [
+     "**חָם**",
+     "kham",
+     "father-in-law"
+    ],
+    [
+     "**מְחֻתָּנִים**",
+     "mekhutaním",
+     "co-parents-in-law"
+    ],
+    [
+     "**אַחְיָן**",
+     "akhyán",
+     "nephew"
+    ],
+    [
+     "**אַחְיָנִית**",
+     "akhyanít",
+     "niece"
+    ],
+    [
+     "**תְּאוֹמִים**",
+     "te'omím",
+     "twins"
+    ],
+    [
+     "**לְהִתְחַתֵּן**",
+     "lehitkhatén",
+     "to get married"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Hebrew has a word English lacks: מְחֻתָּנִים,** your child's parents-in-law, and Israeli families treat them as close relatives. Weddings are big (300 guests is normal), and the gift is a cheque in an envelope, calculated to cover your plate. The phrase for the lucky couple: **מַזָּל טוֹב!** And to an unmarried friend, every aunt says *בְּקָרוֹב אֶצְלֵךְ* 'soon at yours'."
+  },
+  {
+   "type": "vocab",
+   "title": "Family and relationships",
+   "tag": "vt-family2",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-family2",
+   "n": 10,
+   "words": [
+    "זוּגִיּוּת",
+    "בֶּן זוּג",
+    "בַּת זוּג",
+    "חָבֵר",
+    "אֵרוּסִין",
+    "חֲתֻנָּה",
+    "כַּלָּה",
+    "חָתָן",
+    "גֵּרוּשִׁין",
+    "גָּרוּשׁ",
+    "רַוָּק",
+    "נָשׂוּי",
+    "אַלְמָן",
+    "חָמוֹת",
+    "חָם",
+    "מְחֻתָּנִים",
+    "אַחְיָן",
+    "אַחְיָנִית",
+    "תְּאוֹמִים",
+    "לְהִתְחַתֵּן"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-family2",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-family2",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "זוּגִיּוּת",
+  "בֶּן זוּג",
+  "בַּת זוּג",
+  "חָבֵר",
+  "אֵרוּסִין",
+  "חֲתֻנָּה",
+  "כַּלָּה",
+  "חָתָן",
+  "גֵּרוּשִׁין",
+  "גָּרוּשׁ",
+  "רַוָּק",
+  "נָשׂוּי",
+  "אַלְמָן",
+  "חָמוֹת",
+  "חָם",
+  "מְחֻתָּנִים",
+  "אַחְיָן",
+  "אַחְיָנִית",
+  "תְּאוֹמִים",
+  "לְהִתְחַתֵּן"
+ ]
+}

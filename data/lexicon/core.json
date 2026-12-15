@@ -491,7 +491,9 @@
    "rank": 43,
    "gender": "m",
    "tags": [
-    "read"
+    "read",
+    "b1",
+    "vt-family2"
    ]
   },
   {
@@ -2823,7 +2825,9 @@
    "rank": 240,
    "gender": "m",
    "tags": [
-    "a2"
+    "a2",
+    "b1",
+    "vt-landscape"
    ]
   },
   {
@@ -3377,7 +3381,9 @@
    "rank": 287,
    "gender": "f",
    "tags": [
-    "shop"
+    "shop",
+    "b1",
+    "vt-supermarket"
    ]
   },
   {
@@ -3698,7 +3704,9 @@
    "rank": 314,
    "gender": "m",
    "tags": [
-    "trip"
+    "trip",
+    "b1",
+    "vt-landscape"
    ]
   },
   {
@@ -16986,7 +16994,8 @@
    "rank": 1374,
    "tags": [
     "b1",
-    "core-adjectives-2"
+    "core-adjectives-2",
+    "vt-supermarket"
    ]
   },
   {
@@ -17101,7 +17110,9 @@
    "rank": 1383,
    "tags": [
     "c1",
-    "vt-religion"
+    "vt-religion",
+    "b1",
+    "vt-office"
    ]
   },
   {
@@ -17399,7 +17410,9 @@
    "rank": 1406,
    "tags": [
     "c1",
-    "vt-security"
+    "vt-security",
+    "b1",
+    "vt-office"
    ]
   },
   {
@@ -18281,6 +18294,946 @@
    "tags": [
     "c1",
     "vt-identity"
+   ]
+  },
+  {
+   "lemma": "עָמִית",
+   "plain": "עמית",
+   "translit": "amít",
+   "gloss": "colleague",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1476,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "צֶוֶת",
+   "plain": "צוות",
+   "translit": "tsévet",
+   "gloss": "team, staff",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1477,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "בּוֹס",
+   "plain": "בוס",
+   "translit": "bos",
+   "gloss": "boss",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1478,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "מְנַכָּ\"ל",
+   "plain": "מנכ\"ל",
+   "translit": "mankál",
+   "gloss": "CEO, director-general",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1479,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "מְצֻגֶּת",
+   "plain": "מצגת",
+   "translit": "metsúgéset",
+   "gloss": "presentation (slides)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1480,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "דּוּחַ",
+   "plain": "דוח",
+   "translit": "dú'akh",
+   "gloss": "report",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1481,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "פְּרוֹיֶקְט",
+   "plain": "פרויקט",
+   "translit": "proyékt",
+   "gloss": "project",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1482,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "מְשִׂימָה",
+   "plain": "משימה",
+   "translit": "mesimá",
+   "gloss": "task",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1483,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "לוּחַ זְמַנִּים",
+   "plain": "לוח זמנים",
+   "translit": "lú'akh zmanim",
+   "gloss": "schedule",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1484,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "לָקוֹחַ",
+   "plain": "לקוח",
+   "translit": "lakó'akh",
+   "gloss": "client, customer",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1485,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "סַפָּק",
+   "plain": "ספק",
+   "translit": "sapák",
+   "gloss": "supplier",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1486,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "חוֹזֶה",
+   "plain": "חוזה",
+   "translit": "khozé",
+   "gloss": "contract",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1487,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "שָׁעוֹת נוֹסָפוֹת",
+   "plain": "שעות נוספות",
+   "translit": "sha'ót nosafót",
+   "gloss": "overtime",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1488,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "עֲבוֹדָה מֵהַבַּיִת",
+   "plain": "עבודה מהבית",
+   "translit": "avodá mehabáyit",
+   "gloss": "working from home",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1489,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "לְנַהֵל",
+   "plain": "לנהל",
+   "translit": "lenahél",
+   "gloss": "to manage",
+   "pos": "verb",
+   "rank": 1490,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "לְהַצִּיג",
+   "plain": "להציג",
+   "translit": "lehatsíg",
+   "gloss": "to present",
+   "pos": "verb",
+   "rank": 1491,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "לְהַאֲצִיל",
+   "plain": "להאציל",
+   "translit": "leha'atsíl",
+   "gloss": "to delegate",
+   "pos": "verb",
+   "rank": 1492,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "לְתָאֵם",
+   "plain": "לתאם",
+   "translit": "leta'ém",
+   "gloss": "to coordinate",
+   "pos": "verb",
+   "rank": 1493,
+   "tags": [
+    "b1",
+    "vt-office"
+   ]
+  },
+  {
+   "lemma": "זוּגִיּוּת",
+   "plain": "זוגיות",
+   "translit": "zugiyút",
+   "gloss": "relationship (couple)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1494,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "בֶּן זוּג",
+   "plain": "בן זוג",
+   "translit": "ben zug",
+   "gloss": "partner (m)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1495,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "בַּת זוּג",
+   "plain": "בת זוג",
+   "translit": "bat zug",
+   "gloss": "partner (f)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1496,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "אֵרוּסִין",
+   "plain": "אירוסין",
+   "translit": "erusín",
+   "gloss": "engagement",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1497,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "חֲתֻנָּה",
+   "plain": "חתונה",
+   "translit": "khatuná",
+   "gloss": "wedding",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1498,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "כַּלָּה",
+   "plain": "כלה",
+   "translit": "kalá",
+   "gloss": "bride; daughter-in-law",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1499,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "חָתָן",
+   "plain": "חתן",
+   "translit": "khatán",
+   "gloss": "groom; son-in-law",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1500,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "גֵּרוּשִׁין",
+   "plain": "גירושין",
+   "translit": "gerushín",
+   "gloss": "divorce",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1501,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "גָּרוּשׁ",
+   "plain": "גרוש",
+   "translit": "garúsh",
+   "gloss": "divorced",
+   "pos": "adjective",
+   "rank": 1502,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "רַוָּק",
+   "plain": "רווק",
+   "translit": "ravák",
+   "gloss": "single, unmarried",
+   "pos": "adjective",
+   "rank": 1503,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "נָשׂוּי",
+   "plain": "נשוי",
+   "translit": "nasúy",
+   "gloss": "married",
+   "pos": "adjective",
+   "rank": 1504,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "אַלְמָן",
+   "plain": "אלמן",
+   "translit": "almán",
+   "gloss": "widower",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1505,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "חָמוֹת",
+   "plain": "חמות",
+   "translit": "khamót",
+   "gloss": "mother-in-law",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1506,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "חָם",
+   "plain": "חם",
+   "translit": "kham",
+   "gloss": "father-in-law",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1507,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "מְחֻתָּנִים",
+   "plain": "מחותנים",
+   "translit": "mekhutaním",
+   "gloss": "co-parents-in-law",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1508,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "אַחְיָן",
+   "plain": "אחיין",
+   "translit": "akhyán",
+   "gloss": "nephew",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1509,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "אַחְיָנִית",
+   "plain": "אחיינית",
+   "translit": "akhyanít",
+   "gloss": "niece",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1510,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "תְּאוֹמִים",
+   "plain": "תאומים",
+   "translit": "te'omím",
+   "gloss": "twins",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1511,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "לְהִתְחַתֵּן",
+   "plain": "להתחתן",
+   "translit": "lehitkhatén",
+   "gloss": "to get married",
+   "pos": "verb",
+   "rank": 1512,
+   "tags": [
+    "b1",
+    "vt-family2"
+   ]
+  },
+  {
+   "lemma": "נוֹף",
+   "plain": "נוף",
+   "translit": "nof",
+   "gloss": "landscape, view",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1513,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "גִּבְעָה",
+   "plain": "גבעה",
+   "translit": "giv'á",
+   "gloss": "hill",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1514,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "מַכְתֵּשׁ",
+   "plain": "מכתש",
+   "translit": "makhtésh",
+   "gloss": "crater (erosion cirque)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1515,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "מְעָרָה",
+   "plain": "מערה",
+   "translit": "me'ará",
+   "gloss": "cave",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1516,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "מַעְיָן",
+   "plain": "מעיין",
+   "translit": "ma'yán",
+   "gloss": "spring",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1517,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "מַפַּל מַיִם",
+   "plain": "מפל מים",
+   "translit": "mapál máyim",
+   "gloss": "waterfall",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1518,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "אֲגַם",
+   "plain": "אגם",
+   "translit": "agám",
+   "gloss": "lake",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1519,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "חוֹרֶשׁ",
+   "plain": "חורש",
+   "translit": "khóresh",
+   "gloss": "woodland, scrub",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1520,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "יַעַר",
+   "plain": "יער",
+   "translit": "yá'ar",
+   "gloss": "forest",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1521,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "שָׂדֶה",
+   "plain": "שדה",
+   "translit": "sadé",
+   "gloss": "field",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1522,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "פַּרְדֵּס",
+   "plain": "פרדס",
+   "translit": "pardés",
+   "gloss": "citrus grove",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1523,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "כֶּרֶם",
+   "plain": "כרם",
+   "translit": "kérem",
+   "gloss": "vineyard",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1524,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "עֵץ זַיִת",
+   "plain": "עץ זית",
+   "translit": "ets záyit",
+   "gloss": "olive tree",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1525,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "אֹרֶן",
+   "plain": "אורן",
+   "translit": "óren",
+   "gloss": "pine",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1526,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "צַבָּר",
+   "plain": "צבר",
+   "translit": "tsabár",
+   "gloss": "prickly pear",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1527,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "כַּלָּנִית",
+   "plain": "כלנית",
+   "translit": "kalanít",
+   "gloss": "anemone",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1528,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "דֶּשֶׁא",
+   "plain": "דשא",
+   "translit": "déshe",
+   "gloss": "grass, lawn",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1529,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "עָלֶה",
+   "plain": "עלה",
+   "translit": "alé",
+   "gloss": "leaf",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1530,
+   "tags": [
+    "b1",
+    "vt-landscape"
+   ]
+  },
+  {
+   "lemma": "עֲגָלָה",
+   "plain": "עגלה",
+   "translit": "agalá",
+   "gloss": "trolley; cart",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1531,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "סַל",
+   "plain": "סל",
+   "translit": "sal",
+   "gloss": "basket",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1532,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "מַדָּף",
+   "plain": "מדף",
+   "translit": "madáf",
+   "gloss": "shelf",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1533,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "מִבְצָע",
+   "plain": "מבצע",
+   "translit": "mivtsá",
+   "gloss": "special offer; operation",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1534,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "גְּבִינָה",
+   "plain": "גבינה",
+   "translit": "gviná",
+   "gloss": "cheese",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1535,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "קוֹטֶג'",
+   "plain": "קוטג'",
+   "translit": "kótej",
+   "gloss": "cottage cheese",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1536,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "יֹגוּרְט",
+   "plain": "יוגורט",
+   "translit": "yógurt",
+   "gloss": "yoghurt",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1537,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "חֶמְאָה",
+   "plain": "חמאה",
+   "translit": "khem'á",
+   "gloss": "butter",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1538,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "קֶמַח",
+   "plain": "קמח",
+   "translit": "kémakh",
+   "gloss": "flour",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1539,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "פַּסְטָה",
+   "plain": "פסטה",
+   "translit": "pásta",
+   "gloss": "pasta",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1540,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "שִׁמּוּרִים",
+   "plain": "שימורים",
+   "translit": "shimurím",
+   "gloss": "tinned food",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1541,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "מַשְׁקָאוֹת",
+   "plain": "משקאות",
+   "translit": "mashka'ót",
+   "gloss": "drinks",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1542,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "חֲטִיפִים",
+   "plain": "חטיפים",
+   "translit": "khatifím",
+   "gloss": "snacks",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1543,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "בַּמְבָּה",
+   "plain": "במבה",
+   "translit": "bámba",
+   "gloss": "Bamba (peanut snack)",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1544,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "נְיַר טוּאָלֶט",
+   "plain": "נייר טואלט",
+   "translit": "neyár tu'alét",
+   "gloss": "toilet paper",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1545,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "אַבְקַת כְּבִיסָה",
+   "plain": "אבקת כביסה",
+   "translit": "avkát kvisá",
+   "gloss": "washing powder",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1546,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "תַּאֲרִיךְ תְּפוּגָה",
+   "plain": "תאריך תפוגה",
+   "translit": "ta'arikh tfugá",
+   "gloss": "expiry date",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1547,
+   "tags": [
+    "b1",
+    "vt-supermarket"
+   ]
+  },
+  {
+   "lemma": "קָפוּא",
+   "plain": "קפוא",
+   "translit": "kafú",
+   "gloss": "frozen",
+   "pos": "adjective",
+   "rank": 1548,
+   "tags": [
+    "b1",
+    "vt-supermarket"
    ]
   }
  ]

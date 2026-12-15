@@ -1,0 +1,191 @@
+{
+ "he": "בַּמִּשְׂרָד",
+ "title": "At the office",
+ "section": "B1 · Vocabulary themes IV",
+ "goal": "Talk about meetings, deadlines and colleagues.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "At the office",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**עָמִית**",
+     "amít",
+     "colleague"
+    ],
+    [
+     "**צֶוֶת**",
+     "tsévet",
+     "team, staff"
+    ],
+    [
+     "**בּוֹס**",
+     "bos",
+     "boss"
+    ],
+    [
+     "**מְנַכָּ\"ל**",
+     "mankál",
+     "CEO, director-general"
+    ],
+    [
+     "**יְשִׁיבָה**",
+     "yeshivá",
+     "meeting"
+    ],
+    [
+     "**מְצֻגֶּת**",
+     "metsúgéset",
+     "presentation (slides)"
+    ],
+    [
+     "**דּוּחַ**",
+     "dú'akh",
+     "report"
+    ],
+    [
+     "**פְּרוֹיֶקְט**",
+     "proyékt",
+     "project"
+    ],
+    [
+     "**מְשִׂימָה**",
+     "mesimá",
+     "task"
+    ],
+    [
+     "**לוּחַ זְמַנִּים**",
+     "lú'akh zmanim",
+     "schedule"
+    ],
+    [
+     "**לָקוֹחַ**",
+     "lakó'akh",
+     "client, customer"
+    ],
+    [
+     "**סַפָּק**",
+     "sapák",
+     "supplier"
+    ],
+    [
+     "**חוֹזֶה**",
+     "khozé",
+     "contract"
+    ],
+    [
+     "**מַשָּׂא וּמַתָּן**",
+     "masá umatán",
+     "negotiation"
+    ],
+    [
+     "**שָׁעוֹת נוֹסָפוֹת**",
+     "sha'ót nosafót",
+     "overtime"
+    ],
+    [
+     "**עֲבוֹדָה מֵהַבַּיִת**",
+     "avodá mehabáyit",
+     "working from home"
+    ],
+    [
+     "**לְנַהֵל**",
+     "lenahél",
+     "to manage"
+    ],
+    [
+     "**לְהַצִּיג**",
+     "lehatsíg",
+     "to present"
+    ],
+    [
+     "**לְהַאֲצִיל**",
+     "leha'atsíl",
+     "to delegate"
+    ],
+    [
+     "**לְתָאֵם**",
+     "leta'ém",
+     "to coordinate"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Israeli workplaces are flat and fast.** You'll call the **מְנַכָּ\"ל** by first name, meetings start late and end with *יַאללָה, נִתְקַדֵּם* 'come on, let's move forward'. Office English is everywhere: *דֶּדְלַיְן, פִידְבֶּק, לְתַאֵם זוּם*. **לְתָאֵם** is the key verb: *בּוֹא נְתָאֵם פְּגִישָׁה* 'let's set up a meeting'."
+  },
+  {
+   "type": "vocab",
+   "title": "At the office",
+   "tag": "vt-office",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-office",
+   "n": 10,
+   "words": [
+    "עָמִית",
+    "צֶוֶת",
+    "בּוֹס",
+    "מְנַכָּ\"ל",
+    "יְשִׁיבָה",
+    "מְצֻגֶּת",
+    "דּוּחַ",
+    "פְּרוֹיֶקְט",
+    "מְשִׂימָה",
+    "לוּחַ זְמַנִּים",
+    "לָקוֹחַ",
+    "סַפָּק",
+    "חוֹזֶה",
+    "מַשָּׂא וּמַתָּן",
+    "שָׁעוֹת נוֹסָפוֹת",
+    "עֲבוֹדָה מֵהַבַּיִת",
+    "לְנַהֵל",
+    "לְהַצִּיג",
+    "לְהַאֲצִיל",
+    "לְתָאֵם"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-office",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-office",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "עָמִית",
+  "צֶוֶת",
+  "בּוֹס",
+  "מְנַכָּ\"ל",
+  "יְשִׁיבָה",
+  "מְצֻגֶּת",
+  "דּוּחַ",
+  "פְּרוֹיֶקְט",
+  "מְשִׂימָה",
+  "לוּחַ זְמַנִּים",
+  "לָקוֹחַ",
+  "סַפָּק",
+  "חוֹזֶה",
+  "מַשָּׂא וּמַתָּן",
+  "שָׁעוֹת נוֹסָפוֹת",
+  "עֲבוֹדָה מֵהַבַּיִת",
+  "לְנַהֵל",
+  "לְהַצִּיג",
+  "לְהַאֲצִיל",
+  "לְתָאֵם"
+ ]
+}
