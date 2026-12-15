@@ -1,0 +1,198 @@
+{
+ "he": "פֵּרוֹת וִירָקוֹת",
+ "title": "Fruit and vegetables",
+ "section": "A2 · Vocabulary themes",
+ "goal": "Shop for produce at the market and name what you eat.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Fruit and vegetables",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**פְּרִי**",
+     "pri",
+     "fruit"
+    ],
+    [
+     "**יָרָק**",
+     "yarák",
+     "vegetable"
+    ],
+    [
+     "**תַּפּוּז**",
+     "tapúz",
+     "orange"
+    ],
+    [
+     "**לִימוֹן**",
+     "limón",
+     "lemon"
+    ],
+    [
+     "**עֲנָבִים**",
+     "anavím",
+     "grapes"
+    ],
+    [
+     "**אֲבַטִּיחַ**",
+     "avatí'akh",
+     "watermelon"
+    ],
+    [
+     "**מֶלוֹן**",
+     "melón",
+     "melon"
+    ],
+    [
+     "**תּוּת**",
+     "tut",
+     "strawberry"
+    ],
+    [
+     "**אֲגָס**",
+     "agás",
+     "pear"
+    ],
+    [
+     "**שָׁזִיף**",
+     "shazíf",
+     "plum"
+    ],
+    [
+     "**תְּאֵנָה**",
+     "te'ená",
+     "fig"
+    ],
+    [
+     "**רִמּוֹן**",
+     "rimón",
+     "pomegranate"
+    ],
+    [
+     "**תָּמָר**",
+     "tamár",
+     "date (fruit)"
+    ],
+    [
+     "**זַיִת**",
+     "záyit",
+     "olive"
+    ],
+    [
+     "**אֲבוֹקָדוֹ**",
+     "avokádo",
+     "avocado"
+    ],
+    [
+     "**חַסָּה**",
+     "khasá",
+     "lettuce"
+    ],
+    [
+     "**כְּרוּב**",
+     "kruv",
+     "cabbage"
+    ],
+    [
+     "**פִּלְפֵּל**",
+     "pilpél",
+     "pepper"
+    ],
+    [
+     "**חָצִיל**",
+     "khatsíl",
+     "aubergine"
+    ],
+    [
+     "**קִשּׁוּא**",
+     "kishú",
+     "courgette"
+    ],
+    [
+     "**תִּירָס**",
+     "tirás",
+     "corn"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**The seven species,** *שִׁבְעַת הַמִּינִים* of Deuteronomy 8:8, are still the country's emblem crops: wheat, barley, grapes, figs, pomegranates, olives and dates. **רִמּוֹן** also means a hand grenade, and **תַּפּוּז** is a blend of *תַּפּוּחַ זָהָב* 'golden apple': Jaffa oranges were once Israel's most famous export. At the market, prices are per kilo: *כַּמָּה הַקִּילוֹ?*"
+  },
+  {
+   "type": "vocab",
+   "title": "Fruit and vegetables",
+   "tag": "vt-produce",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-produce",
+   "n": 10,
+   "words": [
+    "פְּרִי",
+    "יָרָק",
+    "תַּפּוּז",
+    "לִימוֹן",
+    "עֲנָבִים",
+    "אֲבַטִּיחַ",
+    "מֶלוֹן",
+    "תּוּת",
+    "אֲגָס",
+    "שָׁזִיף",
+    "תְּאֵנָה",
+    "רִמּוֹן",
+    "תָּמָר",
+    "זַיִת",
+    "אֲבוֹקָדוֹ",
+    "חַסָּה",
+    "כְּרוּב",
+    "פִּלְפֵּל",
+    "חָצִיל",
+    "קִשּׁוּא",
+    "תִּירָס"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-produce",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-produce",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "פְּרִי",
+  "יָרָק",
+  "תַּפּוּז",
+  "לִימוֹן",
+  "עֲנָבִים",
+  "אֲבַטִּיחַ",
+  "מֶלוֹן",
+  "תּוּת",
+  "אֲגָס",
+  "שָׁזִיף",
+  "תְּאֵנָה",
+  "רִמּוֹן",
+  "תָּמָר",
+  "זַיִת",
+  "אֲבוֹקָדוֹ",
+  "חַסָּה",
+  "כְּרוּב",
+  "פִּלְפֵּל",
+  "חָצִיל",
+  "קִשּׁוּא",
+  "תִּירָס"
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "he": "אֲרָצוֹת וְשָׂפוֹת",
+ "title": "Countries, nationalities and languages",
+ "section": "A2 · Vocabulary themes",
+ "goal": "Say where people come from and what they speak.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Countries, nationalities and languages",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מְדִינָה**",
+     "mediná",
+     "country, state"
+    ],
+    [
+     "**אַרְצוֹת הַבְּרִית**",
+     "artsót habrít",
+     "United States"
+    ],
+    [
+     "**אַנְגְּלִיָּה**",
+     "ángliya",
+     "England"
+    ],
+    [
+     "**צָרְפַת**",
+     "tsarfát",
+     "France"
+    ],
+    [
+     "**גֶּרְמַנְיָה**",
+     "germánya",
+     "Germany"
+    ],
+    [
+     "**רוּסְיָה**",
+     "rúsya",
+     "Russia"
+    ],
+    [
+     "**סְפָרַד**",
+     "sfarád",
+     "Spain"
+    ],
+    [
+     "**מִצְרַיִם**",
+     "mitsráyim",
+     "Egypt"
+    ],
+    [
+     "**יָוָן**",
+     "yaván",
+     "Greece"
+    ],
+    [
+     "**אִיטַלְיָה**",
+     "itálya",
+     "Italy"
+    ],
+    [
+     "**עֲרָבִית**",
+     "aravít",
+     "Arabic"
+    ],
+    [
+     "**צָרְפָתִית**",
+     "tsarfatít",
+     "French"
+    ],
+    [
+     "**רוּסִית**",
+     "rusít",
+     "Russian"
+    ],
+    [
+     "**סְפָרַדִּית**",
+     "sfaradít",
+     "Spanish"
+    ],
+    [
+     "**יִידִישׁ**",
+     "yídish",
+     "Yiddish"
+    ],
+    [
+     "**אָמֵרִיקָאִי**",
+     "amerikáy",
+     "American"
+    ],
+    [
+     "**צָרְפָתִי**",
+     "tsarfatí",
+     "French (person)"
+    ],
+    [
+     "**יִשְׂרְאֵלִי**",
+     "yisre'elí",
+     "Israeli"
+    ],
+    [
+     "**חוּץ לָאָרֶץ**",
+     "khuts la'árets",
+     "abroad"
+    ],
+    [
+     "**תַּיָּר**",
+     "tayár",
+     "tourist"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Nationality adjectives end in ־ִי:** *צָרְפָתִי, צָרְפָתִיָּה, צָרְפָתִים*. The language is the feminine form in ־ִית: *צָרְפָתִית* 'French'. So *הִיא צָרְפָתִיָּה, הִיא מְדַבֶּרֶת צָרְפָתִית*. Several country names are biblical: **מִצְרַיִם** Egypt, **יָוָן** Greece (from Ionia), **סְפָרַד** Spain (from Obadiah 1:20), which is why Spanish Jews are *סְפָרַדִּים*."
+  },
+  {
+   "type": "vocab",
+   "title": "Countries, nationalities and languages",
+   "tag": "vt-countries",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-countries",
+   "n": 10,
+   "words": [
+    "מְדִינָה",
+    "אַרְצוֹת הַבְּרִית",
+    "אַנְגְּלִיָּה",
+    "צָרְפַת",
+    "גֶּרְמַנְיָה",
+    "רוּסְיָה",
+    "סְפָרַד",
+    "מִצְרַיִם",
+    "יָוָן",
+    "אִיטַלְיָה",
+    "עֲרָבִית",
+    "צָרְפָתִית",
+    "רוּסִית",
+    "סְפָרַדִּית",
+    "יִידִישׁ",
+    "אָמֵרִיקָאִי",
+    "צָרְפָתִי",
+    "יִשְׂרְאֵלִי",
+    "חוּץ לָאָרֶץ",
+    "תַּיָּר"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-countries",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-countries",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מְדִינָה",
+  "אַרְצוֹת הַבְּרִית",
+  "אַנְגְּלִיָּה",
+  "צָרְפַת",
+  "גֶּרְמַנְיָה",
+  "רוּסְיָה",
+  "סְפָרַד",
+  "מִצְרַיִם",
+  "יָוָן",
+  "אִיטַלְיָה",
+  "עֲרָבִית",
+  "צָרְפָתִית",
+  "רוּסִית",
+  "סְפָרַדִּית",
+  "יִידִישׁ",
+  "אָמֵרִיקָאִי",
+  "צָרְפָתִי",
+  "יִשְׂרְאֵלִי",
+  "חוּץ לָאָרֶץ",
+  "תַּיָּר"
+ ]
+}

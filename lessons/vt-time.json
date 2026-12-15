@@ -1,0 +1,191 @@
+{
+ "he": "בִּיטוּיֵי זְמַן",
+ "title": "Time expressions",
+ "section": "A2 · Vocabulary themes",
+ "goal": "Say when things happen: dates, months, how long ago.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Time expressions",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**חֹדֶשׁ**",
+     "khódesh",
+     "month"
+    ],
+    [
+     "**יָנוּאָר**",
+     "yanu'ár",
+     "January"
+    ],
+    [
+     "**אַפְּרִיל**",
+     "april",
+     "April"
+    ],
+    [
+     "**אוֹגוּסְט**",
+     "ógust",
+     "August"
+    ],
+    [
+     "**דֶּצֶמְבֶּר**",
+     "detsémber",
+     "December"
+    ],
+    [
+     "**שִׁלְשׁוֹם**",
+     "shilshóm",
+     "the day before yesterday"
+    ],
+    [
+     "**מָחֳרָתַיִם**",
+     "mokhoratáyim",
+     "the day after tomorrow"
+    ],
+    [
+     "**הַשָּׁבוּעַ**",
+     "hashavú'a",
+     "this week"
+    ],
+    [
+     "**בַּשָּׁבוּעַ שֶׁעָבַר**",
+     "bashavú'a she'avár",
+     "last week"
+    ],
+    [
+     "**לִפְנֵי שָׁנָה**",
+     "lifney shaná",
+     "a year ago"
+    ],
+    [
+     "**בְּעוֹד שָׁעָה**",
+     "be'od sha'á",
+     "in an hour"
+    ],
+    [
+     "**בַּזְּמַן הָאַחֲרוֹן**",
+     "bazman ha'akharón",
+     "lately"
+    ],
+    [
+     "**מִדֵּי פַּעַם**",
+     "midey pá'am",
+     "from time to time"
+    ],
+    [
+     "**פַּעַם בְּשָׁבוּעַ**",
+     "pá'am beshavú'a",
+     "once a week"
+    ],
+    [
+     "**כָּל יוֹם**",
+     "kol yom",
+     "every day"
+    ],
+    [
+     "**מֻקְדָּם**",
+     "mukdám",
+     "early"
+    ],
+    [
+     "**מְאֻחָר**",
+     "me'ukhár",
+     "late"
+    ],
+    [
+     "**בִּזְמַן**",
+     "bizmán",
+     "on time"
+    ],
+    [
+     "**עוֹנָה**",
+     "oná",
+     "season"
+    ],
+    [
+     "**מֵאָה**",
+     "me'á",
+     "century; hundred"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**לִפְנֵי means 'ago' and 'before', and בְּעוֹד means 'in' (from now):** *לִפְנֵי שָׁבוּעַ* 'a week ago', *בְּעוֹד שָׁבוּעַ* 'in a week'. Months are the international ones in daily life (*יָנוּאָר, פֶבְּרוּאָר*), while the Hebrew months (*תִּשְׁרֵי, נִיסָן*) appear on holidays, in the press dateline and on official documents next to the Gregorian date."
+  },
+  {
+   "type": "vocab",
+   "title": "Time expressions",
+   "tag": "vt-time",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-time",
+   "n": 10,
+   "words": [
+    "חֹדֶשׁ",
+    "יָנוּאָר",
+    "אַפְּרִיל",
+    "אוֹגוּסְט",
+    "דֶּצֶמְבֶּר",
+    "שִׁלְשׁוֹם",
+    "מָחֳרָתַיִם",
+    "הַשָּׁבוּעַ",
+    "בַּשָּׁבוּעַ שֶׁעָבַר",
+    "לִפְנֵי שָׁנָה",
+    "בְּעוֹד שָׁעָה",
+    "בַּזְּמַן הָאַחֲרוֹן",
+    "מִדֵּי פַּעַם",
+    "פַּעַם בְּשָׁבוּעַ",
+    "כָּל יוֹם",
+    "מֻקְדָּם",
+    "מְאֻחָר",
+    "בִּזְמַן",
+    "עוֹנָה",
+    "מֵאָה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-time",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-time",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "חֹדֶשׁ",
+  "יָנוּאָר",
+  "אַפְּרִיל",
+  "אוֹגוּסְט",
+  "דֶּצֶמְבֶּר",
+  "שִׁלְשׁוֹם",
+  "מָחֳרָתַיִם",
+  "הַשָּׁבוּעַ",
+  "בַּשָּׁבוּעַ שֶׁעָבַר",
+  "לִפְנֵי שָׁנָה",
+  "בְּעוֹד שָׁעָה",
+  "בַּזְּמַן הָאַחֲרוֹן",
+  "מִדֵּי פַּעַם",
+  "פַּעַם בְּשָׁבוּעַ",
+  "כָּל יוֹם",
+  "מֻקְדָּם",
+  "מְאֻחָר",
+  "בִּזְמַן",
+  "עוֹנָה",
+  "מֵאָה"
+ ]
+}

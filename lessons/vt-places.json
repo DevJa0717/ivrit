@@ -1,0 +1,191 @@
+{
+ "he": "מְקוֹמוֹת בָּעִיר",
+ "title": "Places in town",
+ "section": "A2 · Vocabulary themes",
+ "goal": "Find your way to shops and services.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Places in town",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**מַכֹּלֶת**",
+     "makólet",
+     "corner grocery"
+    ],
+    [
+     "**סוּפֶּרְמַרְקֶט**",
+     "supermárket",
+     "supermarket"
+    ],
+    [
+     "**מַאֲפִיָּה**",
+     "ma'afiyá",
+     "bakery"
+    ],
+    [
+     "**קַצָּבִיָּה**",
+     "katsaviyá",
+     "butcher's"
+    ],
+    [
+     "**קַנְיוֹן**",
+     "kanyón",
+     "shopping mall"
+    ],
+    [
+     "**סִפְרִיָּה**",
+     "sifriyá",
+     "library"
+    ],
+    [
+     "**בֵּית כְּנֶסֶת**",
+     "beyt knéset",
+     "synagogue"
+    ],
+    [
+     "**כְּנֵסִיָּה**",
+     "knesiyá",
+     "church"
+    ],
+    [
+     "**מִסְגָּד**",
+     "misgád",
+     "mosque"
+    ],
+    [
+     "**פָּארְק**",
+     "park",
+     "park"
+    ],
+    [
+     "**בְּרֵכָה**",
+     "brekhá",
+     "swimming pool"
+    ],
+    [
+     "**חוֹף**",
+     "khof",
+     "beach"
+    ],
+    [
+     "**תַּחֲנַת דֶּלֶק**",
+     "takhanát délek",
+     "petrol station"
+    ],
+    [
+     "**סְנִיף דֹּאַר**",
+     "snif dó'ar",
+     "post office"
+    ],
+    [
+     "**מִשְׁטָרָה**",
+     "mishtará",
+     "police; police station"
+    ],
+    [
+     "**בֵּית קוֹלְנוֹעַ**",
+     "beyt kolnó'a",
+     "cinema"
+    ],
+    [
+     "**מִסְפָּרָה**",
+     "mispará",
+     "hairdresser's"
+    ],
+    [
+     "**מִכְבָּסָה**",
+     "mikhbasá",
+     "laundry, dry cleaner's"
+    ],
+    [
+     "**חֲנוּת בְּגָדִים**",
+     "khanút bgadím",
+     "clothes shop"
+    ],
+    [
+     "**קִיּוֹסְק**",
+     "kiyósk",
+     "kiosk"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**־ִיָּה is the 'place' suffix:** *מַאֲפִיָּה* 'bakery' (א־פ־ה bake), *סִפְרִיָּה* 'library' (סֵפֶר), *קַצָּבִיָּה* 'butcher's' (קַצָּב 'butcher'), and even *פִּיצֶרִיָּה* and *חוּמוּסִיָּה*. Once you know it you can decode new places on sight. The **מַכֹּלֶת** on the corner, open late and running a tab for regulars, is a neighbourhood institution."
+  },
+  {
+   "type": "vocab",
+   "title": "Places in town",
+   "tag": "vt-places",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-places",
+   "n": 10,
+   "words": [
+    "מַכֹּלֶת",
+    "סוּפֶּרְמַרְקֶט",
+    "מַאֲפִיָּה",
+    "קַצָּבִיָּה",
+    "קַנְיוֹן",
+    "סִפְרִיָּה",
+    "בֵּית כְּנֶסֶת",
+    "כְּנֵסִיָּה",
+    "מִסְגָּד",
+    "פָּארְק",
+    "בְּרֵכָה",
+    "חוֹף",
+    "תַּחֲנַת דֶּלֶק",
+    "סְנִיף דֹּאַר",
+    "מִשְׁטָרָה",
+    "בֵּית קוֹלְנוֹעַ",
+    "מִסְפָּרָה",
+    "מִכְבָּסָה",
+    "חֲנוּת בְּגָדִים",
+    "קִיּוֹסְק"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-places",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-places",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "מַכֹּלֶת",
+  "סוּפֶּרְמַרְקֶט",
+  "מַאֲפִיָּה",
+  "קַצָּבִיָּה",
+  "קַנְיוֹן",
+  "סִפְרִיָּה",
+  "בֵּית כְּנֶסֶת",
+  "כְּנֵסִיָּה",
+  "מִסְגָּד",
+  "פָּארְק",
+  "בְּרֵכָה",
+  "חוֹף",
+  "תַּחֲנַת דֶּלֶק",
+  "סְנִיף דֹּאַר",
+  "מִשְׁטָרָה",
+  "בֵּית קוֹלְנוֹעַ",
+  "מִסְפָּרָה",
+  "מִכְבָּסָה",
+  "חֲנוּת בְּגָדִים",
+  "קִיּוֹסְק"
+ ]
+}

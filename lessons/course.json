@@ -385,6 +385,42 @@
    ]
   },
   {
+   "label": "A2 · Vocabulary themes",
+   "title": "Colours, produce, countries, time, places",
+   "lessons": [
+    {
+     "id": "vt-colours",
+     "he": "צְבָעִים וְצוּרוֹת",
+     "title": "Colours and shapes",
+     "file": "vt-colours.json"
+    },
+    {
+     "id": "vt-produce",
+     "he": "פֵּרוֹת וִירָקוֹת",
+     "title": "Fruit and vegetables",
+     "file": "vt-produce.json"
+    },
+    {
+     "id": "vt-countries",
+     "he": "אֲרָצוֹת וְשָׂפוֹת",
+     "title": "Countries, nationalities and languages",
+     "file": "vt-countries.json"
+    },
+    {
+     "id": "vt-time",
+     "he": "בִּיטוּיֵי זְמַן",
+     "title": "Time expressions",
+     "file": "vt-time.json"
+    },
+    {
+     "id": "vt-places",
+     "he": "מְקוֹמוֹת בָּעִיר",
+     "title": "Places in town",
+     "file": "vt-places.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Unit 6",
    "title": "The verb system in depth",
    "lessons": [

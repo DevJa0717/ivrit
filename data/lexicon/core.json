@@ -3029,7 +3029,8 @@
    "pos": "numeral",
    "rank": 258,
    "tags": [
-    "a2"
+    "a2",
+    "vt-time"
    ]
   },
   {
@@ -7646,7 +7647,9 @@
    "rank": 630,
    "tags": [
     "b1",
-    "vt-city"
+    "vt-city",
+    "a2",
+    "vt-colours"
    ]
   },
   {
@@ -13185,6 +13188,1263 @@
    "tags": [
     "a2",
     "core-nouns-ideas"
+   ]
+  },
+  {
+   "lemma": "צֶבַע",
+   "plain": "צבע",
+   "translit": "tséva",
+   "gloss": "colour; paint",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1072,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "אָדֹם",
+   "plain": "אדום",
+   "translit": "adóm",
+   "gloss": "red",
+   "pos": "adjective",
+   "rank": 1073,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "כָּחֹל",
+   "plain": "כחול",
+   "translit": "kakhól",
+   "gloss": "blue",
+   "pos": "adjective",
+   "rank": 1074,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "יָרֹק",
+   "plain": "ירוק",
+   "translit": "yarók",
+   "gloss": "green",
+   "pos": "adjective",
+   "rank": 1075,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "צָהֹב",
+   "plain": "צהוב",
+   "translit": "tsahóv",
+   "gloss": "yellow",
+   "pos": "adjective",
+   "rank": 1076,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "שָׁחֹר",
+   "plain": "שחור",
+   "translit": "shakhór",
+   "gloss": "black",
+   "pos": "adjective",
+   "rank": 1077,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "לָבָן",
+   "plain": "לבן",
+   "translit": "laván",
+   "gloss": "white",
+   "pos": "adjective",
+   "rank": 1078,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "אָפֹר",
+   "plain": "אפור",
+   "translit": "afór",
+   "gloss": "grey",
+   "pos": "adjective",
+   "rank": 1079,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "חוּם",
+   "plain": "חום",
+   "translit": "khum",
+   "gloss": "brown",
+   "pos": "adjective",
+   "rank": 1080,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "כָּתֹם",
+   "plain": "כתום",
+   "translit": "katóm",
+   "gloss": "orange",
+   "pos": "adjective",
+   "rank": 1081,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "סָגֹל",
+   "plain": "סגול",
+   "translit": "sagól",
+   "gloss": "purple",
+   "pos": "adjective",
+   "rank": 1082,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "וָרֹד",
+   "plain": "ורוד",
+   "translit": "varód",
+   "gloss": "pink",
+   "pos": "adjective",
+   "rank": 1083,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "תְּכֵלֶת",
+   "plain": "תכלת",
+   "translit": "tkhélet",
+   "gloss": "light blue, sky blue",
+   "pos": "adjective",
+   "rank": 1084,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "בָּהִיר",
+   "plain": "בהיר",
+   "translit": "bahír",
+   "gloss": "light, bright",
+   "pos": "adjective",
+   "rank": 1085,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "כֵּהֶה",
+   "plain": "כהה",
+   "translit": "kehé",
+   "gloss": "dark",
+   "pos": "adjective",
+   "rank": 1086,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "עִגּוּל",
+   "plain": "עיגול",
+   "translit": "igúl",
+   "gloss": "circle",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1087,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "רִבּוּעַ",
+   "plain": "ריבוע",
+   "translit": "ribú'a",
+   "gloss": "square",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1088,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "מְשֻׁלָּשׁ",
+   "plain": "משולש",
+   "translit": "meshulásh",
+   "gloss": "triangle",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1089,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "נְקֻדָּה",
+   "plain": "נקודה",
+   "translit": "nekudá",
+   "gloss": "dot, point",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1090,
+   "tags": [
+    "a2",
+    "vt-colours"
+   ]
+  },
+  {
+   "lemma": "פְּרִי",
+   "plain": "פרי",
+   "translit": "pri",
+   "gloss": "fruit",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1091,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "יָרָק",
+   "plain": "ירק",
+   "translit": "yarák",
+   "gloss": "vegetable",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1092,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "תַּפּוּז",
+   "plain": "תפוז",
+   "translit": "tapúz",
+   "gloss": "orange",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1093,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "לִימוֹן",
+   "plain": "לימון",
+   "translit": "limón",
+   "gloss": "lemon",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1094,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "עֲנָבִים",
+   "plain": "ענבים",
+   "translit": "anavím",
+   "gloss": "grapes",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1095,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "אֲבַטִּיחַ",
+   "plain": "אבטיח",
+   "translit": "avatí'akh",
+   "gloss": "watermelon",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1096,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "מֶלוֹן",
+   "plain": "מלון",
+   "translit": "melón",
+   "gloss": "melon",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1097,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "תּוּת",
+   "plain": "תות",
+   "translit": "tut",
+   "gloss": "strawberry",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1098,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "אֲגָס",
+   "plain": "אגס",
+   "translit": "agás",
+   "gloss": "pear",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1099,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "שָׁזִיף",
+   "plain": "שזיף",
+   "translit": "shazíf",
+   "gloss": "plum",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1100,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "תְּאֵנָה",
+   "plain": "תאנה",
+   "translit": "te'ená",
+   "gloss": "fig",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1101,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "רִמּוֹן",
+   "plain": "רימון",
+   "translit": "rimón",
+   "gloss": "pomegranate",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1102,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "תָּמָר",
+   "plain": "תמר",
+   "translit": "tamár",
+   "gloss": "date (fruit)",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1103,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "זַיִת",
+   "plain": "זית",
+   "translit": "záyit",
+   "gloss": "olive",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1104,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "אֲבוֹקָדוֹ",
+   "plain": "אבוקדו",
+   "translit": "avokádo",
+   "gloss": "avocado",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1105,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "חַסָּה",
+   "plain": "חסה",
+   "translit": "khasá",
+   "gloss": "lettuce",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1106,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "כְּרוּב",
+   "plain": "כרוב",
+   "translit": "kruv",
+   "gloss": "cabbage",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1107,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "פִּלְפֵּל",
+   "plain": "פלפל",
+   "translit": "pilpél",
+   "gloss": "pepper",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1108,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "חָצִיל",
+   "plain": "חציל",
+   "translit": "khatsíl",
+   "gloss": "aubergine",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1109,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "קִשּׁוּא",
+   "plain": "קישוא",
+   "translit": "kishú",
+   "gloss": "courgette",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1110,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "תִּירָס",
+   "plain": "תירס",
+   "translit": "tirás",
+   "gloss": "corn",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1111,
+   "tags": [
+    "a2",
+    "vt-produce"
+   ]
+  },
+  {
+   "lemma": "מְדִינָה",
+   "plain": "מדינה",
+   "translit": "mediná",
+   "gloss": "country, state",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1112,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "אַרְצוֹת הַבְּרִית",
+   "plain": "ארצות הברית",
+   "translit": "artsót habrít",
+   "gloss": "United States",
+   "pos": "noun",
+   "gender": "pl",
+   "rank": 1113,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "אַנְגְּלִיָּה",
+   "plain": "אנגליה",
+   "translit": "ángliya",
+   "gloss": "England",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1114,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "צָרְפַת",
+   "plain": "צרפת",
+   "translit": "tsarfát",
+   "gloss": "France",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1115,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "גֶּרְמַנְיָה",
+   "plain": "גרמניה",
+   "translit": "germánya",
+   "gloss": "Germany",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1116,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "רוּסְיָה",
+   "plain": "רוסיה",
+   "translit": "rúsya",
+   "gloss": "Russia",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1117,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "סְפָרַד",
+   "plain": "ספרד",
+   "translit": "sfarád",
+   "gloss": "Spain",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1118,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "מִצְרַיִם",
+   "plain": "מצרים",
+   "translit": "mitsráyim",
+   "gloss": "Egypt",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1119,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "יָוָן",
+   "plain": "יוון",
+   "translit": "yaván",
+   "gloss": "Greece",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1120,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "אִיטַלְיָה",
+   "plain": "איטליה",
+   "translit": "itálya",
+   "gloss": "Italy",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1121,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "עֲרָבִית",
+   "plain": "ערבית",
+   "translit": "aravít",
+   "gloss": "Arabic",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1122,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "צָרְפָתִית",
+   "plain": "צרפתית",
+   "translit": "tsarfatít",
+   "gloss": "French",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1123,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "רוּסִית",
+   "plain": "רוסית",
+   "translit": "rusít",
+   "gloss": "Russian",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1124,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "סְפָרַדִּית",
+   "plain": "ספרדית",
+   "translit": "sfaradít",
+   "gloss": "Spanish",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1125,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "יִידִישׁ",
+   "plain": "יידיש",
+   "translit": "yídish",
+   "gloss": "Yiddish",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1126,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "אָמֵרִיקָאִי",
+   "plain": "אמריקאי",
+   "translit": "amerikáy",
+   "gloss": "American",
+   "pos": "adjective",
+   "rank": 1127,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "צָרְפָתִי",
+   "plain": "צרפתי",
+   "translit": "tsarfatí",
+   "gloss": "French (person)",
+   "pos": "adjective",
+   "rank": 1128,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "יִשְׂרְאֵלִי",
+   "plain": "ישראלי",
+   "translit": "yisre'elí",
+   "gloss": "Israeli",
+   "pos": "adjective",
+   "rank": 1129,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "חוּץ לָאָרֶץ",
+   "plain": "חוץ לארץ",
+   "translit": "khuts la'árets",
+   "gloss": "abroad",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1130,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "תַּיָּר",
+   "plain": "תייר",
+   "translit": "tayár",
+   "gloss": "tourist",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1131,
+   "tags": [
+    "a2",
+    "vt-countries"
+   ]
+  },
+  {
+   "lemma": "חֹדֶשׁ",
+   "plain": "חודש",
+   "translit": "khódesh",
+   "gloss": "month",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1132,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "יָנוּאָר",
+   "plain": "ינואר",
+   "translit": "yanu'ár",
+   "gloss": "January",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1133,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "אַפְּרִיל",
+   "plain": "אפריל",
+   "translit": "april",
+   "gloss": "April",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1134,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "אוֹגוּסְט",
+   "plain": "אוגוסט",
+   "translit": "ógust",
+   "gloss": "August",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1135,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "דֶּצֶמְבֶּר",
+   "plain": "דצמבר",
+   "translit": "detsémber",
+   "gloss": "December",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1136,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "שִׁלְשׁוֹם",
+   "plain": "שלשום",
+   "translit": "shilshóm",
+   "gloss": "the day before yesterday",
+   "pos": "adverb",
+   "rank": 1137,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "מָחֳרָתַיִם",
+   "plain": "מחרתיים",
+   "translit": "mokhoratáyim",
+   "gloss": "the day after tomorrow",
+   "pos": "adverb",
+   "rank": 1138,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "הַשָּׁבוּעַ",
+   "plain": "השבוע",
+   "translit": "hashavú'a",
+   "gloss": "this week",
+   "pos": "adverb",
+   "rank": 1139,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "בַּשָּׁבוּעַ שֶׁעָבַר",
+   "plain": "בשבוע שעבר",
+   "translit": "bashavú'a she'avár",
+   "gloss": "last week",
+   "pos": "adverb",
+   "rank": 1140,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "לִפְנֵי שָׁנָה",
+   "plain": "לפני שנה",
+   "translit": "lifney shaná",
+   "gloss": "a year ago",
+   "pos": "adverb",
+   "rank": 1141,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "בְּעוֹד שָׁעָה",
+   "plain": "בעוד שעה",
+   "translit": "be'od sha'á",
+   "gloss": "in an hour",
+   "pos": "adverb",
+   "rank": 1142,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "בַּזְּמַן הָאַחֲרוֹן",
+   "plain": "בזמן האחרון",
+   "translit": "bazman ha'akharón",
+   "gloss": "lately",
+   "pos": "adverb",
+   "rank": 1143,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "מִדֵּי פַּעַם",
+   "plain": "מדי פעם",
+   "translit": "midey pá'am",
+   "gloss": "from time to time",
+   "pos": "adverb",
+   "rank": 1144,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "פַּעַם בְּשָׁבוּעַ",
+   "plain": "פעם בשבוע",
+   "translit": "pá'am beshavú'a",
+   "gloss": "once a week",
+   "pos": "adverb",
+   "rank": 1145,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "כָּל יוֹם",
+   "plain": "כל יום",
+   "translit": "kol yom",
+   "gloss": "every day",
+   "pos": "adverb",
+   "rank": 1146,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "מֻקְדָּם",
+   "plain": "מוקדם",
+   "translit": "mukdám",
+   "gloss": "early",
+   "pos": "adverb",
+   "rank": 1147,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "מְאֻחָר",
+   "plain": "מאוחר",
+   "translit": "me'ukhár",
+   "gloss": "late",
+   "pos": "adverb",
+   "rank": 1148,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "בִּזְמַן",
+   "plain": "בזמן",
+   "translit": "bizmán",
+   "gloss": "on time",
+   "pos": "adverb",
+   "rank": 1149,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "עוֹנָה",
+   "plain": "עונה",
+   "translit": "oná",
+   "gloss": "season",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1150,
+   "tags": [
+    "a2",
+    "vt-time"
+   ]
+  },
+  {
+   "lemma": "מַכֹּלֶת",
+   "plain": "מכולת",
+   "translit": "makólet",
+   "gloss": "corner grocery",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1151,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "סוּפֶּרְמַרְקֶט",
+   "plain": "סופרמרקט",
+   "translit": "supermárket",
+   "gloss": "supermarket",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1152,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "מַאֲפִיָּה",
+   "plain": "מאפייה",
+   "translit": "ma'afiyá",
+   "gloss": "bakery",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1153,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "קַצָּבִיָּה",
+   "plain": "קצבייה",
+   "translit": "katsaviyá",
+   "gloss": "butcher's",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1154,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "קַנְיוֹן",
+   "plain": "קניון",
+   "translit": "kanyón",
+   "gloss": "shopping mall",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1155,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "סִפְרִיָּה",
+   "plain": "ספרייה",
+   "translit": "sifriyá",
+   "gloss": "library",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1156,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "בֵּית כְּנֶסֶת",
+   "plain": "בית כנסת",
+   "translit": "beyt knéset",
+   "gloss": "synagogue",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1157,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "כְּנֵסִיָּה",
+   "plain": "כנסייה",
+   "translit": "knesiyá",
+   "gloss": "church",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1158,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "מִסְגָּד",
+   "plain": "מסגד",
+   "translit": "misgád",
+   "gloss": "mosque",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1159,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "פָּארְק",
+   "plain": "פארק",
+   "translit": "park",
+   "gloss": "park",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1160,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "בְּרֵכָה",
+   "plain": "בריכה",
+   "translit": "brekhá",
+   "gloss": "swimming pool",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1161,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "חוֹף",
+   "plain": "חוף",
+   "translit": "khof",
+   "gloss": "beach",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1162,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "תַּחֲנַת דֶּלֶק",
+   "plain": "תחנת דלק",
+   "translit": "takhanát délek",
+   "gloss": "petrol station",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1163,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "סְנִיף דֹּאַר",
+   "plain": "סניף דואר",
+   "translit": "snif dó'ar",
+   "gloss": "post office",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1164,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "מִשְׁטָרָה",
+   "plain": "משטרה",
+   "translit": "mishtará",
+   "gloss": "police; police station",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1165,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "בֵּית קוֹלְנוֹעַ",
+   "plain": "בית קולנוע",
+   "translit": "beyt kolnó'a",
+   "gloss": "cinema",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1166,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "מִסְפָּרָה",
+   "plain": "מספרה",
+   "translit": "mispará",
+   "gloss": "hairdresser's",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1167,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "מִכְבָּסָה",
+   "plain": "מכבסה",
+   "translit": "mikhbasá",
+   "gloss": "laundry, dry cleaner's",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1168,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "חֲנוּת בְּגָדִים",
+   "plain": "חנות בגדים",
+   "translit": "khanút bgadím",
+   "gloss": "clothes shop",
+   "pos": "noun",
+   "gender": "f",
+   "rank": 1169,
+   "tags": [
+    "a2",
+    "vt-places"
+   ]
+  },
+  {
+   "lemma": "קִיּוֹסְק",
+   "plain": "קיוסק",
+   "translit": "kiyósk",
+   "gloss": "kiosk",
+   "pos": "noun",
+   "gender": "m",
+   "rank": 1170,
+   "tags": [
+    "a2",
+    "vt-places"
    ]
   }
  ]

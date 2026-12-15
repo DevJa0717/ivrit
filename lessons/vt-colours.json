@@ -1,0 +1,191 @@
+{
+ "he": "צְבָעִים וְצוּרוֹת",
+ "title": "Colours and shapes",
+ "section": "A2 · Vocabulary themes",
+ "goal": "Name colours and shapes, and make them agree.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "Colours and shapes",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**צֶבַע**",
+     "tséva",
+     "colour; paint"
+    ],
+    [
+     "**אָדֹם**",
+     "adóm",
+     "red"
+    ],
+    [
+     "**כָּחֹל**",
+     "kakhól",
+     "blue"
+    ],
+    [
+     "**יָרֹק**",
+     "yarók",
+     "green"
+    ],
+    [
+     "**צָהֹב**",
+     "tsahóv",
+     "yellow"
+    ],
+    [
+     "**שָׁחֹר**",
+     "shakhór",
+     "black"
+    ],
+    [
+     "**לָבָן**",
+     "laván",
+     "white"
+    ],
+    [
+     "**אָפֹר**",
+     "afór",
+     "grey"
+    ],
+    [
+     "**חוּם**",
+     "khum",
+     "brown"
+    ],
+    [
+     "**כָּתֹם**",
+     "katóm",
+     "orange"
+    ],
+    [
+     "**סָגֹל**",
+     "sagól",
+     "purple"
+    ],
+    [
+     "**וָרֹד**",
+     "varód",
+     "pink"
+    ],
+    [
+     "**תְּכֵלֶת**",
+     "tkhélet",
+     "light blue, sky blue"
+    ],
+    [
+     "**בָּהִיר**",
+     "bahír",
+     "light, bright"
+    ],
+    [
+     "**כֵּהֶה**",
+     "kehé",
+     "dark"
+    ],
+    [
+     "**עִגּוּל**",
+     "igúl",
+     "circle"
+    ],
+    [
+     "**רִבּוּעַ**",
+     "ribú'a",
+     "square"
+    ],
+    [
+     "**מְשֻׁלָּשׁ**",
+     "meshulásh",
+     "triangle"
+    ],
+    [
+     "**קַו**",
+     "kav",
+     "line"
+    ],
+    [
+     "**נְקֻדָּה**",
+     "nekudá",
+     "dot, point"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Colour adjectives change their vowels when they inflect,** because the stress moves: *אָדֹם, אֲדֻמָּה, אֲדֻמִּים, אֲדֻמּוֹת*; *כָּחֹל, כְּחֻלָּה*. The doubled consonant is why the feminine is spelled **אדומה** with a vav. **תְּכֵלֶת**, the sky blue of the flag and the ancient dye of the tzitzit, doesn't inflect at all: *חֻלְצָה תְּכֵלֶת*."
+  },
+  {
+   "type": "vocab",
+   "title": "Colours and shapes",
+   "tag": "vt-colours",
+   "limit": 30
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-colours",
+   "n": 10,
+   "words": [
+    "צֶבַע",
+    "אָדֹם",
+    "כָּחֹל",
+    "יָרֹק",
+    "צָהֹב",
+    "שָׁחֹר",
+    "לָבָן",
+    "אָפֹר",
+    "חוּם",
+    "כָּתֹם",
+    "סָגֹל",
+    "וָרֹד",
+    "תְּכֵלֶת",
+    "בָּהִיר",
+    "כֵּהֶה",
+    "עִגּוּל",
+    "רִבּוּעַ",
+    "מְשֻׁלָּשׁ",
+    "קַו",
+    "נְקֻדָּה"
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-colours",
+   "n": 6,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-colours",
+   "n": 4
+  }
+ ],
+ "vocab": [
+  "צֶבַע",
+  "אָדֹם",
+  "כָּחֹל",
+  "יָרֹק",
+  "צָהֹב",
+  "שָׁחֹר",
+  "לָבָן",
+  "אָפֹר",
+  "חוּם",
+  "כָּתֹם",
+  "סָגֹל",
+  "וָרֹד",
+  "תְּכֵלֶת",
+  "בָּהִיר",
+  "כֵּהֶה",
+  "עִגּוּל",
+  "רִבּוּעַ",
+  "מְשֻׁלָּשׁ",
+  "קַו",
+  "נְקֻדָּה"
+ ]
+}
