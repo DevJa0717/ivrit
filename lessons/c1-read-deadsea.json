@@ -1,0 +1,241 @@
+{
+ "he": "יָם הַמֶּלַח הַנֶּעֱלָם",
+ "title": "Reading: the vanishing Dead Sea",
+ "section": "C1 · Unit 14",
+ "goal": "Read an op-ed about the shrinking Dead Sea and argue with it.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A C1 text without points, as in a quality newspaper or a popular-science magazine. Read it through once for the argument, then again with the glosses. Notice how each paragraph opens with a connector (*אולם, על כן, אך, בעיניי*)."
+  },
+  {
+   "type": "reading",
+   "title": "ים המלח הנעלם",
+   "text": "מי שביקר בעין גדי לפני שלושים שנה וחוזר אליה היום, יתקשה להאמין למראה עיניו. החוף שבו נהגו המבקרים לצוף על המים מרוחק כיום קילומטר ויותר מקו המים. ים המלח, הנקודה הנמוכה ביותר על פני כדור הארץ, יורד בקצב של כמטר בשנה.\n\nהסיבות ידועות היטב. כמעט כל מי הירדן, שהזינו את הים במשך אלפי שנים, נשאבים לפני שהם מגיעים אליו, לטובת השקיה ושתייה בישראל, בירדן ובסוריה. במקביל, מפעלי המינרלים בדרום הים מאדים מים בבריכות ענק כדי להפיק אשלג ומלחים. התוצאה הנלווית היא אלפי בולענים, בורות שנפערים לפתע באדמה ובולעים כבישים, מטעים ואפילו מבנים.\n\nלאורך השנים הועלו פתרונות שאפתניים. הבולט שבהם, \"תעלת הימים\", נועד להוביל מים מים סוף אל ים המלח ולהפיק בדרך חשמל ומים מותפלים. אך התוכנית נתקעה שוב ושוב בגלל עלויות, חששות סביבתיים ומחלוקות מדיניות, ובשלב זה נראה שירדה מסדר היום.\n\nבעיניי, המסקנה אינה שאין מה לעשות, אלא ההפך. אם הים מתייבש משום שבני אדם לקחו את מימיו, הרי שבני אדם יכולים גם להחזיר חלק מהם: לחסוך במים בחקלאות, לחייב את המפעלים לשלם על הנזק ולשתף פעולה עם השכנים. ים המלח לא ייעלם ביום אחד, אך גם לא יינצל מעצמו.",
+   "en": "Anyone who visited Ein Gedi thirty years ago and returns today will hardly believe their eyes. The beach where visitors used to float on the water is now a kilometre or more from the waterline. The Dead Sea, the lowest point on the face of the earth, is falling at a rate of about a metre a year.\n\nThe reasons are well known. Almost all the water of the Jordan, which fed the sea for thousands of years, is pumped before it reaches it, for irrigation and drinking in Israel, Jordan and Syria. At the same time, the mineral works in the south of the sea evaporate water in huge pools to produce potash and salts. The side effect is thousands of sinkholes, pits that open suddenly in the ground and swallow roads, orchards and even buildings.\n\nOver the years ambitious solutions have been proposed. The most prominent, the 'Canal of the Seas', was meant to carry water from the Red Sea to the Dead Sea and to produce electricity and desalinated water on the way. But the plan got stuck again and again because of costs, environmental fears and political disputes, and at this point seems to have dropped off the agenda.\n\nIn my view, the conclusion is not that nothing can be done, but the opposite. If the sea is drying up because people took its water, then people can also return some of it: save water in agriculture, make the factories pay for the damage and cooperate with the neighbours. The Dead Sea won't disappear in a day, but nor will it save itself.",
+   "questions": [
+    {
+     "prompt": "How fast is the Dead Sea falling?",
+     "answer": "About a metre a year",
+     "options": [
+      "About a metre a year",
+      "About a centimetre a year",
+      "Ten metres a year",
+      "It has stopped falling"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Name the two causes given.",
+     "answer": "Pumping the Jordan's water and evaporation by mineral works",
+     "options": [
+      "Pumping the Jordan's water and evaporation by mineral works",
+      "Climate change and tourism",
+      "Earthquakes and sinkholes",
+      "Desalination and drought"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happened to the 'Canal of the Seas'?",
+     "answer": "It stalled over costs, environment and politics",
+     "options": [
+      "It stalled over costs, environment and politics",
+      "It was built in 2015",
+      "It made the sea saltier",
+      "It was never proposed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the author's position?",
+     "answer": "People caused it, so people can partly reverse it",
+     "options": [
+      "People caused it, so people can partly reverse it",
+      "Nothing can be done",
+      "The sea will recover by itself",
+      "Only the canal can save it"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "יתקשה": "will find it hard",
+    "למראה עיניו": "the sight of his eyes",
+    "לצוף": "to float",
+    "הזינו": "fed",
+    "נשאבים": "are pumped",
+    "מאדים": "evaporate",
+    "אשלג": "potash",
+    "הנלווית": "accompanying, side (effect)",
+    "בולענים": "sinkholes",
+    "נפערים": "open up (gape)",
+    "שאפתניים": "ambitious",
+    "נתקעה": "got stuck",
+    "מחלוקות": "disputes",
+    "יינצל": "will be saved"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**יתקשה** means…",
+     "answer": "will find it hard",
+     "options": [
+      "will find it hard",
+      "will be saved",
+      "ambitious",
+      "evaporate"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**למראה עיניו** means…",
+     "answer": "the sight of his eyes",
+     "options": [
+      "the sight of his eyes",
+      "disputes",
+      "will be saved",
+      "will find it hard"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לצוף** means…",
+     "answer": "to float",
+     "options": [
+      "to float",
+      "will find it hard",
+      "are pumped",
+      "disputes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הזינו** means…",
+     "answer": "fed",
+     "options": [
+      "fed",
+      "sinkholes",
+      "potash",
+      "open up (gape)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נשאבים** means…",
+     "answer": "are pumped",
+     "options": [
+      "are pumped",
+      "open up (gape)",
+      "evaporate",
+      "fed"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מאדים** means…",
+     "answer": "evaporate",
+     "options": [
+      "evaporate",
+      "are pumped",
+      "to float",
+      "will find it hard"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אשלג** means…",
+     "answer": "potash",
+     "options": [
+      "potash",
+      "sinkholes",
+      "open up (gape)",
+      "will be saved"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הנלווית** means…",
+     "answer": "accompanying, side (effect)",
+     "options": [
+      "accompanying, side (effect)",
+      "fed",
+      "to float",
+      "ambitious"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בולענים** means…",
+     "answer": "sinkholes",
+     "options": [
+      "sinkholes",
+      "the sight of his eyes",
+      "fed",
+      "got stuck"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נפערים** means…",
+     "answer": "open up (gape)",
+     "options": [
+      "open up (gape)",
+      "accompanying, side (effect)",
+      "are pumped",
+      "will be saved"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שאפתניים** means…",
+     "answer": "ambitious",
+     "options": [
+      "ambitious",
+      "potash",
+      "are pumped",
+      "disputes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נתקעה** means…",
+     "answer": "got stuck",
+     "options": [
+      "got stuck",
+      "potash",
+      "sinkholes",
+      "evaporate"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מחלוקות** means…",
+     "answer": "disputes",
+     "options": [
+      "disputes",
+      "open up (gape)",
+      "accompanying, side (effect)",
+      "sinkholes"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**יינצל** means…",
+     "answer": "will be saved",
+     "options": [
+      "will be saved",
+      "accompanying, side (effect)",
+      "will find it hard",
+      "potash"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

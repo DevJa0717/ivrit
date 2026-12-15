@@ -1241,6 +1241,27 @@
      "title": "An editorial",
      "file": "c1-read-press.json",
      "reading": true
+    },
+    {
+     "id": "c1-read-revival",
+     "he": "תְּחִיַּת הַלָּשׁוֹן",
+     "title": "Reading: the revival of Hebrew",
+     "file": "c1-read-revival.json",
+     "reading": true
+    },
+    {
+     "id": "c1-read-water",
+     "he": "מַיִם בְּאֶרֶץ צְחִיחָה",
+     "title": "Reading: water in a dry land",
+     "file": "c1-read-water.json",
+     "reading": true
+    },
+    {
+     "id": "c1-read-deadsea",
+     "he": "יָם הַמֶּלַח הַנֶּעֱלָם",
+     "title": "Reading: the vanishing Dead Sea",
+     "file": "c1-read-deadsea.json",
+     "reading": true
     }
    ]
   },

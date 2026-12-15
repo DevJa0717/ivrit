@@ -1,0 +1,241 @@
+{
+ "he": "תְּחִיַּת הַלָּשׁוֹן",
+ "title": "Reading: the revival of Hebrew",
+ "section": "C1 · Unit 14",
+ "goal": "Read an essay on how Hebrew became a spoken language again, and the myths around it.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A C1 text without points, as in a quality newspaper or a popular-science magazine. Read it through once for the argument, then again with the glosses. Notice how each paragraph opens with a connector (*אולם, על כן, אך, בעיניי*)."
+  },
+  {
+   "type": "reading",
+   "title": "תחית הלשון",
+   "text": "כשאליעזר בן־יהודה ירד מן האונייה ביפו בשנת 1881, העברית לא הייתה שפה מתה במובן המקובל. יהודים קראו בה, התפללו בה, כתבו בה שירה, מכתבים ואפילו חוזים. מה שחסר לה היה דבר אחד: לא היו לה דוברים ילידים. איש לא גדל עליה כשפת אם.\n\nבן־יהודה החליט לשנות זאת בביתו שלו. בנו, איתמר, גודל כשהוא שומע עברית בלבד, ונחשב לילד הראשון בעת החדשה שעברית הייתה שפת אמו. לצד זאת חידש בן־יהודה מאות מילים, ייסד עם אחרים את ועד הלשון והחל בכתיבת מילון שהושלם רק עשרות שנים אחרי מותו.\n\nאולם ההיסטוריונים של הלשון מזהירים מפני סיפור הגבורה של אדם אחד. ההכרעה לא נפלה בבית בירושלים, אלא בבתי הספר של המושבות ובגני הילדים, שבהם לימדו מורים בעברית את כל המקצועות. ילדים שלמדו בעברית בבוקר הביאו אותה הביתה אחר הצהריים, ולימדו את הוריהם. \"מלחמת השפות\" ב־1913, שבה עמדו מורים ותלמידים על כך שהטכניון ילמד בעברית ולא בגרמנית, הייתה רגע מכונן לא פחות מכל מילה שחודשה.\n\nעל כן נכון יותר לדבר על תחייה קהילתית מאשר על מפעל פרטי. בן־יהודה היה סמל ומנוע, אך מי שהפכו את העברית לשפה של רחוב, של ריב ושל שיר ערש היו אלפי אנשים אלמונים. בכך, אולי, טמון סודה של כל שפה חיה: היא שייכת למי שמדבר בה.",
+   "en": "When Eliezer Ben-Yehuda stepped off the ship at Jaffa in 1881, Hebrew was not a dead language in the usual sense. Jews read it, prayed in it, wrote poetry, letters and even contracts in it. What it lacked was one thing: it had no native speakers. Nobody grew up with it as a mother tongue.\n\nBen-Yehuda decided to change that in his own home. His son, Itamar, was raised hearing only Hebrew, and is regarded as the first child in modern times whose mother tongue was Hebrew. Alongside this, Ben-Yehuda coined hundreds of words, co-founded the Language Committee and began writing a dictionary that was completed only decades after his death.\n\nHistorians of the language, however, warn against the heroic tale of a single man. The decisive turn did not happen in a house in Jerusalem but in the schools of the agricultural colonies and in the kindergartens, where teachers taught every subject in Hebrew. Children who learned in Hebrew in the morning brought it home in the afternoon and taught their parents. The 'War of the Languages' in 1913, in which teachers and pupils insisted that the Technion teach in Hebrew and not German, was a formative moment no less than any coined word.\n\nIt is therefore more accurate to speak of a communal revival than of a private enterprise. Ben-Yehuda was a symbol and an engine, but those who made Hebrew a language of the street, of quarrels and of lullabies were thousands of anonymous people. Therein, perhaps, lies the secret of every living language: it belongs to those who speak it.",
+   "questions": [
+    {
+     "prompt": "What did Hebrew lack in 1881, according to the text?",
+     "answer": "Native speakers",
+     "options": [
+      "Native speakers",
+      "Writers",
+      "A script",
+      "Religious use"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who, the historians say, really made the revival?",
+     "answer": "Schools, kindergartens and ordinary speakers",
+     "options": [
+      "Schools, kindergartens and ordinary speakers",
+      "Ben-Yehuda alone",
+      "The British authorities",
+      "Rabbis in Jerusalem"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What was the 'War of the Languages' about?",
+     "answer": "Whether the Technion would teach in Hebrew or German",
+     "options": [
+      "Whether the Technion would teach in Hebrew or German",
+      "Hebrew versus Yiddish in newspapers",
+      "Spelling reform",
+      "Arabic in schools"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is the author's conclusion?",
+     "answer": "A living language belongs to its speakers",
+     "options": [
+      "A living language belongs to its speakers",
+      "Ben-Yehuda's role is a myth",
+      "Hebrew was dead before 1881",
+      "Dictionaries create languages"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "במובן המקובל": "in the accepted sense",
+    "דוברים ילידים": "native speakers",
+    "גודל": "was raised",
+    "בעת החדשה": "in modern times",
+    "חידש": "coined, renewed",
+    "ייסד": "founded",
+    "מזהירים מפני": "warn against",
+    "ההכרעה": "the decisive turn, decision",
+    "המושבות": "the (agricultural) colonies",
+    "מכונן": "formative, foundational",
+    "תחייה": "revival",
+    "מנוע": "engine",
+    "אלמונים": "anonymous",
+    "טמון": "lies hidden"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**במובן המקובל** means…",
+     "answer": "in the accepted sense",
+     "options": [
+      "in the accepted sense",
+      "warn against",
+      "formative, foundational",
+      "revival"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דוברים ילידים** means…",
+     "answer": "native speakers",
+     "options": [
+      "native speakers",
+      "lies hidden",
+      "in the accepted sense",
+      "founded"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**גודל** means…",
+     "answer": "was raised",
+     "options": [
+      "was raised",
+      "in modern times",
+      "coined, renewed",
+      "founded"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**בעת החדשה** means…",
+     "answer": "in modern times",
+     "options": [
+      "in modern times",
+      "native speakers",
+      "coined, renewed",
+      "formative, foundational"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חידש** means…",
+     "answer": "coined, renewed",
+     "options": [
+      "coined, renewed",
+      "in the accepted sense",
+      "revival",
+      "in modern times"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**ייסד** means…",
+     "answer": "founded",
+     "options": [
+      "founded",
+      "formative, foundational",
+      "in the accepted sense",
+      "lies hidden"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מזהירים מפני** means…",
+     "answer": "warn against",
+     "options": [
+      "warn against",
+      "founded",
+      "the (agricultural) colonies",
+      "was raised"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**ההכרעה** means…",
+     "answer": "the decisive turn, decision",
+     "options": [
+      "the decisive turn, decision",
+      "founded",
+      "engine",
+      "was raised"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**המושבות** means…",
+     "answer": "the (agricultural) colonies",
+     "options": [
+      "the (agricultural) colonies",
+      "in the accepted sense",
+      "founded",
+      "revival"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מכונן** means…",
+     "answer": "formative, foundational",
+     "options": [
+      "formative, foundational",
+      "in the accepted sense",
+      "warn against",
+      "engine"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**תחייה** means…",
+     "answer": "revival",
+     "options": [
+      "revival",
+      "formative, foundational",
+      "in modern times",
+      "was raised"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מנוע** means…",
+     "answer": "engine",
+     "options": [
+      "engine",
+      "founded",
+      "warn against",
+      "the decisive turn, decision"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אלמונים** means…",
+     "answer": "anonymous",
+     "options": [
+      "anonymous",
+      "native speakers",
+      "revival",
+      "in the accepted sense"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**טמון** means…",
+     "answer": "lies hidden",
+     "options": [
+      "lies hidden",
+      "in modern times",
+      "formative, foundational",
+      "was raised"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

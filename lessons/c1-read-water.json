@@ -1,0 +1,241 @@
+{
+ "he": "מַיִם בְּאֶרֶץ צְחִיחָה",
+ "title": "Reading: water in a dry land",
+ "section": "C1 · Unit 14",
+ "goal": "Read a feature on drip irrigation, desalination and the politics of water.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A C1 text without points, as in a quality newspaper or a popular-science magazine. Read it through once for the argument, then again with the glosses. Notice how each paragraph opens with a connector (*אולם, על כן, אך, בעיניי*)."
+  },
+  {
+   "type": "reading",
+   "title": "מים בארץ צחיחה",
+   "text": "במשך רוב שנותיה נחשבה ישראל למדינה שחיה על סף מחסור במים. בכל חורף שחון עקבו האזרחים בדאגה אחר מפלס הכנרת, והפרסומות קראו להם \"לחסוך בכל טיפה\". כיום התמונה שונה לחלוטין, ושני חידושים טכנולוגיים אחראים לכך במידה רבה.\n\nהראשון הוא ההשקיה בטפטוף. המהנדס שמחה בלאס הבחין, כך מספרים, בעץ אחד שגדל ליד צינור דולף, ופיתח שיטה שבה מגיעים המים ישירות אל שורשי הצמח, טיפה אחר טיפה. בשנת 1965 הקים יחד עם קיבוץ חצרים את נטפים, וממנה התפשטה השיטה לחקלאות ברחבי העולם. החיסכון במים לעומת השקיה רגילה עשוי להגיע לעשרות אחוזים.\n\nהחידוש השני הוא ההתפלה. מאז תחילת שנות האלפיים הוקמו לאורך חוף הים התיכון מתקנים גדולים ההופכים מי ים למי שתייה, וכיום הם מספקים את רוב המים לצריכה ביתית. אם בעבר הכנרת הייתה \"מאגר המים הלאומי\", היום מזרימים אליה לעיתים מים מותפלים כדי לשמור על מפלסה.\n\nאך אין מדובר בסוף הסיפור. ההתפלה צורכת אנרגיה רבה ומשפיעה על הסביבה הימית, והמים במזרח התיכון אינם רק משאב טבעי אלא גם סוגיה מדינית: חלוקת המים עם השכנים, בירדן וברשות הפלסטינית, שבה ועולה בכל משא ומתן. השאלה אם הטכנולוגיה תוכל לשמש גם גשר ולא רק פתרון לאומי, נותרה פתוחה.",
+   "en": "For most of its years Israel was considered a country living on the brink of water shortage. In every dry winter citizens anxiously followed the level of the Sea of Galilee, and adverts urged them to 'save every drop'. Today the picture is completely different, and two technological innovations are largely responsible.\n\nThe first is drip irrigation. The engineer Simcha Blass noticed, so the story goes, a single tree growing next to a leaking pipe, and developed a method in which water reaches the plant's roots directly, drop by drop. In 1965 he founded Netafim together with Kibbutz Hatzerim, and from there the method spread to agriculture around the world. The water saving compared with ordinary irrigation can reach tens of per cent.\n\nThe second innovation is desalination. Since the early 2000s large plants turning sea water into drinking water have been built along the Mediterranean coast, and today they supply most of the water for household use. Whereas the Sea of Galilee was once the 'national water reservoir', today desalinated water is sometimes pumped into it to maintain its level.\n\nBut this isn't the end of the story. Desalination consumes a great deal of energy and affects the marine environment, and water in the Middle East is not only a natural resource but also a political issue: sharing water with the neighbours, in Jordan and the Palestinian Authority, comes up again in every negotiation. Whether technology can serve as a bridge and not only as a national solution remains an open question.",
+   "questions": [
+    {
+     "prompt": "What symbolised water anxiety in the past?",
+     "answer": "Following the level of the Sea of Galilee",
+     "options": [
+      "Following the level of the Sea of Galilee",
+      "Water rationing in Tel Aviv",
+      "Rain dances",
+      "Imports from Turkey"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What inspired drip irrigation, according to the story?",
+     "answer": "A tree growing by a leaking pipe",
+     "options": [
+      "A tree growing by a leaking pipe",
+      "A desert plant",
+      "A kibbutz accident",
+      "A book from abroad"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What surprising use of desalinated water is mentioned?",
+     "answer": "Pumping it into the Sea of Galilee",
+     "options": [
+      "Pumping it into the Sea of Galilee",
+      "Exporting it to Europe",
+      "Filling swimming pools",
+      "Making electricity"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What remains an open question?",
+     "answer": "Whether technology can also be a bridge with neighbours",
+     "options": [
+      "Whether technology can also be a bridge with neighbours",
+      "Whether desalination works",
+      "Who invented drip irrigation",
+      "Whether Israel needs water"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "על סף": "on the brink of",
+    "מחסור": "shortage",
+    "שחון": "dry (of a year/winter)",
+    "מפלס": "level (water)",
+    "ההשקיה בטפטוף": "drip irrigation",
+    "הבחין": "noticed",
+    "דולף": "leaking",
+    "התפשטה": "spread",
+    "ההתפלה": "desalination",
+    "מתקנים": "facilities, plants",
+    "מאגר": "reservoir",
+    "מזרימים": "pump, let flow",
+    "סוגיה מדינית": "political issue",
+    "נותרה": "remained"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**על סף** means…",
+     "answer": "on the brink of",
+     "options": [
+      "on the brink of",
+      "level (water)",
+      "drip irrigation",
+      "facilities, plants"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מחסור** means…",
+     "answer": "shortage",
+     "options": [
+      "shortage",
+      "leaking",
+      "noticed",
+      "reservoir"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שחון** means…",
+     "answer": "dry (of a year/winter)",
+     "options": [
+      "dry (of a year/winter)",
+      "on the brink of",
+      "noticed",
+      "leaking"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מפלס** means…",
+     "answer": "level (water)",
+     "options": [
+      "level (water)",
+      "drip irrigation",
+      "spread",
+      "on the brink of"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**ההשקיה בטפטוף** means…",
+     "answer": "drip irrigation",
+     "options": [
+      "drip irrigation",
+      "shortage",
+      "remained",
+      "level (water)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**הבחין** means…",
+     "answer": "noticed",
+     "options": [
+      "noticed",
+      "shortage",
+      "drip irrigation",
+      "dry (of a year/winter)"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**דולף** means…",
+     "answer": "leaking",
+     "options": [
+      "leaking",
+      "spread",
+      "desalination",
+      "political issue"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**התפשטה** means…",
+     "answer": "spread",
+     "options": [
+      "spread",
+      "remained",
+      "reservoir",
+      "political issue"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**ההתפלה** means…",
+     "answer": "desalination",
+     "options": [
+      "desalination",
+      "noticed",
+      "drip irrigation",
+      "shortage"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מתקנים** means…",
+     "answer": "facilities, plants",
+     "options": [
+      "facilities, plants",
+      "level (water)",
+      "drip irrigation",
+      "reservoir"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מאגר** means…",
+     "answer": "reservoir",
+     "options": [
+      "reservoir",
+      "level (water)",
+      "dry (of a year/winter)",
+      "facilities, plants"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**מזרימים** means…",
+     "answer": "pump, let flow",
+     "options": [
+      "pump, let flow",
+      "spread",
+      "remained",
+      "desalination"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**סוגיה מדינית** means…",
+     "answer": "political issue",
+     "options": [
+      "political issue",
+      "noticed",
+      "drip irrigation",
+      "shortage"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**נותרה** means…",
+     "answer": "remained",
+     "options": [
+      "remained",
+      "reservoir",
+      "pump, let flow",
+      "facilities, plants"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}
