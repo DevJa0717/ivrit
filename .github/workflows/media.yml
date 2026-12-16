@@ -45,7 +45,7 @@ jobs:
       - name: Commit
         run: |
           if [ "$MODE" = transcribe ]; then touch tools/media/out/.transcribed; fi
-          git add -A img tools/media/out
+          mkdir -p img tools/media/out; git add -A img tools/media/out
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git -c user.name="github-actions[bot]" -c user.email="41898099+github-actions[bot]@users.noreply.github.com" commit -q -m "Media: $MODE"
           for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((i * 10)); done
