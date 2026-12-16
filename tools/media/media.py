@@ -167,10 +167,14 @@ def transcribe():
         dest = os.path.join(OUT, "cues", v["id"] + ".json")
         if os.path.exists(dest):
             continue
-        tmp = "/tmp/" + v["id"] + os.path.splitext(urllib.parse.urlparse(v["url"]).path)[1]
-        open(tmp, "wb").write(get(v["url"]))
-        segs, _ = model.transcribe(tmp, language="he", beam_size=5, vad_filter=True, word_timestamps=False)
-        cues = [{"t": round(s.start, 2), "d": round(s.end, 2), "he": s.text.strip()} for s in segs]
+        src = "/tmp/" + v["id"] + os.path.splitext(urllib.parse.urlparse(v["url"]).path)[1]
+        open(src, "wb").write(get(v["url"]))
+        start, end = v.get("start", 0), v.get("end") or v.get("duration") or 600
+        wav = "/tmp/" + v["id"] + ".wav"
+        import subprocess
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(end - start), "-i", src, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
+        segs, _ = model.transcribe(wav, language="he", beam_size=5, vad_filter=True)
+        cues = [{"t": round(s.start + start, 2), "d": round(s.end + start, 2), "he": s.text.strip()} for s in segs]
         json.dump({"id": v["id"], "url": v["url"], "cues": cues}, open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(v["id"], len(cues), "cues", flush=True)
 
