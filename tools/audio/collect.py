@@ -53,7 +53,7 @@ def main(out):
                         add(x.get("he"), "example")
             elif t == "reading":
                 # One clip per paragraph, as the reading player plays them in turn.
-                for p in re.split(r"\n\s*\n", b.get("text", "")):
+                for p in re.split(r"\n\n+", b.get("text", "")):
                     add(p, "paragraph")
         for p in d.get("practice", []):
             if p.get("gen") == "dictation":

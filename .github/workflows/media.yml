@@ -1,0 +1,51 @@
+name: Fetch Commons media
+# Runs tools/media/media.py: candidate search and contact sheets, chosen photos, video transcription.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "candidates, photos or transcribe"
+        required: true
+        default: photos
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/media/**.txt", "tools/media/**.json", "tools/media/media.py", ".github/workflows/media.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: media-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: Choose the mode
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ -f tools/media/videos-pick.json ] && [ ! -f tools/media/out/.transcribed ]; then MODE=transcribe
+            elif [ -f tools/media/photos.json ]; then MODE=photos
+            else MODE=candidates; fi
+          fi
+          echo "MODE=$MODE" >> "$GITHUB_ENV"
+      - if: env.MODE == 'transcribe'
+        run: pip install -q faster-whisper && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/cache@v4
+        if: env.MODE == 'transcribe'
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-ivrit-v1
+      - run: python tools/media/media.py "$MODE"
+      - name: Commit
+        run: |
+          if [ "$MODE" = transcribe ]; then touch tools/media/out/.transcribed; fi
+          git add -A img tools/media/out
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898099+github-actions[bot]@users.noreply.github.com" commit -q -m "Media: $MODE"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && break; sleep $((i * 10)); done

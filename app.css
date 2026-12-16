@@ -489,3 +489,9 @@ input:lang(he) { text-align: right; }
 /* With no Hebrew voice on the device the play buttons are hidden: let the line take the full width. */
 .dl-say[hidden] + div { grid-column: 1 / -1; }
 .dl-ctl .btn[hidden] { display: none; }
+
+/* Readings read aloud from the recorded clips */
+.rd-ctl { margin: 4px 0 10px; }
+.rd-text p { border-radius: 8px; transition: background-color .25s; }
+.rd-text p.rd-on { background: color-mix(in srgb, var(--terra) 12%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--terra) 12%, transparent); }
+.ex-he[data-say] { cursor: pointer; }
