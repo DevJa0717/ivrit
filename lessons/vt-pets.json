@@ -1,0 +1,466 @@
+{
+ "he": "חַיּוֹת מַחְמָד",
+ "title": "Pets and pet care",
+ "section": "A2 · Pets",
+ "goal": "Talk about your pets: the animals, their habits, feeding, walks and supplies.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Hebrew animals have gender, and pets get the right one: a male dog is **כֶּלֶב**, a female dog **כַּלְבָּה**; a tomcat **חָתוּל**, a female cat **חֲתוּלָה**. Owners say **הוּא** or **הִיא** about their pet, never 'it', and the verbs and adjectives follow: **הַכַּלְבָּה שֶׁלִּי חֲמוּדָה** 'my dog is sweet'. A pet is **חַיַּת מַחְמָד**, literally 'an animal of delight'."
+  },
+  {
+   "type": "table",
+   "title": "Pets",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**חַיַּת מַחְמָד**",
+     "khayát makhmád",
+     "pet (plural חַיּוֹת מַחְמָד)"
+    ],
+    [
+     "**כֶּלֶב / כַּלְבָּה**",
+     "kélev / kalbá",
+     "dog / female dog"
+    ],
+    [
+     "**גּוּר / גּוּרָה**",
+     "gur / gurá",
+     "puppy (m / f)"
+    ],
+    [
+     "**חָתוּל / חֲתוּלָה**",
+     "khatúl / khatulá",
+     "cat / female cat"
+    ],
+    [
+     "**חֲתַלְתּוּל**",
+     "khataltúl",
+     "kitten"
+    ],
+    [
+     "**אוֹגֵר**",
+     "ogér",
+     "hamster"
+    ],
+    [
+     "**אַרְנָב**",
+     "arnáv",
+     "rabbit"
+    ],
+    [
+     "**שְׁפַן נִסָּיוֹן**",
+     "shfan nisayón",
+     "guinea pig"
+    ],
+    [
+     "**תֻּכִּי**",
+     "túki",
+     "parrot, budgie"
+    ],
+    [
+     "**דַּג זָהָב**",
+     "dag zaháv",
+     "goldfish"
+    ],
+    [
+     "**צָב**",
+     "tsav",
+     "tortoise, turtle"
+    ],
+    [
+     "**אַקְוַרְיוּם**",
+     "akváryum",
+     "aquarium, fish tank"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Body and behaviour",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**זָנָב**",
+     "zanáv",
+     "tail"
+    ],
+    [
+     "**כַּפָּה**",
+     "kapá",
+     "paw"
+    ],
+    [
+     "**פַּרְוָה**",
+     "parvá",
+     "fur"
+    ],
+    [
+     "**לִנְבֹּחַ · נוֹבֵחַ**",
+     "linbóakh · novéakh",
+     "to bark · barks"
+    ],
+    [
+     "**לְגַרְגֵּר · מְגַרְגֵּר**",
+     "legargér · megargér",
+     "to purr · purrs"
+    ],
+    [
+     "**לִנְשֹׁךְ · נוֹשֵׁךְ**",
+     "linshókh · noshékh",
+     "to bite · bites"
+    ],
+    [
+     "**לְכַשְׁכֵּשׁ בַּזָּנָב**",
+     "lekhashkésh bazanáv",
+     "to wag its tail"
+    ],
+    [
+     "**לְלַטֵּף**",
+     "lelatéf",
+     "to stroke, pet"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Care and supplies",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**לְהַאֲכִיל**",
+     "leha'akhíl",
+     "to feed"
+    ],
+    [
+     "**לְטַיֵּל עִם הַכֶּלֶב**",
+     "letayél im hakélev",
+     "to walk the dog"
+    ],
+    [
+     "**לְסָרֵק**",
+     "lesarék",
+     "to brush, comb"
+    ],
+    [
+     "**לִרְחֹץ**",
+     "lirkhóts",
+     "to wash, bathe"
+    ],
+    [
+     "**לְאַמֵּץ**",
+     "le'améts",
+     "to adopt"
+    ],
+    [
+     "**רְצוּעָה**",
+     "retsu'á",
+     "leash, lead"
+    ],
+    [
+     "**קוֹלָר**",
+     "kolár",
+     "collar"
+    ],
+    [
+     "**קְעָרָה**",
+     "ke'ará",
+     "bowl"
+    ],
+    [
+     "**מָזוֹן לִכְלָבִים**",
+     "mazón liklavím",
+     "dog food"
+    ],
+    [
+     "**חַטִּיף**",
+     "khatíf",
+     "treat"
+    ],
+    [
+     "**צַעֲצוּעַ**",
+     "tsa'atsú'a",
+     "toy"
+    ],
+    [
+     "**אַרְגַּז חוֹל**",
+     "argáz khol",
+     "litter box"
+    ],
+    [
+     "**שַׂקִּית**",
+     "sakít",
+     "(poop) bag"
+    ],
+    [
+     "**כְּלוּב**",
+     "kluv",
+     "cage"
+    ],
+    [
+     "**גִּינַת כְּלָבִים**",
+     "ginát klavím",
+     "dog park"
+    ],
+    [
+     "**פֶּנְסְיוֹן לִכְלָבִים**",
+     "pensyón liklavím",
+     "boarding kennel"
+    ],
+    [
+     "**כְּלָבִיָּה**",
+     "klaviyá",
+     "dog pound, shelter"
+    ]
+   ]
+  },
+  {
+   "type": "examples",
+   "title": "Examples",
+   "items": [
+    {
+     "he": "יֵשׁ לָכֶם חַיּוֹת מַחְמָד?",
+     "en": "Do you (plural) have pets?"
+    },
+    {
+     "he": "יֵשׁ לִי כֶּלֶב וּשְׁתֵּי חֲתוּלוֹת.",
+     "en": "I have a dog and two (female) cats."
+    },
+    {
+     "he": "אֲנִי מְטַיֶּלֶת עִם הַכֶּלֶב פַּעֲמַיִם בַּיּוֹם.",
+     "en": "I (f) walk the dog twice a day."
+    },
+    {
+     "he": "אֶפְשָׁר לְלַטֵּף אוֹתָהּ?",
+     "en": "Can I stroke her?"
+    },
+    {
+     "he": "אַל תִּדְאַג, הוּא לֹא נוֹשֵׁךְ. הוּא רַק נוֹבֵחַ.",
+     "en": "Don't worry, he doesn't bite. He only barks."
+    },
+    {
+     "he": "אִמַּצְנוּ גּוּרָה מֵהַכְּלָבִיָּה.",
+     "en": "We adopted a (female) puppy from the shelter."
+    },
+    {
+     "he": "מִי מַאֲכִיל אֶת הֶחָתוּל כְּשֶׁאַתֶּם בְּחוּ״ל?",
+     "en": "Who feeds the cat when you are abroad?"
+    },
+    {
+     "he": "תָּמִיד יֵשׁ לִי שַׂקִּיּוֹת בַּכִּיס.",
+     "en": "I always have (poop) bags in my pocket."
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "כְּלָבִים בְּתֵל אָבִיב",
+   "text": "**Dogs in Israel.** Tel Aviv is famous for its dogs: fenced **גִּינוֹת כְּלָבִים** in almost every neighbourhood, and dogs in cafés and on the beach promenade. A dog owner needs a municipal **רִשָּׁיוֹן** 'licence', a yearly **חִסּוּן נֶגֶד כַּלֶּבֶת** 'rabies shot' and a **שְׁבָב** 'microchip', and leaving the mess on the pavement can bring a **קְנָס** 'fine'. Cats are another story: Israel's streets are full of **חֲתוּלֵי רְחוֹב** 'street cats', and many neighbours put out food and water for them by the bins."
+  },
+  {
+   "type": "callout",
+   "text": "**Companion sheet:** a three-page printable with every pet word, the command chart for him, her and them, and the vet phrases. [Open the pets companion (PDF)](pdf/ivrit-pets-companion.pdf)"
+  },
+  {
+   "type": "vocab",
+   "title": "Pet words",
+   "tag": "vt-pets",
+   "limit": 40
+  }
+ ],
+ "practice": [
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-pets",
+   "n": 10,
+   "words": [
+    "חַיַּת מַחְמָד",
+    "כֶּלֶב",
+    "כַּלְבָּה",
+    "גּוּר",
+    "חָתוּל",
+    "חֲתַלְתּוּל",
+    "אוֹגֵר",
+    "אַרְנָב",
+    "תֻּכִּי",
+    "צָב",
+    "זָנָב",
+    "כַּפָּה",
+    "לִנְבֹּחַ",
+    "לִנְשֹׁךְ",
+    "לְלַטֵּף",
+    "לְהַאֲכִיל",
+    "לְאַמֵּץ",
+    "רְצוּעָה",
+    "קוֹלָר",
+    "חַטִּיף",
+    "צַעֲצוּעַ",
+    "כְּלוּב"
+   ]
+  },
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "**חַיַּת מַחְמָד** means…",
+     "answer": "a pet",
+     "options": [
+      "a pet",
+      "a wild animal",
+      "a farm animal"
+     ],
+     "why": "מַחְמָד = something dear, a delight."
+    },
+    {
+     "prompt": "Your dog Luna is female. 'Luna is a sweet dog.'",
+     "answer": "לוּנָה כַּלְבָּה חֲמוּדָה",
+     "options": [
+      "לוּנָה כַּלְבָּה חֲמוּדָה",
+      "לוּנָה כֶּלֶב חָמוּד",
+      "לוּנָה כַּלְבָּה חָמוּד"
+     ],
+     "why": "Female dog, feminine adjective."
+    },
+    {
+     "prompt": "The dog **מְכַשְׁכֵּשׁ בַּזָּנָב**. He is probably…",
+     "answer": "happy",
+     "options": [
+      "happy",
+      "asleep",
+      "angry"
+     ],
+     "why": "Wagging his tail."
+    },
+    {
+     "prompt": "'Can I stroke him?'",
+     "answer": "אֶפְשָׁר לְלַטֵּף אוֹתוֹ?",
+     "options": [
+      "אֶפְשָׁר לְלַטֵּף אוֹתוֹ?",
+      "אֶפְשָׁר לְהַאֲכִיל אוֹתוֹ?",
+      "אֶפְשָׁר לִנְשֹׁךְ אוֹתוֹ?"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Which one does the leash clip onto?",
+     "answer": "קוֹלָר",
+     "options": [
+      "קוֹלָר",
+      "קְעָרָה",
+      "אַרְגַּז חוֹל"
+     ],
+     "why": "The **רְצוּעָה** 'leash' clips onto the **קוֹלָר** 'collar'."
+    },
+    {
+     "prompt": "A cat that is **מְגַרְגֵּר** is…",
+     "answer": "purring",
+     "options": [
+      "purring",
+      "barking",
+      "biting"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'We adopted a kitten.'",
+     "answer": "אִמַּצְנוּ חֲתַלְתּוּל",
+     "options": [
+      "אִמַּצְנוּ חֲתַלְתּוּל",
+      "אִמַּצְנוּ צַעֲצוּעַ",
+      "הֶאֱכַלְנוּ חֲתַלְתּוּל"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where do you take a dog to run off the leash?",
+     "answer": "גִּינַת כְּלָבִים",
+     "options": [
+      "גִּינַת כְּלָבִים",
+      "פֶּנְסְיוֹן לִכְלָבִים",
+      "כְּלוּב"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "read-word",
+   "tag": "vt-pets",
+   "n": 5,
+   "plain": true
+  },
+  {
+   "gen": "write-word",
+   "tag": "vt-pets",
+   "n": 3
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **dog**",
+     "answer": "כלב",
+     "accept": [
+      "כלב",
+      "כֶּלֶב"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **cat** (female)",
+     "answer": "חתולה",
+     "accept": [
+      "חתולה",
+      "חֲתוּלָה"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **leash**",
+     "answer": "רצועה",
+     "accept": [
+      "רצועה",
+      "רְצוּעָה"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  "חַיַּת מַחְמָד",
+  "כֶּלֶב",
+  "כַּלְבָּה",
+  "גּוּר",
+  "חָתוּל",
+  "חֲתַלְתּוּל",
+  "אוֹגֵר",
+  "אַרְנָב",
+  "תֻּכִּי",
+  "צָב",
+  "זָנָב",
+  "כַּפָּה",
+  "לִנְבֹּחַ",
+  "לִנְשֹׁךְ",
+  "לְלַטֵּף",
+  "לְהַאֲכִיל",
+  "לְאַמֵּץ",
+  "רְצוּעָה",
+  "קוֹלָר",
+  "חַטִּיף",
+  "צַעֲצוּעַ",
+  "כְּלוּב"
+ ]
+}

@@ -517,6 +517,30 @@
    ]
   },
   {
+   "label": "A2 · Pets",
+   "title": "Pets, commands and the vet",
+   "lessons": [
+    {
+     "id": "vt-pets",
+     "he": "חַיּוֹת מַחְמָד",
+     "title": "Pets and pet care",
+     "file": "vt-pets.json"
+    },
+    {
+     "id": "vt-pet-commands",
+     "he": "פְּקֻדּוֹת לְכֶלֶב",
+     "title": "Commands for pets",
+     "file": "vt-pet-commands.json"
+    },
+    {
+     "id": "dlg-a2-vet",
+     "he": "אֵצֶל הַוֵּטֶרִינָרִית",
+     "title": "At the vet",
+     "file": "dlg-a2-vet.json"
+    }
+   ]
+  },
+  {
    "label": "B1 · Unit 6",
    "title": "The verb system in depth",
    "lessons": [

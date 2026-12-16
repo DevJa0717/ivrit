@@ -853,7 +853,8 @@
    "rank": 72,
    "gender": "m",
    "tags": [
-    "read"
+    "read",
+    "vt-pets"
    ]
   },
   {
@@ -865,7 +866,8 @@
    "rank": 73,
    "gender": "m",
    "tags": [
-    "read"
+    "read",
+    "vt-pets"
    ]
   },
   {
@@ -6355,7 +6357,8 @@
    "gender": "m",
    "tags": [
     "b2",
-    "theme-health"
+    "theme-health",
+    "dlg-a2-vet"
    ]
   },
   {
@@ -15583,7 +15586,8 @@
    "rank": 1256,
    "tags": [
     "b1",
-    "vt-symptoms"
+    "vt-symptoms",
+    "dlg-a2-vet"
    ]
   },
   {
@@ -15698,7 +15702,8 @@
    "rank": 1265,
    "tags": [
     "b1",
-    "vt-symptoms"
+    "vt-symptoms",
+    "dlg-a2-vet"
    ]
   },
   {
@@ -20059,7 +20064,8 @@
    "rank": 1610,
    "tags": [
     "b2",
-    "vt-cooking"
+    "vt-cooking",
+    "vt-pets"
    ]
   },
   {
@@ -21430,6 +21436,712 @@
    "rank": 1722,
    "tags": [
     "culture"
+   ]
+  },
+  {
+   "lemma": "חַיַּת מַחְמָד",
+   "plain": "חיית מחמד",
+   "translit": "khayát makhmád",
+   "gloss": "pet",
+   "pos": "noun",
+   "rank": 1723,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "כַּלְבָּה",
+   "plain": "כלבה",
+   "translit": "kalbá",
+   "gloss": "dog (female)",
+   "pos": "noun",
+   "rank": 1724,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "גּוּר",
+   "plain": "גור",
+   "translit": "gur",
+   "gloss": "puppy; cub",
+   "pos": "noun",
+   "rank": 1725,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "חֲתוּלָה",
+   "plain": "חתולה",
+   "translit": "khatulá",
+   "gloss": "cat (female)",
+   "pos": "noun",
+   "rank": 1726,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "חֲתַלְתּוּל",
+   "plain": "חתלתול",
+   "translit": "khataltúl",
+   "gloss": "kitten",
+   "pos": "noun",
+   "rank": 1727,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "אוֹגֵר",
+   "plain": "אוגר",
+   "translit": "ogér",
+   "gloss": "hamster",
+   "pos": "noun",
+   "rank": 1728,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "אַרְנָב",
+   "plain": "ארנב",
+   "translit": "arnáv",
+   "gloss": "rabbit",
+   "pos": "noun",
+   "rank": 1729,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "שְׁפַן נִסָּיוֹן",
+   "plain": "שפן ניסיון",
+   "translit": "shfan nisayón",
+   "gloss": "guinea pig",
+   "pos": "noun",
+   "rank": 1730,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "תֻּכִּי",
+   "plain": "תוכי",
+   "translit": "túki",
+   "gloss": "parrot, budgie",
+   "pos": "noun",
+   "rank": 1731,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "דַּג זָהָב",
+   "plain": "דג זהב",
+   "translit": "dag zaháv",
+   "gloss": "goldfish",
+   "pos": "noun",
+   "rank": 1732,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "צָב",
+   "plain": "צב",
+   "translit": "tsav",
+   "gloss": "tortoise, turtle",
+   "pos": "noun",
+   "rank": 1733,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "אַקְוַרְיוּם",
+   "plain": "אקווריום",
+   "translit": "akváryum",
+   "gloss": "aquarium, fish tank",
+   "pos": "noun",
+   "rank": 1734,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "זָנָב",
+   "plain": "זנב",
+   "translit": "zanáv",
+   "gloss": "tail",
+   "pos": "noun",
+   "rank": 1735,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "כַּפָּה",
+   "plain": "כפה",
+   "translit": "kapá",
+   "gloss": "paw",
+   "pos": "noun",
+   "rank": 1736,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "פַּרְוָה",
+   "plain": "פרווה",
+   "translit": "parvá",
+   "gloss": "fur",
+   "pos": "noun",
+   "rank": 1737,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לִנְבֹּחַ",
+   "plain": "לנבוח",
+   "translit": "linbóakh",
+   "gloss": "to bark",
+   "pos": "verb",
+   "rank": 1738,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְגַרְגֵּר",
+   "plain": "לגרגר",
+   "translit": "legargér",
+   "gloss": "to purr",
+   "pos": "verb",
+   "rank": 1739,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לִנְשֹׁךְ",
+   "plain": "לנשוך",
+   "translit": "linshókh",
+   "gloss": "to bite",
+   "pos": "verb",
+   "rank": 1740,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְכַשְׁכֵּשׁ בַּזָּנָב",
+   "plain": "לכשכש בזנב",
+   "translit": "lekhashkésh bazanáv",
+   "gloss": "to wag its tail",
+   "pos": "phrase",
+   "rank": 1741,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְלַטֵּף",
+   "plain": "ללטף",
+   "translit": "lelatéf",
+   "gloss": "to stroke, pet",
+   "pos": "verb",
+   "rank": 1742,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְהַאֲכִיל",
+   "plain": "להאכיל",
+   "translit": "leha'akhíl",
+   "gloss": "to feed",
+   "pos": "verb",
+   "rank": 1743,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְטַיֵּל עִם הַכֶּלֶב",
+   "plain": "לטיל עם הכלב",
+   "translit": "letayél im hakélev",
+   "gloss": "to walk the dog",
+   "pos": "phrase",
+   "rank": 1744,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְסָרֵק",
+   "plain": "לסרק",
+   "translit": "lesarék",
+   "gloss": "to brush, comb",
+   "pos": "verb",
+   "rank": 1745,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לִרְחֹץ",
+   "plain": "לרחוץ",
+   "translit": "lirkhóts",
+   "gloss": "to wash, bathe",
+   "pos": "verb",
+   "rank": 1746,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "לְאַמֵּץ",
+   "plain": "לאמץ",
+   "translit": "le'améts",
+   "gloss": "to adopt",
+   "pos": "verb",
+   "rank": 1747,
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "רְצוּעָה",
+   "plain": "רצועה",
+   "translit": "retsu'á",
+   "gloss": "leash, lead",
+   "pos": "noun",
+   "rank": 1748,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "קוֹלָר",
+   "plain": "קולר",
+   "translit": "kolár",
+   "gloss": "collar",
+   "pos": "noun",
+   "rank": 1749,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "מָזוֹן",
+   "plain": "מזון",
+   "translit": "mazón",
+   "gloss": "food (formal), pet food",
+   "pos": "noun",
+   "rank": 1750,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "חַטִּיף",
+   "plain": "חטיף",
+   "translit": "khatíf",
+   "gloss": "treat, snack",
+   "pos": "noun",
+   "rank": 1751,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "צַעֲצוּעַ",
+   "plain": "צעצוע",
+   "translit": "tsa'atsú'a",
+   "gloss": "toy",
+   "pos": "noun",
+   "rank": 1752,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "אַרְגַּז חוֹל",
+   "plain": "ארגז חול",
+   "translit": "argáz khol",
+   "gloss": "litter box",
+   "pos": "noun",
+   "rank": 1753,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "כְּלוּב",
+   "plain": "כלוב",
+   "translit": "kluv",
+   "gloss": "cage",
+   "pos": "noun",
+   "rank": 1754,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "גִּינַת כְּלָבִים",
+   "plain": "גינת כלבים",
+   "translit": "ginát klavím",
+   "gloss": "dog park",
+   "pos": "noun",
+   "rank": 1755,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "פֶּנְסְיוֹן לִכְלָבִים",
+   "plain": "פנסיון לכלבים",
+   "translit": "pensyón liklavím",
+   "gloss": "dog boarding kennel",
+   "pos": "noun",
+   "rank": 1756,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "כְּלָבִיָּה",
+   "plain": "כלביה",
+   "translit": "klaviyá",
+   "gloss": "dog pound, shelter",
+   "pos": "noun",
+   "rank": 1757,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "vt-pets"
+   ]
+  },
+  {
+   "lemma": "אַרְצָה",
+   "plain": "ארצה",
+   "translit": "ártsa",
+   "gloss": "down! (lie down)",
+   "pos": "phrase",
+   "rank": 1758,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "שֵׁב",
+   "plain": "שב",
+   "translit": "shev",
+   "gloss": "sit! (to a male)",
+   "pos": "phrase",
+   "rank": 1759,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "שְׁבִי",
+   "plain": "שבי",
+   "translit": "shví",
+   "gloss": "sit! (to a female)",
+   "pos": "phrase",
+   "rank": 1760,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "עֲזֹב",
+   "plain": "עזוב",
+   "translit": "azóv",
+   "gloss": "leave it! (to a male)",
+   "pos": "phrase",
+   "rank": 1761,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "עִזְבִי",
+   "plain": "עזבי",
+   "translit": "izví",
+   "gloss": "leave it! (to a female)",
+   "pos": "phrase",
+   "rank": 1762,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "חַכֶּה",
+   "plain": "חכה",
+   "translit": "khaké",
+   "gloss": "wait! stay! (to a male)",
+   "pos": "phrase",
+   "rank": 1763,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "חַכִּי",
+   "plain": "חכי",
+   "translit": "khakí",
+   "gloss": "wait! stay! (to a female)",
+   "pos": "phrase",
+   "rank": 1764,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "רֵד",
+   "plain": "רד",
+   "translit": "red",
+   "gloss": "get down! get off! (to a male)",
+   "pos": "phrase",
+   "rank": 1765,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "כָּל הַכָּבוֹד",
+   "plain": "כל הכבוד",
+   "translit": "kol hakavód",
+   "gloss": "well done!",
+   "pos": "phrase",
+   "rank": 1766,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "קִישְׁטָה",
+   "plain": "קישטה",
+   "translit": "kíshta",
+   "gloss": "shoo! (to a cat)",
+   "pos": "phrase",
+   "rank": 1767,
+   "tags": [
+    "a2",
+    "vt-pet-commands"
+   ]
+  },
+  {
+   "lemma": "וֵטֶרִינָר",
+   "plain": "וטרינר",
+   "translit": "veterinár",
+   "gloss": "vet",
+   "pos": "noun",
+   "rank": 1768,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "וֵטֶרִינָרִית",
+   "plain": "וטרינרית",
+   "translit": "veterinárit",
+   "gloss": "vet (female)",
+   "pos": "noun",
+   "rank": 1769,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "כַּלֶּבֶת",
+   "plain": "כלבת",
+   "translit": "kalévet",
+   "gloss": "rabies",
+   "pos": "noun",
+   "rank": 1770,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "פַּרְעוֹשׁ",
+   "plain": "פרעוש",
+   "translit": "par'ósh",
+   "gloss": "flea",
+   "pos": "noun",
+   "rank": 1771,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "קַרְצִיָּה",
+   "plain": "קרציה",
+   "translit": "kartsiyá",
+   "gloss": "tick",
+   "pos": "noun",
+   "rank": 1772,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "תּוֹלַעַת",
+   "plain": "תולעת",
+   "translit": "tolá'at",
+   "gloss": "worm",
+   "pos": "noun",
+   "rank": 1773,
+   "gender": "f",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "שְׁבָב",
+   "plain": "שבב",
+   "translit": "shvav",
+   "gloss": "microchip",
+   "pos": "noun",
+   "rank": 1774,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "רִשָּׁיוֹן",
+   "plain": "רישיון",
+   "translit": "rishayón",
+   "gloss": "licence",
+   "pos": "noun",
+   "rank": 1775,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "לְעַקֵּר",
+   "plain": "לעקר",
+   "translit": "le'akér",
+   "gloss": "to spay, neuter",
+   "pos": "verb",
+   "rank": 1776,
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "צוֹלֵעַ",
+   "plain": "צולע",
+   "translit": "tsolé'a",
+   "gloss": "limping",
+   "pos": "adjective",
+   "rank": 1777,
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
+   ]
+  },
+  {
+   "lemma": "קִלְקוּל קֵבָה",
+   "plain": "קלקול קבה",
+   "translit": "kilkúl kevá",
+   "gloss": "upset stomach",
+   "pos": "noun",
+   "rank": 1778,
+   "gender": "m",
+   "tags": [
+    "a2",
+    "dlg-a2-vet"
    ]
   }
  ]
