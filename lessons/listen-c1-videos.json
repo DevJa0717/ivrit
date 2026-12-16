@@ -1,0 +1,74 @@
+{
+ "he": "מקשיבים: עברית אמיתית",
+ "title": "Listening: real Hebrew on video",
+ "section": "C1 · Listening",
+ "goal": "Follow native speakers on video with synced Hebrew subtitles.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Real Hebrew, recorded by real speakers. Play the video with the **Hebrew subtitles** first; turn on **English line** only when you're lost, and open **Transcript** to jump back to any sentence. Tap a word in the subtitles to look it up. Then answer the questions in **Practice**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "reading-q",
+   "questions": [
+    {
+     "prompt": "What did the TV forecast of 1977 predict?",
+     "answer": "a clear victory for the Likud list (Mahal) over the Alignment",
+     "options": [
+      "a clear victory for the Likud list (Mahal) over the Alignment",
+      "a narrow Labour win",
+      "a tie between the two big parties",
+      "a national unity government"
+     ],
+     "why": "ניצחון ברור למח״ל על פני המערך"
+    },
+    {
+     "prompt": "How many seats did the forecast give the Alignment?",
+     "answer": "32",
+     "options": [
+      "32",
+      "44",
+      "51",
+      "39"
+     ],
+     "why": "מ־51 בשנת 73 ל־32 מנדטים"
+    },
+    {
+     "prompt": "What famous word did the presenter use for the result?",
+     "answer": "מַהְפָּךְ (upheaval)",
+     "options": [
+      "מַהְפָּךְ (upheaval)",
+      "מַהְפֵּכָה (revolution)",
+      "נִצָּחוֹן (victory)",
+      "רְעִידָה (tremor)"
+     ],
+     "why": "כנראה לא פחות מאשר מהפך"
+    },
+    {
+     "prompt": "Why does he stress that it is \"תחזית בלבד ולא מוסמכת\"?",
+     "answer": "it is only a forecast, not the official count",
+     "options": [
+      "it is only a forecast, not the official count",
+      "the poll was illegal",
+      "the board was broken",
+      "the Knesset had not been elected"
+     ],
+     "why": "hedging: בלבד, לא מוסמכת"
+    },
+    {
+     "prompt": "What does נָחַל מַפָּלָה mean?",
+     "answer": "suffered a defeat",
+     "options": [
+      "suffered a defeat",
+      "won a landslide",
+      "split into two",
+      "lost a river"
+     ],
+     "why": "נחל המערך מפלה ניצחת"
+    }
+   ]
+  }
+ ]
+}

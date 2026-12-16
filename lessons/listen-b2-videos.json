@@ -1,0 +1,63 @@
+{
+ "he": "מקשיבים: עברית אמיתית",
+ "title": "Listening: real Hebrew on video",
+ "section": "B2 · Listening",
+ "goal": "Follow native speakers on video with synced Hebrew subtitles.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Real Hebrew, recorded by real speakers. Play the video with the **Hebrew subtitles** first; turn on **English line** only when you're lost, and open **Transcript** to jump back to any sentence. Tap a word in the subtitles to look it up. Then answer the questions in **Practice**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "reading-q",
+   "questions": [
+    {
+     "prompt": "Where did Jerome Arous study theatre?",
+     "answer": "in France",
+     "options": [
+      "in France",
+      "in Ashdod",
+      "in Jerusalem",
+      "in the United States"
+     ],
+     "why": "כשלמדתי בצרפת"
+    },
+    {
+     "prompt": "How does he describe Ashdod's relation to culture?",
+     "answer": "people consume culture but don't create it",
+     "options": [
+      "people consume culture but don't create it",
+      "nobody is interested in culture",
+      "it has too many theatres",
+      "culture there is only for children"
+     ],
+     "why": "אנשים שצורכי תרבות, אבל לא יוצרים תרבות"
+    },
+    {
+     "prompt": "What kind of theatre did he want to bring?",
+     "answer": "clowning, mime, physical and mask theatre",
+     "options": [
+      "clowning, mime, physical and mask theatre",
+      "classical Hebrew drama",
+      "opera",
+      "musicals in English"
+     ],
+     "why": "ליצנות, פנטומימה, תיאטרון פיזי, תיאטרון מסכות"
+    },
+    {
+     "prompt": "What does מִפְעַל חַיִּים mean here?",
+     "answer": "a life's work",
+     "options": [
+      "a life's work",
+      "a factory",
+      "a lifetime prize",
+      "a living wage"
+     ],
+     "why": "מפעל חיים, אני לא צוחק"
+    }
+   ]
+  }
+ ]
+}

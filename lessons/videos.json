@@ -1,1 +1,725 @@
-{"videos": []}
+{
+ "videos": [
+  {
+   "id": "sign-language",
+   "title": "ויקינתונים: מה זה?",
+   "title_en": "What is Wikidata? A short talk (with Israeli Sign Language interpreting)",
+   "level": "B1",
+   "lessons": [
+    "listen-b1-videos"
+   ],
+   "embed": {
+    "kind": "file",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%9C%D7%A9%D7%A4%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99%D7%9D_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA.webm"
+   },
+   "start": 0,
+   "end": 33,
+   "credit": "David Shay (photo/video), Wikimedia Israel",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D7%AA%D7%A8%D7%92%D7%95%D7%9D_%D7%9C%D7%A9%D7%A4%D7%AA_%D7%A1%D7%99%D7%9E%D7%A0%D7%99%D7%9D_%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%AA.webm",
+   "cues": [
+    {
+     "t": 0.0,
+     "d": 8.48,
+     "he": "לעבוד עם ויקינתונים. אני לא יודע כמה מכם מכירים את הפרויקט הזה, אבל זה הפרויקט הכי חדש של התנועה, וגם הפרויקט הכי מתפתח כרגע.",
+     "en": "...to work with Wikidata. I don't know how many of you know this project, but it's the movement's newest project, and also the fastest-growing one right now."
+    },
+    {
+     "t": 10.16,
+     "d": 11.24,
+     "he": "אקפוץ שנייה גם ל־2019:",
+     "en": "Let me jump to 2019 for a second:"
+    },
+    {
+     "t": 11.62,
+     "d": 13.48,
+     "he": "אז גם נשקיע פה הרבה מאוד ב־2019,",
+     "en": "we'll be investing a great deal here in 2019 too,"
+    },
+    {
+     "t": 14.0,
+     "d": 24.94,
+     "he": "כי זה משהו שרוב התנועה מתעסקת בו: בעצם להעביר הרבה מהתכנים שנמצאים בוויקיפדיה למערכת נתונים אחרת, שמאפשרת לעשות דברים מדהימים עם הנתונים האלה. ומי שלא מכיר את ויקינתונים,",
+     "en": "because it's something most of the movement is working on: moving a lot of Wikipedia's content into another data system that lets you do amazing things with that data. And if you don't know Wikidata,"
+    },
+    {
+     "t": 24.94,
+     "d": 32.58,
+     "he": "אני באמת מציע לחפש קצת, או להתעניין מתי המפגש הבא, ולראות באמת את הדברים המדהימים שאפשר לעשות עם הדבר הזה.",
+     "en": "I really suggest searching a bit, or finding out when the next meetup is, and seeing the amazing things you can do with it."
+    }
+   ]
+  },
+  {
+   "id": "ben-yehuda",
+   "title": "פרויקט בן־יהודה",
+   "title_en": "Project Ben-Yehuda: Hebrew literature online, free",
+   "level": "B1",
+   "lessons": [
+    "listen-b1-videos",
+    "read-a2-people",
+    "c1-read-revival"
+   ],
+   "embed": {
+    "kind": "file",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Project_Ben-Yehuda.webm"
+   },
+   "start": 0,
+   "end": 214,
+   "credit": "Shani Evenstein, Project Ben-Yehuda",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Project_Ben-Yehuda.webm",
+   "cues": [
+    {
+     "t": 0.94,
+     "d": 2.74,
+     "he": "ברוכים הבאים לפרויקט בן־יהודה,",
+     "en": "Welcome to Project Ben-Yehuda,"
+    },
+    {
+     "t": 3.32,
+     "d": 5.2,
+     "he": "הבית של היצירה העברית ברשת.",
+     "en": "the home of Hebrew literature on the web."
+    },
+    {
+     "t": 7.14,
+     "d": 11.3,
+     "he": "פרויקט בן־יהודה הוא מאגר חופשי לשימוש של יצירה עברית לסוגיה.",
+     "en": "Project Ben-Yehuda is a free-to-use collection of Hebrew writing of every kind."
+    },
+    {
+     "t": 12.1,
+     "d": 19.18,
+     "he": "מעין ספרייה וירטואלית אשר זמינה ברשת ומגישה לציבור בחינם וללא פרסומות את הקלאסיקה של הספרות העברית.",
+     "en": "A kind of virtual library, available online, that offers the public the classics of Hebrew literature for free and without ads."
+    },
+    {
+     "t": 20.38,
+     "d": 22.14,
+     "he": "פרוזה, שירה, מאמרים,",
+     "en": "Prose, poetry, essays,"
+    },
+    {
+     "t": 22.46,
+     "d": 26.46,
+     "he": "הגות, עיון ואף תרגום, מימי הביניים ועד ימינו.",
+     "en": "thought, non-fiction and even translation, from the Middle Ages to our own day."
+    },
+    {
+     "t": 29.03,
+     "d": 36.07,
+     "he": "צדק יגאל אלון כשאמר שעם שאינו מכבד את עברו, ההווה שבו הוא חי דל ועתידו לוט בערפל.",
+     "en": "Yigal Allon was right when he said that a people that does not respect its past has a poor present and a future shrouded in fog."
+    },
+    {
+     "t": 36.93,
+     "d": 40.05,
+     "he": "על כן מטרותיו העיקריות של הפרויקט הן שימור,",
+     "en": "So the project's main aims are preservation,"
+    },
+    {
+     "t": 40.43,
+     "d": 44.43,
+     "he": "הנגשה וחשיפת היצירה העברית ברשת לציבור הרחב בחינם.",
+     "en": "access, and bringing Hebrew writing to the wide public online, for free."
+    },
+    {
+     "t": 46.17,
+     "d": 50.77,
+     "he": "לפרויקט יש גם כמה הישגים ייחודיים, כמו כינוס יצירות שלא כונסו מעולם",
+     "en": "The project also has some unique achievements, such as collecting works that were never collected before"
+    },
+    {
+     "t": 51.43,
+     "d": 54.69,
+     "he": "והוצאה לאור בפעם הראשונה של יצירות מתוך עיזבונות.",
+     "en": "and publishing, for the first time, works from writers' estates."
+    },
+    {
+     "t": 54.95,
+     "d": 63.05,
+     "he": "הפרויקט החל בשנת 1999, כאשר אסף בר־טוב הצעיר חיפש שיר של ביאליק ברשת.",
+     "en": "The project began in 1999, when the young Asaf Bartov was looking for a Bialik poem online."
+    },
+    {
+     "t": 64.07,
+     "d": 69.85,
+     "he": "משלא מצא אותו, ישב והקליד את כל שירת ביאליק מתוך כוונה להעלותה לרשת לטובת הכלל,",
+     "en": "When he couldn't find it, he sat down and typed up all of Bialik's poetry, meaning to put it online for everyone,"
+    },
+    {
+     "t": 70.47,
+     "d": 75.45,
+     "he": "אך אז גילה שכתביו של ביאליק היו עדיין מוגנים בזכויות יוצרים באותה העת.",
+     "en": "but then he found that Bialik's writings were still under copyright at the time."
+    },
+    {
+     "t": 76.03,
+     "d": 79.57,
+     "he": "לשמחתנו אסף לא התייאש, והקליד את שירי רחל,",
+     "en": "Luckily for us, Asaf didn't give up, and typed up the poems of Rachel,"
+    },
+    {
+     "t": 80.11,
+     "d": 82.91,
+     "he": "אשר היו הראשונים שעלו לרשת במסגרת הפרויקט.",
+     "en": "which were the first to go online as part of the project."
+    },
+    {
+     "t": 83.65,
+     "d": 87.75,
+     "he": "הוא החליט לקרוא למיזם פרויקט בן־יהודה, בהשראת פרויקט גוטנברג",
+     "en": "He decided to call the venture Project Ben-Yehuda, inspired by Project Gutenberg"
+    },
+    {
+     "t": 87.75,
+     "d": 91.65,
+     "he": "הלועזי, ולזכרו של מחיה השפה העברית, אליעזר בן־יהודה.",
+     "en": "abroad, and in memory of the reviver of the Hebrew language, Eliezer Ben-Yehuda."
+    },
+    {
+     "t": 94.52,
+     "d": 99.34,
+     "he": "כיום הפרויקט כולל כתשעת אלפים יצירות מאת כמאתיים יוצרים שונים.",
+     "en": "Today the project holds about nine thousand works by some two hundred different writers."
+    },
+    {
+     "t": 99.96,
+     "d": 102.36,
+     "he": "בין המחברים ניתן למצוא את טשרניחובסקי,",
+     "en": "Among the authors you can find Tchernichovsky,"
+    },
+    {
+     "t": 102.46,
+     "d": 102.96,
+     "he": "רחל,",
+     "en": "Rachel,"
+    },
+    {
+     "t": 103.1,
+     "d": 103.48,
+     "he": "ביאליק,",
+     "en": "Bialik,"
+    },
+    {
+     "t": 103.84,
+     "d": 104.42,
+     "he": "אחד העם,",
+     "en": "Ahad Ha'am,"
+    },
+    {
+     "t": 104.84,
+     "d": 105.9,
+     "he": "א״ד גורדון,",
+     "en": "A. D. Gordon,"
+    },
+    {
+     "t": 106.24,
+     "d": 109.88,
+     "he": "ז׳בוטינסקי ועוד רבים וטובים, אשר נפטרו לפני יותר",
+     "en": "Jabotinsky and many others, who died more than"
+    },
+    {
+     "t": 109.88,
+     "d": 112.74,
+     "he": "מ־70 שנה ויצירותיהם הפכו נחלת הכלל.",
+     "en": "70 years ago, so that their works are now in the public domain."
+    },
+    {
+     "t": 112.76,
+     "d": 117.98,
+     "he": "בשנים האחרונות עלו לאתר גם יצירות שעדיין מוגנות בזכויות,",
+     "en": "In recent years, works still under copyright have also gone up on the site,"
+    },
+    {
+     "t": 118.5,
+     "d": 122.96,
+     "he": "אך הפרויקט קיבל רשות מיוחדת להגישן לציבור לפני מועד פקיעת הזכויות.",
+     "en": "but the project received special permission to offer them to the public before the rights expire."
+    },
+    {
+     "t": 123.9,
+     "d": 127.5,
+     "he": "כך ניתן למצוא באתר גם את כתבי דוד בן־גוריון,",
+     "en": "So on the site you can also find the writings of David Ben-Gurion,"
+    },
+    {
+     "t": 128.08,
+     "d": 128.64,
+     "he": "משה בסוק,",
+     "en": "Moshe Basok,"
+    },
+    {
+     "t": 129.18,
+     "d": 130.06,
+     "he": "שושנה שרירא,",
+     "en": "Shoshana Shrira,"
+    },
+    {
+     "t": 130.54,
+     "d": 134.38,
+     "he": "אברהם רגלסון, אביגדור המאירי ורבים נוספים.",
+     "en": "Avraham Regelson, Avigdor Hameiri and many more."
+    },
+    {
+     "t": 136.42,
+     "d": 140.52,
+     "he": "אך הדבר המרגש ביותר הוא שהמיזם כולו מתנהל על טהרת ההתנדבות.",
+     "en": "But the most moving thing is that the whole venture runs purely on volunteers."
+    },
+    {
+     "t": 140.74,
+     "d": 146.76,
+     "he": "מאז החל אסף להקליד, הצטרפו אליו מתנדבים רבים מהארץ וגם כמה מהעולם,",
+     "en": "Since Asaf started typing, many volunteers have joined him from Israel and a few from abroad,"
+    },
+    {
+     "t": 147.3,
+     "d": 151.9,
+     "he": "והיום פעילים בפרויקט כ־250 מתנדבים, אשר אמונים על סריקה,",
+     "en": "and today about 250 volunteers are active in the project, in charge of scanning,"
+    },
+    {
+     "t": 152.48,
+     "d": 153.92,
+     "he": "הקלדה, כולל ניקוד,",
+     "en": "typing, including vowel points,"
+    },
+    {
+     "t": 154.46,
+     "d": 157.86,
+     "he": "הגהה, וגם משימות מיוחדות כמו קבלת רשות פרסום.",
+     "en": "proofreading, and also special tasks such as getting permission to publish."
+    },
+    {
+     "t": 158.82,
+     "d": 160.66,
+     "he": "ישנו רוב של נשים מתנדבות בפרויקט,",
+     "en": "Most of the project's volunteers are women,"
+    },
+    {
+     "t": 161.46,
+     "d": 163.34,
+     "he": "רבים מהמתנדבים הם אזרחים ותיקים,",
+     "en": "many of the volunteers are senior citizens,"
+    },
+    {
+     "t": 164.04,
+     "d": 165.22,
+     "he": "אך ישנם גם חוקרים,",
+     "en": "but there are also researchers,"
+    },
+    {
+     "t": 166.02,
+     "d": 166.84,
+     "he": "סטודנטים,",
+     "en": "students,"
+    },
+    {
+     "t": 167.16,
+     "d": 170.14,
+     "he": "תלמידי תיכון ואף תלמידי בית ספר יסודי.",
+     "en": "high-school pupils and even primary-school pupils."
+    },
+    {
+     "t": 170.88,
+     "d": 180.68,
+     "he": "נכון לתחילת שנת 2014, ישנן כמיליון כניסות לאתר הפרויקט מדי חודש, של משתמשים מהארץ ומרחבי העולם,",
+     "en": "As of early 2014, the project's site gets about a million visits a month, from users in Israel and around the world:"
+    },
+    {
+     "t": 181.28,
+     "d": 184.04,
+     "he": "תלמידים, סטודנטים, חוקרים, בלשנים,",
+     "en": "pupils, students, researchers, linguists,"
+    },
+    {
+     "t": 184.38,
+     "d": 188.98,
+     "he": "אך משמח לא פחות: אנשים מהציבור הרחב שנהנים לקרוא יצירות אהובות,",
+     "en": "but no less gratifying, members of the public who enjoy reading favourite works,"
+    },
+    {
+     "t": 189.7,
+     "d": 191.02,
+     "he": "למצוא יצירות נשכחות",
+     "en": "finding forgotten works"
+    },
+    {
+     "t": 191.56,
+     "d": 193.98,
+     "he": "או לגלות יצירות שלא הכירו מעולם.",
+     "en": "or discovering works they never knew."
+    },
+    {
+     "t": 196.17,
+     "d": 199.11,
+     "he": "מאז הקמתו, הפרויקט מתנהל באמצעים צנועים מאוד.",
+     "en": "Since it was founded, the project has run on very modest means."
+    },
+    {
+     "t": 199.79,
+     "d": 201.09,
+     "he": "לפרויקט אין משרדים,",
+     "en": "The project has no offices,"
+    },
+    {
+     "t": 201.27,
+     "d": 207.57,
+     "he": "אין מקבלי משכורות, והוצאותיו מזעריות, שכן מרבית העבודה נעשית דרך האינטרנט בהתנדבות.",
+     "en": "nobody draws a salary, and its costs are tiny, since most of the work is done online by volunteers."
+    },
+    {
+     "t": 208.67,
+     "d": 213.19,
+     "he": "תרומות שמתקבלות מושקעות בעיקר בפיתוח תשתיות טכנולוגיות עבור הפרויקט.",
+     "en": "Donations go mainly into building technical infrastructure for the project."
+    }
+   ]
+  },
+  {
+   "id": "bermuda-theatre",
+   "title": "תיאטרון ברמוזה, אשדוד",
+   "title_en": "Jerome Arous on founding the Bermuda Theatre in Ashdod",
+   "level": "B2",
+   "lessons": [
+    "listen-b2-videos",
+    "cult-music"
+   ],
+   "embed": {
+    "kind": "file",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D7%94%D7%A1%D7%99%D7%A4%D7%95%D7%A8_%D7%A9%D7%9C_%D7%AA%D7%99%D7%90%D7%98%D7%A8%D7%95%D7%9F_%D7%91%D7%A8%D7%9E%D7%95%D7%96%D7%94_%E2%80%93_%D7%A8%D7%90%D7%99%D7%95%D7%9F_%D7%A2%D7%9D_%D7%92%27%D7%A8%D7%95%D7%9D_%D7%90%D7%A8%D7%95%D7%A1.webm"
+   },
+   "start": 0,
+   "end": 79,
+   "credit": "Bermuda Theatre, Ashdod",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A1%D7%99%D7%A4%D7%95%D7%A8_%D7%A9%D7%9C_%D7%AA%D7%99%D7%90%D7%98%D7%A8%D7%95%D7%9F_%D7%91%D7%A8%D7%9E%D7%95%D7%96%D7%94_%E2%80%93_%D7%A8%D7%90%D7%99%D7%95%D7%9F_%D7%A2%D7%9D_%D7%92%27%D7%A8%D7%95%D7%9D_%D7%90%D7%A8%D7%95%D7%A1.webm",
+   "cues": [
+    {
+     "t": 1.16,
+     "d": 3.94,
+     "he": "אז תיאטרון ברמוזה, וואו, מפעל חיים,",
+     "en": "So, the Bermuda Theatre, wow, a life's work,"
+    },
+    {
+     "t": 4.6,
+     "d": 4.84,
+     "he": "וואו,",
+     "en": "wow,"
+    },
+    {
+     "t": 5.58,
+     "d": 6.88,
+     "he": "מפעל חיים, אני לא צוחק.",
+     "en": "a life's work, I'm not joking."
+    },
+    {
+     "t": 8.54,
+     "d": 9.8,
+     "he": "כשלמדתי בצרפת,",
+     "en": "When I was studying in France,"
+    },
+    {
+     "t": 10.5,
+     "d": 14.44,
+     "he": "אני כבר חלמתי על זה שאני חוזר לאשדוד ועושה תיאטרון.",
+     "en": "I was already dreaming of coming back to Ashdod and making theatre."
+    },
+    {
+     "t": 16.52,
+     "d": 19.5,
+     "he": "זה אחד הדברים שאני ידעתי שזה מה שאני הולך לעשות:",
+     "en": "It's one of the things I knew I was going to do:"
+    },
+    {
+     "t": 19.88,
+     "d": 23.14,
+     "he": "פשוט ליצור בעיר משהו שאין אותו.",
+     "en": "simply to create something in the city that it doesn't have."
+    },
+    {
+     "t": 23.58,
+     "d": 24.16,
+     "he": "לא בגלל...",
+     "en": "Not because..."
+    },
+    {
+     "t": 24.54,
+     "d": 26.54,
+     "he": "אין אותו כי לא התעסקו בזה.",
+     "en": "it doesn't exist because nobody worked on it."
+    },
+    {
+     "t": 27.18,
+     "d": 30.0,
+     "he": "זאת עיר מדהימה, זאת עיר יפהפייה,",
+     "en": "It's an amazing city, a beautiful city,"
+    },
+    {
+     "t": 30.48,
+     "d": 33.12,
+     "he": "זאת עיר של אנשים שצורכי תרבות,",
+     "en": "a city of people who consume culture,"
+    },
+    {
+     "t": 33.9,
+     "d": 34.68,
+     "he": "אבל לא יוצרים תרבות.",
+     "en": "but don't create culture."
+    },
+    {
+     "t": 35.24,
+     "d": 39.02,
+     "he": "בשביל ליצור תרבות צריך להיות יוצר, אמן יוצר בתחום מסוים.",
+     "en": "To create culture you have to be a creator, a creative artist in some field."
+    },
+    {
+     "t": 39.82,
+     "d": 41.14,
+     "he": "כשהלכתי ללמוד בצרפת,",
+     "en": "When I went to study in France,"
+    },
+    {
+     "t": 41.98,
+     "d": 45.8,
+     "he": "בבית ספר בינלאומי לתיאטרון, ז׳אק לקוק, הייתי שנה אחת, ואחרי זה",
+     "en": "at an international theatre school, Jacques Lecoq, I was there one year, and after that"
+    },
+    {
+     "t": 46.42,
+     "d": 49.16,
+     "he": "הלכתי לעוד שנה ללמוד בבית ספר נוסף,",
+     "en": "I went for another year to study at another school,"
+    },
+    {
+     "t": 49.66,
+     "d": 54.86,
+     "he": "שזה בית ספר לתיאטרון פיזי, ליצנות, מסכות וכל הדברים האלה.",
+     "en": "a school of physical theatre, clowning, masks and all those things."
+    },
+    {
+     "t": 55.7,
+     "d": 58.98,
+     "he": "אני כבר שם ידעתי מה,",
+     "en": "Already there I knew what [I would do],"
+    },
+    {
+     "t": 59.66,
+     "d": 67.5,
+     "he": "כי הרעיון במוח שלי היה שילדים ונוער לא נגעו בעולם הזה",
+     "en": "because the idea in my head was that children and teenagers had never touched this world"
+    },
+    {
+     "t": 68.46,
+     "d": 70.26,
+     "he": "שנקרא ליצנות, פנטומימה,",
+     "en": "called clowning, mime,"
+    },
+    {
+     "t": 70.82,
+     "d": 72.7,
+     "he": "תיאטרון פיזי, תיאטרון מסכות.",
+     "en": "physical theatre, mask theatre."
+    },
+    {
+     "t": 73.26,
+     "d": 75.24,
+     "he": "באשדוד זה היה פחות מפותח.",
+     "en": "In Ashdod it was less developed."
+    },
+    {
+     "t": 76.16,
+     "d": 77.84,
+     "he": "אני לא מאשים אף אחד, חלילה, אני אומר...",
+     "en": "I'm not blaming anyone, God forbid, I'm just saying..."
+    }
+   ]
+  },
+  {
+   "id": "mahapakh-1977",
+   "title": "״מהפך!״ — ליל הבחירות 1977",
+   "title_en": "\"Upheaval!\": the 1977 election-night forecast on Israeli TV",
+   "level": "C1",
+   "lessons": [
+    "listen-c1-videos",
+    "c1-hedging",
+    "cult-memorial-independence"
+   ],
+   "embed": {
+    "kind": "file",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Results_of_the_%2777_election_sample_in_Israel.webm"
+   },
+   "start": 0,
+   "end": 104,
+   "credit": "Kan Archive / Israeli Channel 1",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Results_of_the_%2777_election_sample_in_Israel.webm",
+   "cues": [
+    {
+     "t": 0.46,
+     "d": 3.5,
+     "he": "אנחנו בטלוויזיה נטלנו על עצמנו סיכון מסוים,",
+     "en": "We at the television have taken a certain risk upon ourselves,"
+    },
+    {
+     "t": 3.98,
+     "d": 5.88,
+     "he": "וכפי שתראו מיד, סיכון לא מבוטל.",
+     "en": "and as you'll see in a moment, no small risk."
+    },
+    {
+     "t": 6.44,
+     "d": 8.32,
+     "he": "ובמבצע מיוחד, פרטי משלנו,",
+     "en": "In a special operation of our own,"
+    },
+    {
+     "t": 8.66,
+     "d": 16.68,
+     "he": "ננסה לחזות כבר עכשיו את תוצאות הבחירות של 77. התחזית הזאת, תחזית הטלוויזיה, הוכנה לפני כשעה,",
+     "en": "we will try to predict, right now, the results of the '77 election. This forecast, the television's forecast, was prepared about an hour ago,"
+    },
+    {
+     "t": 17.28,
+     "d": 19.9,
+     "he": "והיא מבוססת על סקר שהוכן במהלך ההצבעה.",
+     "en": "and it is based on a poll taken during the voting."
+    },
+    {
+     "t": 20.64,
+     "d": 24.18,
+     "he": "רק מאוחר יותר הלילה נדע אם אכן נכונה תחזית הטלוויזיה.",
+     "en": "Only later tonight will we know whether the television's forecast is right."
+    },
+    {
+     "t": 25.66,
+     "d": 26.78,
+     "he": "אם כן, גבירותיי ורבותיי,",
+     "en": "So, ladies and gentlemen,"
+    },
+    {
+     "t": 27.62,
+     "d": 31.36,
+     "he": "הטלוויזיה הישראלית מעריכה כי תוצאות הבחירות לכנסת התשיעית יהיו כדלקמן.",
+     "en": "Israeli Television estimates that the results of the election to the ninth Knesset will be as follows."
+    },
+    {
+     "t": 31.56,
+     "d": 36.56,
+     "he": "אנא התבוננו עימי בלוח הנמצא כאן מצד ימין שלי, לוח עם עמודות.",
+     "en": "Please look with me at the board here on my right, a board with columns."
+    },
+    {
+     "t": 37.88,
+     "d": 38.22,
+     "he": "מח״ל,",
+     "en": "Mahal (the Likud list),"
+    },
+    {
+     "t": 38.68,
+     "d": 39.72,
+     "he": "על פי התחזית של הטלוויזיה,",
+     "en": "according to the television's forecast,"
+    },
+    {
+     "t": 40.06,
+     "d": 41.3,
+     "he": "לא יותר ולא פחות מזה:",
+     "en": "no more and no less than this:"
+    },
+    {
+     "t": 41.8,
+     "d": 42.8,
+     "he": "מח״ל ניצחה בבחירות",
+     "en": "Mahal has won the election"
+    },
+    {
+     "t": 43.42,
+     "d": 49.9,
+     "he": "וקיבלה 44 מנדטים, בהשוואה ל־39 מנדטים שהיו לה בכנסת השמינית.",
+     "en": "and received 44 seats, compared with the 39 seats it had in the eighth Knesset."
+    },
+    {
+     "t": 51.06,
+     "d": 51.38,
+     "he": "המערך:",
+     "en": "The Alignment (Labour):"
+    },
+    {
+     "t": 52.38,
+     "d": 54.92,
+     "he": "ירידה, ירידה גדולה ביותר, תבוסה,",
+     "en": "a fall, a very great fall, a defeat,"
+    },
+    {
+     "t": 55.6,
+     "d": 60.94,
+     "he": "מ־51 בשנת 73 ל־32 מנדטים בכנסת התשיעית.",
+     "en": "from 51 in '73 to 32 seats in the ninth Knesset."
+    },
+    {
+     "t": 62.08,
+     "d": 64.18,
+     "he": "זוהי, אם כן, תחזית הטלוויזיה.",
+     "en": "That, then, is the television's forecast."
+    },
+    {
+     "t": 65.5,
+     "d": 65.72,
+     "he": "שוב,",
+     "en": "Again,"
+    },
+    {
+     "t": 66.36,
+     "d": 69.0,
+     "he": "תחזית בלבד ולא מוסמכת, תחזית המנבאת",
+     "en": "only a forecast, not official, a forecast predicting"
+    },
+    {
+     "t": 69.6,
+     "d": 72.94,
+     "he": "ניצחון ברור למח״ל על פני המערך.",
+     "en": "a clear victory for Mahal over the Alignment."
+    },
+    {
+     "t": 73.62,
+     "d": 77.32,
+     "he": "אם כן, כנראה לא פחות מאשר מהפך.",
+     "en": "So, apparently, nothing less than an upheaval."
+    },
+    {
+     "t": 78.78,
+     "d": 80.02,
+     "he": "מהפכה חלה בישראל:",
+     "en": "A revolution has happened in Israel:"
+    },
+    {
+     "t": 81.24,
+     "d": 84.86,
+     "he": "עלייתו של מח״ל למקום ראשון,",
+     "en": "the rise of Mahal to first place,"
+    },
+    {
+     "t": 85.36,
+     "d": 89.06,
+     "he": "סיום ההגמוניה של תנועת הפועלים מזה שנים רבות.",
+     "en": "the end of the labour movement's hegemony of many years."
+    },
+    {
+     "t": 89.4,
+     "d": 92.22,
+     "he": "נחל המערך בעצם מפלה ניצחת.",
+     "en": "The Alignment has in effect suffered a crushing defeat."
+    },
+    {
+     "t": 93.38,
+     "d": 103.36,
+     "he": "היסטורית. אני חושב שלא נסתכן יותר מדי אם נאמר שזאת מפלה בשיעור היסטורי. יום כיפורים, רעידת אדמה אלקטורלית.",
+     "en": "Historic. I don't think we risk too much in saying this is a defeat of historic proportions. A Yom Kippur, an electoral earthquake."
+    }
+   ]
+  }
+ ]
+}

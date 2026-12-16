@@ -1,0 +1,74 @@
+{
+ "he": "מַקְשִׁיבִים: עִבְרִית אֲמִתִּית",
+ "title": "Listening: real Hebrew on video",
+ "section": "B1 · Listening",
+ "goal": "Follow native speakers on video with synced Hebrew subtitles.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Real Hebrew, recorded by real speakers. Play the video with the **Hebrew subtitles** first; turn on **English line** only when you're lost, and open **Transcript** to jump back to any sentence. Tap a word in the subtitles to look it up. Then answer the questions in **Practice**."
+  }
+ ],
+ "practice": [
+  {
+   "gen": "reading-q",
+   "questions": [
+    {
+     "prompt": "What is Project Ben-Yehuda?",
+     "answer": "a free online library of Hebrew literature",
+     "options": [
+      "a free online library of Hebrew literature",
+      "a Hebrew dictionary",
+      "a publishing house",
+      "a school for Hebrew teachers"
+     ],
+     "why": "מעין ספרייה וירטואלית... בחינם וללא פרסומות"
+    },
+    {
+     "prompt": "How did the project begin?",
+     "answer": "Asaf Bartov couldn't find a Bialik poem online",
+     "options": [
+      "Asaf Bartov couldn't find a Bialik poem online",
+      "Ben-Yehuda's family founded it",
+      "a university asked for it",
+      "the government paid for it"
+     ],
+     "why": "אסף בר־טוב הצעיר חיפש שיר של ביאליק ברשת"
+    },
+    {
+     "prompt": "Why did Asaf start with Rachel's poems and not Bialik's?",
+     "answer": "Bialik's writings were still under copyright",
+     "options": [
+      "Bialik's writings were still under copyright",
+      "Rachel was more famous",
+      "Bialik wrote in Yiddish",
+      "Rachel's poems were shorter"
+     ],
+     "why": "כתביו של ביאליק היו עדיין מוגנים בזכויות יוצרים"
+    },
+    {
+     "prompt": "Who does the work in the project?",
+     "answer": "about 250 volunteers",
+     "options": [
+      "about 250 volunteers",
+      "paid editors in an office",
+      "students as homework",
+      "a software company"
+     ],
+     "why": "פעילים בפרויקט כ־250 מתנדבים"
+    },
+    {
+     "prompt": "In the Wikidata talk, what does the speaker suggest?",
+     "answer": "find out when the next meetup is",
+     "options": [
+      "find out when the next meetup is",
+      "stop using Wikipedia",
+      "learn sign language",
+      "wait until 2019"
+     ],
+     "why": "להתעניין מתי המפגש הבא"
+    }
+   ]
+  }
+ ]
+}
