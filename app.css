@@ -495,3 +495,5 @@ input:lang(he) { text-align: right; }
 .rd-text p { border-radius: 8px; transition: background-color .25s; }
 .rd-text p.rd-on { background: color-mix(in srgb, var(--terra) 12%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--terra) 12%, transparent); }
 .ex-he[data-say] { cursor: pointer; }
+.photo .photo-credit { display: block; color: #fff; opacity: 0.7; font-size: 0.62rem; text-decoration: none; margin-top: 2px; }
+.photo .photo-credit:hover { opacity: 1; text-decoration: underline; }

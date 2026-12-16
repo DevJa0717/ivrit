@@ -385,8 +385,11 @@
   function photoFor(i) {
     if (!photos.length) return "";
     const p = photos[i % photos.length];
-    return `<figure class="photo"><img src="img/${esc(p.file)}" alt="${esc(p.caption)}" loading="lazy"><figcaption>${esc(p.caption)} </figcaption></figure>`;
+    return `<figure class="photo"><img src="img/${esc(p.file)}" alt="${esc(p.caption_en || p.caption)}" loading="lazy"><figcaption><span lang="he" dir="rtl">${esc(p.caption)}</span>${p.caption_en ? ` · ${esc(p.caption_en)}` : ""} <a class="photo-credit no-look" href="${esc(p.source || "#credits")}" target="_blank" rel="noopener">Photo: ${esc(p.credit || "Wikimedia Commons")}, ${esc(p.license || "")}</a></figcaption></figure>`;
   }
+
+  // The home hero shows a different skyline, city or landscape each day.
+  const heroPhoto = () => { const wide = photos.filter((p) => /skyline|city|landscape/.test(p.theme || "")); const l = wide.length ? wide : photos; return l[new Date().getDate() % l.length]; };
 
   /* ---------- spaced review of misses ---------- */
   const STEPS = [1, 3, 7, 21, 60, 120]; // days
@@ -766,7 +769,7 @@
     $("#bar-meta").textContent = `${done} of ${all.length} ready lessons mastered`;
     let n = 0;
     view.innerHTML = `
-      <section class="intro hero"${photos.length ? ` style="background-image:url('img/${esc(photos[new Date().getDate() % photos.length].file)}')"` : ""}>
+      <section class="intro hero"${photos.length ? ` style="background-image:url('img/${esc(heroPhoto().file)}')"` : ""}>
         <div class="hero-in"><span class="hero-el" lang="he" dir="rtl">עִבְרִית</span><h1>${esc(course.title)}</h1>
         <div class="meander" aria-hidden="true"></div>
         <div class="hero-stats"><span><b>${vocabCounts().known}</b> words known</span><span><b>${done}</b>/${all.length} lessons</span></div>
@@ -1070,8 +1073,16 @@
   function renderCredits() {
     view.innerHTML = `<h2>Credits</h2>
       <p class="sub">The course engine and design come from the Ελληνικά course. Hebrew grammar follows Glinert, <em>Modern Hebrew: An Essential Grammar</em> (Routledge) and Coffin &amp; Bolozky, <em>A Reference Grammar of Modern Hebrew</em> (Cambridge). Letter names, vowel names and transliteration follow the Academy of the Hebrew Language's usage where it is standard, simplified for learners: stress is marked with an acute accent (shalóm), ח and כ without dagesh are both written kh. Progress is saved on this device.</p>
+      <p class="sub"><strong>Audio.</strong> The recorded Hebrew (words, dialogue lines, examples, dictations and readings) is generated with the Phonikud text-to-speech voice “Shaul” (VITS; models by thewh1teagle on Hugging Face, non-commercial licence), used here for free, non-commercial study. Where there is no recording, the device's own Hebrew voice reads.</p>
+      <div id="credits-media"><p class="sub">Loading photo and video credits…</p></div>
       <p><a href="#">← Back to the course</a></p>`;
     window.scrollTo(0, 0);
+    Promise.all([getJSON("img/manifest.json").catch(() => ({ photos: [] })), allVideos()]).then(([m, vids]) => {
+      const box = $("#credits-media"); if (!box) return;
+      const li = (name, who, lic, url) => `<li><a href="${esc(url)}" target="_blank" rel="noopener">${esc(name)}</a> · ${esc(who || "unknown")} · ${esc(lic || "")}</li>`;
+      box.innerHTML = `<h3>Photos</h3><p class="sub">From Wikimedia Commons, cropped to 16:9. CC BY-SA photos stay under the same licence.</p><ul class="res-list">${(m.photos || []).map((p) => li(p.caption_en || p.caption, p.credit, p.license, p.source)).join("")}</ul>` +
+        (vids.length ? `<h3>Videos</h3><ul class="res-list">${vids.map((v) => li(v.title_en || v.title, v.credit, v.license, v.source)).join("")}</ul>` : "");
+    });
   }
   function ruleItem(r) {
     if (r == null) return "";

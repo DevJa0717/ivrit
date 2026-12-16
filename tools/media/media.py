@@ -173,7 +173,10 @@ def transcribe():
         wav = "/tmp/" + v["id"] + ".wav"
         import subprocess
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-t", str(end - start), "-i", src, "-vn", "-ac", "1", "-ar", "16000", wav], check=True)
-        segs, _ = model.transcribe(wav, language="he", beam_size=5, vad_filter=True)
+        import numpy as np, wave
+        with wave.open(wav) as w:
+            pcm = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+        segs, _ = model.transcribe(pcm, language="he", beam_size=5, vad_filter=True)
         cues = [{"t": round(s.start + start, 2), "d": round(s.end + start, 2), "he": s.text.strip()} for s in segs]
         json.dump({"id": v["id"], "url": v["url"], "cues": cues}, open(dest, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(v["id"], len(cues), "cues", flush=True)
