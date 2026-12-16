@@ -9,7 +9,7 @@ on:
         default: photos
   push:
     branches: ["claude/**"]
-    paths: ["tools/media/**.txt", "tools/media/**.json", "tools/media/media.py", ".github/workflows/media.yml"]
+    paths: ["tools/media/**", ".github/workflows/media.yml"]
 permissions:
   contents: write
 concurrency:
