@@ -913,6 +913,12 @@
      "he": "מַקְשִׁיבִים: סִפּוּרִים",
      "title": "Listening: stories",
      "file": "listen-b1-stories.json"
+    },
+    {
+     "id": "listen-b1-videos",
+     "he": "מַקְשִׁיבִים: עִבְרִית אֲמִתִּית",
+     "title": "Listening: real Hebrew on video",
+     "file": "listen-b1-videos.json"
     }
    ]
   },
@@ -1281,6 +1287,12 @@
      "he": "מקשיבים: סיפורים קצרים",
      "title": "Listening: short stories",
      "file": "listen-b2-stories.json"
+    },
+    {
+     "id": "listen-b2-videos",
+     "he": "מקשיבים: עברית אמיתית",
+     "title": "Listening: real Hebrew on video",
+     "file": "listen-b2-videos.json"
     }
    ]
   },
@@ -1565,6 +1577,18 @@
      "he": "אוֹצַר מִלִּים אֲקָדֵמִי",
      "title": "Exam vocabulary: the words of academic texts",
      "file": "c1-exam-vocab.json"
+    }
+   ]
+  },
+  {
+   "label": "C1 · Listening",
+   "title": "Listening to real Hebrew",
+   "lessons": [
+    {
+     "id": "listen-c1-videos",
+     "he": "מקשיבים: עברית אמיתית",
+     "title": "Listening: real Hebrew on video",
+     "file": "listen-c1-videos.json"
     }
    ]
   },
