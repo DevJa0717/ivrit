@@ -1,0 +1,159 @@
+{
+ "he": "מַקְשִׁיבִים: סִפּוּרִים קְצָרִים",
+ "title": "Listening: short stories",
+ "section": "A1 · Listening",
+ "goal": "Follow a recorded story by ear and answer questions about it.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Listen first, read later. Press **▶ Listen** on each story (or **Slower**), as many times as you like, without opening the text. Then answer the questions in **Practice**. Open **Show the text** only to check yourself afterwards. Every story is a recording, so this works on any phone or computer."
+  },
+  {
+   "type": "reading",
+   "listen": true,
+   "title": "הַכֶּלֶב שֶׁל דָּנָה",
+   "text": "לְדָנָה יֵשׁ כֶּלֶב. הַשֵּׁם שֶׁלּוֹ בִּיסְלִי. בִּיסְלִי קָטָן וְחוּם. כָּל בֹּקֶר דָּנָה וּבִיסְלִי הוֹלְכִים לַפַּארְק. בַּפַּארְק יֵשׁ הַרְבֵּה כְּלָבִים. בִּיסְלִי אוֹהֵב לָרוּץ, אֲבָל הוּא לֹא אוֹהֵב חֲתוּלִים. כְּשֶׁהוּא רוֹאֶה חָתוּל, הוּא רָץ הַבַּיְתָה מַהֵר מְאוֹד. דָּנָה צוֹחֶקֶת: \"בִּיסְלִי, אַתָּה כֶּלֶב אוֹ עַכְבָּר?\"",
+   "en": "Dana has a dog. His name is Bisli. Bisli is small and brown. Every morning Dana and Bisli go to the park. In the park there are lots of dogs. Bisli likes to run, but he doesn't like cats. When he sees a cat, he runs home very fast. Dana laughs: 'Bisli, are you a dog or a mouse?'",
+   "gloss": {
+    "כֶּלֶב": "dog",
+    "הַשֵּׁם שֶׁלּוֹ": "his name",
+    "חוּם": "brown",
+    "כָּל בֹּקֶר": "every morning",
+    "לַפַּארְק": "to the park",
+    "לָרוּץ": "to run",
+    "חֲתוּלִים": "cats",
+    "רוֹאֶה": "sees",
+    "מַהֵר": "quickly",
+    "צוֹחֶקֶת": "laughs (f.)",
+    "עַכְבָּר": "mouse"
+   }
+  },
+  {
+   "type": "reading",
+   "listen": true,
+   "title": "בְּבֵית הַקָּפֶה",
+   "text": "זֶה בֵּית קָפֶה קָטָן בִּירוּשָׁלַיִם. יֵשׁ בּוֹ חָמֵשׁ שֻׁלְחָנוֹת. לְיַד הַחַלּוֹן יוֹשֶׁבֶת אִשָּׁה עִם סֵפֶר. הִיא שׁוֹתָה תֵּה עִם נָעְנָע. בַּשֻּׁלְחָן הַשֵּׁנִי יוֹשְׁבִים שְׁנֵי סְטוּדֶנְטִים. הֵם אוֹכְלִים עוּגָה וּמְדַבְּרִים בְּשֶׁקֶט. הַמֶּלְצַר, אָבִי, עוֹבֵד פֹּה עֶשֶׂר שָׁנִים. הוּא מַכִּיר אֶת כָּל הָאֲנָשִׁים. \"מָה שְׁלוֹמֵךְ הַיּוֹם, רוּתִי?\" הוּא שׁוֹאֵל אֶת הָאִשָּׁה. \"טוֹב, תּוֹדָה, וְהַתֵּה מְצֻיָּן כְּמוֹ תָּמִיד.\"",
+   "en": "This is a small café in Jerusalem. It has five tables. By the window sits a woman with a book. She is drinking tea with mint. At the second table sit two students. They are eating cake and talking quietly. The waiter, Avi, has worked here for ten years. He knows all the people. 'How are you today, Ruti?' he asks the woman. 'Good, thanks, and the tea is excellent as always.'",
+   "gloss": {
+    "בֵּית קָפֶה": "café",
+    "שֻׁלְחָנוֹת": "tables",
+    "לְיַד": "next to",
+    "הַחַלּוֹן": "the window",
+    "יוֹשֶׁבֶת": "sits (f.)",
+    "נָעְנָע": "mint",
+    "עוּגָה": "cake",
+    "בְּשֶׁקֶט": "quietly",
+    "הַמֶּלְצַר": "the waiter",
+    "מַכִּיר": "knows (a person)",
+    "מְצֻיָּן": "excellent",
+    "תָּמִיד": "always"
+   }
+  },
+  {
+   "type": "reading",
+   "listen": true,
+   "title": "הַמִּשְׁפָּחָה שֶׁל יוֹסִי",
+   "text": "שָׁלוֹם, קוֹרְאִים לִי יוֹסִי. אֲנִי בֶּן תֵּשַׁע. אֲנִי גָּר בִּבְאֵר שֶׁבַע עִם אַבָּא, אִמָּא וּשְׁתֵּי אֲחָיוֹת. אַבָּא שֶׁלִּי נֶהָג אוֹטוֹבּוּס, וְאִמָּא שֶׁלִּי מוֹרָה. הָאָחוֹת הַגְּדוֹלָה שֶׁלִּי, שִׁירָה, בַּצָּבָא. הָאָחוֹת הַקְּטַנָּה, נוֹעָה, בַּגַּן. בְּיוֹם שִׁשִּׁי כֻּלָּנוּ נוֹסְעִים לְסַבָּא וְסַבְתָּא בְּאַשְׁדּוֹד. סַבְתָּא מְבַשֶּׁלֶת אֹכֶל טָעִים, וְסַבָּא מְסַפֵּר סִפּוּרִים מַצְחִיקִים. אֲנִי אוֹהֵב אֶת יוֹם שִׁשִּׁי!",
+   "en": "Hello, my name is Yossi. I'm nine. I live in Be'er Sheva with Dad, Mum and two sisters. My dad is a bus driver, and my mum is a teacher. My big sister, Shira, is in the army. My little sister, Noa, is at kindergarten. On Friday we all go to Grandpa and Grandma in Ashdod. Grandma cooks tasty food, and Grandpa tells funny stories. I love Friday!",
+   "gloss": {
+    "קוֹרְאִים לִי": "my name is",
+    "בֶּן תֵּשַׁע": "nine years old",
+    "אֲחָיוֹת": "sisters",
+    "נֶהָג": "driver",
+    "מוֹרָה": "teacher (f.)",
+    "הַגְּדוֹלָה": "the big (f.)",
+    "בַּצָּבָא": "in the army",
+    "הַקְּטַנָּה": "the little (f.)",
+    "בַּגַּן": "at kindergarten",
+    "כֻּלָּנוּ": "all of us",
+    "מְבַשֶּׁלֶת": "cooks (f.)",
+    "מְסַפֵּר": "tells (m.)",
+    "מַצְחִיקִים": "funny (pl.)"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "reading-q",
+   "questions": [
+    {
+     "prompt": "What is the dog's name?",
+     "answer": "Bisli",
+     "options": [
+      "Bisli",
+      "Dana",
+      "Avi",
+      "Shira"
+     ],
+     "why": "בִּיסְלִי"
+    },
+    {
+     "prompt": "What is Bisli afraid of?",
+     "answer": "cats",
+     "options": [
+      "cats",
+      "the park",
+      "other dogs",
+      "mice"
+     ],
+     "why": "When he sees a cat he runs home."
+    },
+    {
+     "prompt": "Where is the café?",
+     "answer": "in Jerusalem",
+     "options": [
+      "in Jerusalem",
+      "in Tel Aviv",
+      "in Be'er Sheva",
+      "in Ashdod"
+     ],
+     "why": "בֵּית קָפֶה קָטָן בִּירוּשָׁלַיִם"
+    },
+    {
+     "prompt": "What is Ruti drinking?",
+     "answer": "tea with mint",
+     "options": [
+      "tea with mint",
+      "coffee",
+      "orange juice",
+      "water"
+     ],
+     "why": "תֵּה עִם נָעְנָע"
+    },
+    {
+     "prompt": "How long has Avi worked at the café?",
+     "answer": "ten years",
+     "options": [
+      "ten years",
+      "five years",
+      "two years",
+      "one year"
+     ],
+     "why": "עֶשֶׂר שָׁנִים"
+    },
+    {
+     "prompt": "What does Yossi's mother do?",
+     "answer": "she is a teacher",
+     "options": [
+      "she is a teacher",
+      "she drives a bus",
+      "she is in the army",
+      "she cooks in a restaurant"
+     ],
+     "why": "אִמָּא מוֹרָה"
+    },
+    {
+     "prompt": "Where do Yossi's grandparents live?",
+     "answer": "in Ashdod",
+     "options": [
+      "in Ashdod",
+      "in Be'er Sheva",
+      "in Haifa",
+      "in Eilat"
+     ],
+     "why": "בְּאַשְׁדּוֹד"
+    }
+   ]
+  }
+ ]
+}

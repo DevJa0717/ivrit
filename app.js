@@ -266,7 +266,9 @@
     async culture(b) { return `<div class="culture"><span class="eyebrow"><span lang="he">תַּרְבּוּת</span> · culture</span>${b.title ? `<h3>${esc(b.title)}</h3>` : ""}${paras(b.text)}</div>`; },
     async reading(b) {
       Object.assign(lookCtx, b.gloss || {});
-      return `<div class="reading"><span class="eyebrow"><span lang="he">קְרִיאָה</span> · reading</span><h3 lang="he" dir="auto">${esc(b.title)}</h3><div class="dl-ctl rd-ctl" hidden><button class="btn small rd-play">▶ Listen</button><button class="btn small ghost rd-rate" aria-pressed="false">Slower</button></div><div class="rd-text" lang="he" dir="auto" data-paras="${esc(JSON.stringify(String(b.text).split(/\n\n+/)))}">${paras(b.text)}</div>${b.en ? `<details class="rd-en no-look"><summary>English</summary>${paras(b.en)}</details>` : ""}</div>`;
+      const text = `<div class="rd-text" lang="he" dir="auto" data-paras="${esc(JSON.stringify(String(b.text).split(/\n\n+/)))}">${paras(b.text)}</div>`;
+      // A listening block keeps the text folded away until the learner has listened.
+      return `<div class="reading${b.listen ? " listen" : ""}"><span class="eyebrow">${b.listen ? `<span lang="he">הַאֲזָנָה</span> · listening` : `<span lang="he">קְרִיאָה</span> · reading`}</span><h3 lang="he" dir="auto">${esc(b.title)}</h3><div class="dl-ctl rd-ctl"${b.listen ? "" : " hidden"}><button class="btn small rd-play">▶ Listen</button><button class="btn small ghost rd-rate" aria-pressed="false">Slower</button></div>${b.listen ? `<details class="rd-show"><summary>Show the text</summary>${text}</details>` : text}${b.en ? `<details class="rd-en no-look"><summary>English</summary>${paras(b.en)}</details>` : ""}</div>`;
     },
     async video(b) { Object.assign(lookCtx, b.gloss || {}); return videoHTML(b); },
     async dialogue(b) {
@@ -637,7 +639,7 @@
     const box = el.querySelector(".rd-text"), ctl = el.querySelector(".rd-ctl"); if (!box || !ctl) return;
     let texts; try { texts = JSON.parse(box.dataset.paras || "[]"); } catch (e) { return; }
     const ps = [...box.querySelectorAll(":scope > p")], play = ctl.querySelector(".rd-play"), slow = ctl.querySelector(".rd-rate");
-    allClips(texts).then((all) => { ctl.hidden = !all || ps.length !== texts.length; });
+    if (!el.classList.contains("listen")) allClips(texts).then((all) => { ctl.hidden = !all || ps.length !== texts.length; });
     let run = 0, rate = 0.95;
     const mark = (i) => ps.forEach((p, j) => p.classList.toggle("rd-on", j === i));
     const stop = () => { run++; stopSay(); play.textContent = "▶ Listen"; mark(-1); if (rdActive === stop) rdActive = null; };
@@ -647,7 +649,7 @@
       const my = ++run; play.textContent = "❚❚ Pause";
       for (let i = 0; i < texts.length; i++) {
         mark(i);
-        const r = ps[i].getBoundingClientRect(); if (r.top < 0 || r.top > window.innerHeight * 0.7) ps[i].scrollIntoView({ block: "center", behavior: smooth() });
+        const r = ps[i].getBoundingClientRect(); if (r.height && (r.top < 0 || r.top > window.innerHeight * 0.7)) ps[i].scrollIntoView({ block: "center", behavior: smooth() });
         await sayHe(texts[i], { rate }); if (my !== run) return;
         await new Promise((r) => setTimeout(r, 450)); if (my !== run) return;
       }

@@ -214,6 +214,12 @@
      "he": "מַקְשִׁיבִים: מִשְׁפָּטִים",
      "title": "Listening: short sentences",
      "file": "listen-a1-sentences.json"
+    },
+    {
+     "id": "listen-a1-stories",
+     "he": "מַקְשִׁיבִים: סִפּוּרִים קְצָרִים",
+     "title": "Listening: short stories",
+     "file": "listen-a1-stories.json"
     }
    ]
   },
@@ -362,6 +368,12 @@
      "he": "מַקְשִׁיבִים: עָבָר וְעָתִיד",
      "title": "Listening: past and future",
      "file": "listen-a2-sentences.json"
+    },
+    {
+     "id": "listen-a2-stories",
+     "he": "מַקְשִׁיבִים: סִפּוּרִים",
+     "title": "Listening: stories",
+     "file": "listen-a2-stories.json"
     }
    ]
   },
@@ -895,6 +907,12 @@
      "he": "מַקְשִׁיבִים: מִשְׁפָּטִים מֻרְכָּבִים",
      "title": "Listening: complex sentences",
      "file": "listen-b1-sentences.json"
+    },
+    {
+     "id": "listen-b1-stories",
+     "he": "מַקְשִׁיבִים: סִפּוּרִים",
+     "title": "Listening: stories",
+     "file": "listen-b1-stories.json"
     }
    ]
   },
@@ -1257,6 +1275,12 @@
      "he": "מַקְשִׁיבִים: חֲדָשׁוֹת",
      "title": "Listening: news Hebrew",
      "file": "listen-b2-news.json"
+    },
+    {
+     "id": "listen-b2-stories",
+     "he": "מקשיבים: סיפורים קצרים",
+     "title": "Listening: short stories",
+     "file": "listen-b2-stories.json"
     }
    ]
   },
