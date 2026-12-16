@@ -182,5 +182,30 @@ def transcribe():
         print(v["id"], len(cues), "cues", flush=True)
 
 
+def audiocheck():
+    """Round-trip check of the generated audio: transcribe a sample of clips and compare with their text."""
+    import random, subprocess, unicodedata, difflib
+    import numpy as np
+    from faster_whisper import WhisperModel
+    sys.path.insert(0, os.path.join(ROOT, "tools", "audio"))
+    import collect
+    collect.main("/tmp/at.json")
+    texts = [t for t in json.load(open("/tmp/at.json", encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "audio", "he", t["id"] + ".mp3"))]
+    random.seed(7)
+    sample = random.sample([t for t in texts if t["kind"] != "word"], 30) + random.sample([t for t in texts if t["kind"] == "word"], 30)
+    model = WhisperModel(os.environ.get("WHISPER_MODEL", "ivrit-ai/whisper-large-v3-turbo-ct2"), device="cpu", compute_type="int8")
+    bare = lambda x: re.sub(r"[^\u05d0-\u05ea ]", "", unicodedata.normalize("NFD", x)).strip()
+    rows = []
+    for t in sample:
+        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", os.path.join(ROOT, "audio", "he", t["id"] + ".mp3"), "-f", "s16le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
+        a = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768.0
+        heard = " ".join(s.text for s in model.transcribe(a, language="he", beam_size=5)[0]).strip()
+        r = difflib.SequenceMatcher(None, bare(t["text"]), bare(heard)).ratio()
+        rows.append({"kind": t["kind"], "text": t["text"], "heard": heard, "match": round(r, 2)})
+        print(round(r, 2), t["text"][:50], "|", heard[:50], flush=True)
+    os.makedirs(OUT, exist_ok=True)
+    json.dump({"mean": round(sum(r["match"] for r in rows) / len(rows), 3), "rows": rows}, open(os.path.join(OUT, "audiocheck.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
 if __name__ == "__main__":
-    {"candidates": candidates, "photos": photos, "transcribe": transcribe}[sys.argv[1]]()
+    {"candidates": candidates, "photos": photos, "transcribe": transcribe, "audiocheck": audiocheck}[sys.argv[1]]()
