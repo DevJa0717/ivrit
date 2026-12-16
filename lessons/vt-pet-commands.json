@@ -1,0 +1,481 @@
+{
+ "he": "פְּקֻדּוֹת לְכֶלֶב",
+ "title": "Commands for pets",
+ "section": "A2 · Pets",
+ "goal": "Give your dog (or cat) the everyday commands, to him, to her and to a pack, and praise them.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Talk to a pet as you would to a person: a male dog gets the masculine imperative, a female dog the feminine one, and two or more dogs the plural. So **שֵׁב** to Rexy, **שְׁבִי** to Luna, **שְׁבוּ** to both.\n\nIn real life many owners and trainers pick one fixed word, usually the masculine, and use it for every dog, since a dog learns a sound, not grammar. You will hear **שֵׁב!** said to female dogs all the time. Both are fine; the grammatical forms are below.\n\nSome commands have no gender at all: **אַרְצָה** 'down' is an adverb ('to the ground'), and **רֶגֶל**, **שֶׁקֶט**, **לֹא** are just nouns and words."
+  },
+  {
+   "type": "table",
+   "title": "Commands: to him, to her, to them",
+   "head": [
+    "Meaning",
+    "To him",
+    "To her",
+    "To them",
+    "Say it"
+   ],
+   "rows": [
+    [
+     "sit",
+     "**שֵׁב**",
+     "**שְׁבִי**",
+     "**שְׁבוּ**",
+     "shev / shví / shvu"
+    ],
+    [
+     "come (here)",
+     "**בּוֹא (הֵנָּה)**",
+     "**בּוֹאִי**",
+     "**בּוֹאוּ**",
+     "bo / bó'i / bó'u (héna)"
+    ],
+    [
+     "wait, stay",
+     "**חַכֶּה**",
+     "**חַכִּי**",
+     "**חַכּוּ**",
+     "khaké / khakí / khakú"
+    ],
+    [
+     "stay put (formal)",
+     "**הִשָּׁאֵר**",
+     "**הִשָּׁאֲרִי**",
+     "**הִשָּׁאֲרוּ**",
+     "hisha'ér / hisha'arí / hisha'arú"
+    ],
+    [
+     "leave it",
+     "**עֲזֹב**",
+     "**עִזְבִי**",
+     "**עִזְבוּ**",
+     "azóv / izví / izvú"
+    ],
+    [
+     "stand",
+     "**עֲמֹד**",
+     "**עִמְדִי**",
+     "**עִמְדוּ**",
+     "amód / imdí / imdú"
+    ],
+    [
+     "get down, get off",
+     "**רֵד**",
+     "**רְדִי**",
+     "**רְדוּ**",
+     "red / rdi / rdu"
+    ],
+    [
+     "drop it, give",
+     "**תֵּן**",
+     "**תְּנִי**",
+     "**תְּנוּ**",
+     "ten / tni / tnu"
+    ],
+    [
+     "give paw",
+     "**תֵּן כַּף**",
+     "**תְּנִי כַּף**",
+     "**תְּנוּ כַּף**",
+     "ten kaf / tni kaf / tnu kaf"
+    ],
+    [
+     "fetch, bring it",
+     "**תָּבִיא**",
+     "**תָּבִיאִי**",
+     "**תָּבִיאוּ**",
+     "taví / taví'i / taví'u"
+    ],
+    [
+     "jump",
+     "**קְפֹץ**",
+     "**קִפְצִי**",
+     "**קִפְצוּ**",
+     "kfots / kiftsí / kiftsú"
+    ],
+    [
+     "go to your place",
+     "**לֵךְ לַמָּקוֹם**",
+     "**לְכִי לַמָּקוֹם**",
+     "**לְכוּ לַמָּקוֹם**",
+     "lekh / lekhí / lekhú lamakóm"
+    ],
+    [
+     "eat",
+     "**תֹּאכַל**",
+     "**תֹּאכְלִי**",
+     "**תֹּאכְלוּ**",
+     "tokhál / tokhlí / tokhlú"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**Short imperative or future?** Most of the table uses the short imperative (**שֵׁב, בּוֹא, רֵד**), which is what you shout at a dog. For some verbs the short form sounds stiff, so people use the **future** instead: **תָּבִיא!** 'fetch!' rather than **הָבֵא**, and **תֹּאכַל** 'eat!'. That is the same rule you met in *Imperative and requests*."
+  },
+  {
+   "type": "table",
+   "title": "One word for every dog",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**אַרְצָה!**",
+     "ártsa",
+     "down! lie down! (literally 'to the ground')"
+    ],
+    [
+     "**רֶגֶל!**",
+     "régel",
+     "heel! (literally 'leg')"
+    ],
+    [
+     "**לֹא!**",
+     "lo",
+     "no!"
+    ],
+    [
+     "**אָסוּר!**",
+     "asúr",
+     "not allowed!"
+    ],
+    [
+     "**שֶׁקֶט!**",
+     "shéket",
+     "quiet!"
+    ],
+    [
+     "**לַמָּקוֹם!**",
+     "lamakóm",
+     "(go to your) place!"
+    ],
+    [
+     "**טִיּוּל?**",
+     "tiyúl?",
+     "walkies? (the magic word)"
+    ],
+    [
+     "**יֹפִי!**",
+     "yófi",
+     "good! nice!"
+    ],
+    [
+     "**כָּל הַכָּבוֹד!**",
+     "kol hakavód",
+     "well done!"
+    ],
+    [
+     "**כֶּלֶב טוֹב! / כַּלְבָּה טוֹבָה!**",
+     "kélev tov / kalbá tová",
+     "good dog! / good girl!"
+    ],
+    [
+     "**מִי זֶה כֶּלֶב טוֹב?**",
+     "mi ze kélev tov?",
+     "who's a good boy?"
+    ],
+    [
+     "**קִישְׁטָה!**",
+     "kíshta",
+     "shoo! (to a cat, from Arabic)"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Don't…",
+   "head": [
+    "Meaning",
+    "To him",
+    "To her",
+    "Say it"
+   ],
+   "rows": [
+    [
+     "don't pull",
+     "**אַל תִּמְשֹׁךְ**",
+     "**אַל תִּמְשְׁכִי**",
+     "al timshókh / al timshekhí"
+    ],
+    [
+     "don't jump (up)",
+     "**אַל תִּקְפֹּץ**",
+     "**אַל תִּקְפְּצִי**",
+     "al tikpóts / al tikpetsí"
+    ],
+    [
+     "don't bark",
+     "**אַל תִּנְבַּח**",
+     "**אַל תִּנְבְּחִי**",
+     "al tinbákh / al tinbekhí"
+    ],
+    [
+     "don't touch",
+     "**אַל תִּגַּע**",
+     "**אַל תִּגְּעִי**",
+     "al tigá / al tig'í"
+    ],
+    [
+     "don't eat that",
+     "**אַל תֹּאכַל אֶת זֶה**",
+     "**אַל תֹּאכְלִי אֶת זֶה**",
+     "al tokhál / al tokhlí et ze"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "**'Don't' is אַל + future**, for dogs too: **אַל תִּמְשֹׁךְ!** 'don't pull!'. To a pack, add **־וּ**: **אַל תִּנְבְּחוּ!** 'don't bark!' (to them)."
+  },
+  {
+   "type": "examples",
+   "title": "In the park",
+   "items": [
+    {
+     "he": "רֶקְסִי, שֵׁב! יֹפִי, כֶּלֶב טוֹב!",
+     "en": "Rexy, sit! Good, good dog!"
+    },
+    {
+     "he": "לוּנָה, בּוֹאִי הֵנָּה! בּוֹאִי, מֹתֶק!",
+     "en": "Luna, come here! Come, sweetie!"
+    },
+    {
+     "he": "אַל תִּמְשֹׁךְ, אֲנַחְנוּ כְּבָר מַגִּיעִים לַגִּנָּה.",
+     "en": "Don't pull, we're nearly at the park."
+    },
+    {
+     "he": "עֲזֹב! זֶה לֹא בִּשְׁבִילְךָ.",
+     "en": "Leave it! That's not for you."
+    },
+    {
+     "he": "רְדִי מֵהַסַּפָּה! מָה קָרָה לָךְ הַיּוֹם?",
+     "en": "Get off the sofa! What's got into you today? (to her)"
+    },
+    {
+     "he": "כְּלָבִים, שֶׁקֶט! הַשְּׁכֵנִים יְשֵׁנִים.",
+     "en": "Dogs, quiet! The neighbours are asleep."
+    },
+    {
+     "he": "תָּבִיא אֶת הַכַּדּוּר! כָּל הַכָּבוֹד!",
+     "en": "Fetch the ball! Well done!"
+    }
+   ]
+  },
+  {
+   "type": "culture",
+   "title": "וּמָה עִם חֲתוּלִים?",
+   "text": "**And cats?** Cats famously ignore commands in every language. Owners call them by name, or with **פְּסְ־פְּסְ־פְּסְ**, and say **לֹא!** when they jump on the table. To chase a street cat off the car bonnet, Israelis say **קִישְׁטָה!**, a word borrowed from Arabic that is used for cats and, jokingly, for people."
+  },
+  {
+   "type": "callout",
+   "text": "**Companion sheet:** a three-page printable with every pet word, the command chart for him, her and them, and the vet phrases. [Open the pets companion (PDF)](pdf/ivrit-pets-companion.pdf)"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "Luna is a female dog. 'Sit!'",
+     "answer": "שְׁבִי!",
+     "options": [
+      "שְׁבִי!",
+      "שֵׁב!",
+      "שְׁבוּ!"
+     ],
+     "why": "Feminine imperative."
+    },
+    {
+     "prompt": "You have two dogs. 'Come!'",
+     "answer": "בּוֹאוּ!",
+     "options": [
+      "בּוֹאוּ!",
+      "בּוֹא!",
+      "בּוֹאִי!"
+     ],
+     "why": "Plural."
+    },
+    {
+     "prompt": "Rexy (male) has your sock in his mouth. 'Leave it!'",
+     "answer": "עֲזֹב!",
+     "options": [
+      "עֲזֹב!",
+      "עִזְבִי!",
+      "עֲמֹד!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**אַרְצָה!** means…",
+     "answer": "Down! (lie down)",
+     "options": [
+      "Down! (lie down)",
+      "Sit!",
+      "Come!"
+     ],
+     "why": "Literally 'to the ground'."
+    },
+    {
+     "prompt": "**רֶגֶל!** means…",
+     "answer": "Heel!",
+     "options": [
+      "Heel!",
+      "Give paw!",
+      "Jump!"
+     ],
+     "why": "Literally 'leg': walk by my leg."
+    },
+    {
+     "prompt": "'Don't pull!' (to a male dog)",
+     "answer": "אַל תִּמְשֹׁךְ!",
+     "options": [
+      "אַל תִּמְשֹׁךְ!",
+      "לֹא תִּמְשֹׁךְ!",
+      "אַל מְשֹׁךְ!"
+     ],
+     "why": "אַל + future."
+    },
+    {
+     "prompt": "'Get off the sofa!' (to a female dog)",
+     "answer": "רְדִי מֵהַסַּפָּה!",
+     "options": [
+      "רְדִי מֵהַסַּפָּה!",
+      "רֵד מֵהַסַּפָּה!",
+      "קִפְצִי עַל הַסַּפָּה!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Give paw!' (to a male dog)",
+     "answer": "תֵּן כַּף!",
+     "options": [
+      "תֵּן כַּף!",
+      "תְּנִי כַּף!",
+      "קַח כַּף!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "'Don't bark!' (to a female dog)",
+     "answer": "אַל תִּנְבְּחִי!",
+     "options": [
+      "אַל תִּנְבְּחִי!",
+      "אַל תִּנְבַּח!",
+      "לֹא נוֹבַחַת!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "To shoo a street cat off the car, Israelis say…",
+     "answer": "קִישְׁטָה!",
+     "options": [
+      "קִישְׁטָה!",
+      "יֹפִי!",
+      "רֶגֶל!"
+     ],
+     "why": "From Arabic."
+    },
+    {
+     "prompt": "Why do owners say **תָּבִיא!** 'fetch!' and not **הָבֵא!**?",
+     "answer": "Everyday speech uses the future as a command",
+     "options": [
+      "Everyday speech uses the future as a command",
+      "הָבֵא is the feminine form",
+      "הָבֵא is the past tense"
+     ],
+     "why": "הָבֵא is correct but sounds formal."
+    },
+    {
+     "prompt": "**מִי זֶה כֶּלֶב טוֹב?**",
+     "answer": "Who's a good boy?",
+     "options": [
+      "Who's a good boy?",
+      "Whose dog is this?",
+      "Is this dog good?"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "type",
+   "items": [
+    {
+     "prompt": "Write in Hebrew: **sit!** (to a male dog)",
+     "answer": "שב",
+     "accept": [
+      "שב",
+      "שֵׁב",
+      "שב!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **come!** (to a female dog)",
+     "answer": "בואי",
+     "accept": [
+      "בואי",
+      "בּוֹאִי",
+      "בואי!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **quiet!**",
+     "answer": "שקט",
+     "accept": [
+      "שקט",
+      "שֶׁקֶט",
+      "שקט!"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Write in Hebrew: **don't bark** (to a male dog)",
+     "answer": "אל תנבח",
+     "accept": [
+      "אל תנבח",
+      "אַל תִּנְבַּח",
+      "אל תנבח!"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "vt-pet-commands",
+   "n": 6,
+   "words": [
+    "שֵׁב",
+    "שְׁבִי",
+    "אַרְצָה",
+    "עֲזֹב",
+    "עִזְבִי",
+    "חַכֶּה",
+    "חַכִּי",
+    "רֵד",
+    "כָּל הַכָּבוֹד",
+    "קִישְׁטָה"
+   ]
+  }
+ ],
+ "vocab": [
+  "שֵׁב",
+  "שְׁבִי",
+  "אַרְצָה",
+  "עֲזֹב",
+  "עִזְבִי",
+  "חַכֶּה",
+  "חַכִּי",
+  "רֵד",
+  "כָּל הַכָּבוֹד",
+  "קִישְׁטָה"
+ ]
+}

@@ -1,0 +1,332 @@
+{
+ "he": "אֵצֶל הַוֵּטֶרִינָרִית",
+ "title": "At the vet",
+ "section": "A2 · Pets",
+ "goal": "Describe what's wrong with your pet and follow the vet's advice.",
+ "blocks": [
+  {
+   "type": "dialogue",
+   "title": "רֶקְסִי לֹא אוֹכֵל",
+   "setting": "Maya brings her dog Rexy to Dr. Katz, the neighbourhood vet.",
+   "lines": [
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "שָׁלוֹם! זֶה רֶקְסִי? בּוֹא, רֶקְסִי, עֲלֵה עַל הַשֻּׁלְחָן.",
+     "en": "Hello! Is this Rexy? Come on, Rexy, up on the table."
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "הוּא קְצָת לָחוּץ. הוּא לֹא אוֹהֵב וֵטֶרִינָרִים.",
+     "en": "He's a bit stressed. He doesn't like vets."
+    },
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "זֶה בְּסֵדֶר, כֻּלָּם כָּכָה. מָה קָרָה?",
+     "en": "That's fine, they're all like that. What happened?"
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "מֵאֶתְמוֹל הוּא כִּמְעַט לֹא אוֹכֵל, וְהַבֹּקֶר הוּא הֵקִיא פַּעֲמַיִם.",
+     "en": "Since yesterday he has hardly eaten, and this morning he threw up twice."
+    },
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "הוּא אָכַל מַשֶּׁהוּ בַּחוּץ? עֲצָמוֹת, זֶבֶל?",
+     "en": "Did he eat something outside? Bones, rubbish?"
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "אוּלַי. בַּגִּנָּה הוּא תָּמִיד מְחַפֵּשׂ אֹכֶל עַל הָאֲדָמָה. אֲנִי אוֹמֶרֶת לוֹ ״עֲזֹב!״, אֲבָל הוּא לֹא מַקְשִׁיב.",
+     "en": "Maybe. In the park he's always looking for food on the ground. I tell him 'Leave it!', but he doesn't listen."
+    },
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "הַבֶּטֶן קְצָת רְגִישָׁה, אֲבָל אֵין לוֹ חֹם. זֶה נִרְאֶה כְּמוֹ קִלְקוּל קֵבָה.",
+     "en": "His tummy is a bit tender, but he has no fever. It looks like an upset stomach."
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "זֶה רְצִינִי?",
+     "en": "Is it serious?"
+    },
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "לֹא נִרְאֶה לִי. יוֹם אֶחָד בְּלִי אֹכֶל, הַרְבֵּה מַיִם, וְאַחַר כָּךְ אֹרֶז עִם עוֹף מְבֻשָּׁל לְכַמָּה יָמִים.",
+     "en": "I don't think so. One day without food, plenty of water, and then rice with boiled chicken for a few days."
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "וּמָה אִם הוּא מַמְשִׁיךְ לְהַקִּיא?",
+     "en": "And what if he keeps throwing up?"
+    },
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "אָז תַּחְזְרִי אֵלַי מָחָר בַּבֹּקֶר. אַגַּב, בְּעוֹד חֹדֶשׁ צָרִיךְ לְחַדֵּשׁ לוֹ אֶת הַחִסּוּן נֶגֶד כַּלֶּבֶת.",
+     "en": "Then come back to me tomorrow morning. By the way, his rabies shot needs renewing in a month."
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "נָכוֹן. וַאֲנִי צְרִיכָה גַּם טִפּוֹת נֶגֶד פַּרְעוֹשִׁים וְקַרְצִיּוֹת. יֵשׁ לָכֶם?",
+     "en": "Right. And I also need flea and tick drops. Do you have them?"
+    },
+    {
+     "who": "ד״ר כַּ״ץ",
+     "voice": "f",
+     "he": "כֵּן, בַּקַּבָּלָה. רֶקְסִי, כֶּלֶב טוֹב! הִנֵּה חַטִּיף… אוֹי, לֹא, הַיּוֹם בְּלִי חַטִּיפִים.",
+     "en": "Yes, at reception. Rexy, good dog! Here's a treat… oh, no, no treats today."
+    },
+    {
+     "who": "מַאיָה",
+     "voice": "f",
+     "he": "שׁוֹמֵעַ, רֶקְסִי? רֵד מֵהַשֻּׁלְחָן, הוֹלְכִים הַבַּיְתָה.",
+     "en": "Hear that, Rexy? Down off the table, we're going home."
+    }
+   ],
+   "questions": [
+    {
+     "prompt": "What is wrong with Rexy?",
+     "answer": "He isn't eating and he vomited",
+     "options": [
+      "He isn't eating and he vomited",
+      "He is limping",
+      "He has fleas"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What does the vet think it is?",
+     "answer": "an upset stomach",
+     "options": [
+      "an upset stomach",
+      "rabies",
+      "worms"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What should Rexy eat after a day without food?",
+     "answer": "rice with boiled chicken",
+     "options": [
+      "rice with boiled chicken",
+      "only treats",
+      "his usual dog food"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What is due in a month?",
+     "answer": "his rabies shot",
+     "options": [
+      "his rabies shot",
+      "a new microchip",
+      "his dog licence"
+     ],
+     "why": ""
+    }
+   ],
+   "gloss": {
+    "לָחוּץ": "stressed",
+    "הֵקִיא": "vomited",
+    "עֲצָמוֹת": "bones",
+    "זֶבֶל": "rubbish",
+    "מַקְשִׁיב": "listens",
+    "הַבֶּטֶן": "the belly",
+    "רְגִישָׁה": "sensitive, tender",
+    "מְבֻשָּׁל": "boiled, cooked",
+    "לְחַדֵּשׁ": "to renew",
+    "הַקַּבָּלָה": "reception"
+   }
+  },
+  {
+   "type": "table",
+   "title": "At the vet",
+   "head": [
+    "Hebrew",
+    "Say it",
+    "English"
+   ],
+   "rows": [
+    [
+     "**וֵטֶרִינָר / וֵטֶרִינָרִית**",
+     "veterinár / veterinárit",
+     "vet (m / f)"
+    ],
+    [
+     "**מִרְפָּאָה וֵטֶרִינָרִית**",
+     "mirpa'á veterinárit",
+     "vet clinic"
+    ],
+    [
+     "**חִסּוּן נֶגֶד כַּלֶּבֶת**",
+     "khisún néged kalévet",
+     "rabies shot"
+    ],
+    [
+     "**פַּרְעוֹשׁ · פַּרְעוֹשִׁים**",
+     "par'ósh · par'oshím",
+     "flea · fleas"
+    ],
+    [
+     "**קַרְצִיָּה · קַרְצִיּוֹת**",
+     "kartsiyá · kartsiyót",
+     "tick · ticks"
+    ],
+    [
+     "**תּוֹלַעַת · תּוֹלָעִים**",
+     "tolá'at · tola'ím",
+     "worm · worms"
+    ],
+    [
+     "**טִפּוֹת**",
+     "tipót",
+     "drops (spot-on treatment)"
+    ],
+    [
+     "**שְׁבָב**",
+     "shvav",
+     "microchip"
+    ],
+    [
+     "**רִשָּׁיוֹן**",
+     "rishayón",
+     "(dog) licence"
+    ],
+    [
+     "**לְעַקֵּר**",
+     "le'akér",
+     "to spay, neuter"
+    ],
+    [
+     "**הוּא לֹא אוֹכֵל**",
+     "hu lo okhél",
+     "he isn't eating"
+    ],
+    [
+     "**הוּא מֵקִיא / יֵשׁ לוֹ שִׁלְשׁוּל**",
+     "hu mekí / yesh lo shilshúl",
+     "he's vomiting / has diarrhoea"
+    ],
+    [
+     "**הִיא צוֹלַעַת**",
+     "hi tsolá'at",
+     "she's limping"
+    ],
+    [
+     "**קִלְקוּל קֵבָה**",
+     "kilkúl kevá",
+     "upset stomach"
+    ]
+   ]
+  },
+  {
+   "type": "callout",
+   "text": "Notice how the vet talks to Rexy: **בּוֹא, עֲלֵה** (to him), and Maya ends with **רֵד מֵהַשֻּׁלְחָן**. Her own instruction to Maya is a future form, **תַּחְזְרִי אֵלַי**, the polite way to tell a person what to do."
+  },
+  {
+   "type": "callout",
+   "text": "**Companion sheet:** a three-page printable with every pet word, the command chart for him, her and them, and the vet phrases. [Open the pets companion (PDF)](pdf/ivrit-pets-companion.pdf)"
+  }
+ ],
+ "practice": [
+  {
+   "gen": "mc",
+   "items": [
+    {
+     "prompt": "'My dog isn't eating.' (male dog)",
+     "answer": "הַכֶּלֶב שֶׁלִּי לֹא אוֹכֵל",
+     "options": [
+      "הַכֶּלֶב שֶׁלִּי לֹא אוֹכֵל",
+      "הַכֶּלֶב שֶׁלִּי לֹא אוֹכֶלֶת",
+      "הַכַּלְבָּה שֶׁלִּי לֹא אוֹכֵל"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**פַּרְעוֹשִׁים** are…",
+     "answer": "fleas",
+     "options": [
+      "fleas",
+      "ticks",
+      "worms"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**חִסּוּן נֶגֶד כַּלֶּבֶת**",
+     "answer": "rabies shot",
+     "options": [
+      "rabies shot",
+      "dog licence",
+      "flea drops"
+     ],
+     "why": "כַּלֶּבֶת 'rabies' comes from כֶּלֶב."
+    },
+    {
+     "prompt": "'She's limping.' (your female cat)",
+     "answer": "הִיא צוֹלַעַת",
+     "options": [
+      "הִיא צוֹלַעַת",
+      "הִיא מֵקִיאָה",
+      "הִיא נוֹשֶׁכֶת"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**שְׁבָב**",
+     "answer": "microchip",
+     "options": [
+      "microchip",
+      "collar",
+      "licence"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "**לְעַקֵּר** a pet means…",
+     "answer": "to spay or neuter it",
+     "options": [
+      "to spay or neuter it",
+      "to vaccinate it",
+      "to weigh it"
+     ],
+     "why": ""
+    }
+   ]
+  },
+  {
+   "gen": "vocab-recall",
+   "tag": "dlg-a2-vet",
+   "n": 6,
+   "words": [
+    "וֵטֶרִינָר",
+    "כַּלֶּבֶת",
+    "פַּרְעוֹשׁ",
+    "קַרְצִיָּה",
+    "שְׁבָב",
+    "רִשָּׁיוֹן",
+    "לְעַקֵּר"
+   ]
+  }
+ ],
+ "vocab": [
+  "וֵטֶרִינָר",
+  "כַּלֶּבֶת",
+  "פַּרְעוֹשׁ",
+  "קַרְצִיָּה",
+  "שְׁבָב",
+  "רִשָּׁיוֹן",
+  "לְעַקֵּר"
+ ]
+}
