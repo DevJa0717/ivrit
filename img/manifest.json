@@ -1,0 +1,310 @@
+{
+ "photos": [
+  {
+   "file": "tel-aviv-skyline.jpg",
+   "caption": "קו הרקיע של תל אביב",
+   "caption_en": "The Tel Aviv skyline",
+   "theme": "skyline",
+   "credit": "Ynhockey",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Skyline_02.jpg"
+  },
+  {
+   "file": "tel-aviv-promenade.jpg",
+   "caption": "הטיילת של תל אביב",
+   "caption_en": "The Tel Aviv beach promenade",
+   "theme": "city",
+   "credit": "israeltourism from Israel",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Promenade_panoramics.jpg"
+  },
+  {
+   "file": "tel-aviv-beach.jpg",
+   "caption": "חוף הים בתל אביב",
+   "caption_en": "The beach in Tel Aviv",
+   "theme": "city",
+   "credit": "Simon Cobb",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tel_Aviv_Promenade.jpg"
+  },
+  {
+   "file": "rothschild.jpg",
+   "caption": "שדרות רוטשילד, תל אביב",
+   "caption_en": "Rothschild Boulevard, Tel Aviv",
+   "theme": "everyday",
+   "credit": "Izemah",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rothschild_Boulevard_bike_lane.JPG"
+  },
+  {
+   "file": "dizengoff.jpg",
+   "caption": "כיכר דיזנגוף, תל אביב",
+   "caption_en": "Dizengoff Square, Tel Aviv",
+   "theme": "city",
+   "credit": "Rubinstein Felix,",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dizengoff_Square.jpg"
+  },
+  {
+   "file": "jaffa-port.jpg",
+   "caption": "נמל יפו",
+   "caption_en": "The port of Jaffa",
+   "theme": "city",
+   "credit": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ISR-2013-Aerial-Jaffa-Port_of_Jaffa.jpg"
+  },
+  {
+   "file": "jerusalem-view.jpg",
+   "caption": "ירושלים מארמון הנציב",
+   "caption_en": "Jerusalem from Armon Hanatziv",
+   "theme": "skyline",
+   "credit": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2013-Jerusalem-View_from_Armon_Hanatziv.jpg"
+  },
+  {
+   "file": "jerusalem-walls.jpg",
+   "caption": "חומות העיר העתיקה ומגדל דוד",
+   "caption_en": "The Old City walls and the Tower of David",
+   "theme": "city",
+   "credit": "Pudelek",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_City_Walls_and_Tower_of_David_in_Jerusalem_(2019)_03.jpg"
+  },
+  {
+   "file": "kotel.jpg",
+   "caption": "רחבת הכותל, ירושלים",
+   "caption_en": "The Western Wall plaza, Jerusalem",
+   "theme": "city",
+   "credit": "CyberCop",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Western_Wall_Plaza_-_panoramio.jpg"
+  },
+  {
+   "file": "shuk-spices.jpg",
+   "caption": "שוק מחנה יהודה, ירושלים",
+   "caption_en": "Mahane Yehuda market, Jerusalem",
+   "theme": "everyday",
+   "credit": "-jkb-",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mahane_Yehuda_Market_sales_2.JPG"
+  },
+  {
+   "file": "shuk-olives.jpg",
+   "caption": "זיתים בשוק",
+   "caption_en": "Olives at the market",
+   "theme": "everyday",
+   "credit": "Julien Menichini from Paris, France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mahane_Yehuda_Market_(5101386538).jpg"
+  },
+  {
+   "file": "pita-bakery.jpg",
+   "caption": "מאפייה בשוק מחנה יהודה",
+   "caption_en": "A bakery in Mahane Yehuda",
+   "theme": "everyday",
+   "credit": "ProtoplasmaKid",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mercado_Mahane_Yehuda_Jerusal%C3%A9n_-_2.jpg"
+  },
+  {
+   "file": "shuk-shutter.jpg",
+   "caption": "תריס מצויר בשוק בלילה",
+   "caption_en": "A painted shutter in the market at night",
+   "theme": "everyday",
+   "credit": "Nizzan Cohen",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Solomon_Souza_in_Mahane_Yehuda_Market_07.jpg"
+  },
+  {
+   "file": "haifa-gardens.jpg",
+   "caption": "הגנים הבהאיים, חיפה",
+   "caption_en": "The Bahá'í Gardens, Haifa",
+   "theme": "city",
+   "credit": "Dani Lavi 0007",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bahai_Garden_in_Haifa_Israel.jpg"
+  },
+  {
+   "file": "haifa-port.jpg",
+   "caption": "חיפה והנמל",
+   "caption_en": "Haifa and its port",
+   "theme": "city",
+   "credit": "Zvi Roger",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Port_of_Haifa_2752-1.jpg"
+  },
+  {
+   "file": "masada.jpg",
+   "caption": "מצדה",
+   "caption_en": "Masada",
+   "theme": "landscape",
+   "credit": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Israel-2013-Masada-Aerial_01.JPG"
+  },
+  {
+   "file": "dead-sea.jpg",
+   "caption": "ים המלח",
+   "caption_en": "The Dead Sea",
+   "theme": "landscape",
+   "credit": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dead_Sea_salt_formation_(Aerial_view,_2007).jpg"
+  },
+  {
+   "file": "makhtesh-ramon.jpg",
+   "caption": "מכתש רמון",
+   "caption_en": "Makhtesh Ramon",
+   "theme": "landscape",
+   "credit": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg"
+  },
+  {
+   "file": "negev.jpg",
+   "caption": "נוף במדבר הנגב",
+   "caption_en": "A Negev desert landscape",
+   "theme": "landscape",
+   "credit": "Mark Neyman",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Desert_Landscape.jpg"
+  },
+  {
+   "file": "ein-avdat.jpg",
+   "caption": "עין עבדת",
+   "caption_en": "Ein Avdat",
+   "theme": "landscape",
+   "credit": "Godot13",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Israel-2013-Ein_Avdat_02.jpg"
+  },
+  {
+   "file": "camels.jpg",
+   "caption": "גמלים בבקעת הירדן",
+   "caption_en": "Camels in the Jordan Valley",
+   "theme": "landscape",
+   "credit": "Ishai Parasol from Israel",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Camels_in_Jordan_valley_(4568207363).jpg"
+  },
+  {
+   "file": "kinneret.jpg",
+   "caption": "הכנרת",
+   "caption_en": "The Sea of Galilee (Kinneret)",
+   "theme": "landscape",
+   "credit": "Aner Ottolenghi",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kinneret_(sea_of_Galilee)_from_%27Moshavat_Kinneret%27_-_panoramio.jpg"
+  },
+  {
+   "file": "kinneret-boat.jpg",
+   "caption": "סירה בכנרת, טבריה",
+   "caption_en": "A boat on the Kinneret, Tiberias",
+   "theme": "landscape",
+   "credit": "Miłośnik Podróży",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tiberias_tourist_boat_Sea_of_Galilee_2010.jpg"
+  },
+  {
+   "file": "tiberias-night.jpg",
+   "caption": "טבריה בלילה",
+   "caption_en": "Tiberias at night",
+   "theme": "city",
+   "credit": "TheStriker",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tiberias_promenade_-_Summer_2023.jpg"
+  },
+  {
+   "file": "shabbat-sign.jpg",
+   "caption": "\"תחנה זו שומרת שבת\"",
+   "caption_en": "\"This station keeps Shabbat\"",
+   "theme": "everyday",
+   "credit": "שפרעברג",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tiberias_Promenade_IMG_3623.jpg"
+  },
+  {
+   "file": "tzfat.jpg",
+   "caption": "סמטה בצפת",
+   "caption_en": "An alley in Safed",
+   "theme": "city",
+   "credit": "XeresNelro",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Random_Alley_2,_Tzfat.jpg"
+  },
+  {
+   "file": "nazareth.jpg",
+   "caption": "נצרת",
+   "caption_en": "Nazareth",
+   "theme": "city",
+   "credit": "FLASHPACKER TRAVELGUIDE",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Israel_Nazareth_Old_City_Altstadt_Verk%C3%BCndigungsbasilika_Church_of_Annunciation_(34714423420).jpg"
+  },
+  {
+   "file": "nazareth-souk.jpg",
+   "caption": "השוק בנצרת",
+   "caption_en": "The market in Nazareth",
+   "theme": "everyday",
+   "credit": "Adam Jones from Kelowna, BC, Canada",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:View_of_Old_City_Souk_-_Nazareth_-_Israel_-_02_(5696088161).jpg"
+  },
+  {
+   "file": "caesarea.jpg",
+   "caption": "אמת המים בקיסריה",
+   "caption_en": "The aqueduct at Caesarea",
+   "theme": "landscape",
+   "credit": "FLASHPACKER TRAVELGUIDE",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Caesarea_Aqueduct_Aqu%C3%A4dukt_Israel_(35101295615).jpg"
+  },
+  {
+   "file": "habonim-beach.jpg",
+   "caption": "חוף הבונים",
+   "caption_en": "Habonim beach",
+   "theme": "landscape",
+   "credit": "טל שמע",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Habonim-Dor_Beach.jpg"
+  },
+  {
+   "file": "rosh-hanikra.jpg",
+   "caption": "נקרות ראש הנקרה",
+   "caption_en": "The Rosh HaNikra grottoes",
+   "theme": "landscape",
+   "credit": "Eden Briand aka AF1621",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rosh_HaNikra_Grottoes_2.jpg"
+  },
+  {
+   "file": "ashdod.jpg",
+   "caption": "כיכר בעיר אשדוד",
+   "caption_en": "A square in Ashdod",
+   "theme": "everyday",
+   "credit": "מקף־עברי",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:%D7%9B%D7%99%D7%9B%D7%A8_%D7%A2%D7%99%D7%9F_%D7%94%D7%A9%D7%9E%D7%A9_(%D7%94%D7%99%D7%95%D7%91%D7%9C)_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93,_%D7%93%D7%A6%D7%9E%D7%91%D7%A8_2023_06.jpg"
+  },
+  {
+   "file": "hummus.jpg",
+   "caption": "צלחת חומוס",
+   "caption_en": "A plate of hummus",
+   "theme": "everyday",
+   "credit": "Orenrosenfeld",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hummus_plate.jpg"
+  },
+  {
+   "file": "purim.jpg",
+   "caption": "תחפושות בפורים",
+   "caption_en": "Purim costumes",
+   "theme": "everyday",
+   "credit": "Flavio~",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Purim-Attack_of_the_Happy_Kids.jpg"
+  }
+ ]
+}
