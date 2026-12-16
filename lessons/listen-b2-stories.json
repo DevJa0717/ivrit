@@ -1,0 +1,149 @@
+{
+ "he": "מקשיבים: סיפורים קצרים",
+ "title": "Listening: short stories",
+ "section": "B2 · Listening",
+ "goal": "Follow a recorded story by ear and answer questions about it.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Listen first, read later. Press **▶ Listen** on each story (or **Slower**), as many times as you like, without opening the text. Then answer the questions in **Practice**. Open **Show the text** only to check yourself afterwards. Every story is a recording, so this works on any phone or computer."
+  },
+  {
+   "type": "reading",
+   "listen": true,
+   "title": "משמרת לילה באילת",
+   "text": "בשלוש לפנות בוקר לובי המלון באילת שקט כמו מדבר. מאיה, פקידת הקבלה, פותרת תשבץ ומחכה שהמשמרת תיגמר. היא בת עשרים ושתיים, חסכה כסף לטיול בדרום אמריקה, ועוד חודשיים היא טסה.\n\nהדלת המסתובבת זזה, ונכנס בחור צעיר עם תרמיל ענקי ועיניים אדומות. \"יש לכם חדר?\" שאל באנגלית. הוא סיפר שהגיע מירדן, שהאוטובוס התקלקל באמצע הערבה ושהוא הלך ברגל מהגבול.\n\nלא היה חדר פנוי. המלון היה מלא בגלל חופשת חנוכה. מאיה ידעה שהנוהל ברור: לשלוח אותו לאכסניה בעיר. אבל היא ראתה כמה הוא עייף, ונזכרה שגם היא תהיה בעוד חודשיים בחורה עם תרמיל בארץ זרה.\n\nהיא הכינה לו קפה, נתנה לו שמיכה מהמחסן והרשתה לו לישון על הספה בלובי עד הבוקר. \"אם המנהל שואל,\" אמרה, \"אתה אורח שמחכה למונית.\"\n\nבשש הוא התעורר, הסתכל מהחלון ונשאר בלי מילים: השמש עלתה מעל הרי אדום וצבעה את הים האדום בוורוד. \"עכשיו אני מבין למה באתי,\" אמר.\n\nלפני שהלך, הוא כתב לה על פתק את הכתובת של משפחתו בפרו. \"כשתגיעי ללימה,\" כתב, \"יש לך ספה.\"",
+   "en": "At three in the morning the lobby of the Eilat hotel is as quiet as the desert. Maya, the receptionist, does a crossword and waits for the shift to end. She's twenty-two, has saved money for a trip to South America, and in two months she flies.\n\nThe revolving door moves, and in comes a young man with a huge backpack and red eyes. 'Do you have a room?' he asked in English. He said he'd come from Jordan, that the bus broke down in the middle of the Arava and that he'd walked from the border.\n\nThere was no free room. The hotel was full because of the Hanukkah holiday. Maya knew the procedure was clear: send him to a hostel in town. But she saw how tired he was, and remembered that in two months she too would be a girl with a backpack in a foreign country.\n\nShe made him coffee, gave him a blanket from the storeroom and let him sleep on the lobby sofa until morning. 'If the manager asks,' she said, 'you're a guest waiting for a taxi.'\n\nAt six he woke, looked out of the window and was left speechless: the sun was rising over the mountains of Edom and colouring the Red Sea pink. 'Now I understand why I came,' he said.\n\nBefore he left, he wrote her the address of his family in Peru on a note. 'When you get to Lima,' he wrote, 'you have a sofa.'",
+   "gloss": {
+    "פקידת הקבלה": "receptionist (f.)",
+    "תשבץ": "crossword",
+    "המסתובבת": "revolving",
+    "תרמיל": "backpack",
+    "התקלקל": "broke down",
+    "הערבה": "the Arava (desert valley)",
+    "הנוהל": "the procedure",
+    "לאכסניה": "to a hostel",
+    "המחסן": "the storeroom",
+    "הרשתה": "allowed",
+    "בלי מילים": "speechless",
+    "פתק": "note"
+   }
+  },
+  {
+   "type": "reading",
+   "listen": true,
+   "title": "האקזיט שלא היה",
+   "text": "שלוש שנים עבד גיא על הסטארט־אפ שלו, אפליקציה שמחברת בין חקלאים קטנים למסעדות. הוא גייס שני שותפים, ארבעה מתכנתים וכמה מיליוני דולרים ממשקיעים שהאמינו בו. בלילות הוא ישן במשרד, ובימי שישי הסביר להוריו, בפעם המאה, מה בדיוק הוא עושה.\n\nבחורף האחרון הגיעה הצעה: חברת מזון אמריקאית גדולה רצתה לקנות את החברה. הסכום היה כזה שגיא לא העז לומר אותו בקול. הוא כבר דמיין את הכותרת בעיתון הכלכלי.\n\nשבועיים לפני החתימה, החברה האמריקאית הודיעה במייל קצר כי \"בעקבות שינויים בסדרי העדיפויות\" היא מושכת את ההצעה. גיא קרא את המייל שלוש פעמים, סגר את המחשב והלך לים.\n\nבחודשים שאחר כך הוא נאלץ לפטר את כל העובדים. אחד המתכנתים, שלא דיבר איתו כמעט שנה, שלח לו הודעה: \"אל תתבייש. כולם פה נכשלו לפחות פעם אחת. זה כמו טירונות.\"\n\nהיום גיא מלמד קורס ליזמים צעירים באוניברסיטה. השיעור הראשון שלו נקרא \"איך להיכשל נכון\". הוא מתחיל אותו תמיד באותו משפט: \"בישראל, כישלון הוא לא סוף הסיפור. הוא קורות החיים.\"",
+   "en": "For three years Guy worked on his start-up, an app connecting small farmers with restaurants. He recruited two partners, four programmers and several million dollars from investors who believed in him. At night he slept in the office, and on Fridays he explained to his parents, for the hundredth time, what exactly he does.\n\nLast winter an offer came: a big American food company wanted to buy the firm. The sum was such that Guy didn't dare say it out loud. He was already imagining the headline in the business paper.\n\nTwo weeks before signing, the American company announced in a short email that 'following changes in priorities' it was withdrawing the offer. Guy read the email three times, shut the computer and went to the sea.\n\nIn the months that followed he had to let all the employees go. One of the programmers, who had barely spoken to him for a year, sent him a message: 'Don't be ashamed. Everyone here has failed at least once. It's like basic training.'\n\nToday Guy teaches a course for young entrepreneurs at the university. His first class is called 'How to fail properly'. He always opens it with the same sentence: 'In Israel, failure isn't the end of the story. It's your CV.'",
+   "gloss": {
+    "גייס": "recruited; raised (money)",
+    "שותפים": "partners",
+    "משקיעים": "investors",
+    "העז": "dared",
+    "דמיין": "imagined",
+    "החתימה": "the signing",
+    "סדרי העדיפויות": "priorities",
+    "מושכת": "withdraws",
+    "נאלץ": "was forced",
+    "לפטר": "to fire",
+    "תתבייש": "be ashamed (don't)",
+    "נכשלו": "failed",
+    "ליזמים": "for entrepreneurs",
+    "כישלון": "failure"
+   }
+  },
+  {
+   "type": "reading",
+   "listen": true,
+   "title": "העברית של סבא",
+   "text": "כשהייתי ילד, חשבתי שסבא שלי מדבר עברית מצחיקה. הוא אמר \"אוטו־בוס\" בהפרדה, \"ממתקים\" במקום \"סוכריות\", ותמיד הקפיד על \"אני אלך\" ולא \"אני ילך\", כמו שאמרנו אנחנו. רק כשהתחלתי ללמוד היסטוריה בתיכון הבנתי מאיפה העברית הזאת באה.\n\nסבא עלה מעיראק ב־1951, בגיל שתים־עשרה. המשפחה גרה שנתיים במעברה ליד פרדס חנה: אוהלים, אחר כך פחונים, בוץ בחורף ואבק בקיץ. אביו, שהיה סוחר מכובד בבגדד, עבד בסלילת כבישים. אמו לא למדה עברית אף פעם.\n\nאבל סבא הלך לאולפן ערב שפתחו במעברה, והמורה שלו הייתה חיילת בת תשע־עשרה מירושלים. \"היא לימדה אותנו מהתנ\"ך ומהעיתון,\" סיפר לי. \"ומי שדיבר ערבית בכיתה היה צריך לשיר שיר בעברית מול כולם.\"\n\nשאלתי אותו פעם אם הוא כועס על מה שעבר. הוא שתק רגע. \"כעסתי,\" אמר. \"על הפחונים, על איך שדיברו עלינו, על אבא שלי שאיבד את הכבוד שלו. אבל את העברית אף אחד לא נתן לי. אותה לקחתי בעצמי.\"\n\nהשנה נולדה לי בת. אני מדבר איתה עברית, ולפעמים, בלי לשים לב, אני אומר \"ממתקים\".",
+   "en": "When I was a child I thought my grandfather spoke funny Hebrew. He said 'auto-bus' in two parts, 'mamtakim' instead of 'sukariyot' for sweets, and always insisted on 'ani elekh' and not 'ani yelekh', as we said. Only when I began studying history in high school did I understand where that Hebrew came from.\n\nGrandpa immigrated from Iraq in 1951, aged twelve. The family lived for two years in a transit camp near Pardes Hanna: tents, then tin huts, mud in winter and dust in summer. His father, who had been a respected merchant in Baghdad, worked paving roads. His mother never learned Hebrew.\n\nBut Grandpa went to an evening ulpan they opened in the camp, and his teacher was a nineteen-year-old soldier from Jerusalem. 'She taught us from the Bible and the newspaper,' he told me. 'And whoever spoke Arabic in class had to sing a Hebrew song in front of everyone.'\n\nI once asked him if he was angry about what he went through. He was silent a moment. 'I was angry,' he said. 'About the tin huts, about how they talked about us, about my father who lost his dignity. But nobody gave me Hebrew. That I took myself.'\n\nThis year I had a daughter. I speak Hebrew with her, and sometimes, without noticing, I say 'mamtakim'.",
+   "gloss": {
+    "בהפרדה": "separately, split",
+    "הקפיד": "was strict about, insisted on",
+    "מעברה": "transit camp (1950s)",
+    "פחונים": "tin huts",
+    "בוץ": "mud",
+    "סוחר": "merchant",
+    "מכובד": "respected",
+    "בסלילת כבישים": "in road-paving",
+    "התנ\"ך": "the Bible",
+    "שתק": "was silent",
+    "הכבוד": "the dignity, honour"
+   }
+  }
+ ],
+ "practice": [
+  {
+   "gen": "reading-q",
+   "questions": [
+    {
+     "prompt": "Why was there no free room at the hotel?",
+     "answer": "it was full for Hanukkah",
+     "options": [
+      "it was full for Hanukkah",
+      "it was being renovated",
+      "the manager said no",
+      "it was three in the morning"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did the traveller give Maya before he left?",
+     "answer": "his family's address in Peru",
+     "options": [
+      "his family's address in Peru",
+      "money for the coffee",
+      "a map of the Arava",
+      "a blanket"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What did Guy's start-up do?",
+     "answer": "connect small farmers with restaurants",
+     "options": [
+      "connect small farmers with restaurants",
+      "deliver food to homes",
+      "sell farm machinery",
+      "rate restaurants"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "What happened to the offer from the American company?",
+     "answer": "it was withdrawn two weeks before signing",
+     "options": [
+      "it was withdrawn two weeks before signing",
+      "Guy turned it down",
+      "it was signed last winter",
+      "the investors blocked it"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Where did the narrator's grandfather come from?",
+     "answer": "Iraq",
+     "options": [
+      "Iraq",
+      "Morocco",
+      "Yemen",
+      "Jerusalem"
+     ],
+     "why": ""
+    },
+    {
+     "prompt": "Who taught grandpa Hebrew in the transit camp?",
+     "answer": "a nineteen-year-old soldier from Jerusalem",
+     "options": [
+      "a nineteen-year-old soldier from Jerusalem",
+      "his father",
+      "a rabbi from Baghdad",
+      "his mother"
+     ],
+     "why": ""
+    }
+   ]
+  }
+ ]
+}

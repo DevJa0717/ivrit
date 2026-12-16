@@ -6,7 +6,7 @@
  "blocks": [
   {
    "type": "text",
-   "text": "Each question is read aloud by your device's Hebrew voice. Press **▶ Listen** (or **Slower**) as often as you like, then type what you hear **without points**. Everyday spelling (ktiv male, with extra ו and י) is expected. If your device has no Hebrew voice, install one in its speech settings (on iPhone: Settings › Accessibility › Spoken Content › Voices › Hebrew; on Android: Google speech services › Hebrew), or use the button that shows the text."
+   "text": "Each question is a recording of a Hebrew voice. Press **▶ Listen** (or **Slower**) as often as you like, then type what you hear **without points**. Everyday spelling (ktiv male, with extra ו and י) is expected."
   },
   {
    "type": "callout",
